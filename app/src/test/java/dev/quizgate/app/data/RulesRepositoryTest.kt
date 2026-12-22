@@ -96,7 +96,7 @@ class RulesRepositoryTest {
         val outcome = rules.requestImport(good.toByteArray())
         assertTrue(outcome is ChangeOutcome.NeedsQuiz)
         assertTrue(pending.exists())
-        assertEquals(390, db.questions().count())
+        assertEquals(3300, db.questions().count())
 
         val bad = good.replace("\"answer\":1", "\"answer\":7")
         val refused = rules.requestImport(bad.toByteArray())

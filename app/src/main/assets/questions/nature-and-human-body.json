@@ -1,7 +1,7 @@
 {
   "formatVersion": 1,
   "deckId": "nature-and-human-body",
-  "deckVersion": 1,
+  "deckVersion": 2,
   "category": {
     "id": "nature-and-human-body",
     "name": "Nature and the human body",
@@ -573,6 +573,5136 @@
       ],
       "answer": 3,
       "explanation": "The pituitary releases hormones that control many other glands.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.031",
+      "topic": "Nature and the human body",
+      "difficulty": 1,
+      "prompt": "How many lungs does a person normally have?",
+      "code": null,
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "answer": 1,
+      "explanation": "The left lung is slightly smaller to make room for the heart.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.032",
+      "topic": "Nature and the human body",
+      "difficulty": 1,
+      "prompt": "Which organ controls thinking, memory and movement?",
+      "code": null,
+      "options": [
+        "The liver",
+        "The stomach",
+        "The heart",
+        "The brain"
+      ],
+      "answer": 3,
+      "explanation": "The brain has about 86 billion nerve cells.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.033",
+      "topic": "Nature and the human body",
+      "difficulty": 1,
+      "prompt": "Which organs filter the blood to make urine?",
+      "code": null,
+      "options": [
+        "The kidneys",
+        "The intestines",
+        "The liver",
+        "The lungs"
+      ],
+      "answer": 0,
+      "explanation": "Most people have two kidneys, each about the size of a fist.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.034",
+      "topic": "Nature and the human body",
+      "difficulty": 1,
+      "prompt": "Which bones form a cage that protects the heart and lungs?",
+      "code": null,
+      "options": [
+        "The skull",
+        "The pelvis",
+        "The ribs",
+        "The vertebrae"
+      ],
+      "answer": 2,
+      "explanation": "Most people have 12 pairs of ribs.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.035",
+      "topic": "Nature and the human body",
+      "difficulty": 1,
+      "prompt": "What protects the brain?",
+      "code": null,
+      "options": [
+        "The ribs",
+        "The spine",
+        "The skull",
+        "The pelvis"
+      ],
+      "answer": 2,
+      "explanation": "The adult skull is made of 22 bones fused together.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.036",
+      "topic": "Nature and the human body",
+      "difficulty": 1,
+      "prompt": "What is the normal human body temperature, roughly?",
+      "code": null,
+      "options": [
+        "32 °C",
+        "37 °C",
+        "34 °C",
+        "40 °C"
+      ],
+      "answer": 1,
+      "explanation": "It varies slightly through the day.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.037",
+      "topic": "Nature and the human body",
+      "difficulty": 1,
+      "prompt": "What is the black centre of the eye called?",
+      "code": null,
+      "options": [
+        "The lens",
+        "The iris",
+        "The retina",
+        "The pupil"
+      ],
+      "answer": 3,
+      "explanation": "It is an opening that lets light into the eye.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.038",
+      "topic": "Nature and the human body",
+      "difficulty": 1,
+      "prompt": "What is the coloured part of the eye called?",
+      "code": null,
+      "options": [
+        "The iris",
+        "The cornea",
+        "The pupil",
+        "The retina"
+      ],
+      "answer": 0,
+      "explanation": "The iris widens and narrows the pupil.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.039",
+      "topic": "Nature and the human body",
+      "difficulty": 1,
+      "prompt": "What is the thin membrane in the ear that vibrates when sound hits it?",
+      "code": null,
+      "options": [
+        "The eardrum",
+        "The earlobe",
+        "The cochlea",
+        "The stapes"
+      ],
+      "answer": 0,
+      "explanation": "Its vibrations are passed on to three tiny bones.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.040",
+      "topic": "Nature and the human body",
+      "difficulty": 1,
+      "prompt": "Where on the body are most taste buds found?",
+      "code": null,
+      "options": [
+        "On the lips",
+        "On the teeth",
+        "On the tongue",
+        "In the nose"
+      ],
+      "answer": 2,
+      "explanation": "An adult has roughly 2,000 to 8,000 taste buds.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.041",
+      "topic": "Nature and the human body",
+      "difficulty": 1,
+      "prompt": "Which blood cells fight infections?",
+      "code": null,
+      "options": [
+        "Platelets",
+        "Plasma cells only",
+        "Red blood cells",
+        "White blood cells"
+      ],
+      "answer": 3,
+      "explanation": "They attack bacteria, viruses and other invaders.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.042",
+      "topic": "Nature and the human body",
+      "difficulty": 1,
+      "prompt": "Which long bundle of nerves runs down the inside of the backbone?",
+      "code": null,
+      "options": [
+        "The aorta",
+        "The spinal cord",
+        "The oesophagus",
+        "The windpipe"
+      ],
+      "answer": 1,
+      "explanation": "It carries messages between the brain and the body.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.043",
+      "topic": "Nature and the human body",
+      "difficulty": 1,
+      "prompt": "Which mineral is most important for strong bones and teeth?",
+      "code": null,
+      "options": [
+        "Iron",
+        "Sodium",
+        "Calcium",
+        "Zinc"
+      ],
+      "answer": 2,
+      "explanation": "Milk, cheese and leafy greens are good sources.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.044",
+      "topic": "Nature and the human body",
+      "difficulty": 1,
+      "prompt": "Which nutrient does the body mainly use to build and repair muscles?",
+      "code": null,
+      "options": [
+        "Fibre",
+        "Protein",
+        "Fat",
+        "Sugar"
+      ],
+      "answer": 1,
+      "explanation": "Meat, beans, eggs and nuts are rich in protein.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.045",
+      "topic": "Nature and the human body",
+      "difficulty": 1,
+      "prompt": "Which nutrients are the body's main source of quick energy?",
+      "code": null,
+      "options": [
+        "Carbohydrates",
+        "Proteins",
+        "Vitamins",
+        "Minerals"
+      ],
+      "answer": 0,
+      "explanation": "Bread, rice and pasta are rich in carbohydrates.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.046",
+      "topic": "Nature and the human body",
+      "difficulty": 1,
+      "prompt": "What does a stethoscope let a doctor do?",
+      "code": null,
+      "options": [
+        "Test eyesight",
+        "Measure temperature",
+        "Look inside the ear",
+        "Listen to the heart and lungs"
+      ],
+      "answer": 3,
+      "explanation": "It was invented by René Laennec in 1816.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.047",
+      "topic": "Nature and the human body",
+      "difficulty": 1,
+      "prompt": "What is the regular beat you can feel in your wrist or neck?",
+      "code": null,
+      "options": [
+        "Your nerve signal",
+        "Your pulse",
+        "Your breath",
+        "Your reflex"
+      ],
+      "answer": 1,
+      "explanation": "Each beat is a surge of blood pumped by the heart.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.048",
+      "topic": "Nature and the human body",
+      "difficulty": 1,
+      "prompt": "What kind of germ causes the common cold?",
+      "code": null,
+      "options": [
+        "A bacterium",
+        "A fungus",
+        "A virus",
+        "A parasite"
+      ],
+      "answer": 2,
+      "explanation": "Over 200 different viruses can cause colds.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.049",
+      "topic": "Nature and the human body",
+      "difficulty": 1,
+      "prompt": "What do antibiotics treat?",
+      "code": null,
+      "options": [
+        "Bacterial infections",
+        "Allergies",
+        "Viral infections such as colds",
+        "Broken bones"
+      ],
+      "answer": 0,
+      "explanation": "Antibiotics do not work against viruses.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.050",
+      "topic": "Nature and the human body",
+      "difficulty": 1,
+      "prompt": "How do vaccines protect us?",
+      "code": null,
+      "options": [
+        "They replace lost blood",
+        "They stop the heart racing",
+        "They kill all bacteria in the body",
+        "They train the immune system to recognise a germ"
+      ],
+      "answer": 3,
+      "explanation": "Vaccines usually contain a harmless part or weakened form of the germ.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.051",
+      "topic": "Nature and the human body",
+      "difficulty": 1,
+      "prompt": "What is hay fever an allergy to, most commonly?",
+      "code": null,
+      "options": [
+        "Dust from roads",
+        "Pollen",
+        "Cats",
+        "Hay itself"
+      ],
+      "answer": 1,
+      "explanation": "Pollen from grasses and trees is the usual cause.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.052",
+      "topic": "Nature and the human body",
+      "difficulty": 1,
+      "prompt": "What does diabetes affect?",
+      "code": null,
+      "options": [
+        "Eyesight only",
+        "Hearing",
+        "The strength of bones",
+        "The body's control of blood sugar"
+      ],
+      "answer": 3,
+      "explanation": "It involves the hormone insulin.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.053",
+      "topic": "Nature and the human body",
+      "difficulty": 1,
+      "prompt": "Which marks on our fingertips are unique to each person?",
+      "code": null,
+      "options": [
+        "Veins",
+        "Freckles",
+        "Fingerprints",
+        "Moles"
+      ],
+      "answer": 2,
+      "explanation": "Even identical twins have different fingerprints.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.054",
+      "topic": "Nature and the human body",
+      "difficulty": 1,
+      "prompt": "What shape is a DNA molecule?",
+      "code": null,
+      "options": [
+        "A double helix",
+        "A circle",
+        "A single straight line",
+        "A triangle"
+      ],
+      "answer": 0,
+      "explanation": "It looks like a twisted ladder.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.055",
+      "topic": "Nature and the human body",
+      "difficulty": 1,
+      "prompt": "What are the units of inheritance passed from parents to children called?",
+      "code": null,
+      "options": [
+        "Tissues",
+        "Organs",
+        "Genes",
+        "Cells"
+      ],
+      "answer": 2,
+      "explanation": "Genes are stretches of DNA.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.056",
+      "topic": "Nature and the human body",
+      "difficulty": 1,
+      "prompt": "Which part of a cell contains most of its DNA?",
+      "code": null,
+      "options": [
+        "The nucleus",
+        "The cytoplasm",
+        "The cell wall",
+        "The cell membrane"
+      ],
+      "answer": 0,
+      "explanation": "Red blood cells are unusual in having no nucleus.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.057",
+      "topic": "Nature and the human body",
+      "difficulty": 1,
+      "prompt": "Which part of a cell is often called its \"powerhouse\"?",
+      "code": null,
+      "options": [
+        "The ribosome",
+        "The nucleus",
+        "The vacuole",
+        "The mitochondrion"
+      ],
+      "answer": 3,
+      "explanation": "Mitochondria release energy from food.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.058",
+      "topic": "Nature and the human body",
+      "difficulty": 1,
+      "prompt": "What is the green pigment in plants that captures sunlight?",
+      "code": null,
+      "options": [
+        "Melanin",
+        "Chlorophyll",
+        "Haemoglobin",
+        "Carotene"
+      ],
+      "answer": 1,
+      "explanation": "It absorbs red and blue light and reflects green.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.059",
+      "topic": "Nature and the human body",
+      "difficulty": 1,
+      "prompt": "Which gas do plants release during photosynthesis?",
+      "code": null,
+      "options": [
+        "Methane",
+        "Carbon dioxide",
+        "Nitrogen",
+        "Oxygen"
+      ],
+      "answer": 3,
+      "explanation": "They also make sugar to use for energy.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.060",
+      "topic": "Nature and the human body",
+      "difficulty": 1,
+      "prompt": "Which insects are most important for pollinating crops?",
+      "code": null,
+      "options": [
+        "Ants",
+        "Bees",
+        "Flies only",
+        "Beetles only"
+      ],
+      "answer": 1,
+      "explanation": "About a third of the food we eat depends on pollinators.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.061",
+      "topic": "Nature and the human body",
+      "difficulty": 1,
+      "prompt": "What do we call trees that lose their leaves every autumn?",
+      "code": null,
+      "options": [
+        "Deciduous",
+        "Tropical",
+        "Coniferous",
+        "Evergreen"
+      ],
+      "answer": 0,
+      "explanation": "Oaks and maples are deciduous.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.062",
+      "topic": "Nature and the human body",
+      "difficulty": 1,
+      "prompt": "Which carnivorous plant snaps shut on insects?",
+      "code": null,
+      "options": [
+        "The sunflower",
+        "The fern",
+        "The Venus flytrap",
+        "The cactus"
+      ],
+      "answer": 2,
+      "explanation": "It grows wild only in the Carolinas, USA.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.063",
+      "topic": "Nature and the human body",
+      "difficulty": 1,
+      "prompt": "Botanically, which of these is a fruit?",
+      "code": null,
+      "options": [
+        "A potato",
+        "A tomato",
+        "Lettuce",
+        "A carrot"
+      ],
+      "answer": 1,
+      "explanation": "Fruits develop from flowers and hold seeds.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.064",
+      "topic": "Nature and the human body",
+      "difficulty": 1,
+      "prompt": "Which kind of living thing is a mushroom?",
+      "code": null,
+      "options": [
+        "A plant",
+        "A bacterium",
+        "A fungus",
+        "An animal"
+      ],
+      "answer": 2,
+      "explanation": "Fungi get food by breaking down other living or dead matter.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.065",
+      "topic": "Nature and the human body",
+      "difficulty": 1,
+      "prompt": "Which tiny fungus makes bread dough rise?",
+      "code": null,
+      "options": [
+        "Algae",
+        "Moss",
+        "Mould",
+        "Yeast"
+      ],
+      "answer": 3,
+      "explanation": "Yeast gives off carbon dioxide bubbles.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.066",
+      "topic": "Nature and the human body",
+      "difficulty": 1,
+      "prompt": "What is the largest fish in the world?",
+      "code": null,
+      "options": [
+        "The whale shark",
+        "The great white shark",
+        "The blue whale",
+        "The manta ray"
+      ],
+      "answer": 0,
+      "explanation": "It can grow to about 18 metres and eats plankton.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.067",
+      "topic": "Nature and the human body",
+      "difficulty": 1,
+      "prompt": "What is the largest primate?",
+      "code": null,
+      "options": [
+        "The gorilla",
+        "The chimpanzee",
+        "The human",
+        "The orangutan"
+      ],
+      "answer": 0,
+      "explanation": "Large male gorillas can weigh over 200 kg.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.068",
+      "topic": "Nature and the human body",
+      "difficulty": 1,
+      "prompt": "What is the largest member of the cat family?",
+      "code": null,
+      "options": [
+        "The leopard",
+        "The jaguar",
+        "The tiger",
+        "The lion"
+      ],
+      "answer": 2,
+      "explanation": "Siberian tigers can weigh over 300 kg.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.069",
+      "topic": "Nature and the human body",
+      "difficulty": 1,
+      "prompt": "Which very slow mammal spends most of its life hanging in trees?",
+      "code": null,
+      "options": [
+        "The lemur",
+        "The sloth",
+        "The anteater",
+        "The koala"
+      ],
+      "answer": 1,
+      "explanation": "Sloths move so little that algae grow on their fur.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.070",
+      "topic": "Nature and the human body",
+      "difficulty": 1,
+      "prompt": "What is the only bird that can fly backwards?",
+      "code": null,
+      "options": [
+        "The swallow",
+        "The kingfisher",
+        "The sparrow",
+        "The hummingbird"
+      ],
+      "answer": 3,
+      "explanation": "Its wings can beat about 50 times a second.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.071",
+      "topic": "Nature and the human body",
+      "difficulty": 1,
+      "prompt": "Where do most penguins live?",
+      "code": null,
+      "options": [
+        "The Arctic",
+        "Deserts",
+        "The Northern Hemisphere only",
+        "The Southern Hemisphere"
+      ],
+      "answer": 3,
+      "explanation": "Only the Galápagos penguin lives at the equator.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.072",
+      "topic": "Nature and the human body",
+      "difficulty": 1,
+      "prompt": "Which flightless bird is a national symbol of New Zealand?",
+      "code": null,
+      "options": [
+        "The cassowary",
+        "The emu",
+        "The kiwi",
+        "The kakapo"
+      ],
+      "answer": 2,
+      "explanation": "New Zealanders are often called Kiwis.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.073",
+      "topic": "Nature and the human body",
+      "difficulty": 1,
+      "prompt": "Which bird is the national bird of the United States?",
+      "code": null,
+      "options": [
+        "The bald eagle",
+        "The peregrine falcon",
+        "The turkey",
+        "The golden eagle"
+      ],
+      "answer": 0,
+      "explanation": "It appears on the Great Seal of the United States.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.074",
+      "topic": "Nature and the human body",
+      "difficulty": 1,
+      "prompt": "What is a group of wolves called?",
+      "code": null,
+      "options": [
+        "A herd",
+        "A pack",
+        "A pride",
+        "A flock"
+      ],
+      "answer": 1,
+      "explanation": "Wolves hunt and raise pups together.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.075",
+      "topic": "Nature and the human body",
+      "difficulty": 1,
+      "prompt": "What is a group of fish swimming together called?",
+      "code": null,
+      "options": [
+        "A school",
+        "A colony",
+        "A pack",
+        "A herd"
+      ],
+      "answer": 0,
+      "explanation": "Fish in a school move together for protection.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.076",
+      "topic": "Nature and the human body",
+      "difficulty": 1,
+      "prompt": "What is a baby horse called?",
+      "code": null,
+      "options": [
+        "A kid",
+        "A calf",
+        "A foal",
+        "A cub"
+      ],
+      "answer": 2,
+      "explanation": "A young male is a colt and a young female a filly.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.077",
+      "topic": "Nature and the human body",
+      "difficulty": 1,
+      "prompt": "What is a baby goat called?",
+      "code": null,
+      "options": [
+        "A lamb",
+        "A calf",
+        "A foal",
+        "A kid"
+      ],
+      "answer": 3,
+      "explanation": "Adult female goats are called nannies or does.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.078",
+      "topic": "Nature and the human body",
+      "difficulty": 1,
+      "prompt": "What is a female deer called?",
+      "code": null,
+      "options": [
+        "A mare",
+        "A doe",
+        "A stag",
+        "A buck"
+      ],
+      "answer": 1,
+      "explanation": "A male red deer is a stag.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.079",
+      "topic": "Nature and the human body",
+      "difficulty": 1,
+      "prompt": "What do we call an animal that eats only plants?",
+      "code": null,
+      "options": [
+        "A scavenger",
+        "A carnivore",
+        "A herbivore",
+        "An omnivore"
+      ],
+      "answer": 2,
+      "explanation": "Cows, rabbits and elephants are herbivores.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.080",
+      "topic": "Nature and the human body",
+      "difficulty": 1,
+      "prompt": "What do we call an animal that eats both plants and meat?",
+      "code": null,
+      "options": [
+        "An omnivore",
+        "A herbivore",
+        "A carnivore",
+        "A decomposer"
+      ],
+      "answer": 0,
+      "explanation": "Humans, bears and pigs are omnivores.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.081",
+      "topic": "Nature and the human body",
+      "difficulty": 1,
+      "prompt": "What do all mammals feed their young?",
+      "code": null,
+      "options": [
+        "Seeds",
+        "Insects",
+        "Nectar",
+        "Milk"
+      ],
+      "answer": 3,
+      "explanation": "Mammal mothers produce milk.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.082",
+      "topic": "Nature and the human body",
+      "difficulty": 1,
+      "prompt": "How many legs does an insect have?",
+      "code": null,
+      "options": [
+        "4",
+        "6",
+        "8",
+        "10"
+      ],
+      "answer": 1,
+      "explanation": "Spiders have eight, so they are not insects.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.083",
+      "topic": "Nature and the human body",
+      "difficulty": 1,
+      "prompt": "How do fish breathe?",
+      "code": null,
+      "options": [
+        "Through their skin only",
+        "Through lungs",
+        "Through a blowhole",
+        "Through gills"
+      ],
+      "answer": 3,
+      "explanation": "Gills take oxygen from water.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.084",
+      "topic": "Nature and the human body",
+      "difficulty": 1,
+      "prompt": "How do whales breathe?",
+      "code": null,
+      "options": [
+        "Through gills",
+        "They don't need air",
+        "Through a blowhole into lungs",
+        "Through their skin"
+      ],
+      "answer": 2,
+      "explanation": "Whales are mammals and must surface to breathe.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.085",
+      "topic": "Nature and the human body",
+      "difficulty": 1,
+      "prompt": "Which of these sea animals is a mammal?",
+      "code": null,
+      "options": [
+        "The octopus",
+        "The dolphin",
+        "The tuna",
+        "The shark"
+      ],
+      "answer": 1,
+      "explanation": "Dolphins breathe air and feed their calves milk.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.086",
+      "topic": "Nature and the human body",
+      "difficulty": 1,
+      "prompt": "What does a tadpole grow into?",
+      "code": null,
+      "options": [
+        "A frog",
+        "A lizard",
+        "A newt only",
+        "A fish"
+      ],
+      "answer": 0,
+      "explanation": "Tadpoles breathe with gills, then grow lungs and legs.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.087",
+      "topic": "Nature and the human body",
+      "difficulty": 1,
+      "prompt": "What is it called when animals sleep through the winter?",
+      "code": null,
+      "options": [
+        "Camouflage",
+        "Metamorphosis",
+        "Migration",
+        "Hibernation"
+      ],
+      "answer": 3,
+      "explanation": "Hibernating animals slow their heartbeat and breathing.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.088",
+      "topic": "Nature and the human body",
+      "difficulty": 1,
+      "prompt": "What do we call animals that are active mainly at night?",
+      "code": null,
+      "options": [
+        "Nocturnal",
+        "Migratory",
+        "Diurnal",
+        "Dormant"
+      ],
+      "answer": 0,
+      "explanation": "Owls, bats and hedgehogs are nocturnal.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.089",
+      "topic": "Nature and the human body",
+      "difficulty": 1,
+      "prompt": "Which reptile is famous for changing the colour of its skin?",
+      "code": null,
+      "options": [
+        "The gecko",
+        "The chameleon",
+        "The tortoise",
+        "The iguana"
+      ],
+      "answer": 1,
+      "explanation": "Colour changes help it signal and control temperature.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.090",
+      "topic": "Nature and the human body",
+      "difficulty": 1,
+      "prompt": "What is the world's largest coral reef system?",
+      "code": null,
+      "options": [
+        "The Belize Barrier Reef",
+        "The Florida Reef",
+        "The Great Barrier Reef",
+        "The Red Sea Reef"
+      ],
+      "answer": 2,
+      "explanation": "It stretches over 2,300 km along Australia's coast.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.091",
+      "topic": "Nature and the human body",
+      "difficulty": 1,
+      "prompt": "What does the giant panda mainly eat?",
+      "code": null,
+      "options": [
+        "Insects",
+        "Fruit",
+        "Fish",
+        "Bamboo"
+      ],
+      "answer": 3,
+      "explanation": "A panda may eat 12–38 kg of bamboo a day.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.092",
+      "topic": "Nature and the human body",
+      "difficulty": 1,
+      "prompt": "In which country do giant pandas live in the wild?",
+      "code": null,
+      "options": [
+        "China",
+        "Japan",
+        "India",
+        "Nepal"
+      ],
+      "answer": 0,
+      "explanation": "They live in mountain forests in central China.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.093",
+      "topic": "Nature and the human body",
+      "difficulty": 1,
+      "prompt": "What do koalas eat?",
+      "code": null,
+      "options": [
+        "Insects",
+        "Eucalyptus leaves",
+        "Grass",
+        "Bamboo"
+      ],
+      "answer": 1,
+      "explanation": "The leaves are toxic to most other animals.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.094",
+      "topic": "Nature and the human body",
+      "difficulty": 1,
+      "prompt": "What kind of animal is a kangaroo?",
+      "code": null,
+      "options": [
+        "A primate",
+        "A reptile",
+        "A marsupial",
+        "A rodent"
+      ],
+      "answer": 2,
+      "explanation": "Marsupials carry their young in a pouch.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.095",
+      "topic": "Nature and the human body",
+      "difficulty": 1,
+      "prompt": "What is the scientific name of modern humans?",
+      "code": null,
+      "options": [
+        "Homo habilis",
+        "Homo sapiens",
+        "Homo erectus",
+        "Homo neanderthalensis"
+      ],
+      "answer": 1,
+      "explanation": "It means \"wise human\".",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.096",
+      "topic": "Nature and the human body",
+      "difficulty": 1,
+      "prompt": "Which extinct relative of the elephant had long hair and lived in the Ice Age?",
+      "code": null,
+      "options": [
+        "The giant sloth",
+        "The mastodon only",
+        "The woolly mammoth",
+        "The woolly rhino"
+      ],
+      "answer": 2,
+      "explanation": "Some survived on Wrangel Island until about 4,000 years ago.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.097",
+      "topic": "Nature and the human body",
+      "difficulty": 1,
+      "prompt": "Which famous dinosaur's name means \"tyrant lizard king\"?",
+      "code": null,
+      "options": [
+        "Tyrannosaurus rex",
+        "Velociraptor",
+        "Triceratops",
+        "Brachiosaurus"
+      ],
+      "answer": 0,
+      "explanation": "It lived about 68 to 66 million years ago.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.098",
+      "topic": "Nature and the human body",
+      "difficulty": 1,
+      "prompt": "What are bacteria?",
+      "code": null,
+      "options": [
+        "Parts of the immune system",
+        "Types of virus",
+        "Tiny plants",
+        "Single-celled living things"
+      ],
+      "answer": 3,
+      "explanation": "Most bacteria are harmless, and many are helpful.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.099",
+      "topic": "Nature and the human body",
+      "difficulty": 1,
+      "prompt": "What do bees make from nectar and store in their hives?",
+      "code": null,
+      "options": [
+        "Honey",
+        "Wax only",
+        "Royal jelly only",
+        "Pollen paste"
+      ],
+      "answer": 0,
+      "explanation": "Honey can last for thousands of years without spoiling.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.100",
+      "topic": "Nature and the human body",
+      "difficulty": 1,
+      "prompt": "Which bee lays all the eggs in a honeybee hive?",
+      "code": null,
+      "options": [
+        "The worker",
+        "The drone",
+        "The scout",
+        "The queen"
+      ],
+      "answer": 3,
+      "explanation": "A queen can lay over 1,500 eggs a day.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.101",
+      "topic": "Nature and the human body",
+      "difficulty": 1,
+      "prompt": "Which mammal builds dams across streams?",
+      "code": null,
+      "options": [
+        "The muskrat",
+        "The badger",
+        "The beaver",
+        "The otter"
+      ],
+      "answer": 2,
+      "explanation": "Beaver dams create ponds that protect their lodges.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.102",
+      "topic": "Nature and the human body",
+      "difficulty": 1,
+      "prompt": "From which wild animal are domestic dogs descended?",
+      "code": null,
+      "options": [
+        "The jackal",
+        "The wolf",
+        "The coyote",
+        "The fox"
+      ],
+      "answer": 1,
+      "explanation": "Dogs were domesticated at least 15,000 years ago.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.103",
+      "topic": "Nature and the human body",
+      "difficulty": 1,
+      "prompt": "Where does a camel store fat?",
+      "code": null,
+      "options": [
+        "In its hump",
+        "In its legs",
+        "In its tail",
+        "In its stomach"
+      ],
+      "answer": 0,
+      "explanation": "The hump does not store water, despite the myth.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.104",
+      "topic": "Nature and the human body",
+      "difficulty": 1,
+      "prompt": "What is camouflage?",
+      "code": null,
+      "options": [
+        "A way of breathing underwater",
+        "Colours or patterns that help an animal blend in",
+        "A warning call",
+        "A type of migration"
+      ],
+      "answer": 1,
+      "explanation": "Stick insects and leaf-tailed geckos are masters of camouflage.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.105",
+      "topic": "Nature and the human body",
+      "difficulty": 1,
+      "prompt": "Which fish lives among the stinging tentacles of sea anemones?",
+      "code": null,
+      "options": [
+        "The lionfish",
+        "The angelfish",
+        "The pufferfish",
+        "The clownfish"
+      ],
+      "answer": 3,
+      "explanation": "A slimy coating protects it from the stings.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.106",
+      "topic": "Nature and the human body",
+      "difficulty": 1,
+      "prompt": "How big is a human heart, roughly?",
+      "code": null,
+      "options": [
+        "About the size of a grape",
+        "About the size of a pea",
+        "About the size of a fist",
+        "About the size of a football"
+      ],
+      "answer": 2,
+      "explanation": "It weighs about 250 to 350 grams.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.107",
+      "topic": "Nature and the human body",
+      "difficulty": 1,
+      "prompt": "How many teeth does an adult usually have, including wisdom teeth?",
+      "code": null,
+      "options": [
+        "20",
+        "28",
+        "32",
+        "36"
+      ],
+      "answer": 2,
+      "explanation": "Children have 20 milk teeth.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.108",
+      "topic": "Nature and the human body",
+      "difficulty": 1,
+      "prompt": "Which body part do we use to smell?",
+      "code": null,
+      "options": [
+        "The nose",
+        "The ears",
+        "The eyes",
+        "The tongue"
+      ],
+      "answer": 0,
+      "explanation": "Smell also makes up much of what we think of as taste.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.109",
+      "topic": "Nature and the human body",
+      "difficulty": 1,
+      "prompt": "Which muscle under the lungs helps us breathe?",
+      "code": null,
+      "options": [
+        "The biceps",
+        "The diaphragm",
+        "The heart",
+        "The abdominal wall"
+      ],
+      "answer": 1,
+      "explanation": "When it contracts, air is drawn into the lungs.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.110",
+      "topic": "Nature and the human body",
+      "difficulty": 1,
+      "prompt": "What cools the body when we sweat?",
+      "code": null,
+      "options": [
+        "Salt in sweat",
+        "Air pressure",
+        "Sweat absorbing light",
+        "Evaporation of sweat from the skin"
+      ],
+      "answer": 3,
+      "explanation": "Evaporation takes heat from the skin.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.111",
+      "topic": "Nature and the human body",
+      "difficulty": 1,
+      "prompt": "Which of these is NOT a mammal?",
+      "code": null,
+      "options": [
+        "A dolphin",
+        "A penguin",
+        "A bat",
+        "A whale"
+      ],
+      "answer": 1,
+      "explanation": "Penguins are birds that cannot fly.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.112",
+      "topic": "Nature and the human body",
+      "difficulty": 1,
+      "prompt": "What do we call a scientist who studies plants?",
+      "code": null,
+      "options": [
+        "A geologist",
+        "A zoologist",
+        "A botanist",
+        "A meteorologist"
+      ],
+      "answer": 2,
+      "explanation": "Zoologists study animals.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.113",
+      "topic": "Nature and the human body",
+      "difficulty": 1,
+      "prompt": "What do we call a scientist who studies animals?",
+      "code": null,
+      "options": [
+        "An astronomer",
+        "A geologist",
+        "A botanist",
+        "A zoologist"
+      ],
+      "answer": 3,
+      "explanation": "Zoology comes from the Greek word for animal.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.114",
+      "topic": "Nature and the human body",
+      "difficulty": 1,
+      "prompt": "What is the natural home of an animal or plant called?",
+      "code": null,
+      "options": [
+        "Its habitat",
+        "Its niche",
+        "Its territory only",
+        "Its biome only"
+      ],
+      "answer": 0,
+      "explanation": "Habitats include forests, deserts and coral reefs.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.115",
+      "topic": "Nature and the human body",
+      "difficulty": 1,
+      "prompt": "What is the hard outer covering of a turtle called?",
+      "code": null,
+      "options": [
+        "Its shell",
+        "Its exoskeleton",
+        "Its scales",
+        "Its fin"
+      ],
+      "answer": 0,
+      "explanation": "A turtle's shell is part of its skeleton.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.116",
+      "topic": "Nature and the human body",
+      "difficulty": 1,
+      "prompt": "What does a caterpillar turn into inside its chrysalis?",
+      "code": null,
+      "options": [
+        "A bee",
+        "A butterfly or moth",
+        "A beetle",
+        "A dragonfly"
+      ],
+      "answer": 1,
+      "explanation": "Moth caterpillars usually spin cocoons instead.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.117",
+      "topic": "Nature and the human body",
+      "difficulty": 1,
+      "prompt": "What is a baby swan called?",
+      "code": null,
+      "options": [
+        "A fledgling",
+        "A gosling",
+        "A duckling",
+        "A cygnet"
+      ],
+      "answer": 3,
+      "explanation": "Cygnets are grey-brown and turn white as they grow.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.118",
+      "topic": "Nature and the human body",
+      "difficulty": 1,
+      "prompt": "Which mammal can glide using flaps of skin between its legs?",
+      "code": null,
+      "options": [
+        "The lemur",
+        "The bat",
+        "The flying squirrel",
+        "The sugar possum only"
+      ],
+      "answer": 2,
+      "explanation": "It glides; only bats truly fly.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.119",
+      "topic": "Nature and the human body",
+      "difficulty": 1,
+      "prompt": "Which bird is known for laying its eggs in other birds' nests?",
+      "code": null,
+      "options": [
+        "The swallow",
+        "The cuckoo",
+        "The robin",
+        "The pigeon"
+      ],
+      "answer": 1,
+      "explanation": "The host birds raise the cuckoo chick as their own.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.120",
+      "topic": "Nature and the human body",
+      "difficulty": 1,
+      "prompt": "Which animal has black-and-white stripes and lives in herds on grasslands?",
+      "code": null,
+      "options": [
+        "The tapir",
+        "The okapi",
+        "The zebra",
+        "The panda"
+      ],
+      "answer": 2,
+      "explanation": "Each zebra's stripe pattern is unique.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.121",
+      "topic": "Nature and the human body",
+      "difficulty": 2,
+      "prompt": "Which organ is the largest inside the body?",
+      "code": null,
+      "options": [
+        "The liver",
+        "The lungs",
+        "The brain",
+        "The stomach"
+      ],
+      "answer": 0,
+      "explanation": "The liver can regrow after part of it is removed.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.122",
+      "topic": "Nature and the human body",
+      "difficulty": 2,
+      "prompt": "Which substance is the hardest in the human body?",
+      "code": null,
+      "options": [
+        "Fingernail",
+        "Cartilage",
+        "Bone",
+        "Tooth enamel"
+      ],
+      "answer": 3,
+      "explanation": "Enamel is mostly a mineral called hydroxyapatite.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.123",
+      "topic": "Nature and the human body",
+      "difficulty": 2,
+      "prompt": "How many milk (baby) teeth do children usually have?",
+      "code": null,
+      "options": [
+        "12",
+        "20",
+        "28",
+        "32"
+      ],
+      "answer": 1,
+      "explanation": "They start falling out at around age six.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.124",
+      "topic": "Nature and the human body",
+      "difficulty": 2,
+      "prompt": "Which blood vessels carry blood away from the heart?",
+      "code": null,
+      "options": [
+        "Veins",
+        "Capillaries",
+        "Arteries",
+        "Lymph vessels"
+      ],
+      "answer": 2,
+      "explanation": "Arteries have thick, muscular walls.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.125",
+      "topic": "Nature and the human body",
+      "difficulty": 2,
+      "prompt": "Which blood vessels carry blood back to the heart?",
+      "code": null,
+      "options": [
+        "Veins",
+        "Arteries",
+        "Nerves",
+        "Capillaries"
+      ],
+      "answer": 0,
+      "explanation": "Many veins have valves to stop blood flowing backwards.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.126",
+      "topic": "Nature and the human body",
+      "difficulty": 2,
+      "prompt": "What are the smallest blood vessels called?",
+      "code": null,
+      "options": [
+        "Arterioles",
+        "Venules",
+        "Alveoli",
+        "Capillaries"
+      ],
+      "answer": 3,
+      "explanation": "Their walls are only one cell thick.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.127",
+      "topic": "Nature and the human body",
+      "difficulty": 2,
+      "prompt": "What is the largest artery in the body?",
+      "code": null,
+      "options": [
+        "The femoral artery",
+        "The carotid artery",
+        "The pulmonary vein",
+        "The aorta"
+      ],
+      "answer": 3,
+      "explanation": "It carries blood out of the heart's left ventricle.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.128",
+      "topic": "Nature and the human body",
+      "difficulty": 2,
+      "prompt": "Which cell fragments in blood help it to clot?",
+      "code": null,
+      "options": [
+        "Plasma proteins only",
+        "Red blood cells",
+        "Platelets",
+        "White blood cells"
+      ],
+      "answer": 2,
+      "explanation": "Clots stop bleeding from cuts.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.129",
+      "topic": "Nature and the human body",
+      "difficulty": 2,
+      "prompt": "About how much blood does an adult body contain?",
+      "code": null,
+      "options": [
+        "About 5 litres",
+        "About 1 litre",
+        "About 10 litres",
+        "About 20 litres"
+      ],
+      "answer": 0,
+      "explanation": "That is roughly 7% of body weight.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.130",
+      "topic": "Nature and the human body",
+      "difficulty": 2,
+      "prompt": "What is a typical adult resting heart rate?",
+      "code": null,
+      "options": [
+        "120 to 160 beats per minute",
+        "60 to 100 beats per minute",
+        "200 beats per minute",
+        "20 to 40 beats per minute"
+      ],
+      "answer": 1,
+      "explanation": "Fit athletes often have lower resting rates.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.131",
+      "topic": "Nature and the human body",
+      "difficulty": 2,
+      "prompt": "What is the windpipe's proper name?",
+      "code": null,
+      "options": [
+        "The bronchus",
+        "The oesophagus",
+        "The trachea",
+        "The larynx"
+      ],
+      "answer": 2,
+      "explanation": "It is held open by rings of cartilage.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.132",
+      "topic": "Nature and the human body",
+      "difficulty": 2,
+      "prompt": "What is the voice box's proper name?",
+      "code": null,
+      "options": [
+        "The pharynx",
+        "The larynx",
+        "The epiglottis",
+        "The trachea"
+      ],
+      "answer": 1,
+      "explanation": "It contains the vocal cords.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.133",
+      "topic": "Nature and the human body",
+      "difficulty": 2,
+      "prompt": "Which acid does the stomach produce to help digest food?",
+      "code": null,
+      "options": [
+        "Hydrochloric acid",
+        "Citric acid",
+        "Sulfuric acid",
+        "Acetic acid"
+      ],
+      "answer": 0,
+      "explanation": "It also kills many germs in food.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.134",
+      "topic": "Nature and the human body",
+      "difficulty": 2,
+      "prompt": "Where are most nutrients absorbed from food?",
+      "code": null,
+      "options": [
+        "The stomach",
+        "The large intestine",
+        "The mouth",
+        "The small intestine"
+      ],
+      "answer": 3,
+      "explanation": "It is about 6 metres long and lined with tiny finger-like villi.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.135",
+      "topic": "Nature and the human body",
+      "difficulty": 2,
+      "prompt": "What is the main job of the large intestine?",
+      "code": null,
+      "options": [
+        "Digesting protein",
+        "Absorbing water",
+        "Making bile",
+        "Producing insulin"
+      ],
+      "answer": 1,
+      "explanation": "It turns liquid waste into solid stools.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.136",
+      "topic": "Nature and the human body",
+      "difficulty": 2,
+      "prompt": "Which gland in the neck makes hormones that control metabolism?",
+      "code": null,
+      "options": [
+        "The adrenal gland",
+        "The pancreas",
+        "The thyroid",
+        "The pituitary"
+      ],
+      "answer": 2,
+      "explanation": "It needs iodine to work properly.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.137",
+      "topic": "Nature and the human body",
+      "difficulty": 2,
+      "prompt": "Which hormone prepares the body for \"fight or flight\"?",
+      "code": null,
+      "options": [
+        "Adrenaline",
+        "Insulin",
+        "Oestrogen",
+        "Melatonin"
+      ],
+      "answer": 0,
+      "explanation": "It is made by the adrenal glands above the kidneys.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.138",
+      "topic": "Nature and the human body",
+      "difficulty": 2,
+      "prompt": "What are nerve cells called?",
+      "code": null,
+      "options": [
+        "Nephrons",
+        "Platelets",
+        "Osteocytes",
+        "Neurons"
+      ],
+      "answer": 3,
+      "explanation": "They send electrical and chemical signals.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.139",
+      "topic": "Nature and the human body",
+      "difficulty": 2,
+      "prompt": "What is the largest part of the human brain?",
+      "code": null,
+      "options": [
+        "The cerebellum",
+        "The brainstem",
+        "The hypothalamus",
+        "The cerebrum"
+      ],
+      "answer": 3,
+      "explanation": "It handles thinking, language and the senses.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.140",
+      "topic": "Nature and the human body",
+      "difficulty": 2,
+      "prompt": "What is the proper name for the kneecap?",
+      "code": null,
+      "options": [
+        "The patella",
+        "The fibula",
+        "The scapula",
+        "The tibia"
+      ],
+      "answer": 0,
+      "explanation": "It protects the front of the knee joint.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.141",
+      "topic": "Nature and the human body",
+      "difficulty": 2,
+      "prompt": "Which tendon connects the calf muscles to the heel bone?",
+      "code": null,
+      "options": [
+        "The hamstring",
+        "The rotator cuff",
+        "The Achilles tendon",
+        "The patellar tendon"
+      ],
+      "answer": 2,
+      "explanation": "It is named after the Greek hero shot in the heel.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.142",
+      "topic": "Nature and the human body",
+      "difficulty": 2,
+      "prompt": "What connects muscles to bones?",
+      "code": null,
+      "options": [
+        "Nerves",
+        "Tendons",
+        "Ligaments",
+        "Cartilage"
+      ],
+      "answer": 1,
+      "explanation": "Ligaments connect bone to bone.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.143",
+      "topic": "Nature and the human body",
+      "difficulty": 2,
+      "prompt": "What kind of joint is the hip?",
+      "code": null,
+      "options": [
+        "A fixed joint",
+        "A pivot joint",
+        "A ball-and-socket joint",
+        "A hinge joint"
+      ],
+      "answer": 2,
+      "explanation": "The shoulder is also a ball-and-socket joint.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.144",
+      "topic": "Nature and the human body",
+      "difficulty": 2,
+      "prompt": "What is the \"funny bone\" really?",
+      "code": null,
+      "options": [
+        "A nerve",
+        "A muscle",
+        "A tendon",
+        "A bone"
+      ],
+      "answer": 0,
+      "explanation": "Knocking the ulnar nerve against the elbow causes the tingling.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.145",
+      "topic": "Nature and the human body",
+      "difficulty": 2,
+      "prompt": "Which layer at the back of the eye detects light?",
+      "code": null,
+      "options": [
+        "The lens",
+        "The cornea",
+        "The iris",
+        "The retina"
+      ],
+      "answer": 3,
+      "explanation": "It sends signals along the optic nerve to the brain.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.146",
+      "topic": "Nature and the human body",
+      "difficulty": 2,
+      "prompt": "Which protein makes up hair and nails?",
+      "code": null,
+      "options": [
+        "Insulin",
+        "Keratin",
+        "Collagen",
+        "Melanin"
+      ],
+      "answer": 1,
+      "explanation": "Animal horns and hooves are also made of keratin.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.147",
+      "topic": "Nature and the human body",
+      "difficulty": 2,
+      "prompt": "Which pigment gives skin, hair and eyes their colour?",
+      "code": null,
+      "options": [
+        "Melanin",
+        "Haemoglobin",
+        "Chlorophyll",
+        "Keratin"
+      ],
+      "answer": 0,
+      "explanation": "More melanin gives darker skin.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.148",
+      "topic": "Nature and the human body",
+      "difficulty": 2,
+      "prompt": "Which is the fifth basic taste, alongside sweet, sour, salty and bitter?",
+      "code": null,
+      "options": [
+        "Minty",
+        "Spicy",
+        "Umami",
+        "Fatty"
+      ],
+      "answer": 2,
+      "explanation": "Umami is a savoury taste, found in foods such as soy sauce and parmesan.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.149",
+      "topic": "Nature and the human body",
+      "difficulty": 2,
+      "prompt": "Which vitamin deficiency causes scurvy?",
+      "code": null,
+      "options": [
+        "Vitamin K",
+        "Vitamin C",
+        "Vitamin B12",
+        "Vitamin A"
+      ],
+      "answer": 1,
+      "explanation": "Sailors once carried limes to prevent it.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.150",
+      "topic": "Nature and the human body",
+      "difficulty": 2,
+      "prompt": "Lack of which mineral is the most common cause of anaemia?",
+      "code": null,
+      "options": [
+        "Iodine",
+        "Calcium",
+        "Zinc",
+        "Iron"
+      ],
+      "answer": 3,
+      "explanation": "Iron is needed to make haemoglobin.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.151",
+      "topic": "Nature and the human body",
+      "difficulty": 2,
+      "prompt": "Which vitamin is important for seeing in dim light?",
+      "code": null,
+      "options": [
+        "Vitamin C",
+        "Vitamin E",
+        "Vitamin D",
+        "Vitamin A"
+      ],
+      "answer": 3,
+      "explanation": "Carrots contain beta-carotene, which the body turns into vitamin A.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.152",
+      "topic": "Nature and the human body",
+      "difficulty": 2,
+      "prompt": "About how much of the adult human body is water?",
+      "code": null,
+      "options": [
+        "About 90%",
+        "About 20%",
+        "About 60%",
+        "About 40%"
+      ],
+      "answer": 2,
+      "explanation": "Babies are even more watery, at about 75%.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.153",
+      "topic": "Nature and the human body",
+      "difficulty": 2,
+      "prompt": "Which blood group is the universal recipient for red cells?",
+      "code": null,
+      "options": [
+        "A positive",
+        "AB positive",
+        "O negative",
+        "B negative"
+      ],
+      "answer": 1,
+      "explanation": "AB positive people can receive red cells from any ABO and Rh type.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.154",
+      "topic": "Nature and the human body",
+      "difficulty": 2,
+      "prompt": "Which parasite causes malaria?",
+      "code": null,
+      "options": [
+        "Plasmodium",
+        "Giardia",
+        "Trypanosoma",
+        "Salmonella"
+      ],
+      "answer": 0,
+      "explanation": "It is passed on by female Anopheles mosquitoes.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.155",
+      "topic": "Nature and the human body",
+      "difficulty": 2,
+      "prompt": "Which mosquitoes bite people?",
+      "code": null,
+      "options": [
+        "Only males",
+        "Only females",
+        "Neither; they only drink nectar",
+        "Both equally"
+      ],
+      "answer": 1,
+      "explanation": "Females need a meal of blood to make eggs.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.156",
+      "topic": "Nature and the human body",
+      "difficulty": 2,
+      "prompt": "What do antibodies do?",
+      "code": null,
+      "options": [
+        "Carry oxygen",
+        "Clot blood",
+        "Recognise and mark germs for destruction",
+        "Digest food"
+      ],
+      "answer": 2,
+      "explanation": "They are made by white blood cells called B cells.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.157",
+      "topic": "Nature and the human body",
+      "difficulty": 2,
+      "prompt": "What does DNA stand for?",
+      "code": null,
+      "options": [
+        "Dynamic nucleic arrangement",
+        "Dinitrogen acid",
+        "Double nucleotide array",
+        "Deoxyribonucleic acid"
+      ],
+      "answer": 3,
+      "explanation": "DNA carries the genetic instructions for living things.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.158",
+      "topic": "Nature and the human body",
+      "difficulty": 2,
+      "prompt": "Which two scientists described the double-helix structure of DNA in 1953?",
+      "code": null,
+      "options": [
+        "James Watson and Francis Crick",
+        "Gregor Mendel and Charles Darwin",
+        "Louis Pasteur and Robert Koch",
+        "Alexander Fleming and Howard Florey"
+      ],
+      "answer": 0,
+      "explanation": "Their model relied on X-ray images by Rosalind Franklin.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.159",
+      "topic": "Nature and the human body",
+      "difficulty": 2,
+      "prompt": "Which monk's experiments with pea plants laid the foundations of genetics?",
+      "code": null,
+      "options": [
+        "Gregor Mendel",
+        "Jean-Baptiste Lamarck",
+        "Carl Linnaeus",
+        "Charles Darwin"
+      ],
+      "answer": 0,
+      "explanation": "His work was ignored until 1900.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.160",
+      "topic": "Nature and the human body",
+      "difficulty": 2,
+      "prompt": "Which Swedish scientist created the two-part naming system for species?",
+      "code": null,
+      "options": [
+        "Gregor Mendel",
+        "Alfred Russel Wallace",
+        "Carl Linnaeus",
+        "Charles Darwin"
+      ],
+      "answer": 2,
+      "explanation": "In \"Homo sapiens\", Homo is the genus and sapiens the species.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.161",
+      "topic": "Nature and the human body",
+      "difficulty": 2,
+      "prompt": "Which islands' finches helped inspire Darwin's theory of evolution?",
+      "code": null,
+      "options": [
+        "Madagascar",
+        "The Galápagos Islands",
+        "The Canary Islands",
+        "The Falkland Islands"
+      ],
+      "answer": 1,
+      "explanation": "Their beaks were adapted to different foods.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.162",
+      "topic": "Nature and the human body",
+      "difficulty": 2,
+      "prompt": "Who came up with the theory of evolution by natural selection at the same time as Darwin?",
+      "code": null,
+      "options": [
+        "Jean-Baptiste Lamarck",
+        "Gregor Mendel",
+        "Thomas Huxley",
+        "Alfred Russel Wallace"
+      ],
+      "answer": 3,
+      "explanation": "Their ideas were presented together in 1858.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.163",
+      "topic": "Nature and the human body",
+      "difficulty": 2,
+      "prompt": "Which living species are humans' closest relatives?",
+      "code": null,
+      "options": [
+        "Gibbons",
+        "Orangutans",
+        "Gorillas",
+        "Chimpanzees and bonobos"
+      ],
+      "answer": 3,
+      "explanation": "We share about 98–99% of our DNA with them.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.164",
+      "topic": "Nature and the human body",
+      "difficulty": 2,
+      "prompt": "Which extinct human species lived in Europe and western Asia until about 40,000 years ago?",
+      "code": null,
+      "options": [
+        "Homo habilis",
+        "The Neanderthals",
+        "Homo erectus",
+        "Australopithecus"
+      ],
+      "answer": 1,
+      "explanation": "Many people today carry a little Neanderthal DNA.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.165",
+      "topic": "Nature and the human body",
+      "difficulty": 2,
+      "prompt": "Which group of modern animals descended from dinosaurs?",
+      "code": null,
+      "options": [
+        "Birds",
+        "Crocodiles",
+        "Lizards",
+        "Snakes"
+      ],
+      "answer": 0,
+      "explanation": "Birds are living theropod dinosaurs.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.166",
+      "topic": "Nature and the human body",
+      "difficulty": 2,
+      "prompt": "What do viruses need in order to reproduce?",
+      "code": null,
+      "options": [
+        "Soil",
+        "Sunlight",
+        "The cells of a host",
+        "Oxygen"
+      ],
+      "answer": 2,
+      "explanation": "Outside a host cell, a virus cannot copy itself.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.167",
+      "topic": "Nature and the human body",
+      "difficulty": 2,
+      "prompt": "What is the outer boundary of an animal cell called?",
+      "code": null,
+      "options": [
+        "The cell wall",
+        "The cytoplasm",
+        "The nucleus",
+        "The cell membrane"
+      ],
+      "answer": 3,
+      "explanation": "Plant cells have a cell wall outside the membrane.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.168",
+      "topic": "Nature and the human body",
+      "difficulty": 2,
+      "prompt": "Which plant family does bamboo belong to?",
+      "code": null,
+      "options": [
+        "The palm family",
+        "The tree family",
+        "The grass family",
+        "The fern family"
+      ],
+      "answer": 2,
+      "explanation": "Some bamboo can grow almost a metre in a day.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.169",
+      "topic": "Nature and the human body",
+      "difficulty": 2,
+      "prompt": "What are a cactus's spines?",
+      "code": null,
+      "options": [
+        "Hairs",
+        "Modified leaves",
+        "Modified roots",
+        "Seeds"
+      ],
+      "answer": 1,
+      "explanation": "Spines lose less water than flat leaves and keep animals away.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.170",
+      "topic": "Nature and the human body",
+      "difficulty": 2,
+      "prompt": "Which is the largest tree in the world by volume?",
+      "code": null,
+      "options": [
+        "The giant sequoia",
+        "The coast redwood",
+        "The baobab",
+        "The Douglas fir"
+      ],
+      "answer": 0,
+      "explanation": "The largest, General Sherman, stands in California.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.171",
+      "topic": "Nature and the human body",
+      "difficulty": 2,
+      "prompt": "Botanically, what kind of plant is a peanut?",
+      "code": null,
+      "options": [
+        "A legume",
+        "A root vegetable",
+        "A nut",
+        "A cereal"
+      ],
+      "answer": 0,
+      "explanation": "It is related to peas and beans.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.172",
+      "topic": "Nature and the human body",
+      "difficulty": 2,
+      "prompt": "Which fruit wears its seeds on the outside?",
+      "code": null,
+      "options": [
+        "The banana",
+        "The grape",
+        "The raspberry",
+        "The strawberry"
+      ],
+      "answer": 3,
+      "explanation": "Each \"seed\" is actually a tiny fruit called an achene.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.173",
+      "topic": "Nature and the human body",
+      "difficulty": 2,
+      "prompt": "Which glowing light, made by living things, is seen in fireflies and deep-sea fish?",
+      "code": null,
+      "options": [
+        "Fluorescence",
+        "Bioluminescence",
+        "Incandescence",
+        "Phosphorescence"
+      ],
+      "answer": 1,
+      "explanation": "It is made by a chemical reaction.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.174",
+      "topic": "Nature and the human body",
+      "difficulty": 2,
+      "prompt": "Which deep-sea fish uses a glowing lure on its head to attract prey?",
+      "code": null,
+      "options": [
+        "The gulper eel",
+        "The viperfish",
+        "The anglerfish",
+        "The lanternfish"
+      ],
+      "answer": 2,
+      "explanation": "The lure is a modified spine.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.175",
+      "topic": "Nature and the human body",
+      "difficulty": 2,
+      "prompt": "In which animal does the male carry the eggs and give birth?",
+      "code": null,
+      "options": [
+        "The penguin",
+        "The seahorse",
+        "The frog",
+        "The octopus"
+      ],
+      "answer": 1,
+      "explanation": "The female places her eggs in the male's pouch.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.176",
+      "topic": "Nature and the human body",
+      "difficulty": 2,
+      "prompt": "How many hearts does an octopus have?",
+      "code": null,
+      "options": [
+        "1",
+        "2",
+        "3",
+        "8"
+      ],
+      "answer": 2,
+      "explanation": "Two pump blood through the gills and one round the body.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.177",
+      "topic": "Nature and the human body",
+      "difficulty": 2,
+      "prompt": "What is a narwhal's long tusk?",
+      "code": null,
+      "options": [
+        "A tooth",
+        "A bone spike",
+        "A horn",
+        "A fin ray"
+      ],
+      "answer": 0,
+      "explanation": "It can grow to about 3 metres.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.178",
+      "topic": "Nature and the human body",
+      "difficulty": 2,
+      "prompt": "What is a shark's skeleton made of?",
+      "code": null,
+      "options": [
+        "Shell",
+        "Bone",
+        "Keratin",
+        "Cartilage"
+      ],
+      "answer": 3,
+      "explanation": "Cartilage is lighter and more flexible than bone.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.179",
+      "topic": "Nature and the human body",
+      "difficulty": 2,
+      "prompt": "What are starfish, despite their name?",
+      "code": null,
+      "options": [
+        "Echinoderms, not fish",
+        "Molluscs",
+        "Jellyfish",
+        "Crustaceans"
+      ],
+      "answer": 0,
+      "explanation": "They are related to sea urchins.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.180",
+      "topic": "Nature and the human body",
+      "difficulty": 2,
+      "prompt": "Which body parts does an insect have?",
+      "code": null,
+      "options": [
+        "A head, neck and tail",
+        "A cephalothorax and abdomen",
+        "A head, thorax and abdomen",
+        "A head and abdomen only"
+      ],
+      "answer": 2,
+      "explanation": "Its six legs attach to the thorax.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.181",
+      "topic": "Nature and the human body",
+      "difficulty": 2,
+      "prompt": "What class of animals are spiders?",
+      "code": null,
+      "options": [
+        "Crustaceans",
+        "Arachnids",
+        "Insects",
+        "Myriapods"
+      ],
+      "answer": 1,
+      "explanation": "Scorpions and ticks are arachnids too.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.182",
+      "topic": "Nature and the human body",
+      "difficulty": 2,
+      "prompt": "How do bats find their way in the dark?",
+      "code": null,
+      "options": [
+        "Magnetism",
+        "Infrared vision",
+        "Smell only",
+        "Echolocation"
+      ],
+      "answer": 3,
+      "explanation": "They listen to echoes of their own high-pitched calls.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.183",
+      "topic": "Nature and the human body",
+      "difficulty": 2,
+      "prompt": "How does a snake use its forked tongue?",
+      "code": null,
+      "options": [
+        "To smell the air",
+        "To scare prey",
+        "To hear",
+        "To taste water only"
+      ],
+      "answer": 0,
+      "explanation": "The tongue carries scent particles to an organ in the mouth.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.184",
+      "topic": "Nature and the human body",
+      "difficulty": 2,
+      "prompt": "What is the largest living reptile?",
+      "code": null,
+      "options": [
+        "The leatherback turtle",
+        "The Komodo dragon",
+        "The green anaconda",
+        "The saltwater crocodile"
+      ],
+      "answer": 3,
+      "explanation": "Big males can exceed 6 metres.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.185",
+      "topic": "Nature and the human body",
+      "difficulty": 2,
+      "prompt": "What is the largest living rodent?",
+      "code": null,
+      "options": [
+        "The marmot",
+        "The capybara",
+        "The porcupine",
+        "The beaver"
+      ],
+      "answer": 1,
+      "explanation": "Capybaras live in South America and can weigh 60 kg.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.186",
+      "topic": "Nature and the human body",
+      "difficulty": 2,
+      "prompt": "What is the largest land carnivore?",
+      "code": null,
+      "options": [
+        "The Siberian tiger",
+        "The grizzly bear",
+        "The polar bear",
+        "The lion"
+      ],
+      "answer": 2,
+      "explanation": "A large male can weigh over 600 kg.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.187",
+      "topic": "Nature and the human body",
+      "difficulty": 2,
+      "prompt": "What is the fastest animal, when diving?",
+      "code": null,
+      "options": [
+        "The peregrine falcon",
+        "The cheetah",
+        "The golden eagle",
+        "The swift"
+      ],
+      "answer": 0,
+      "explanation": "It can exceed 300 km/h in a hunting dive.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.188",
+      "topic": "Nature and the human body",
+      "difficulty": 2,
+      "prompt": "Which is the largest species of penguin?",
+      "code": null,
+      "options": [
+        "The Adélie penguin",
+        "The gentoo penguin",
+        "The king penguin",
+        "The emperor penguin"
+      ],
+      "answer": 3,
+      "explanation": "Emperors stand over a metre tall.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.189",
+      "topic": "Nature and the human body",
+      "difficulty": 2,
+      "prompt": "About how far can an owl turn its head?",
+      "code": null,
+      "options": [
+        "About 90 degrees",
+        "A full 360 degrees",
+        "About 270 degrees",
+        "About 180 degrees"
+      ],
+      "answer": 2,
+      "explanation": "It has extra vertebrae and special blood vessels in its neck.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.190",
+      "topic": "Nature and the human body",
+      "difficulty": 2,
+      "prompt": "What makes flamingos pink?",
+      "code": null,
+      "options": [
+        "Sunburn",
+        "Pigments in the food they eat",
+        "Their feathers are dyed by mud",
+        "Their blood showing through"
+      ],
+      "answer": 1,
+      "explanation": "Carotenoids in algae and shrimp colour their feathers.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.191",
+      "topic": "Nature and the human body",
+      "difficulty": 2,
+      "prompt": "What is a group of geese on the ground called?",
+      "code": null,
+      "options": [
+        "A troop",
+        "A pod",
+        "A gaggle",
+        "A pride"
+      ],
+      "answer": 2,
+      "explanation": "In flight they are called a skein.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.192",
+      "topic": "Nature and the human body",
+      "difficulty": 2,
+      "prompt": "Besides the platypus, which mammal lays eggs?",
+      "code": null,
+      "options": [
+        "The echidna",
+        "The hedgehog",
+        "The pangolin",
+        "The armadillo"
+      ],
+      "answer": 0,
+      "explanation": "Egg-laying mammals are called monotremes.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.193",
+      "topic": "Nature and the human body",
+      "difficulty": 2,
+      "prompt": "Which carnivorous marsupial lives only on the Australian island of Tasmania?",
+      "code": null,
+      "options": [
+        "The bandicoot",
+        "The wombat",
+        "The quoll",
+        "The Tasmanian devil"
+      ],
+      "answer": 3,
+      "explanation": "It has one of the strongest bites for its size of any mammal.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.194",
+      "topic": "Nature and the human body",
+      "difficulty": 2,
+      "prompt": "About how long does a koala sleep each day?",
+      "code": null,
+      "options": [
+        "12 hours",
+        "18 to 22 hours",
+        "4 hours",
+        "8 hours"
+      ],
+      "answer": 1,
+      "explanation": "Eucalyptus leaves give very little energy.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.195",
+      "topic": "Nature and the human body",
+      "difficulty": 2,
+      "prompt": "Which fish swims from the sea back to the river where it hatched in order to spawn?",
+      "code": null,
+      "options": [
+        "The mackerel",
+        "The tuna",
+        "The cod",
+        "The salmon"
+      ],
+      "answer": 3,
+      "explanation": "Salmon may find their home stream by smell.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.196",
+      "topic": "Nature and the human body",
+      "difficulty": 2,
+      "prompt": "Which kind of organism is coral?",
+      "code": null,
+      "options": [
+        "A rock",
+        "An animal",
+        "A fungus",
+        "A plant"
+      ],
+      "answer": 1,
+      "explanation": "Coral polyps live with algae that give them food and colour.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.197",
+      "topic": "Nature and the human body",
+      "difficulty": 2,
+      "prompt": "What are trees that grow in salty coastal water in the tropics called?",
+      "code": null,
+      "options": [
+        "Mangroves",
+        "Palms",
+        "Willows",
+        "Cypresses"
+      ],
+      "answer": 0,
+      "explanation": "Their tangled roots protect coasts from storms.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.198",
+      "topic": "Nature and the human body",
+      "difficulty": 2,
+      "prompt": "What is the cold, treeless plain of the Arctic called?",
+      "code": null,
+      "options": [
+        "The steppe",
+        "The taiga",
+        "The tundra",
+        "The savanna"
+      ],
+      "answer": 2,
+      "explanation": "Its subsoil stays frozen all year.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.199",
+      "topic": "Nature and the human body",
+      "difficulty": 2,
+      "prompt": "In a food chain, what are green plants called?",
+      "code": null,
+      "options": [
+        "Decomposers",
+        "Predators",
+        "Consumers",
+        "Producers"
+      ],
+      "answer": 3,
+      "explanation": "They make their own food from sunlight.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.200",
+      "topic": "Nature and the human body",
+      "difficulty": 2,
+      "prompt": "What do decomposers such as fungi and bacteria do?",
+      "code": null,
+      "options": [
+        "Break down dead matter and return nutrients to the soil",
+        "Hunt other animals",
+        "Make food from sunlight",
+        "Pollinate flowers"
+      ],
+      "answer": 0,
+      "explanation": "Without them, dead matter would pile up.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.201",
+      "topic": "Nature and the human body",
+      "difficulty": 2,
+      "prompt": "Which daily cycle of about 24 hours controls when we feel sleepy?",
+      "code": null,
+      "options": [
+        "The metabolic cycle",
+        "The REM cycle",
+        "The circadian rhythm",
+        "The lunar cycle"
+      ],
+      "answer": 2,
+      "explanation": "Light is the main signal that keeps it in time.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.202",
+      "topic": "Nature and the human body",
+      "difficulty": 2,
+      "prompt": "What is short-sightedness also called?",
+      "code": null,
+      "options": [
+        "Astigmatism",
+        "Myopia",
+        "Presbyopia",
+        "Hyperopia"
+      ],
+      "answer": 1,
+      "explanation": "Short-sighted people see near things clearly but far things blurred.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.203",
+      "topic": "Nature and the human body",
+      "difficulty": 2,
+      "prompt": "Why is red-green colour blindness more common in men?",
+      "code": null,
+      "options": [
+        "The gene is on the X chromosome",
+        "It is caused by testosterone",
+        "Men have fewer cones",
+        "Men's eyes are larger"
+      ],
+      "answer": 0,
+      "explanation": "Men have only one X chromosome, so one faulty copy is enough.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.204",
+      "topic": "Nature and the human body",
+      "difficulty": 2,
+      "prompt": "About how many bones does a newborn baby have?",
+      "code": null,
+      "options": [
+        "About 206",
+        "About 100",
+        "About 300",
+        "About 500"
+      ],
+      "answer": 2,
+      "explanation": "Many fuse together as the child grows.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.205",
+      "topic": "Nature and the human body",
+      "difficulty": 2,
+      "prompt": "How many stomach compartments does a cow have?",
+      "code": null,
+      "options": [
+        "1",
+        "2",
+        "4",
+        "6"
+      ],
+      "answer": 2,
+      "explanation": "The first, the rumen, is where microbes ferment grass.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.206",
+      "topic": "Nature and the human body",
+      "difficulty": 2,
+      "prompt": "What is the body mass index (BMI) used to estimate?",
+      "code": null,
+      "options": [
+        "Bone density",
+        "Whether a person's weight is healthy for their height",
+        "Muscle strength",
+        "Blood sugar"
+      ],
+      "answer": 1,
+      "explanation": "It is weight in kilograms divided by height in metres squared.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.207",
+      "topic": "Nature and the human body",
+      "difficulty": 2,
+      "prompt": "Which pouch attached to the large intestine can become inflamed and need surgery?",
+      "code": null,
+      "options": [
+        "The gallbladder",
+        "The bladder",
+        "The spleen",
+        "The appendix"
+      ],
+      "answer": 3,
+      "explanation": "Appendicitis causes pain in the lower right abdomen.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.208",
+      "topic": "Nature and the human body",
+      "difficulty": 2,
+      "prompt": "Which mammal is the national animal of Scotland, though it does not exist?",
+      "code": null,
+      "options": [
+        "The unicorn",
+        "The dragon",
+        "The griffin",
+        "The phoenix"
+      ],
+      "answer": 0,
+      "explanation": "Wales has the dragon as its national symbol.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.209",
+      "topic": "Nature and the human body",
+      "difficulty": 3,
+      "prompt": "How many vertebrae are in the human spine, counting the fused ones?",
+      "code": null,
+      "options": [
+        "24",
+        "26",
+        "31",
+        "33"
+      ],
+      "answer": 3,
+      "explanation": "The sacrum and coccyx are made of fused vertebrae.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.210",
+      "topic": "Nature and the human body",
+      "difficulty": 3,
+      "prompt": "What is the proper name for the collarbone?",
+      "code": null,
+      "options": [
+        "The scapula",
+        "The clavicle",
+        "The sternum",
+        "The humerus"
+      ],
+      "answer": 1,
+      "explanation": "It is one of the most commonly broken bones.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.211",
+      "topic": "Nature and the human body",
+      "difficulty": 3,
+      "prompt": "What is the proper name for the shoulder blade?",
+      "code": null,
+      "options": [
+        "The clavicle",
+        "The ilium",
+        "The scapula",
+        "The sternum"
+      ],
+      "answer": 2,
+      "explanation": "It is a flat, triangular bone.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.212",
+      "topic": "Nature and the human body",
+      "difficulty": 3,
+      "prompt": "What is the proper name for the lower jawbone?",
+      "code": null,
+      "options": [
+        "The maxilla",
+        "The mandible",
+        "The hyoid",
+        "The zygoma"
+      ],
+      "answer": 1,
+      "explanation": "It is the only skull bone that moves.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.213",
+      "topic": "Nature and the human body",
+      "difficulty": 3,
+      "prompt": "About how many bones are in one human hand, including the wrist?",
+      "code": null,
+      "options": [
+        "14",
+        "19",
+        "27",
+        "35"
+      ],
+      "answer": 2,
+      "explanation": "Over a quarter of the body's bones are in the hands.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.214",
+      "topic": "Nature and the human body",
+      "difficulty": 3,
+      "prompt": "What is the largest muscle in the human body?",
+      "code": null,
+      "options": [
+        "The gluteus maximus",
+        "The latissimus dorsi",
+        "The biceps",
+        "The quadriceps"
+      ],
+      "answer": 0,
+      "explanation": "It is in the buttock and helps us stand upright.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.215",
+      "topic": "Nature and the human body",
+      "difficulty": 3,
+      "prompt": "What is the smallest muscle in the human body?",
+      "code": null,
+      "options": [
+        "The masseter",
+        "The orbicularis oculi",
+        "The platysma",
+        "The stapedius"
+      ],
+      "answer": 3,
+      "explanation": "It steadies the stapes bone in the middle ear.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.216",
+      "topic": "Nature and the human body",
+      "difficulty": 3,
+      "prompt": "What connects bones to other bones at a joint?",
+      "code": null,
+      "options": [
+        "Muscles",
+        "Tendons",
+        "Cartilage only",
+        "Ligaments"
+      ],
+      "answer": 3,
+      "explanation": "A torn ligament in the knee is a common sports injury.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.217",
+      "topic": "Nature and the human body",
+      "difficulty": 3,
+      "prompt": "What kind of joint is the knee?",
+      "code": null,
+      "options": [
+        "A saddle joint",
+        "A hinge joint",
+        "A ball-and-socket joint",
+        "A pivot joint"
+      ],
+      "answer": 1,
+      "explanation": "It bends mainly in one direction.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.218",
+      "topic": "Nature and the human body",
+      "difficulty": 3,
+      "prompt": "Which spiral-shaped part of the inner ear turns sound into nerve signals?",
+      "code": null,
+      "options": [
+        "The cochlea",
+        "The Eustachian tube",
+        "The eardrum",
+        "The semicircular canals"
+      ],
+      "answer": 0,
+      "explanation": "Its name comes from the Latin for snail shell.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.219",
+      "topic": "Nature and the human body",
+      "difficulty": 3,
+      "prompt": "Which light-detecting cells in the eye allow colour vision?",
+      "code": null,
+      "options": [
+        "Rods",
+        "Lenses",
+        "Cones",
+        "Ganglia"
+      ],
+      "answer": 2,
+      "explanation": "Rods work in dim light but cannot see colour.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.220",
+      "topic": "Nature and the human body",
+      "difficulty": 3,
+      "prompt": "Which side of the brain mainly controls the right side of the body?",
+      "code": null,
+      "options": [
+        "Both equally",
+        "The right side",
+        "The cerebellum",
+        "The left side"
+      ],
+      "answer": 3,
+      "explanation": "Nerve pathways cross over in the brainstem.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.221",
+      "topic": "Nature and the human body",
+      "difficulty": 3,
+      "prompt": "Which part of the brainstem controls breathing and heart rate?",
+      "code": null,
+      "options": [
+        "The medulla oblongata",
+        "The hippocampus",
+        "The thalamus",
+        "The cerebellum"
+      ],
+      "answer": 0,
+      "explanation": "Damage to it can be fatal.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.222",
+      "topic": "Nature and the human body",
+      "difficulty": 3,
+      "prompt": "Which part of the brain is key for forming new memories?",
+      "code": null,
+      "options": [
+        "The medulla",
+        "The hippocampus",
+        "The cerebellum",
+        "The pituitary"
+      ],
+      "answer": 1,
+      "explanation": "Its name means \"seahorse\", after its shape.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.223",
+      "topic": "Nature and the human body",
+      "difficulty": 3,
+      "prompt": "During which stage of sleep do most vivid dreams occur?",
+      "code": null,
+      "options": [
+        "Light sleep",
+        "REM sleep",
+        "Deep sleep",
+        "Stage 2 sleep"
+      ],
+      "answer": 1,
+      "explanation": "REM stands for rapid eye movement.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.224",
+      "topic": "Nature and the human body",
+      "difficulty": 3,
+      "prompt": "Which hormone, made in the pineal gland, helps control sleep?",
+      "code": null,
+      "options": [
+        "Adrenaline",
+        "Cortisol",
+        "Melatonin",
+        "Thyroxine"
+      ],
+      "answer": 2,
+      "explanation": "Its levels rise in the evening as it gets dark.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.225",
+      "topic": "Nature and the human body",
+      "difficulty": 3,
+      "prompt": "Which part of the heart acts as its natural pacemaker?",
+      "code": null,
+      "options": [
+        "The sinoatrial node",
+        "The septum",
+        "The left ventricle",
+        "The aortic valve"
+      ],
+      "answer": 0,
+      "explanation": "It sends the electrical signal that starts each beat.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.226",
+      "topic": "Nature and the human body",
+      "difficulty": 3,
+      "prompt": "Which blood vessel carries oxygen-poor blood from the heart to the lungs?",
+      "code": null,
+      "options": [
+        "The aorta",
+        "The vena cava",
+        "The pulmonary vein",
+        "The pulmonary artery"
+      ],
+      "answer": 3,
+      "explanation": "It is the only artery that carries oxygen-poor blood after birth.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.227",
+      "topic": "Nature and the human body",
+      "difficulty": 3,
+      "prompt": "What are the tiny air sacs in the lungs called?",
+      "code": null,
+      "options": [
+        "Villi",
+        "Alveoli",
+        "Bronchi",
+        "Capillaries"
+      ],
+      "answer": 1,
+      "explanation": "There are about 480 million of them.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.228",
+      "topic": "Nature and the human body",
+      "difficulty": 3,
+      "prompt": "Which organ stores bile made by the liver?",
+      "code": null,
+      "options": [
+        "The spleen",
+        "The pancreas",
+        "The appendix",
+        "The gallbladder"
+      ],
+      "answer": 3,
+      "explanation": "Bile helps digest fats.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.229",
+      "topic": "Nature and the human body",
+      "difficulty": 3,
+      "prompt": "Which organ filters old red blood cells and helps fight infection?",
+      "code": null,
+      "options": [
+        "The appendix",
+        "The thymus",
+        "The spleen",
+        "The gallbladder"
+      ],
+      "answer": 2,
+      "explanation": "People can live without a spleen but get more infections.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.230",
+      "topic": "Nature and the human body",
+      "difficulty": 3,
+      "prompt": "What is the outer layer of the skin called?",
+      "code": null,
+      "options": [
+        "The epidermis",
+        "The dermis",
+        "The hypodermis",
+        "The cuticle"
+      ],
+      "answer": 0,
+      "explanation": "New cells form at its base and move up over about a month.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.231",
+      "topic": "Nature and the human body",
+      "difficulty": 3,
+      "prompt": "What is the liquid part of blood called?",
+      "code": null,
+      "options": [
+        "Bile",
+        "Plasma",
+        "Serum only",
+        "Lymph"
+      ],
+      "answer": 1,
+      "explanation": "Plasma is about 90% water.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.232",
+      "topic": "Nature and the human body",
+      "difficulty": 3,
+      "prompt": "Which instrument measures blood pressure?",
+      "code": null,
+      "options": [
+        "A spirometer",
+        "An otoscope",
+        "A sphygmomanometer",
+        "An electrocardiograph"
+      ],
+      "answer": 2,
+      "explanation": "It uses an inflatable cuff around the arm.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.233",
+      "topic": "Nature and the human body",
+      "difficulty": 3,
+      "prompt": "Which Austrian scientist discovered the ABO blood groups in 1901?",
+      "code": null,
+      "options": [
+        "Paul Ehrlich",
+        "Sigmund Freud",
+        "Robert Koch",
+        "Karl Landsteiner"
+      ],
+      "answer": 3,
+      "explanation": "He won the 1930 Nobel Prize.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.234",
+      "topic": "Nature and the human body",
+      "difficulty": 3,
+      "prompt": "About what share of the body's energy does the brain use, though it is about 2% of body weight?",
+      "code": null,
+      "options": [
+        "About 20%",
+        "About 5%",
+        "About 2%",
+        "About 50%"
+      ],
+      "answer": 0,
+      "explanation": "Most of it powers signalling between neurons.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.235",
+      "topic": "Nature and the human body",
+      "difficulty": 3,
+      "prompt": "What are the tiny pores on a leaf that let gases in and out called?",
+      "code": null,
+      "options": [
+        "Stomata",
+        "Chloroplasts",
+        "Xylem",
+        "Lenticels"
+      ],
+      "answer": 0,
+      "explanation": "Guard cells open and close them.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.236",
+      "topic": "Nature and the human body",
+      "difficulty": 3,
+      "prompt": "Which plant tissue carries water up from the roots?",
+      "code": null,
+      "options": [
+        "Epidermis",
+        "Xylem",
+        "Cambium",
+        "Phloem"
+      ],
+      "answer": 1,
+      "explanation": "Phloem carries sugars around the plant.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.237",
+      "topic": "Nature and the human body",
+      "difficulty": 3,
+      "prompt": "Which tissue carries sugars made in the leaves around a plant?",
+      "code": null,
+      "options": [
+        "Cortex",
+        "Xylem",
+        "Stomata",
+        "Phloem"
+      ],
+      "answer": 3,
+      "explanation": "Aphids feed by tapping into it.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.238",
+      "topic": "Nature and the human body",
+      "difficulty": 3,
+      "prompt": "What is the tough material in plant cell walls?",
+      "code": null,
+      "options": [
+        "Keratin",
+        "Lignin only",
+        "Cellulose",
+        "Chitin"
+      ],
+      "answer": 2,
+      "explanation": "It is the most abundant organic polymer on Earth.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.239",
+      "topic": "Nature and the human body",
+      "difficulty": 3,
+      "prompt": "Which plant has the largest single flower in the world?",
+      "code": null,
+      "options": [
+        "The titan arum",
+        "Rafflesia arnoldii",
+        "The sunflower",
+        "The giant water lily"
+      ],
+      "answer": 1,
+      "explanation": "It can be about a metre across and smells of rotting meat.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.240",
+      "topic": "Nature and the human body",
+      "difficulty": 3,
+      "prompt": "Which trees include the oldest known individual trees, over 4,800 years old?",
+      "code": null,
+      "options": [
+        "Baobabs",
+        "English yews",
+        "Giant sequoias",
+        "Great Basin bristlecone pines"
+      ],
+      "answer": 3,
+      "explanation": "One in California's White Mountains is about 4,850 years old.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.241",
+      "topic": "Nature and the human body",
+      "difficulty": 3,
+      "prompt": "What is a lichen?",
+      "code": null,
+      "options": [
+        "A kind of seaweed",
+        "A type of moss",
+        "A partnership between a fungus and an alga or cyanobacterium",
+        "A small fern"
+      ],
+      "answer": 2,
+      "explanation": "Lichens can grow on bare rock.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.242",
+      "topic": "Nature and the human body",
+      "difficulty": 3,
+      "prompt": "Botanically, what is a banana plant?",
+      "code": null,
+      "options": [
+        "A giant herb",
+        "A palm",
+        "A tree",
+        "A shrub"
+      ],
+      "answer": 0,
+      "explanation": "Its \"trunk\" is made of tightly rolled leaf bases.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.243",
+      "topic": "Nature and the human body",
+      "difficulty": 3,
+      "prompt": "About how much of Earth's oxygen is produced by ocean plankton and algae?",
+      "code": null,
+      "options": [
+        "Almost all of it",
+        "About 10%",
+        "About 5%",
+        "About half"
+      ],
+      "answer": 3,
+      "explanation": "Tiny drifting phytoplankton do much of the work.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.244",
+      "topic": "Nature and the human body",
+      "difficulty": 3,
+      "prompt": "Which is the largest land biome on Earth?",
+      "code": null,
+      "options": [
+        "The desert",
+        "The tropical rainforest",
+        "The taiga (boreal forest)",
+        "The savanna"
+      ],
+      "answer": 2,
+      "explanation": "It stretches across Canada, Scandinavia and Russia.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.245",
+      "topic": "Nature and the human body",
+      "difficulty": 3,
+      "prompt": "What colour is a polar bear's skin?",
+      "code": null,
+      "options": [
+        "White",
+        "Black",
+        "Grey-blue",
+        "Pink"
+      ],
+      "answer": 1,
+      "explanation": "Its hairs are hollow and colourless, scattering light so they look white.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.246",
+      "topic": "Nature and the human body",
+      "difficulty": 3,
+      "prompt": "Which is the heaviest snake?",
+      "code": null,
+      "options": [
+        "The green anaconda",
+        "The king cobra",
+        "The Burmese python",
+        "The reticulated python"
+      ],
+      "answer": 0,
+      "explanation": "The reticulated python is the longest.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.247",
+      "topic": "Nature and the human body",
+      "difficulty": 3,
+      "prompt": "Which snake has the most toxic venom of any land snake?",
+      "code": null,
+      "options": [
+        "The black mamba",
+        "The king cobra",
+        "The rattlesnake",
+        "The inland taipan"
+      ],
+      "answer": 3,
+      "explanation": "It lives in remote central Australia and rarely bites people.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.248",
+      "topic": "Nature and the human body",
+      "difficulty": 3,
+      "prompt": "What is the difference between \"venomous\" and \"poisonous\"?",
+      "code": null,
+      "options": [
+        "Venomous animals are deadlier",
+        "They mean the same thing",
+        "Venomous animals inject toxins; poisonous ones are toxic to eat or touch",
+        "Poisonous animals inject toxins"
+      ],
+      "answer": 2,
+      "explanation": "Snakes are venomous; poison dart frogs are poisonous.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.249",
+      "topic": "Nature and the human body",
+      "difficulty": 3,
+      "prompt": "Which bird makes the longest yearly migration?",
+      "code": null,
+      "options": [
+        "The albatross",
+        "The Arctic tern",
+        "The bar-tailed godwit",
+        "The swallow"
+      ],
+      "answer": 1,
+      "explanation": "It flies between the Arctic and Antarctic, up to about 70,000 km a year.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.250",
+      "topic": "Nature and the human body",
+      "difficulty": 3,
+      "prompt": "Which bird has the largest wingspan of any living bird?",
+      "code": null,
+      "options": [
+        "The wandering albatross",
+        "The great white pelican",
+        "The bald eagle",
+        "The Andean condor"
+      ],
+      "answer": 0,
+      "explanation": "Its wings can span over 3 metres.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.251",
+      "topic": "Nature and the human body",
+      "difficulty": 3,
+      "prompt": "Which is the smallest bird in the world?",
+      "code": null,
+      "options": [
+        "The sunbird",
+        "The bee hummingbird",
+        "The wren",
+        "The goldcrest"
+      ],
+      "answer": 1,
+      "explanation": "It lives in Cuba and weighs about 2 grams.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.252",
+      "topic": "Nature and the human body",
+      "difficulty": 3,
+      "prompt": "Where do monarch butterflies from eastern North America spend the winter?",
+      "code": null,
+      "options": [
+        "Mountain forests in central Mexico",
+        "Canadian forests",
+        "The Caribbean islands",
+        "Florida swamps"
+      ],
+      "answer": 0,
+      "explanation": "No single butterfly makes the full round trip.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.253",
+      "topic": "Nature and the human body",
+      "difficulty": 3,
+      "prompt": "What is the \"waggle dance\" of honeybees for?",
+      "code": null,
+      "options": [
+        "Scaring away wasps",
+        "Attracting a mate",
+        "Telling other bees where food is",
+        "Cooling the hive"
+      ],
+      "answer": 2,
+      "explanation": "Its angle and length show direction and distance.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.254",
+      "topic": "Nature and the human body",
+      "difficulty": 3,
+      "prompt": "Which tiny animals, also called water bears, can survive drying out and the vacuum of space?",
+      "code": null,
+      "options": [
+        "Nematodes",
+        "Rotifers",
+        "Copepods",
+        "Tardigrades"
+      ],
+      "answer": 3,
+      "explanation": "They enter a dried-out state called a tun.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.255",
+      "topic": "Nature and the human body",
+      "difficulty": 3,
+      "prompt": "Which Mexican salamander can regrow lost limbs and even parts of its heart?",
+      "code": null,
+      "options": [
+        "The hellbender",
+        "The olm",
+        "The newt",
+        "The axolotl"
+      ],
+      "answer": 3,
+      "explanation": "In the wild it lives only in lakes near Mexico City.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.256",
+      "topic": "Nature and the human body",
+      "difficulty": 3,
+      "prompt": "What colour is an octopus's blood?",
+      "code": null,
+      "options": [
+        "Green",
+        "Clear",
+        "Blue",
+        "Red"
+      ],
+      "answer": 2,
+      "explanation": "It uses copper-based haemocyanin to carry oxygen.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.257",
+      "topic": "Nature and the human body",
+      "difficulty": 3,
+      "prompt": "Which animal has the largest eyes of any known animal?",
+      "code": null,
+      "options": [
+        "The giant octopus",
+        "The giant or colossal squid",
+        "The blue whale",
+        "The ostrich"
+      ],
+      "answer": 1,
+      "explanation": "Their eyes can be about 27 cm across.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.258",
+      "topic": "Nature and the human body",
+      "difficulty": 3,
+      "prompt": "Which animal has the heaviest brain?",
+      "code": null,
+      "options": [
+        "The sperm whale",
+        "The human",
+        "The blue whale",
+        "The elephant"
+      ],
+      "answer": 0,
+      "explanation": "Its brain weighs about 8 kg.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.259",
+      "topic": "Nature and the human body",
+      "difficulty": 3,
+      "prompt": "Which early bird-like dinosaur, found in Germany, has both feathers and teeth?",
+      "code": null,
+      "options": [
+        "Velociraptor",
+        "Archaeopteryx",
+        "Pterodactyl",
+        "Microraptor"
+      ],
+      "answer": 1,
+      "explanation": "Its fossils were found in limestone in the 1860s.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.260",
+      "topic": "Nature and the human body",
+      "difficulty": 3,
+      "prompt": "Who coined the phrase \"survival of the fittest\"?",
+      "code": null,
+      "options": [
+        "Charles Darwin",
+        "Alfred Russel Wallace",
+        "Thomas Huxley",
+        "Herbert Spencer"
+      ],
+      "answer": 3,
+      "explanation": "Darwin later adopted it in his own books.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.261",
+      "topic": "Nature and the human body",
+      "difficulty": 3,
+      "prompt": "What is the correct order of these levels of classification, from broadest to narrowest?",
+      "code": null,
+      "options": [
+        "Kingdom, phylum, class, order, family, genus, species",
+        "Kingdom, class, phylum, order, genus, family, species",
+        "Phylum, kingdom, class, family, order, genus, species",
+        "Kingdom, order, class, phylum, family, species, genus"
+      ],
+      "answer": 0,
+      "explanation": "A common memory aid is \"King Philip came over for good soup\".",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.262",
+      "topic": "Nature and the human body",
+      "difficulty": 3,
+      "prompt": "What is a recessive gene?",
+      "code": null,
+      "options": [
+        "One that always shows its effect",
+        "A gene from the father only",
+        "One whose effect shows only if two copies are inherited",
+        "A gene that has been switched off forever"
+      ],
+      "answer": 2,
+      "explanation": "Blue eye colour is a common example.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.263",
+      "topic": "Nature and the human body",
+      "difficulty": 3,
+      "prompt": "Which emperor penguins look after the egg through the Antarctic winter?",
+      "code": null,
+      "options": [
+        "Neither; it is buried",
+        "The females",
+        "Both in turns",
+        "The males"
+      ],
+      "answer": 3,
+      "explanation": "Males balance the egg on their feet for about two months without eating.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.264",
+      "topic": "Nature and the human body",
+      "difficulty": 3,
+      "prompt": "Which animal is the loudest on Earth?",
+      "code": null,
+      "options": [
+        "The blue whale",
+        "The sperm whale",
+        "The lion",
+        "The howler monkey"
+      ],
+      "answer": 1,
+      "explanation": "Its clicks can reach about 230 decibels underwater.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.265",
+      "topic": "Nature and the human body",
+      "difficulty": 3,
+      "prompt": "Which type of white blood cell does HIV attack?",
+      "code": null,
+      "options": [
+        "Platelets",
+        "B cells only",
+        "CD4 T cells (helper T cells)",
+        "Red blood cells"
+      ],
+      "answer": 2,
+      "explanation": "Losing them weakens the immune system.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.266",
+      "topic": "Nature and the human body",
+      "difficulty": 3,
+      "prompt": "What does the epiglottis do?",
+      "code": null,
+      "options": [
+        "Stops food going down the windpipe",
+        "Produces saliva",
+        "Helps you taste bitter foods",
+        "Controls the eardrum"
+      ],
+      "answer": 0,
+      "explanation": "It is a flap of cartilage behind the tongue.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.267",
+      "topic": "Nature and the human body",
+      "difficulty": 3,
+      "prompt": "Which flower does the vanilla flavouring come from?",
+      "code": null,
+      "options": [
+        "A tulip",
+        "A rose",
+        "A lily",
+        "An orchid"
+      ],
+      "answer": 3,
+      "explanation": "Vanilla is the only orchid grown for food on a large scale.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.268",
+      "topic": "Nature and the human body",
+      "difficulty": 3,
+      "prompt": "Which spice comes from the dried stigmas of a crocus flower?",
+      "code": null,
+      "options": [
+        "Cardamom",
+        "Paprika",
+        "Saffron",
+        "Turmeric"
+      ],
+      "answer": 2,
+      "explanation": "It takes about 150 flowers to make one gram.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.269",
+      "topic": "Nature and the human body",
+      "difficulty": 3,
+      "prompt": "Which tree's bark is used to make cork?",
+      "code": null,
+      "options": [
+        "The cedar",
+        "The cork oak",
+        "The birch",
+        "The beech"
+      ],
+      "answer": 1,
+      "explanation": "Portugal produces about half of the world's cork.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.270",
+      "topic": "Nature and the human body",
+      "difficulty": 3,
+      "prompt": "Which tree produces the drug quinine, once the main treatment for malaria?",
+      "code": null,
+      "options": [
+        "The cinchona tree",
+        "The yew tree",
+        "The willow tree",
+        "The neem tree"
+      ],
+      "answer": 0,
+      "explanation": "Quinine also gives tonic water its bitter taste.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.271",
+      "topic": "Nature and the human body",
+      "difficulty": 3,
+      "prompt": "Which tree's bark gave us salicin, which led to aspirin?",
+      "code": null,
+      "options": [
+        "The willow",
+        "The yew",
+        "The cinchona",
+        "The oak"
+      ],
+      "answer": 0,
+      "explanation": "Willow bark was used for pain and fever for thousands of years.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.272",
+      "topic": "Nature and the human body",
+      "difficulty": 3,
+      "prompt": "Which kind of animal is a slow worm, despite its name?",
+      "code": null,
+      "options": [
+        "A worm",
+        "An eel",
+        "A legless lizard",
+        "A snake"
+      ],
+      "answer": 2,
+      "explanation": "Unlike snakes, it has eyelids and can shed its tail.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.273",
+      "topic": "Nature and the human body",
+      "difficulty": 3,
+      "prompt": "Which mammal has the longest pregnancy?",
+      "code": null,
+      "options": [
+        "The blue whale",
+        "The giraffe",
+        "The rhinoceros",
+        "The elephant"
+      ],
+      "answer": 3,
+      "explanation": "An African elephant's pregnancy lasts about 22 months.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.274",
+      "topic": "Nature and the human body",
+      "difficulty": 3,
+      "prompt": "Which part of a flower receives pollen?",
+      "code": null,
+      "options": [
+        "The petal",
+        "The stigma",
+        "The sepal",
+        "The anther"
+      ],
+      "answer": 1,
+      "explanation": "Pollen is made in the anthers.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.275",
+      "topic": "Nature and the human body",
+      "difficulty": 3,
+      "prompt": "What is a group of owls called?",
+      "code": null,
+      "options": [
+        "A gaggle",
+        "A troop",
+        "A murder",
+        "A parliament"
+      ],
+      "answer": 3,
+      "explanation": "A murder is a group of crows.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.276",
+      "topic": "Nature and the human body",
+      "difficulty": 3,
+      "prompt": "What is a baby hare called?",
+      "code": null,
+      "options": [
+        "A kit",
+        "A leveret",
+        "A joey",
+        "A kitten"
+      ],
+      "answer": 1,
+      "explanation": "Leverets are born with fur and open eyes.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.277",
+      "topic": "Nature and the human body",
+      "difficulty": 3,
+      "prompt": "Which plant grows towards the sun across the sky as a young plant?",
+      "code": null,
+      "options": [
+        "The tulip",
+        "The daisy",
+        "The sunflower",
+        "The rose"
+      ],
+      "answer": 2,
+      "explanation": "Mature sunflowers usually stop moving and face east.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.278",
+      "topic": "Nature and the human body",
+      "difficulty": 2,
+      "prompt": "Which part of the eye is the clear front window that bends light?",
+      "code": null,
+      "options": [
+        "The cornea",
+        "The pupil",
+        "The iris",
+        "The retina"
+      ],
+      "answer": 0,
+      "explanation": "Laser eye surgery reshapes the cornea.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.279",
+      "topic": "Nature and the human body",
+      "difficulty": 3,
+      "prompt": "About how long does a red blood cell live?",
+      "code": null,
+      "options": [
+        "About 24 hours",
+        "About 120 days",
+        "About 3 years",
+        "About 12 days"
+      ],
+      "answer": 1,
+      "explanation": "Worn-out cells are broken down in the spleen and liver.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.280",
+      "topic": "Nature and the human body",
+      "difficulty": 3,
+      "prompt": "Where in the body are most blood cells made?",
+      "code": null,
+      "options": [
+        "In the bone marrow",
+        "In the kidneys",
+        "In the liver",
+        "In the heart"
+      ],
+      "answer": 0,
+      "explanation": "Red marrow fills spaces inside large bones such as the pelvis.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.281",
+      "topic": "Nature and the human body",
+      "difficulty": 3,
+      "prompt": "Which tiny units in the kidneys do the filtering?",
+      "code": null,
+      "options": [
+        "Alveoli",
+        "Neurons",
+        "Nephrons",
+        "Villi"
+      ],
+      "answer": 2,
+      "explanation": "Each kidney has about a million of them.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.282",
+      "topic": "Nature and the human body",
+      "difficulty": 3,
+      "prompt": "Which tube carries urine from each kidney to the bladder?",
+      "code": null,
+      "options": [
+        "The urethra",
+        "The bile duct",
+        "The fallopian tube",
+        "The ureter"
+      ],
+      "answer": 3,
+      "explanation": "The urethra carries urine out of the bladder.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.283",
+      "topic": "Nature and the human body",
+      "difficulty": 3,
+      "prompt": "Which tube connects the middle ear to the back of the throat?",
+      "code": null,
+      "options": [
+        "The cochlea",
+        "The ear canal",
+        "The oesophagus",
+        "The Eustachian tube"
+      ],
+      "answer": 3,
+      "explanation": "Swallowing opens it, which is why ears \"pop\".",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.284",
+      "topic": "Nature and the human body",
+      "difficulty": 3,
+      "prompt": "What is the most common blood group worldwide?",
+      "code": null,
+      "options": [
+        "B positive",
+        "O positive",
+        "AB negative",
+        "A positive"
+      ],
+      "answer": 1,
+      "explanation": "It is especially common in the Americas.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.285",
+      "topic": "Nature and the human body",
+      "difficulty": 3,
+      "prompt": "Which English doctor first described how blood circulates around the body, in 1628?",
+      "code": null,
+      "options": [
+        "William Harvey",
+        "Joseph Lister",
+        "Andreas Vesalius",
+        "Galen"
+      ],
+      "answer": 0,
+      "explanation": "He showed that the heart pumps blood in a loop.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.286",
+      "topic": "Nature and the human body",
+      "difficulty": 3,
+      "prompt": "Whose cells, taken in 1951, became the first human cells grown endlessly in a lab?",
+      "code": null,
+      "options": [
+        "Rosalind Franklin",
+        "Marie Curie",
+        "Henrietta Lacks",
+        "Barbara McClintock"
+      ],
+      "answer": 2,
+      "explanation": "Her \"HeLa\" cells were taken from a tumour without her knowledge.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.287",
+      "topic": "Nature and the human body",
+      "difficulty": 3,
+      "prompt": "What is the name for animals with a backbone?",
+      "code": null,
+      "options": [
+        "Vertebrates",
+        "Invertebrates",
+        "Arthropods",
+        "Molluscs"
+      ],
+      "answer": 0,
+      "explanation": "Only about 5% of animal species are vertebrates.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.288",
+      "topic": "Nature and the human body",
+      "difficulty": 3,
+      "prompt": "What is the largest phylum of animals, which includes insects, spiders and crabs?",
+      "code": null,
+      "options": [
+        "Annelids",
+        "Chordates",
+        "Arthropods",
+        "Molluscs"
+      ],
+      "answer": 2,
+      "explanation": "Arthropods have jointed legs and a hard exoskeleton.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.289",
+      "topic": "Nature and the human body",
+      "difficulty": 3,
+      "prompt": "Which group of animals do snails, squid and oysters belong to?",
+      "code": null,
+      "options": [
+        "Crustaceans",
+        "Echinoderms",
+        "Arthropods",
+        "Molluscs"
+      ],
+      "answer": 3,
+      "explanation": "Most molluscs have a shell, though squid and slugs have lost theirs.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.290",
+      "topic": "Nature and the human body",
+      "difficulty": 3,
+      "prompt": "What is the scientific study of birds called?",
+      "code": null,
+      "options": [
+        "Herpetology",
+        "Ornithology",
+        "Entomology",
+        "Ichthyology"
+      ],
+      "answer": 1,
+      "explanation": "Entomology is the study of insects.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.291",
+      "topic": "Nature and the human body",
+      "difficulty": 3,
+      "prompt": "What is the scientific study of fungi called?",
+      "code": null,
+      "options": [
+        "Mycology",
+        "Pathology",
+        "Virology",
+        "Phycology"
+      ],
+      "answer": 0,
+      "explanation": "Phycology is the study of algae.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.292",
+      "topic": "Nature and the human body",
+      "difficulty": 3,
+      "prompt": "What is the study of reptiles and amphibians called?",
+      "code": null,
+      "options": [
+        "Ornithology",
+        "Herpetology",
+        "Entomology",
+        "Ichthyology"
+      ],
+      "answer": 1,
+      "explanation": "Ichthyology is the study of fish.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.293",
+      "topic": "Nature and the human body",
+      "difficulty": 2,
+      "prompt": "What do we call a disease that spreads across many countries at once?",
+      "code": null,
+      "options": [
+        "An endemic",
+        "An outbreak",
+        "A pandemic",
+        "An epidemic"
+      ],
+      "answer": 2,
+      "explanation": "An epidemic spreads widely within one region.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.294",
+      "topic": "Nature and the human body",
+      "difficulty": 3,
+      "prompt": "Which Hungarian doctor showed in the 1840s that handwashing saved mothers' lives in childbirth?",
+      "code": null,
+      "options": [
+        "Joseph Lister",
+        "Rudolf Virchow",
+        "Robert Koch",
+        "Ignaz Semmelweis"
+      ],
+      "answer": 3,
+      "explanation": "Other doctors rejected his ideas during his lifetime.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.295",
+      "topic": "Nature and the human body",
+      "difficulty": 3,
+      "prompt": "Which animal group are whales most closely related to?",
+      "code": null,
+      "options": [
+        "Hippopotamuses",
+        "Seals",
+        "Sharks",
+        "Manatees"
+      ],
+      "answer": 0,
+      "explanation": "Whales and hippos share a common ancestor that lived on land.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.296",
+      "topic": "Nature and the human body",
+      "difficulty": 3,
+      "prompt": "Which Flemish anatomist published the first accurate, detailed book of human anatomy, in 1543?",
+      "code": null,
+      "options": [
+        "Galen",
+        "Leonardo da Vinci",
+        "William Harvey",
+        "Andreas Vesalius"
+      ],
+      "answer": 3,
+      "explanation": "His book corrected many errors made by the Roman physician Galen.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.297",
+      "topic": "Nature and the human body",
+      "difficulty": 3,
+      "prompt": "Which bones in the middle ear are the smallest in the body?",
+      "code": null,
+      "options": [
+        "The phalanges",
+        "The tarsals",
+        "The ossicles",
+        "The carpals"
+      ],
+      "answer": 2,
+      "explanation": "They are the hammer, anvil and stirrup.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.298",
+      "topic": "Nature and the human body",
+      "difficulty": 3,
+      "prompt": "Which blood vessels bring oxygen-rich blood from the lungs back to the heart?",
+      "code": null,
+      "options": [
+        "The aorta",
+        "The pulmonary veins",
+        "The venae cavae",
+        "The pulmonary arteries"
+      ],
+      "answer": 1,
+      "explanation": "They empty into the heart's left atrium.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.299",
+      "topic": "Nature and the human body",
+      "difficulty": 3,
+      "prompt": "Which woman won a Nobel Prize for discovering \"jumping genes\" in maize?",
+      "code": null,
+      "options": [
+        "Rosalind Franklin",
+        "Barbara McClintock",
+        "Gertrude Elion",
+        "Dorothy Hodgkin"
+      ],
+      "answer": 1,
+      "explanation": "She won the 1983 Physiology or Medicine prize alone.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.300",
+      "topic": "Nature and the human body",
+      "difficulty": 3,
+      "prompt": "Which Dutch scientist first saw bacteria, through his own microscopes, in the 1670s?",
+      "code": null,
+      "options": [
+        "Christiaan Huygens",
+        "Jan Swammerdam",
+        "Antonie van Leeuwenhoek",
+        "Robert Hooke"
+      ],
+      "answer": 2,
+      "explanation": "He called them \"animalcules\".",
       "tags": [
         "nature-and-human-body"
       ],

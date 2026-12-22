@@ -1,7 +1,7 @@
 {
   "formatVersion": 1,
   "deckId": "c",
-  "deckVersion": 2,
+  "deckVersion": 3,
   "category": {
     "id": "c",
     "name": "C language",
@@ -954,6 +954,4756 @@
       ],
       "answer": 1,
       "explanation": "&& short-circuits. This is why p && p->x is safe when p is NULL.",
+      "tags": [
+        "compilation-and-control-flow"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "c.types-and-operators.06",
+      "topic": "Types and operators",
+      "difficulty": 1,
+      "prompt": "What does 7 % 3 evaluate to in C?",
+      "code": null,
+      "options": [
+        "0",
+        "1",
+        "2",
+        "3"
+      ],
+      "answer": 1,
+      "explanation": "% gives the remainder of integer division.",
+      "tags": [
+        "types-and-operators"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "c.types-and-operators.07",
+      "topic": "Types and operators",
+      "difficulty": 1,
+      "prompt": "Which integer type is guaranteed to be at least 64 bits wide?",
+      "code": null,
+      "options": [
+        "long long",
+        "long",
+        "short",
+        "int"
+      ],
+      "answer": 0,
+      "explanation": "long is only guaranteed to be at least 32 bits.",
+      "tags": [
+        "types-and-operators"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "c.types-and-operators.08",
+      "topic": "Types and operators",
+      "difficulty": 1,
+      "prompt": "What does the expression 5 > 3 evaluate to in C?",
+      "code": null,
+      "options": [
+        "5",
+        "0",
+        "1",
+        "true"
+      ],
+      "answer": 2,
+      "explanation": "Relational operators give an int: 1 for true, 0 for false.",
+      "tags": [
+        "types-and-operators"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "c.types-and-operators.09",
+      "topic": "Types and operators",
+      "difficulty": 1,
+      "prompt": "Which operator gives the address of a variable?",
+      "code": null,
+      "options": [
+        "#",
+        "->",
+        "*",
+        "&"
+      ],
+      "answer": 3,
+      "explanation": "&x is a pointer to x.",
+      "tags": [
+        "types-and-operators"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "c.types-and-operators.10",
+      "topic": "Types and operators",
+      "difficulty": 1,
+      "prompt": "What is x after int x = 10; x += 5;?",
+      "code": null,
+      "options": [
+        "5",
+        "10",
+        "15",
+        "50"
+      ],
+      "answer": 2,
+      "explanation": "x += 5 is shorthand for x = x + 5.",
+      "tags": [
+        "types-and-operators"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "c.types-and-operators.11",
+      "topic": "Types and operators",
+      "difficulty": 1,
+      "prompt": "What does the ! operator give for a non-zero operand?",
+      "code": null,
+      "options": [
+        "The operand negated",
+        "0",
+        "-1",
+        "1"
+      ],
+      "answer": 1,
+      "explanation": "!x is 1 when x is 0, and 0 otherwise.",
+      "tags": [
+        "types-and-operators"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "c.types-and-operators.12",
+      "topic": "Types and operators",
+      "difficulty": 1,
+      "prompt": "Which header defines fixed-width types such as int32_t?",
+      "code": null,
+      "options": [
+        "<stdint.h>",
+        "<limits.h>",
+        "<stddef.h>",
+        "<stdlib.h>"
+      ],
+      "answer": 0,
+      "explanation": "<inttypes.h> adds printf macros for them.",
+      "tags": [
+        "types-and-operators"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "c.types-and-operators.13",
+      "topic": "Types and operators",
+      "difficulty": 1,
+      "prompt": "What does 1 << 3 evaluate to?",
+      "code": null,
+      "options": [
+        "3",
+        "4",
+        "8",
+        "16"
+      ],
+      "answer": 2,
+      "explanation": "Shifting left by n multiplies by 2 to the power n.",
+      "tags": [
+        "types-and-operators"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "c.types-and-operators.14",
+      "topic": "Types and operators",
+      "difficulty": 2,
+      "prompt": "What does ~0u evaluate to when unsigned int is 32 bits?",
+      "code": null,
+      "options": [
+        "-1",
+        "0",
+        "1",
+        "4294967295"
+      ],
+      "answer": 3,
+      "explanation": "~ flips every bit, giving UINT_MAX.",
+      "tags": [
+        "types-and-operators"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "c.types-and-operators.15",
+      "topic": "Types and operators",
+      "difficulty": 2,
+      "prompt": "What does this print?",
+      "code": "int i = 5;\nint j = i++ + 1;\nprintf(\"%d %d\\n\", i, j);",
+      "options": [
+        "5 5",
+        "6 6",
+        "5 6",
+        "6 5"
+      ],
+      "answer": 1,
+      "explanation": "i++ yields the old value (5), so j is 6, and i becomes 6.",
+      "tags": [
+        "types-and-operators"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "c.types-and-operators.16",
+      "topic": "Types and operators",
+      "difficulty": 2,
+      "prompt": "What is the type of the character constant 'a' in C?",
+      "code": null,
+      "options": [
+        "int",
+        "const char",
+        "char",
+        "unsigned char"
+      ],
+      "answer": 0,
+      "explanation": "In C++ it is char, but in C it is int.",
+      "tags": [
+        "types-and-operators"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "c.types-and-operators.17",
+      "topic": "Types and operators",
+      "difficulty": 2,
+      "prompt": "What value does the comma operator produce?",
+      "code": null,
+      "options": [
+        "The sum of both operands",
+        "No value at all",
+        "The value of its left operand",
+        "The value of its right operand"
+      ],
+      "answer": 3,
+      "explanation": "The left operand is evaluated first and its result discarded.",
+      "tags": [
+        "types-and-operators"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "c.types-and-operators.18",
+      "topic": "Types and operators",
+      "difficulty": 2,
+      "prompt": "In C99 and later, what does -7 / 2 evaluate to?",
+      "code": null,
+      "options": [
+        "-4",
+        "-3.5",
+        "-3",
+        "3"
+      ],
+      "answer": 2,
+      "explanation": "Integer division truncates towards zero.",
+      "tags": [
+        "types-and-operators"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "c.types-and-operators.19",
+      "topic": "Types and operators",
+      "difficulty": 2,
+      "prompt": "In C99 and later, what does -7 % 2 evaluate to?",
+      "code": null,
+      "options": [
+        "-2",
+        "-1",
+        "0",
+        "1"
+      ],
+      "answer": 1,
+      "explanation": "The remainder takes the sign of the dividend.",
+      "tags": [
+        "types-and-operators"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "c.types-and-operators.20",
+      "topic": "Types and operators",
+      "difficulty": 2,
+      "prompt": "Which operator binds more tightly: == or &?",
+      "code": null,
+      "options": [
+        "==",
+        "&",
+        "It depends on the compiler",
+        "They have equal precedence"
+      ],
+      "answer": 0,
+      "explanation": "So x & 1 == 0 parses as x & (1 == 0); add brackets.",
+      "tags": [
+        "types-and-operators"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "c.types-and-operators.21",
+      "topic": "Types and operators",
+      "difficulty": 2,
+      "prompt": "For an unsigned x, what does x & (x - 1) do?",
+      "code": null,
+      "options": [
+        "Clears its highest set bit",
+        "Doubles it",
+        "Sets its lowest bit",
+        "Clears its lowest set bit"
+      ],
+      "answer": 3,
+      "explanation": "It is zero exactly when x is 0 or a power of two.",
+      "tags": [
+        "types-and-operators"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "c.types-and-operators.22",
+      "topic": "Types and operators",
+      "difficulty": 2,
+      "prompt": "With doubles, what does 0.1 + 0.2 == 0.3 evaluate to?",
+      "code": null,
+      "options": [
+        "0",
+        "It is undefined behaviour",
+        "1",
+        "It does not compile"
+      ],
+      "answer": 0,
+      "explanation": "Neither 0.1 nor 0.2 can be stored exactly in binary.",
+      "tags": [
+        "types-and-operators"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "c.types-and-operators.23",
+      "topic": "Types and operators",
+      "difficulty": 2,
+      "prompt": "Which of these constants has type unsigned long?",
+      "code": null,
+      "options": [
+        "10L",
+        "10.0",
+        "10U",
+        "10UL"
+      ],
+      "answer": 3,
+      "explanation": "U means unsigned and L means long.",
+      "tags": [
+        "types-and-operators"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "c.types-and-operators.24",
+      "topic": "Types and operators",
+      "difficulty": 3,
+      "prompt": "On a system with 8-bit char, what does this print?",
+      "code": "unsigned char c = 255;\nc++;\nprintf(\"%d\\n\", c);",
+      "options": [
+        "-1",
+        "0",
+        "255",
+        "256"
+      ],
+      "answer": 1,
+      "explanation": "Unsigned arithmetic wraps, so 255 + 1 becomes 0.",
+      "tags": [
+        "types-and-operators"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "c.types-and-operators.25",
+      "topic": "Types and operators",
+      "difficulty": 3,
+      "prompt": "Before C23, what is the result of right-shifting a negative signed int?",
+      "code": null,
+      "options": [
+        "Undefined behaviour",
+        "Always a zero-filling shift",
+        "Implementation-defined",
+        "Always a sign-filling shift"
+      ],
+      "answer": 2,
+      "explanation": "Most compilers fill with the sign bit; left-shifting a negative value is undefined.",
+      "tags": [
+        "types-and-operators"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "c.types-and-operators.26",
+      "topic": "Types and operators",
+      "difficulty": 3,
+      "prompt": "What does this print?",
+      "code": "int a = 5, b = 2;\ndouble d = a / b;\nprintf(\"%.1f\\n\", d);",
+      "options": [
+        "2.0",
+        "2",
+        "2.5",
+        "3.0"
+      ],
+      "answer": 0,
+      "explanation": "a / b is integer division, done before the conversion to double.",
+      "tags": [
+        "types-and-operators"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "c.types-and-operators.27",
+      "topic": "Types and operators",
+      "difficulty": 3,
+      "prompt": "When an int and an unsigned int are added, what happens to the int?",
+      "code": null,
+      "options": [
+        "Both are converted to long",
+        "It is converted to unsigned int",
+        "Both are converted to double",
+        "The unsigned int is converted to int"
+      ],
+      "answer": 1,
+      "explanation": "This is why -1 < 1u is false.",
+      "tags": [
+        "types-and-operators"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "c.types-and-operators.28",
+      "topic": "Types and operators",
+      "difficulty": 3,
+      "prompt": "With 4-byte float and 8-byte double, what does this print?",
+      "code": "printf(\"%zu\\n\", sizeof(1 + 1.0f));",
+      "options": [
+        "1",
+        "4",
+        "8",
+        "16"
+      ],
+      "answer": 1,
+      "explanation": "1 + 1.0f has type float.",
+      "tags": [
+        "types-and-operators"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "c.types-and-operators.29",
+      "topic": "Types and operators",
+      "difficulty": 3,
+      "prompt": "What happens to x in sizeof(x++), where x is an int?",
+      "code": null,
+      "options": [
+        "It is incremented twice",
+        "The code does not compile",
+        "It is incremented once",
+        "It is not incremented, because the operand is not evaluated"
+      ],
+      "answer": 3,
+      "explanation": "sizeof only looks at the type, except for variable-length arrays.",
+      "tags": [
+        "types-and-operators"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "c.types-and-operators.30",
+      "topic": "Types and operators",
+      "difficulty": 3,
+      "prompt": "Which type is guaranteed to hold the size of any object?",
+      "code": null,
+      "options": [
+        "ptrdiff_t",
+        "long",
+        "size_t",
+        "int"
+      ],
+      "answer": 2,
+      "explanation": "sizeof gives a size_t.",
+      "tags": [
+        "types-and-operators"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "c.pointers.06",
+      "topic": "Pointers",
+      "difficulty": 1,
+      "prompt": "Which macro represents a pointer that points to nothing?",
+      "code": null,
+      "options": [
+        "VOID",
+        "NIL",
+        "NULL",
+        "EOF"
+      ],
+      "answer": 2,
+      "explanation": "NULL is defined in several headers, including <stddef.h>.",
+      "tags": [
+        "pointers"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "c.pointers.07",
+      "topic": "Pointers",
+      "difficulty": 1,
+      "prompt": "Which declaration makes p a pointer to int?",
+      "code": null,
+      "options": [
+        "int *p;",
+        "int &p;",
+        "pointer int p;",
+        "int p*;"
+      ],
+      "answer": 0,
+      "explanation": "The * belongs to the declarator p.",
+      "tags": [
+        "pointers"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "c.pointers.08",
+      "topic": "Pointers",
+      "difficulty": 1,
+      "prompt": "What is a void * pointer?",
+      "code": null,
+      "options": [
+        "A pointer to a function returning void",
+        "A pointer that points to nothing",
+        "A pointer that cannot be dereferenced safely ever",
+        "A generic pointer that can point to any object type"
+      ],
+      "answer": 3,
+      "explanation": "It must be converted to another type before dereferencing.",
+      "tags": [
+        "pointers"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "c.pointers.09",
+      "topic": "Pointers",
+      "difficulty": 1,
+      "prompt": "What does this print?",
+      "code": "int x = 3;\nint *p = &x;\n*p = 7;\nprintf(\"%d\\n\", x);",
+      "options": [
+        "0",
+        "7",
+        "3",
+        "The address of x"
+      ],
+      "answer": 1,
+      "explanation": "Writing through p changes x itself.",
+      "tags": [
+        "pointers"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "c.pointers.10",
+      "topic": "Pointers",
+      "difficulty": 1,
+      "prompt": "What do you call a pointer that holds the address of another pointer?",
+      "code": null,
+      "options": [
+        "A dangling pointer",
+        "A void pointer",
+        "A function pointer",
+        "A pointer to pointer"
+      ],
+      "answer": 3,
+      "explanation": "int **pp can point to an int *.",
+      "tags": [
+        "pointers"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "c.pointers.11",
+      "topic": "Pointers",
+      "difficulty": 1,
+      "prompt": "Why does scanf(\"%d\", &n) need & before n?",
+      "code": null,
+      "options": [
+        "scanf needs n's address so it can store the value",
+        "It makes n unsigned",
+        "It is optional",
+        "It converts n to text"
+      ],
+      "answer": 0,
+      "explanation": "C passes arguments by value, so a function needs a pointer to change a variable.",
+      "tags": [
+        "pointers"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "c.pointers.12",
+      "topic": "Pointers",
+      "difficulty": 1,
+      "prompt": "What is a \"wild\" pointer?",
+      "code": null,
+      "options": [
+        "A null pointer",
+        "A pointer to a function",
+        "A pointer that was never initialised",
+        "A pointer to const data"
+      ],
+      "answer": 2,
+      "explanation": "Its value is indeterminate, so using it is undefined.",
+      "tags": [
+        "pointers"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "c.pointers.13",
+      "topic": "Pointers",
+      "difficulty": 1,
+      "prompt": "What does *p give when p points to an int holding 9?",
+      "code": null,
+      "options": [
+        "The address of the int",
+        "The size of the int",
+        "9",
+        "p itself"
+      ],
+      "answer": 2,
+      "explanation": "* dereferences the pointer.",
+      "tags": [
+        "pointers"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "c.pointers.14",
+      "topic": "Pointers",
+      "difficulty": 2,
+      "prompt": "What does const int *p mean?",
+      "code": null,
+      "options": [
+        "The int is copied",
+        "You cannot change the int through p, but p can point elsewhere",
+        "p itself cannot change",
+        "Both p and the int are constant"
+      ],
+      "answer": 1,
+      "explanation": "Read declarations right to left: p is a pointer to const int.",
+      "tags": [
+        "pointers"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "c.pointers.15",
+      "topic": "Pointers",
+      "difficulty": 2,
+      "prompt": "What does this print?",
+      "code": "int a[] = {4, 8, 15, 16};\nint *p = a;\nprintf(\"%d\\n\", *(p + 3));",
+      "options": [
+        "4",
+        "8",
+        "15",
+        "16"
+      ],
+      "answer": 3,
+      "explanation": "p + 3 points to the fourth element.",
+      "tags": [
+        "pointers"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "c.pointers.16",
+      "topic": "Pointers",
+      "difficulty": 2,
+      "prompt": "For a pointer p and an integer i, what is p[i] defined as?",
+      "code": null,
+      "options": [
+        "*(p + i)",
+        "&p + i",
+        "*p + i",
+        "p + *i"
+      ],
+      "answer": 0,
+      "explanation": "This is why i[p] also works, though nobody should write it.",
+      "tags": [
+        "pointers"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "c.pointers.17",
+      "topic": "Pointers",
+      "difficulty": 2,
+      "prompt": "What does subtracting two pointers into the same array give?",
+      "code": null,
+      "options": [
+        "The number of bytes between them",
+        "A new pointer",
+        "The number of elements between them",
+        "Always undefined behaviour"
+      ],
+      "answer": 2,
+      "explanation": "The result has type ptrdiff_t.",
+      "tags": [
+        "pointers"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "c.pointers.18",
+      "topic": "Pointers",
+      "difficulty": 2,
+      "prompt": "What does this print?",
+      "code": "void set(int *p) { *p = 42; }\n\nint main(void) {\n    int v = 0;\n    set(&v);\n    printf(\"%d\\n\", v);\n}",
+      "options": [
+        "42",
+        "It does not compile",
+        "An address",
+        "0"
+      ],
+      "answer": 0,
+      "explanation": "set receives v's address and writes through it.",
+      "tags": [
+        "pointers"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "c.pointers.19",
+      "topic": "Pointers",
+      "difficulty": 2,
+      "prompt": "What does this print?",
+      "code": "void swap(int a, int b) { int t = a; a = b; b = t; }\n\nint x = 1, y = 2;\nswap(x, y);\nprintf(\"%d %d\\n\", x, y);",
+      "options": [
+        "2 2",
+        "1 2",
+        "1 1",
+        "2 1"
+      ],
+      "answer": 1,
+      "explanation": "swap only changes its own copies of a and b.",
+      "tags": [
+        "pointers"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "c.pointers.20",
+      "topic": "Pointers",
+      "difficulty": 2,
+      "prompt": "Which declares fp as a pointer to a function taking an int and returning an int?",
+      "code": null,
+      "options": [
+        "int *fp(int);",
+        "int (*fp(int));",
+        "int fp*(int);",
+        "int (*fp)(int);"
+      ],
+      "answer": 3,
+      "explanation": "Without the brackets, int *fp(int) declares a function returning int *.",
+      "tags": [
+        "pointers"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "c.pointers.21",
+      "topic": "Pointers",
+      "difficulty": 2,
+      "prompt": "Why does standard C forbid arithmetic on a void *?",
+      "code": null,
+      "options": [
+        "The size of the pointed-to type is unknown",
+        "void pointers are always null",
+        "void pointers are read-only",
+        "void pointers cannot be compared"
+      ],
+      "answer": 0,
+      "explanation": "GCC allows it as an extension, treating the size as 1.",
+      "tags": [
+        "pointers"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "c.pointers.22",
+      "topic": "Pointers",
+      "difficulty": 2,
+      "prompt": "What does this print?",
+      "code": "char s[] = \"hello\";\nchar *p = s;\np++;\nprintf(\"%c\\n\", *p);",
+      "options": [
+        "hello",
+        "h",
+        "e",
+        "ello"
+      ],
+      "answer": 2,
+      "explanation": "After p++, p points to the second character.",
+      "tags": [
+        "pointers"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "c.pointers.23",
+      "topic": "Pointers",
+      "difficulty": 2,
+      "prompt": "In int *p, q; what is the type of q?",
+      "code": null,
+      "options": [
+        "int *",
+        "int",
+        "void *",
+        "int **"
+      ],
+      "answer": 1,
+      "explanation": "The * applies only to p, which is why many write one declaration per line.",
+      "tags": [
+        "pointers"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "c.pointers.24",
+      "topic": "Pointers",
+      "difficulty": 3,
+      "prompt": "What does this print?",
+      "code": "int x = 10;\nint *p = &x;\nint **pp = &p;\n**pp = 20;\nprintf(\"%d\\n\", x);",
+      "options": [
+        "10",
+        "The address of p",
+        "The address of x",
+        "20"
+      ],
+      "answer": 3,
+      "explanation": "**pp follows two pointers to reach x.",
+      "tags": [
+        "pointers"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "c.pointers.25",
+      "topic": "Pointers",
+      "difficulty": 3,
+      "prompt": "For int a[5], which pointer may you compute but not dereference?",
+      "code": null,
+      "options": [
+        "a + 5",
+        "a + 6",
+        "a - 1",
+        "a + 10"
+      ],
+      "answer": 0,
+      "explanation": "A pointer one past the end is valid for comparison; going further is undefined.",
+      "tags": [
+        "pointers"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "c.pointers.26",
+      "topic": "Pointers",
+      "difficulty": 3,
+      "prompt": "What does restrict on a pointer parameter promise?",
+      "code": null,
+      "options": [
+        "The data is constant",
+        "The pointer is aligned",
+        "The pointer is never null",
+        "No other pointer will access the same object while it is used"
+      ],
+      "answer": 3,
+      "explanation": "It lets the compiler optimise more aggressively, as memcpy does.",
+      "tags": [
+        "pointers"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "c.pointers.27",
+      "topic": "Pointers",
+      "difficulty": 3,
+      "prompt": "What does the strict aliasing rule forbid?",
+      "code": null,
+      "options": [
+        "Casting a pointer to void *",
+        "Accessing an object through an lvalue of an incompatible type",
+        "Two pointers holding the same address",
+        "Pointers to pointers"
+      ],
+      "answer": 1,
+      "explanation": "char pointers are the main exception.",
+      "tags": [
+        "pointers"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "c.pointers.28",
+      "topic": "Pointers",
+      "difficulty": 3,
+      "prompt": "What does this declare?",
+      "code": "char *(*f)(void);",
+      "options": [
+        "A pointer to a char pointer",
+        "An array of char pointers",
+        "A pointer to a function taking no arguments and returning char *",
+        "A function returning a pointer to char *"
+      ],
+      "answer": 2,
+      "explanation": "Start at f and work outwards: pointer, to function, returning char *.",
+      "tags": [
+        "pointers"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "c.pointers.29",
+      "topic": "Pointers",
+      "difficulty": 3,
+      "prompt": "What does this print?",
+      "code": "int a[3] = {1, 2, 3};\nint *p = a;\nprintf(\"%d\\n\", *p++);\nprintf(\"%d\\n\", *p);",
+      "options": [
+        "1 then 1",
+        "2 then 3",
+        "2 then 2",
+        "1 then 2"
+      ],
+      "answer": 3,
+      "explanation": "*p++ gives the current element, then moves p forward.",
+      "tags": [
+        "pointers"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "c.pointers.30",
+      "topic": "Pointers",
+      "difficulty": 3,
+      "prompt": "Which optional type can hold an object pointer converted to an integer and back without loss?",
+      "code": null,
+      "options": [
+        "ptrdiff_t",
+        "uintptr_t",
+        "size_t",
+        "long"
+      ],
+      "answer": 1,
+      "explanation": "It is defined in <stdint.h> on platforms that support it.",
+      "tags": [
+        "pointers"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "c.arrays-and-strings.06",
+      "topic": "Arrays and strings",
+      "difficulty": 1,
+      "prompt": "What is the index of the first element of a C array?",
+      "code": null,
+      "options": [
+        "0",
+        "1",
+        "It depends on the compiler",
+        "-1"
+      ],
+      "answer": 0,
+      "explanation": "An index is an offset from the start.",
+      "tags": [
+        "arrays-and-strings"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "c.arrays-and-strings.07",
+      "topic": "Arrays and strings",
+      "difficulty": 1,
+      "prompt": "How many bytes does char s[] = \"cat\"; occupy?",
+      "code": null,
+      "options": [
+        "3",
+        "4",
+        "5",
+        "8"
+      ],
+      "answer": 1,
+      "explanation": "The array includes the terminating '\\0'.",
+      "tags": [
+        "arrays-and-strings"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "c.arrays-and-strings.08",
+      "topic": "Arrays and strings",
+      "difficulty": 1,
+      "prompt": "Which function copies one string into another?",
+      "code": null,
+      "options": [
+        "strcmp",
+        "strcat",
+        "strcpy",
+        "strlen"
+      ],
+      "answer": 2,
+      "explanation": "The destination must be large enough.",
+      "tags": [
+        "arrays-and-strings"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "c.arrays-and-strings.09",
+      "topic": "Arrays and strings",
+      "difficulty": 1,
+      "prompt": "Which function appends one string to the end of another?",
+      "code": null,
+      "options": [
+        "strcat",
+        "strncmp",
+        "strcpy",
+        "strchr"
+      ],
+      "answer": 0,
+      "explanation": "It finds the destination's '\\0' and copies from there.",
+      "tags": [
+        "arrays-and-strings"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "c.arrays-and-strings.10",
+      "topic": "Arrays and strings",
+      "difficulty": 1,
+      "prompt": "What does strcmp return when its two strings are equal?",
+      "code": null,
+      "options": [
+        "1",
+        "-1",
+        "0",
+        "true"
+      ],
+      "answer": 2,
+      "explanation": "It returns a negative or positive value when they differ.",
+      "tags": [
+        "arrays-and-strings"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "c.arrays-and-strings.11",
+      "topic": "Arrays and strings",
+      "difficulty": 1,
+      "prompt": "Which header declares strlen and strcpy?",
+      "code": null,
+      "options": [
+        "<stdlib.h>",
+        "<ctype.h>",
+        "<stdio.h>",
+        "<string.h>"
+      ],
+      "answer": 3,
+      "explanation": "<strings.h> is a different, POSIX header.",
+      "tags": [
+        "arrays-and-strings"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "c.arrays-and-strings.12",
+      "topic": "Arrays and strings",
+      "difficulty": 1,
+      "prompt": "After int a[5] = {1, 2};, what is a[2]?",
+      "code": null,
+      "options": [
+        "An indeterminate value",
+        "1",
+        "0",
+        "2"
+      ],
+      "answer": 2,
+      "explanation": "Elements without an initialiser are set to zero.",
+      "tags": [
+        "arrays-and-strings"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "c.arrays-and-strings.13",
+      "topic": "Arrays and strings",
+      "difficulty": 1,
+      "prompt": "How do you get the number of elements in a local array arr?",
+      "code": null,
+      "options": [
+        "sizeof arr",
+        "strlen(arr)",
+        "arr.length",
+        "sizeof arr / sizeof arr[0]"
+      ],
+      "answer": 3,
+      "explanation": "This does not work once the array has decayed to a pointer.",
+      "tags": [
+        "arrays-and-strings"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "c.arrays-and-strings.14",
+      "topic": "Arrays and strings",
+      "difficulty": 2,
+      "prompt": "What is the difference between char *s = \"hi\"; and char s[] = \"hi\";?",
+      "code": null,
+      "options": [
+        "The pointer refers to a read-only literal; the array is a modifiable copy",
+        "The pointer version allocates heap memory",
+        "The array is read-only",
+        "No difference"
+      ],
+      "answer": 0,
+      "explanation": "Modifying a string literal is undefined behaviour.",
+      "tags": [
+        "arrays-and-strings"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "c.arrays-and-strings.15",
+      "topic": "Arrays and strings",
+      "difficulty": 2,
+      "prompt": "What does this print?",
+      "code": "char s[10] = \"abc\";\nprintf(\"%zu %zu\\n\", strlen(s), sizeof s);",
+      "options": [
+        "4 10",
+        "3 10",
+        "10 10",
+        "3 3"
+      ],
+      "answer": 1,
+      "explanation": "strlen counts characters; sizeof gives the array's size.",
+      "tags": [
+        "arrays-and-strings"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "c.arrays-and-strings.16",
+      "topic": "Arrays and strings",
+      "difficulty": 2,
+      "prompt": "What does strchr(s, c) return?",
+      "code": null,
+      "options": [
+        "How many times c appears",
+        "A copy of s from c",
+        "A pointer to the first c in s, or NULL",
+        "The index of c"
+      ],
+      "answer": 2,
+      "explanation": "strrchr finds the last occurrence.",
+      "tags": [
+        "arrays-and-strings"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "c.arrays-and-strings.17",
+      "topic": "Arrays and strings",
+      "difficulty": 2,
+      "prompt": "Which header declares toupper and isdigit?",
+      "code": null,
+      "options": [
+        "<string.h>",
+        "<locale.h>",
+        "<stdlib.h>",
+        "<ctype.h>"
+      ],
+      "answer": 3,
+      "explanation": "Pass them an unsigned char value or EOF.",
+      "tags": [
+        "arrays-and-strings"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "c.arrays-and-strings.18",
+      "topic": "Arrays and strings",
+      "difficulty": 2,
+      "prompt": "Why is strncpy not a safe drop-in for strcpy?",
+      "code": null,
+      "options": [
+        "It may leave the destination without a terminating '\\0'",
+        "It is slower",
+        "It was removed in C11",
+        "It allocates memory"
+      ],
+      "answer": 0,
+      "explanation": "If the source is too long, no '\\0' is written.",
+      "tags": [
+        "arrays-and-strings"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "c.arrays-and-strings.19",
+      "topic": "Arrays and strings",
+      "difficulty": 2,
+      "prompt": "What does this print?",
+      "code": "int m[2][3] = {{1, 2, 3}, {4, 5, 6}};\nprintf(\"%d\\n\", m[1][0]);",
+      "options": [
+        "1",
+        "2",
+        "4",
+        "5"
+      ],
+      "answer": 2,
+      "explanation": "m[1][0] is the first element of the second row.",
+      "tags": [
+        "arrays-and-strings"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "c.arrays-and-strings.20",
+      "topic": "Arrays and strings",
+      "difficulty": 2,
+      "prompt": "How is a 2D array like int m[2][3] laid out in memory?",
+      "code": null,
+      "options": [
+        "In an order the compiler chooses",
+        "Row by row",
+        "As an array of pointers",
+        "Column by column"
+      ],
+      "answer": 1,
+      "explanation": "C uses row-major order.",
+      "tags": [
+        "arrays-and-strings"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "c.arrays-and-strings.21",
+      "topic": "Arrays and strings",
+      "difficulty": 2,
+      "prompt": "What does snprintf do that sprintf does not?",
+      "code": null,
+      "options": [
+        "Limits output to the buffer size",
+        "Handles wide characters",
+        "Prints to stdout",
+        "Allocates memory"
+      ],
+      "answer": 0,
+      "explanation": "It returns the length the full output would have needed.",
+      "tags": [
+        "arrays-and-strings"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "c.arrays-and-strings.22",
+      "topic": "Arrays and strings",
+      "difficulty": 2,
+      "prompt": "What does atoi(\"42abc\") return?",
+      "code": null,
+      "options": [
+        "0",
+        "42",
+        "It crashes",
+        "-1"
+      ],
+      "answer": 1,
+      "explanation": "It stops at the first character that is not a digit.",
+      "tags": [
+        "arrays-and-strings"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "c.arrays-and-strings.23",
+      "topic": "Arrays and strings",
+      "difficulty": 2,
+      "prompt": "What does this print?",
+      "code": "char s[] = \"hello\";\ns[0] = 'j';\nprintf(\"%s\\n\", s);",
+      "options": [
+        "It is undefined behaviour",
+        "jhello",
+        "hello",
+        "jello"
+      ],
+      "answer": 3,
+      "explanation": "An array initialised from a literal is a modifiable copy.",
+      "tags": [
+        "arrays-and-strings"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "c.arrays-and-strings.24",
+      "topic": "Arrays and strings",
+      "difficulty": 3,
+      "prompt": "What happens when this runs?",
+      "code": "char *s = \"hello\";\ns[0] = 'j';",
+      "options": [
+        "s is copied first",
+        "Undefined behaviour",
+        "It prints jello",
+        "A compile error"
+      ],
+      "answer": 1,
+      "explanation": "s points to a string literal, which must not be modified.",
+      "tags": [
+        "arrays-and-strings"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "c.arrays-and-strings.25",
+      "topic": "Arrays and strings",
+      "difficulty": 3,
+      "prompt": "Which function should you prefer to atoi when you need to detect bad input?",
+      "code": null,
+      "options": [
+        "strlen",
+        "itoa",
+        "atol",
+        "strtol"
+      ],
+      "answer": 3,
+      "explanation": "strtol reports where parsing stopped and sets errno on overflow.",
+      "tags": [
+        "arrays-and-strings"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "c.arrays-and-strings.26",
+      "topic": "Arrays and strings",
+      "difficulty": 3,
+      "prompt": "What does this print?",
+      "code": "printf(\"%zu\\n\", sizeof(\"abc\"));",
+      "options": [
+        "1",
+        "3",
+        "4",
+        "8"
+      ],
+      "answer": 2,
+      "explanation": "A string literal is an array that includes the '\\0'.",
+      "tags": [
+        "arrays-and-strings"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "c.arrays-and-strings.27",
+      "topic": "Arrays and strings",
+      "difficulty": 3,
+      "prompt": "What does int a[5] = {[2] = 7}; do?",
+      "code": null,
+      "options": [
+        "Sets a[2] to 7 and the other elements to 0",
+        "Leaves the other elements indeterminate",
+        "Fails to compile",
+        "Sets the first two elements to 7"
+      ],
+      "answer": 0,
+      "explanation": "Designated initialisers were added in C99.",
+      "tags": [
+        "arrays-and-strings"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "c.arrays-and-strings.28",
+      "topic": "Arrays and strings",
+      "difficulty": 3,
+      "prompt": "What is a variable-length array (VLA)?",
+      "code": null,
+      "options": [
+        "An array on the heap",
+        "An array of strings",
+        "An array whose size is set at run time",
+        "An array that grows as needed"
+      ],
+      "answer": 2,
+      "explanation": "VLAs became optional in C11.",
+      "tags": [
+        "arrays-and-strings"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "c.arrays-and-strings.29",
+      "topic": "Arrays and strings",
+      "difficulty": 3,
+      "prompt": "What does this print?",
+      "code": "char a[] = {'h', 'i'};\nprintf(\"%zu\\n\", sizeof a);",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "8"
+      ],
+      "answer": 1,
+      "explanation": "The initialiser has no '\\0', so the array holds just two chars.",
+      "tags": [
+        "arrays-and-strings"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "c.arrays-and-strings.30",
+      "topic": "Arrays and strings",
+      "difficulty": 3,
+      "prompt": "What does strtok do to the string you pass it?",
+      "code": null,
+      "options": [
+        "Modifies it, replacing delimiters with '\\0'",
+        "Frees it",
+        "Copies it first",
+        "Leaves it unchanged"
+      ],
+      "answer": 0,
+      "explanation": "It also keeps hidden state, so it is not thread-safe.",
+      "tags": [
+        "arrays-and-strings"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "c.dynamic-memory.06",
+      "topic": "Dynamic memory",
+      "difficulty": 1,
+      "prompt": "Which header declares malloc and free?",
+      "code": null,
+      "options": [
+        "<memory.h>",
+        "<stdio.h>",
+        "<string.h>",
+        "<stdlib.h>"
+      ],
+      "answer": 3,
+      "explanation": "Including the right header matters for the return type.",
+      "tags": [
+        "dynamic-memory"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "c.dynamic-memory.07",
+      "topic": "Dynamic memory",
+      "difficulty": 1,
+      "prompt": "Where does malloc get its memory from?",
+      "code": null,
+      "options": [
+        "The stack",
+        "The code segment",
+        "CPU registers",
+        "The heap"
+      ],
+      "answer": 3,
+      "explanation": "Heap memory lasts until it is freed.",
+      "tags": [
+        "dynamic-memory"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "c.dynamic-memory.08",
+      "topic": "Dynamic memory",
+      "difficulty": 1,
+      "prompt": "Which call allocates space for 10 ints?",
+      "code": null,
+      "options": [
+        "malloc(10 * sizeof(int))",
+        "malloc(10)",
+        "malloc(sizeof(int))",
+        "malloc(int[10])"
+      ],
+      "answer": 0,
+      "explanation": "malloc takes a size in bytes.",
+      "tags": [
+        "dynamic-memory"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "c.dynamic-memory.09",
+      "topic": "Dynamic memory",
+      "difficulty": 1,
+      "prompt": "What does realloc do?",
+      "code": null,
+      "options": [
+        "Copies a string",
+        "Changes the size of an allocated block",
+        "Frees a block",
+        "Allocates zeroed memory"
+      ],
+      "answer": 1,
+      "explanation": "It may move the block to a new address.",
+      "tags": [
+        "dynamic-memory"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "c.dynamic-memory.10",
+      "topic": "Dynamic memory",
+      "difficulty": 1,
+      "prompt": "What is it called when the same pointer is passed to free twice?",
+      "code": null,
+      "options": [
+        "A buffer overflow",
+        "A memory leak",
+        "A double free",
+        "A null dereference"
+      ],
+      "answer": 2,
+      "explanation": "It can corrupt the allocator and be exploited.",
+      "tags": [
+        "dynamic-memory"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "c.dynamic-memory.11",
+      "topic": "Dynamic memory",
+      "difficulty": 1,
+      "prompt": "What happens when you call free(NULL)?",
+      "code": null,
+      "options": [
+        "It returns an error code",
+        "Undefined behaviour",
+        "Nothing; it is allowed",
+        "The program crashes"
+      ],
+      "answer": 2,
+      "explanation": "This lets cleanup code free pointers that may be null.",
+      "tags": [
+        "dynamic-memory"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "c.dynamic-memory.12",
+      "topic": "Dynamic memory",
+      "difficulty": 1,
+      "prompt": "Where are local (automatic) variables usually stored?",
+      "code": null,
+      "options": [
+        "In read-only memory",
+        "On the stack",
+        "In the data segment",
+        "On the heap"
+      ],
+      "answer": 1,
+      "explanation": "They disappear when the function returns.",
+      "tags": [
+        "dynamic-memory"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "c.dynamic-memory.13",
+      "topic": "Dynamic memory",
+      "difficulty": 1,
+      "prompt": "What is a \"use after free\" bug?",
+      "code": null,
+      "options": [
+        "Never freeing memory",
+        "Freeing memory twice",
+        "Allocating too much memory",
+        "Using memory after it has been freed"
+      ],
+      "answer": 3,
+      "explanation": "It is a common source of security holes.",
+      "tags": [
+        "dynamic-memory"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "c.dynamic-memory.14",
+      "topic": "Dynamic memory",
+      "difficulty": 2,
+      "prompt": "Why do many programmers set a pointer to NULL after freeing it?",
+      "code": null,
+      "options": [
+        "So later misuse hits a null pointer instead of freed memory",
+        "The standard requires it",
+        "It frees the memory again",
+        "It returns memory to the OS"
+      ],
+      "answer": 0,
+      "explanation": "free(NULL) is harmless, so a repeated free is also safe.",
+      "tags": [
+        "dynamic-memory"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "c.dynamic-memory.15",
+      "topic": "Dynamic memory",
+      "difficulty": 2,
+      "prompt": "What does malloc(0) return?",
+      "code": null,
+      "options": [
+        "NULL or a unique pointer that must not be dereferenced",
+        "Always NULL",
+        "It crashes",
+        "A one-byte block"
+      ],
+      "answer": 0,
+      "explanation": "Which one is implementation-defined.",
+      "tags": [
+        "dynamic-memory"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "c.dynamic-memory.16",
+      "topic": "Dynamic memory",
+      "difficulty": 2,
+      "prompt": "What does realloc(NULL, n) do?",
+      "code": null,
+      "options": [
+        "Returns NULL",
+        "The same as malloc(n)",
+        "Undefined behaviour",
+        "The same as free"
+      ],
+      "answer": 1,
+      "explanation": "This lets a growing buffer start empty.",
+      "tags": [
+        "dynamic-memory"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "c.dynamic-memory.17",
+      "topic": "Dynamic memory",
+      "difficulty": 2,
+      "prompt": "Why write p = malloc(n * sizeof *p); instead of naming the type?",
+      "code": null,
+      "options": [
+        "The standard requires it",
+        "It is faster",
+        "The size stays right if p's type changes",
+        "It zeroes the memory"
+      ],
+      "answer": 2,
+      "explanation": "sizeof does not evaluate *p, so it is safe.",
+      "tags": [
+        "dynamic-memory"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "c.dynamic-memory.18",
+      "topic": "Dynamic memory",
+      "difficulty": 2,
+      "prompt": "What is wrong with this code?",
+      "code": "int *p = malloc(sizeof(int) * 4);\np[4] = 1;",
+      "options": [
+        "It should use calloc",
+        "sizeof(int) is wrong",
+        "Nothing",
+        "p[4] is past the end of the block"
+      ],
+      "answer": 3,
+      "explanation": "Indexes 0 to 3 are valid for four ints.",
+      "tags": [
+        "dynamic-memory"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "c.dynamic-memory.19",
+      "topic": "Dynamic memory",
+      "difficulty": 2,
+      "prompt": "Which tool is widely used on Linux to find leaks and invalid memory accesses?",
+      "code": null,
+      "options": [
+        "Valgrind",
+        "make",
+        "strace",
+        "grep"
+      ],
+      "answer": 0,
+      "explanation": "Its Memcheck tool runs the program on a simulated CPU.",
+      "tags": [
+        "dynamic-memory"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "c.dynamic-memory.20",
+      "topic": "Dynamic memory",
+      "difficulty": 2,
+      "prompt": "What does compiling with -fsanitize=address add?",
+      "code": null,
+      "options": [
+        "Static analysis only",
+        "Extra optimisation",
+        "Garbage collection",
+        "Run-time checks for memory errors"
+      ],
+      "answer": 3,
+      "explanation": "AddressSanitizer catches overflows and use after free.",
+      "tags": [
+        "dynamic-memory"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "c.dynamic-memory.21",
+      "topic": "Dynamic memory",
+      "difficulty": 2,
+      "prompt": "In C, must you cast the result of malloc?",
+      "code": null,
+      "options": [
+        "Yes, always",
+        "No; void * converts to other object pointer types automatically",
+        "Only in C11",
+        "Only for structs"
+      ],
+      "answer": 1,
+      "explanation": "C++ needs the cast, but C does not.",
+      "tags": [
+        "dynamic-memory"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "c.dynamic-memory.22",
+      "topic": "Dynamic memory",
+      "difficulty": 2,
+      "prompt": "What is wrong with this function?",
+      "code": "char *dup(const char *s) {\n    char *d = malloc(strlen(s));\n    strcpy(d, s);\n    return d;\n}",
+      "options": [
+        "strcpy cannot copy into heap memory",
+        "Nothing",
+        "It allocates one byte too few",
+        "It should return void"
+      ],
+      "answer": 2,
+      "explanation": "strlen does not count the terminating '\\0'.",
+      "tags": [
+        "dynamic-memory"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "c.dynamic-memory.23",
+      "topic": "Dynamic memory",
+      "difficulty": 2,
+      "prompt": "What is heap fragmentation?",
+      "code": null,
+      "options": [
+        "Freeing memory twice",
+        "Memory that was never freed",
+        "Writing past a buffer",
+        "Free memory broken into pieces too small for large requests"
+      ],
+      "answer": 3,
+      "explanation": "Long-running programs can suffer from it.",
+      "tags": [
+        "dynamic-memory"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "c.dynamic-memory.24",
+      "topic": "Dynamic memory",
+      "difficulty": 3,
+      "prompt": "What is the danger in malloc(count * size) with large values?",
+      "code": null,
+      "options": [
+        "It is slow",
+        "It returns zeroed memory",
+        "The multiplication can overflow and allocate too little",
+        "It fragments the heap"
+      ],
+      "answer": 2,
+      "explanation": "calloc must detect this overflow.",
+      "tags": [
+        "dynamic-memory"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "c.dynamic-memory.25",
+      "topic": "Dynamic memory",
+      "difficulty": 3,
+      "prompt": "What most often causes a stack overflow?",
+      "code": null,
+      "options": [
+        "Very deep recursion or huge local arrays",
+        "Too many malloc calls",
+        "Freeing memory twice",
+        "Large global arrays"
+      ],
+      "answer": 0,
+      "explanation": "The stack is usually only a few megabytes.",
+      "tags": [
+        "dynamic-memory"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "c.dynamic-memory.26",
+      "topic": "Dynamic memory",
+      "difficulty": 3,
+      "prompt": "What does the non-standard alloca function do?",
+      "code": null,
+      "options": [
+        "Allocates heap memory",
+        "Allocates stack memory freed when the function returns",
+        "Allocates zeroed memory",
+        "Allocates aligned heap memory"
+      ],
+      "answer": 1,
+      "explanation": "It cannot report failure, so large sizes are dangerous.",
+      "tags": [
+        "dynamic-memory"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "c.dynamic-memory.27",
+      "topic": "Dynamic memory",
+      "difficulty": 3,
+      "prompt": "Which C11 function allocates memory with a chosen alignment?",
+      "code": null,
+      "options": [
+        "valloc",
+        "aligned_alloc",
+        "memalign",
+        "malloc_aligned"
+      ],
+      "answer": 1,
+      "explanation": "memalign and valloc are older non-standard functions.",
+      "tags": [
+        "dynamic-memory"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "c.dynamic-memory.28",
+      "topic": "Dynamic memory",
+      "difficulty": 3,
+      "prompt": "If the allocation succeeds, what does this print?",
+      "code": "int *a = calloc(3, sizeof *a);\nprintf(\"%d\\n\", a[0] + a[1] + a[2]);\nfree(a);",
+      "options": [
+        "3",
+        "An indeterminate value",
+        "It is undefined behaviour",
+        "0"
+      ],
+      "answer": 3,
+      "explanation": "calloc sets every byte to zero.",
+      "tags": [
+        "dynamic-memory"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "c.dynamic-memory.29",
+      "topic": "Dynamic memory",
+      "difficulty": 3,
+      "prompt": "After realloc moves a block, what happens to the old pointer?",
+      "code": null,
+      "options": [
+        "You must free it yourself",
+        "It is still valid",
+        "It becomes invalid and must not be used",
+        "It points to the new block"
+      ],
+      "answer": 2,
+      "explanation": "Always use the pointer realloc returns.",
+      "tags": [
+        "dynamic-memory"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "c.dynamic-memory.30",
+      "topic": "Dynamic memory",
+      "difficulty": 3,
+      "prompt": "Does standard C provide garbage collection?",
+      "code": null,
+      "options": [
+        "No; malloc'd memory must be freed explicitly",
+        "Yes",
+        "Only for strings",
+        "Only since C11"
+      ],
+      "answer": 0,
+      "explanation": "Some libraries, such as the Boehm collector, add it.",
+      "tags": [
+        "dynamic-memory"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "c.structs-and-unions.06",
+      "topic": "Structs and unions",
+      "difficulty": 1,
+      "prompt": "Which keyword defines a structure type?",
+      "code": null,
+      "options": [
+        "struct",
+        "record",
+        "class",
+        "union"
+      ],
+      "answer": 0,
+      "explanation": "A struct groups related values of different types.",
+      "tags": [
+        "structs-and-unions"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "c.structs-and-unions.07",
+      "topic": "Structs and unions",
+      "difficulty": 1,
+      "prompt": "Which operator accesses a member of a struct variable?",
+      "code": null,
+      "options": [
+        "::",
+        ".",
+        "->",
+        "*"
+      ],
+      "answer": 1,
+      "explanation": "-> is used through a pointer.",
+      "tags": [
+        "structs-and-unions"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "c.structs-and-unions.08",
+      "topic": "Structs and unions",
+      "difficulty": 1,
+      "prompt": "When p points to a struct, what is p->x the same as?",
+      "code": null,
+      "options": [
+        "p.x",
+        "&p.x",
+        "(*p).x",
+        "*p.x"
+      ],
+      "answer": 2,
+      "explanation": "*p.x would parse as *(p.x).",
+      "tags": [
+        "structs-and-unions"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "c.structs-and-unions.09",
+      "topic": "Structs and unions",
+      "difficulty": 1,
+      "prompt": "Which keyword defines a type whose members share the same memory?",
+      "code": null,
+      "options": [
+        "typedef",
+        "struct",
+        "enum",
+        "union"
+      ],
+      "answer": 3,
+      "explanation": "Only one member holds a meaningful value at a time.",
+      "tags": [
+        "structs-and-unions"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "c.structs-and-unions.10",
+      "topic": "Structs and unions",
+      "difficulty": 1,
+      "prompt": "What does enum define?",
+      "code": null,
+      "options": [
+        "A set of named integer constants",
+        "A list of strings",
+        "A struct",
+        "A macro"
+      ],
+      "answer": 0,
+      "explanation": "enum Colour { RED, GREEN, BLUE };",
+      "tags": [
+        "structs-and-unions"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "c.structs-and-unions.11",
+      "topic": "Structs and unions",
+      "difficulty": 1,
+      "prompt": "In enum { A, B, C };, what is the value of B?",
+      "code": null,
+      "options": [
+        "'B'",
+        "2",
+        "1",
+        "0"
+      ],
+      "answer": 2,
+      "explanation": "Values start at 0 and go up by 1.",
+      "tags": [
+        "structs-and-unions"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "c.structs-and-unions.12",
+      "topic": "Structs and unions",
+      "difficulty": 1,
+      "prompt": "Can you assign one struct to another of the same type with =?",
+      "code": null,
+      "options": [
+        "Only with memcpy",
+        "No",
+        "Only through pointers",
+        "Yes; all members are copied"
+      ],
+      "answer": 3,
+      "explanation": "Arrays inside the struct are copied too.",
+      "tags": [
+        "structs-and-unions"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "c.structs-and-unions.13",
+      "topic": "Structs and unions",
+      "difficulty": 1,
+      "prompt": "Can you compare two structs with ==?",
+      "code": null,
+      "options": [
+        "Only in C11",
+        "No; compare their members yourself",
+        "Yes",
+        "Only if they are the same type"
+      ],
+      "answer": 1,
+      "explanation": "Comparing bytes with memcmp is unreliable because of padding.",
+      "tags": [
+        "structs-and-unions"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "c.structs-and-unions.14",
+      "topic": "Structs and unions",
+      "difficulty": 2,
+      "prompt": "In enum { A = 5, B, C };, what is the value of C?",
+      "code": null,
+      "options": [
+        "2",
+        "5",
+        "6",
+        "7"
+      ],
+      "answer": 3,
+      "explanation": "Each name without a value is one more than the previous.",
+      "tags": [
+        "structs-and-unions"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "c.structs-and-unions.15",
+      "topic": "Structs and unions",
+      "difficulty": 2,
+      "prompt": "How big is a union?",
+      "code": null,
+      "options": [
+        "At least the size of its largest member",
+        "The sum of its members' sizes",
+        "The size of its first member",
+        "Always 8 bytes"
+      ],
+      "answer": 0,
+      "explanation": "There may be padding for alignment.",
+      "tags": [
+        "structs-and-unions"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "c.structs-and-unions.16",
+      "topic": "Structs and unions",
+      "difficulty": 2,
+      "prompt": "What does this print?",
+      "code": "struct P { int x, y; };\nstruct P a = { .y = 2 };\nprintf(\"%d %d\\n\", a.x, a.y);",
+      "options": [
+        "2 0",
+        "0 2",
+        "An indeterminate value and 2",
+        "2 2"
+      ],
+      "answer": 1,
+      "explanation": "Members not named in the initialiser are set to zero.",
+      "tags": [
+        "structs-and-unions"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "c.structs-and-unions.17",
+      "topic": "Structs and unions",
+      "difficulty": 2,
+      "prompt": "What is a self-referential struct?",
+      "code": null,
+      "options": [
+        "A struct with no members",
+        "A struct inside a union",
+        "A struct with a pointer to its own type",
+        "A struct that contains itself"
+      ],
+      "answer": 2,
+      "explanation": "Linked list nodes are the classic example.",
+      "tags": [
+        "structs-and-unions"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "c.structs-and-unions.18",
+      "topic": "Structs and unions",
+      "difficulty": 2,
+      "prompt": "Why can a struct not contain a member of its own type?",
+      "code": null,
+      "options": [
+        "Naming rules forbid it",
+        "It needs a typedef first",
+        "Its size would be infinite",
+        "It can"
+      ],
+      "answer": 2,
+      "explanation": "A pointer to its own type is fine.",
+      "tags": [
+        "structs-and-unions"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "c.structs-and-unions.19",
+      "topic": "Structs and unions",
+      "difficulty": 2,
+      "prompt": "When a struct is passed to a function by value, what is passed?",
+      "code": null,
+      "options": [
+        "A copy of the whole struct",
+        "Only its first member",
+        "A pointer to it",
+        "A reference"
+      ],
+      "answer": 0,
+      "explanation": "Large structs are usually passed by pointer instead.",
+      "tags": [
+        "structs-and-unions"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "c.structs-and-unions.20",
+      "topic": "Structs and unions",
+      "difficulty": 2,
+      "prompt": "What is a bit-field?",
+      "code": null,
+      "options": [
+        "A flag macro",
+        "A struct member with a set number of bits",
+        "A bitwise operator",
+        "An array of bits"
+      ],
+      "answer": 1,
+      "explanation": "unsigned ready : 1; uses a single bit.",
+      "tags": [
+        "structs-and-unions"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "c.structs-and-unions.21",
+      "topic": "Structs and unions",
+      "difficulty": 2,
+      "prompt": "On a typical 64-bit system, what does this print?",
+      "code": "struct S { char c; int i; };\nprintf(\"%zu\\n\", sizeof(struct S));",
+      "options": [
+        "5",
+        "6",
+        "8",
+        "16"
+      ],
+      "answer": 2,
+      "explanation": "3 bytes of padding follow c so that i is 4-byte aligned.",
+      "tags": [
+        "structs-and-unions"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "c.structs-and-unions.22",
+      "topic": "Structs and unions",
+      "difficulty": 2,
+      "prompt": "What is an anonymous struct or union member in C11?",
+      "code": null,
+      "options": [
+        "A struct with no members",
+        "A struct without a tag",
+        "A struct defined in a function",
+        "A nested unnamed struct or union whose members are used directly"
+      ],
+      "answer": 3,
+      "explanation": "Its members are accessed as if they belonged to the outer struct.",
+      "tags": [
+        "structs-and-unions"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "c.structs-and-unions.23",
+      "topic": "Structs and unions",
+      "difficulty": 2,
+      "prompt": "Which macro gives a member's byte offset within a struct?",
+      "code": null,
+      "options": [
+        "offsetof",
+        "typeof",
+        "alignof",
+        "sizeof"
+      ],
+      "answer": 0,
+      "explanation": "It is defined in <stddef.h>.",
+      "tags": [
+        "structs-and-unions"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "c.structs-and-unions.24",
+      "topic": "Structs and unions",
+      "difficulty": 3,
+      "prompt": "How can reordering a struct's members shrink it?",
+      "code": null,
+      "options": [
+        "It cannot",
+        "Ordering from largest to smallest alignment cuts padding",
+        "Alphabetical order helps",
+        "Putting chars first always helps"
+      ],
+      "answer": 1,
+      "explanation": "Padding depends on member order.",
+      "tags": [
+        "structs-and-unions"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "c.structs-and-unions.25",
+      "topic": "Structs and unions",
+      "difficulty": 3,
+      "prompt": "What is type punning through a union?",
+      "code": null,
+      "options": [
+        "Naming a union like a type",
+        "Using a union as a struct",
+        "Casting a union to an int",
+        "Writing one member and reading another to reinterpret the bytes"
+      ],
+      "answer": 3,
+      "explanation": "C allows it; C++ treats it as undefined.",
+      "tags": [
+        "structs-and-unions"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "c.structs-and-unions.26",
+      "topic": "Structs and unions",
+      "difficulty": 3,
+      "prompt": "On a typical 64-bit system, what does this print?",
+      "code": "struct S { char a; double d; char b; };\nprintf(\"%zu\\n\", sizeof(struct S));",
+      "options": [
+        "10",
+        "16",
+        "17",
+        "24"
+      ],
+      "answer": 3,
+      "explanation": "Each char is padded to 8 bytes to keep the double aligned.",
+      "tags": [
+        "structs-and-unions"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "c.structs-and-unions.27",
+      "topic": "Structs and unions",
+      "difficulty": 3,
+      "prompt": "What is (struct P){1, 2}?",
+      "code": null,
+      "options": [
+        "A cast error",
+        "An initialiser list that cannot be used here",
+        "A compound literal: an unnamed struct object",
+        "A macro call"
+      ],
+      "answer": 2,
+      "explanation": "Compound literals were added in C99.",
+      "tags": [
+        "structs-and-unions"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "c.structs-and-unions.28",
+      "topic": "Structs and unions",
+      "difficulty": 3,
+      "prompt": "Why can copying a struct to a file or network leak data?",
+      "code": null,
+      "options": [
+        "Its padding bytes may hold leftover memory",
+        "It is always copied twice",
+        "Padding is undefined in size",
+        "It disables encryption"
+      ],
+      "answer": 0,
+      "explanation": "Kernel code clears structs before copying them out.",
+      "tags": [
+        "structs-and-unions"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "c.structs-and-unions.29",
+      "topic": "Structs and unions",
+      "difficulty": 3,
+      "prompt": "What does alignof(double) give?",
+      "code": null,
+      "options": [
+        "Its offset in a struct",
+        "The alignment double requires, in bytes",
+        "The size of a double",
+        "Its number of bits"
+      ],
+      "answer": 1,
+      "explanation": "alignof comes from <stdalign.h> (it is a keyword in C23).",
+      "tags": [
+        "structs-and-unions"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "c.structs-and-unions.30",
+      "topic": "Structs and unions",
+      "difficulty": 3,
+      "prompt": "What is an opaque type, as in declaring struct Handle; in a header?",
+      "code": null,
+      "options": [
+        "A type that cannot be freed",
+        "A type in a union",
+        "A type whose members are hidden, so users only hold pointers to it",
+        "A type with no members"
+      ],
+      "answer": 2,
+      "explanation": "FILE is a familiar example.",
+      "tags": [
+        "structs-and-unions"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "c.preprocessor.06",
+      "topic": "Preprocessor",
+      "difficulty": 1,
+      "prompt": "Which character starts a preprocessor directive?",
+      "code": null,
+      "options": [
+        "#",
+        "%",
+        "$",
+        "@"
+      ],
+      "answer": 0,
+      "explanation": "Directives are handled before compilation.",
+      "tags": [
+        "preprocessor"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "c.preprocessor.07",
+      "topic": "Preprocessor",
+      "difficulty": 1,
+      "prompt": "What does #include <stdio.h> do?",
+      "code": null,
+      "options": [
+        "Imports a module",
+        "Inserts the contents of the header file",
+        "Compiles stdio",
+        "Links the C library"
+      ],
+      "answer": 1,
+      "explanation": "The header holds declarations, not the library code.",
+      "tags": [
+        "preprocessor"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "c.preprocessor.08",
+      "topic": "Preprocessor",
+      "difficulty": 1,
+      "prompt": "How does #include \"file.h\" usually differ from #include <file.h>?",
+      "code": null,
+      "options": [
+        "There is no difference",
+        "Angle brackets are for your own headers",
+        "Quotes are for system headers only",
+        "The quoted form searches the current directory first"
+      ],
+      "answer": 3,
+      "explanation": "The exact search order is implementation-defined.",
+      "tags": [
+        "preprocessor"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "c.preprocessor.09",
+      "topic": "Preprocessor",
+      "difficulty": 1,
+      "prompt": "What does #define PI 3.14159 create?",
+      "code": null,
+      "options": [
+        "A macro replaced with 3.14159 before compiling",
+        "A type",
+        "A function",
+        "A const variable"
+      ],
+      "answer": 0,
+      "explanation": "Macros are plain text substitution.",
+      "tags": [
+        "preprocessor"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "c.preprocessor.10",
+      "topic": "Preprocessor",
+      "difficulty": 1,
+      "prompt": "Which directive removes a macro definition?",
+      "code": null,
+      "options": [
+        "#remove",
+        "#undef",
+        "#delete",
+        "#ifndef"
+      ],
+      "answer": 1,
+      "explanation": "The name can then be redefined.",
+      "tags": [
+        "preprocessor"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "c.preprocessor.11",
+      "topic": "Preprocessor",
+      "difficulty": 1,
+      "prompt": "Which directives compile code only if a macro is defined?",
+      "code": null,
+      "options": [
+        "#when ... #end",
+        "#if ... #fi",
+        "#check ... #done",
+        "#ifdef ... #endif"
+      ],
+      "answer": 3,
+      "explanation": "#ifndef does the opposite.",
+      "tags": [
+        "preprocessor"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "c.preprocessor.12",
+      "topic": "Preprocessor",
+      "difficulty": 1,
+      "prompt": "Which predefined macro gives the current line number?",
+      "code": null,
+      "options": [
+        "__FILE__",
+        "__DATE__",
+        "__LINE__",
+        "__TIME__"
+      ],
+      "answer": 2,
+      "explanation": "It is handy in error messages.",
+      "tags": [
+        "preprocessor"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "c.preprocessor.13",
+      "topic": "Preprocessor",
+      "difficulty": 1,
+      "prompt": "What does __FILE__ expand to?",
+      "code": null,
+      "options": [
+        "The current source file's name as a string",
+        "The executable's path",
+        "The build date",
+        "The current function's name"
+      ],
+      "answer": 0,
+      "explanation": "__func__ gives the function name.",
+      "tags": [
+        "preprocessor"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "c.preprocessor.14",
+      "topic": "Preprocessor",
+      "difficulty": 2,
+      "prompt": "What does this print?",
+      "code": "#define DOUBLE(x) x + x\nprintf(\"%d\\n\", 3 * DOUBLE(2));",
+      "options": [
+        "6",
+        "8",
+        "10",
+        "12"
+      ],
+      "answer": 1,
+      "explanation": "3 * DOUBLE(2) becomes 3 * 2 + 2.",
+      "tags": [
+        "preprocessor"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "c.preprocessor.15",
+      "topic": "Preprocessor",
+      "difficulty": 2,
+      "prompt": "Which definition of SQ avoids precedence surprises?",
+      "code": null,
+      "options": [
+        "#define SQ(x) (x) * (x)",
+        "#define SQ(x) x * x",
+        "#define SQ(x) (x * x)",
+        "#define SQ(x) ((x) * (x))"
+      ],
+      "answer": 3,
+      "explanation": "Bracket each parameter and the whole body.",
+      "tags": [
+        "preprocessor"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "c.preprocessor.16",
+      "topic": "Preprocessor",
+      "difficulty": 2,
+      "prompt": "What goes wrong with SQ(i++) when SQ(x) is ((x) * (x))?",
+      "code": null,
+      "options": [
+        "Nothing",
+        "It fails to compile",
+        "i++ is evaluated twice",
+        "i is incremented once"
+      ],
+      "answer": 2,
+      "explanation": "Unsequenced side effects make it undefined behaviour.",
+      "tags": [
+        "preprocessor"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "c.preprocessor.17",
+      "topic": "Preprocessor",
+      "difficulty": 2,
+      "prompt": "What does the ## operator do in a macro?",
+      "code": null,
+      "options": [
+        "Pastes two tokens into one",
+        "Starts a comment",
+        "Turns an argument into a string",
+        "Joins strings at run time"
+      ],
+      "answer": 0,
+      "explanation": "CAT(x, 1) can become x1.",
+      "tags": [
+        "preprocessor"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "c.preprocessor.18",
+      "topic": "Preprocessor",
+      "difficulty": 2,
+      "prompt": "Which directive stops compilation with a message?",
+      "code": null,
+      "options": [
+        "#stop",
+        "#halt",
+        "#error",
+        "#abort"
+      ],
+      "answer": 2,
+      "explanation": "It is often used for unsupported platforms.",
+      "tags": [
+        "preprocessor"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "c.preprocessor.19",
+      "topic": "Preprocessor",
+      "difficulty": 2,
+      "prompt": "What does #pragma once do in most compilers?",
+      "code": null,
+      "options": [
+        "Defines a macro once",
+        "Includes a header only once per translation unit",
+        "Uses one thread",
+        "Turns on optimisation"
+      ],
+      "answer": 1,
+      "explanation": "It is a widely supported alternative to include guards.",
+      "tags": [
+        "preprocessor"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "c.preprocessor.20",
+      "topic": "Preprocessor",
+      "difficulty": 2,
+      "prompt": "Which GCC or Clang flag defines a macro from the command line?",
+      "code": null,
+      "options": [
+        "-O",
+        "-I",
+        "-L",
+        "-D"
+      ],
+      "answer": 3,
+      "explanation": "-DDEBUG=1 defines DEBUG as 1.",
+      "tags": [
+        "preprocessor"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "c.preprocessor.21",
+      "topic": "Preprocessor",
+      "difficulty": 2,
+      "prompt": "Which GCC flag stops after preprocessing and prints the result?",
+      "code": null,
+      "options": [
+        "-o",
+        "-E",
+        "-c",
+        "-S"
+      ],
+      "answer": 1,
+      "explanation": "It is useful for debugging macros.",
+      "tags": [
+        "preprocessor"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "c.preprocessor.22",
+      "topic": "Preprocessor",
+      "difficulty": 2,
+      "prompt": "What does assert(x > 0) do when NDEBUG is defined?",
+      "code": null,
+      "options": [
+        "Nothing; the check is removed",
+        "Prints a warning",
+        "Aborts the program",
+        "Causes a compile error"
+      ],
+      "answer": 0,
+      "explanation": "So never put needed side effects inside assert.",
+      "tags": [
+        "preprocessor"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "c.preprocessor.23",
+      "topic": "Preprocessor",
+      "difficulty": 2,
+      "prompt": "In #if, what value does an undefined identifier have?",
+      "code": null,
+      "options": [
+        "It is an error",
+        "It is empty",
+        "0",
+        "1"
+      ],
+      "answer": 2,
+      "explanation": "So #if DEBUG is false when DEBUG is not defined.",
+      "tags": [
+        "preprocessor"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "c.preprocessor.24",
+      "topic": "Preprocessor",
+      "difficulty": 3,
+      "prompt": "What does this print?",
+      "code": "#define STR(x) #x\nprintf(\"%s\\n\", STR(a + b));",
+      "options": [
+        "\"a + b\" with quotes",
+        "The sum of a and b",
+        "ab",
+        "a + b"
+      ],
+      "answer": 3,
+      "explanation": "# turns the macro argument into a string literal.",
+      "tags": [
+        "preprocessor"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "c.preprocessor.25",
+      "topic": "Preprocessor",
+      "difficulty": 3,
+      "prompt": "Why does printing a macro's value need two macros, as in #define XSTR(x) STR(x)?",
+      "code": null,
+      "options": [
+        "# only works at file scope",
+        "So the argument is expanded before # is applied",
+        "To avoid a warning",
+        "So it compiles faster"
+      ],
+      "answer": 1,
+      "explanation": "# stops its argument being macro-expanded.",
+      "tags": [
+        "preprocessor"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "c.preprocessor.26",
+      "topic": "Preprocessor",
+      "difficulty": 3,
+      "prompt": "What does __VA_ARGS__ stand for?",
+      "code": null,
+      "options": [
+        "A va_list",
+        "argc",
+        "argv",
+        "The extra arguments passed to a variadic macro"
+      ],
+      "answer": 3,
+      "explanation": "#define LOG(...) printf(__VA_ARGS__)",
+      "tags": [
+        "preprocessor"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "c.preprocessor.27",
+      "topic": "Preprocessor",
+      "difficulty": 3,
+      "prompt": "What does _Generic (C11) let you do?",
+      "code": null,
+      "options": [
+        "Use dynamic typing",
+        "Write generic structs",
+        "Pick an expression based on an argument's type",
+        "Write templates"
+      ],
+      "answer": 2,
+      "explanation": "<tgmath.h> uses it to choose sin, sinf or sinl.",
+      "tags": [
+        "preprocessor"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "c.preprocessor.28",
+      "topic": "Preprocessor",
+      "difficulty": 3,
+      "prompt": "Which predefined macro shows which C standard the compiler is using?",
+      "code": null,
+      "options": [
+        "__STDC_VERSION__",
+        "__STDC__",
+        "__cplusplus",
+        "__GNUC__"
+      ],
+      "answer": 0,
+      "explanation": "__STDC__ only says the compiler conforms.",
+      "tags": [
+        "preprocessor"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "c.preprocessor.29",
+      "topic": "Preprocessor",
+      "difficulty": 3,
+      "prompt": "What is the value of __STDC_VERSION__ for C11?",
+      "code": null,
+      "options": [
+        "202311L",
+        "201710L",
+        "201112L",
+        "199901L"
+      ],
+      "answer": 2,
+      "explanation": "C99 is 199901L and C17 is 201710L.",
+      "tags": [
+        "preprocessor"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "c.preprocessor.30",
+      "topic": "Preprocessor",
+      "difficulty": 3,
+      "prompt": "What does this print?",
+      "code": "#define MAX(a, b) ((a) > (b) ? (a) : (b))\nint x = 3, y = 5;\nint m = MAX(x++, y++);\nprintf(\"%d %d %d\\n\", m, x, y);",
+      "options": [
+        "5 3 5",
+        "6 4 7",
+        "5 4 6",
+        "6 4 6"
+      ],
+      "answer": 1,
+      "explanation": "y++ is evaluated twice because the macro repeats its argument.",
+      "tags": [
+        "preprocessor"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "c.functions-and-storage.06",
+      "topic": "Functions and storage",
+      "difficulty": 1,
+      "prompt": "Which function does a hosted C program start running from?",
+      "code": null,
+      "options": [
+        "main",
+        "init",
+        "start",
+        "_entry"
+      ],
+      "answer": 0,
+      "explanation": "The C runtime calls main after setting up.",
+      "tags": [
+        "functions-and-storage"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "c.functions-and-storage.07",
+      "topic": "Functions and storage",
+      "difficulty": 1,
+      "prompt": "What does a function with a void return type return?",
+      "code": null,
+      "options": [
+        "NULL",
+        "0",
+        "An int",
+        "Nothing"
+      ],
+      "answer": 3,
+      "explanation": "return; on its own ends such a function.",
+      "tags": [
+        "functions-and-storage"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "c.functions-and-storage.08",
+      "topic": "Functions and storage",
+      "difficulty": 1,
+      "prompt": "What is a function prototype?",
+      "code": null,
+      "options": [
+        "A macro",
+        "A template",
+        "The function's body",
+        "A declaration of a function's name, return type and parameters"
+      ],
+      "answer": 3,
+      "explanation": "It lets the compiler check calls.",
+      "tags": [
+        "functions-and-storage"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "c.functions-and-storage.09",
+      "topic": "Functions and storage",
+      "difficulty": 1,
+      "prompt": "What is recursion?",
+      "code": null,
+      "options": [
+        "A function with no return value",
+        "A function in a header",
+        "A function calling itself",
+        "A loop inside a function"
+      ],
+      "answer": 2,
+      "explanation": "Each call gets its own stack frame.",
+      "tags": [
+        "functions-and-storage"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "c.functions-and-storage.10",
+      "topic": "Functions and storage",
+      "difficulty": 1,
+      "prompt": "What does return 0; from main usually mean?",
+      "code": null,
+      "options": [
+        "The program crashed",
+        "The program succeeded",
+        "Restart the program",
+        "The program failed"
+      ],
+      "answer": 1,
+      "explanation": "EXIT_SUCCESS and EXIT_FAILURE are in <stdlib.h>.",
+      "tags": [
+        "functions-and-storage"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "c.functions-and-storage.11",
+      "topic": "Functions and storage",
+      "difficulty": 1,
+      "prompt": "What is the scope of a variable declared inside a block { }?",
+      "code": null,
+      "options": [
+        "Only that block",
+        "The whole program",
+        "The whole file",
+        "The function and its callers"
+      ],
+      "answer": 0,
+      "explanation": "It cannot be used after the closing brace.",
+      "tags": [
+        "functions-and-storage"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "c.functions-and-storage.12",
+      "topic": "Functions and storage",
+      "difficulty": 1,
+      "prompt": "What value does an uninitialised global int have?",
+      "code": null,
+      "options": [
+        "An indeterminate value",
+        "1",
+        "-1",
+        "0"
+      ],
+      "answer": 3,
+      "explanation": "Objects with static storage start at zero.",
+      "tags": [
+        "functions-and-storage"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "c.functions-and-storage.13",
+      "topic": "Functions and storage",
+      "difficulty": 1,
+      "prompt": "What value does an uninitialised local int have?",
+      "code": null,
+      "options": [
+        "-1",
+        "1",
+        "An indeterminate value",
+        "0"
+      ],
+      "answer": 2,
+      "explanation": "Reading it is a bug.",
+      "tags": [
+        "functions-and-storage"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "c.functions-and-storage.14",
+      "topic": "Functions and storage",
+      "difficulty": 2,
+      "prompt": "What does this print?",
+      "code": "int count(void) {\n    static int n = 0;\n    return ++n;\n}\n\ncount();\ncount();\nprintf(\"%d\\n\", count());",
+      "options": [
+        "0",
+        "1",
+        "2",
+        "3"
+      ],
+      "answer": 3,
+      "explanation": "n keeps its value between calls.",
+      "tags": [
+        "functions-and-storage"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "c.functions-and-storage.15",
+      "topic": "Functions and storage",
+      "difficulty": 2,
+      "prompt": "What do argc and argv in main hold?",
+      "code": null,
+      "options": [
+        "The number of arguments and the argument strings",
+        "The program's exit code",
+        "The arguments and their lengths",
+        "Environment variables"
+      ],
+      "answer": 0,
+      "explanation": "argv[argc] is a null pointer.",
+      "tags": [
+        "functions-and-storage"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "c.functions-and-storage.16",
+      "topic": "Functions and storage",
+      "difficulty": 2,
+      "prompt": "What is argv[0] usually?",
+      "code": null,
+      "options": [
+        "The number of arguments",
+        "The program's name",
+        "The first argument after the name",
+        "NULL"
+      ],
+      "answer": 1,
+      "explanation": "It can be an empty string.",
+      "tags": [
+        "functions-and-storage"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "c.functions-and-storage.17",
+      "topic": "Functions and storage",
+      "difficulty": 2,
+      "prompt": "Before C23, how does declaring f() differ from f(void)?",
+      "code": null,
+      "options": [
+        "f(void) takes any arguments",
+        "f() leaves the parameters unspecified; f(void) means none",
+        "They are the same",
+        "f() takes one int"
+      ],
+      "answer": 1,
+      "explanation": "C23 made f() mean no parameters, as in C++.",
+      "tags": [
+        "functions-and-storage"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "c.functions-and-storage.18",
+      "topic": "Functions and storage",
+      "difficulty": 2,
+      "prompt": "Which storage class forbids taking a variable's address?",
+      "code": null,
+      "options": [
+        "volatile",
+        "static",
+        "register",
+        "auto"
+      ],
+      "answer": 2,
+      "explanation": "Compilers ignore the hint today.",
+      "tags": [
+        "functions-and-storage"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "c.functions-and-storage.19",
+      "topic": "Functions and storage",
+      "difficulty": 2,
+      "prompt": "How long does a static local variable last?",
+      "code": null,
+      "options": [
+        "The whole run of the program",
+        "One function call",
+        "Until it is freed",
+        "Until its block ends"
+      ],
+      "answer": 0,
+      "explanation": "It is initialised only once.",
+      "tags": [
+        "functions-and-storage"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "c.functions-and-storage.20",
+      "topic": "Functions and storage",
+      "difficulty": 2,
+      "prompt": "What does the inline keyword suggest?",
+      "code": null,
+      "options": [
+        "That calls may be replaced by the function's body",
+        "The function is private",
+        "The function is recursive",
+        "The function is in a header only"
+      ],
+      "answer": 0,
+      "explanation": "The compiler may ignore it.",
+      "tags": [
+        "functions-and-storage"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "c.functions-and-storage.21",
+      "topic": "Functions and storage",
+      "difficulty": 2,
+      "prompt": "Which header provides va_list, va_start and va_arg?",
+      "code": null,
+      "options": [
+        "<varargs.h>",
+        "<stdlib.h>",
+        "<stdarg.h>",
+        "<stdio.h>"
+      ],
+      "answer": 2,
+      "explanation": "printf is the best-known variadic function.",
+      "tags": [
+        "functions-and-storage"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "c.functions-and-storage.22",
+      "topic": "Functions and storage",
+      "difficulty": 2,
+      "prompt": "What is a callback in C?",
+      "code": null,
+      "options": [
+        "A signal handler only",
+        "A function that returns twice",
+        "A recursive function",
+        "A function passed by pointer to be called later"
+      ],
+      "answer": 3,
+      "explanation": "qsort takes a comparison callback.",
+      "tags": [
+        "functions-and-storage"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "c.functions-and-storage.23",
+      "topic": "Functions and storage",
+      "difficulty": 2,
+      "prompt": "What does this print?",
+      "code": "int f(int n) { return n <= 1 ? 1 : n * f(n - 1); }\n\nprintf(\"%d\\n\", f(5));",
+      "options": [
+        "5",
+        "24",
+        "120",
+        "720"
+      ],
+      "answer": 2,
+      "explanation": "f computes the factorial of 5.",
+      "tags": [
+        "functions-and-storage"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "c.functions-and-storage.24",
+      "topic": "Functions and storage",
+      "difficulty": 3,
+      "prompt": "What is tail call optimisation?",
+      "code": null,
+      "options": [
+        "Unrolling loops",
+        "Reusing the stack frame when a function's last act is a call",
+        "Inlining small functions",
+        "Removing unused functions"
+      ],
+      "answer": 1,
+      "explanation": "C compilers may do it, but the standard does not require it.",
+      "tags": [
+        "functions-and-storage"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "c.functions-and-storage.25",
+      "topic": "Functions and storage",
+      "difficulty": 3,
+      "prompt": "What does _Noreturn (or [[noreturn]]) tell the compiler?",
+      "code": null,
+      "options": [
+        "The function never returns to its caller",
+        "It is never called",
+        "It returns void",
+        "It is inline"
+      ],
+      "answer": 0,
+      "explanation": "exit and abort are declared this way.",
+      "tags": [
+        "functions-and-storage"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "c.functions-and-storage.26",
+      "topic": "Functions and storage",
+      "difficulty": 3,
+      "prompt": "When f() is called, what does it print?",
+      "code": "int x = 1;\n\nvoid f(void) {\n    int x = 2;\n    { int x = 3; }\n    printf(\"%d\\n\", x);\n}",
+      "options": [
+        "3",
+        "2",
+        "It does not compile",
+        "1"
+      ],
+      "answer": 1,
+      "explanation": "The innermost x goes out of scope before printf.",
+      "tags": [
+        "functions-and-storage"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "c.functions-and-storage.27",
+      "topic": "Functions and storage",
+      "difficulty": 3,
+      "prompt": "What does \"linkage\" describe in C?",
+      "code": null,
+      "options": [
+        "How the linker orders files",
+        "The calling convention",
+        "How pointers are linked",
+        "Whether a name refers to the same thing in other scopes or files"
+      ],
+      "answer": 3,
+      "explanation": "There is external, internal and no linkage.",
+      "tags": [
+        "functions-and-storage"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "c.functions-and-storage.28",
+      "topic": "Functions and storage",
+      "difficulty": 3,
+      "prompt": "What does a function's stack frame typically hold?",
+      "code": null,
+      "options": [
+        "Global variables",
+        "Its locals, saved registers and return address",
+        "Heap blocks",
+        "The function's code"
+      ],
+      "answer": 1,
+      "explanation": "Frames are pushed on a call and popped on return.",
+      "tags": [
+        "functions-and-storage"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "c.functions-and-storage.29",
+      "topic": "Functions and storage",
+      "difficulty": 3,
+      "prompt": "In what order are function arguments evaluated in C?",
+      "code": null,
+      "options": [
+        "Left to right",
+        "Alphabetical order",
+        "Unspecified; the compiler may choose",
+        "Right to left"
+      ],
+      "answer": 2,
+      "explanation": "Do not rely on side effects between arguments.",
+      "tags": [
+        "functions-and-storage"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "c.functions-and-storage.30",
+      "topic": "Functions and storage",
+      "difficulty": 3,
+      "prompt": "What should a qsort comparison function return when a should come before b?",
+      "code": null,
+      "options": [
+        "A negative value",
+        "A positive value",
+        "1",
+        "Zero"
+      ],
+      "answer": 0,
+      "explanation": "Zero means the two are equal.",
+      "tags": [
+        "functions-and-storage"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "c.undefined-behaviour.06",
+      "topic": "Undefined behaviour",
+      "difficulty": 1,
+      "prompt": "What is undefined behaviour in C?",
+      "code": null,
+      "options": [
+        "A warning",
+        "A compile error",
+        "A guaranteed crash",
+        "Behaviour the standard puts no requirements on"
+      ],
+      "answer": 3,
+      "explanation": "Anything may happen, including seeming to work.",
+      "tags": [
+        "undefined-behaviour"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "c.undefined-behaviour.07",
+      "topic": "Undefined behaviour",
+      "difficulty": 1,
+      "prompt": "Is dividing an int by zero defined?",
+      "code": null,
+      "options": [
+        "No; it is undefined behaviour",
+        "Yes; it gives 0",
+        "Yes; it gives INT_MAX",
+        "Yes; it always raises a signal"
+      ],
+      "answer": 0,
+      "explanation": "On many CPUs it traps, but C promises nothing.",
+      "tags": [
+        "undefined-behaviour"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "c.undefined-behaviour.08",
+      "topic": "Undefined behaviour",
+      "difficulty": 1,
+      "prompt": "What happens when you dereference a null pointer?",
+      "code": null,
+      "options": [
+        "A compile error",
+        "It returns NULL",
+        "Undefined behaviour, often a crash",
+        "It returns 0"
+      ],
+      "answer": 2,
+      "explanation": "Most systems leave address 0 unmapped.",
+      "tags": [
+        "undefined-behaviour"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "c.undefined-behaviour.09",
+      "topic": "Undefined behaviour",
+      "difficulty": 1,
+      "prompt": "Is it safe to read an uninitialised local variable?",
+      "code": null,
+      "options": [
+        "Only for int",
+        "Yes; it is random but harmless",
+        "Yes; it is 0",
+        "No; its value is indeterminate"
+      ],
+      "answer": 3,
+      "explanation": "Compilers can do surprising things with such reads.",
+      "tags": [
+        "undefined-behaviour"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "c.undefined-behaviour.10",
+      "topic": "Undefined behaviour",
+      "difficulty": 1,
+      "prompt": "What is a buffer overflow?",
+      "code": null,
+      "options": [
+        "A full output buffer",
+        "Writing past the end of a buffer",
+        "Reading a file that is too large",
+        "Running out of heap"
+      ],
+      "answer": 1,
+      "explanation": "Overflows are a classic security hole.",
+      "tags": [
+        "undefined-behaviour"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "c.undefined-behaviour.11",
+      "topic": "Undefined behaviour",
+      "difficulty": 1,
+      "prompt": "Is unsigned integer overflow undefined?",
+      "code": null,
+      "options": [
+        "No; it wraps around",
+        "Yes",
+        "It is implementation-defined",
+        "It always traps"
+      ],
+      "answer": 0,
+      "explanation": "Unsigned arithmetic is done modulo 2 to the power of its width.",
+      "tags": [
+        "undefined-behaviour"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "c.undefined-behaviour.12",
+      "topic": "Undefined behaviour",
+      "difficulty": 1,
+      "prompt": "Can a program with undefined behaviour seem to work correctly?",
+      "code": null,
+      "options": [
+        "It never compiles",
+        "No",
+        "Only in debug builds",
+        "Yes, until something changes"
+      ],
+      "answer": 3,
+      "explanation": "A new compiler or flags can expose it.",
+      "tags": [
+        "undefined-behaviour"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "c.undefined-behaviour.13",
+      "topic": "Undefined behaviour",
+      "difficulty": 1,
+      "prompt": "Which GCC and Clang flag adds run-time checks for undefined behaviour?",
+      "code": null,
+      "options": [
+        "-O3",
+        "-fsanitize=undefined",
+        "-g",
+        "-static"
+      ],
+      "answer": 1,
+      "explanation": "It is called UBSan.",
+      "tags": [
+        "undefined-behaviour"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "c.undefined-behaviour.14",
+      "topic": "Undefined behaviour",
+      "difficulty": 2,
+      "prompt": "What is wrong with this loop?",
+      "code": "int a[3];\nfor (int i = 0; i <= 3; i++)\n    a[i] = 0;",
+      "options": [
+        "Nothing",
+        "It never ends",
+        "It writes to a[3], past the end",
+        "It skips a[0]"
+      ],
+      "answer": 2,
+      "explanation": "The condition should be i < 3.",
+      "tags": [
+        "undefined-behaviour"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "c.undefined-behaviour.15",
+      "topic": "Undefined behaviour",
+      "difficulty": 2,
+      "prompt": "Because signed overflow is undefined, what may a compiler assume?",
+      "code": null,
+      "options": [
+        "That overflow wraps",
+        "That x + 1 > x is always true for a signed x",
+        "That overflow traps",
+        "Nothing at all"
+      ],
+      "answer": 1,
+      "explanation": "Optimisers use this to simplify loops.",
+      "tags": [
+        "undefined-behaviour"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "c.undefined-behaviour.16",
+      "topic": "Undefined behaviour",
+      "difficulty": 2,
+      "prompt": "What is the problem here?",
+      "code": "char buf[8];\nstrcpy(buf, \"overflowing\");",
+      "options": [
+        "strcpy needs a size",
+        "Nothing",
+        "buf is not initialised",
+        "The string needs 12 bytes, so buf overflows"
+      ],
+      "answer": 3,
+      "explanation": "The literal has 11 characters plus '\\0'.",
+      "tags": [
+        "undefined-behaviour"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "c.undefined-behaviour.17",
+      "topic": "Undefined behaviour",
+      "difficulty": 2,
+      "prompt": "With a 32-bit int, which of these is undefined behaviour?",
+      "code": null,
+      "options": [
+        "Shifting an int left by 32",
+        "Dividing 7 by 2",
+        "Shifting an unsigned left by 1",
+        "Converting an int to double"
+      ],
+      "answer": 0,
+      "explanation": "The shift count must be less than the type's width.",
+      "tags": [
+        "undefined-behaviour"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "c.undefined-behaviour.18",
+      "topic": "Undefined behaviour",
+      "difficulty": 2,
+      "prompt": "How does implementation-defined behaviour differ from undefined?",
+      "code": null,
+      "options": [
+        "Undefined must be documented",
+        "They are the same",
+        "Implementation-defined must be documented; undefined has no rules",
+        "Implementation-defined always crashes"
+      ],
+      "answer": 2,
+      "explanation": "The size of int is implementation-defined.",
+      "tags": [
+        "undefined-behaviour"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "c.undefined-behaviour.19",
+      "topic": "Undefined behaviour",
+      "difficulty": 2,
+      "prompt": "What is unspecified behaviour?",
+      "code": null,
+      "options": [
+        "A compile error",
+        "One of several allowed outcomes, chosen without documenting which",
+        "Behaviour that must be documented",
+        "Undefined behaviour"
+      ],
+      "answer": 1,
+      "explanation": "The order of argument evaluation is unspecified.",
+      "tags": [
+        "undefined-behaviour"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "c.undefined-behaviour.20",
+      "topic": "Undefined behaviour",
+      "difficulty": 2,
+      "prompt": "Which of these is undefined behaviour?",
+      "code": null,
+      "options": [
+        "Reading a const object",
+        "Declaring a const object",
+        "Casting away const and only reading",
+        "Modifying a const object through a cast pointer"
+      ],
+      "answer": 3,
+      "explanation": "The object may sit in read-only memory.",
+      "tags": [
+        "undefined-behaviour"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "c.undefined-behaviour.21",
+      "topic": "Undefined behaviour",
+      "difficulty": 2,
+      "prompt": "What happens if a non-void function ends without returning and the caller uses the result?",
+      "code": null,
+      "options": [
+        "Undefined behaviour",
+        "It returns 0",
+        "A compile error",
+        "It returns -1"
+      ],
+      "answer": 0,
+      "explanation": "main is the exception: it returns 0.",
+      "tags": [
+        "undefined-behaviour"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "c.undefined-behaviour.22",
+      "topic": "Undefined behaviour",
+      "difficulty": 2,
+      "prompt": "What is the problem here?",
+      "code": "int *p = malloc(sizeof *p);\nfree(p);\n*p = 5;",
+      "options": [
+        "Nothing",
+        "sizeof *p is wrong",
+        "p is used after it is freed",
+        "malloc needs a cast"
+      ],
+      "answer": 2,
+      "explanation": "Once freed, the memory may be reused for something else.",
+      "tags": [
+        "undefined-behaviour"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "c.undefined-behaviour.23",
+      "topic": "Undefined behaviour",
+      "difficulty": 2,
+      "prompt": "What does this do?",
+      "code": "int a = 10;\nprintf(\"%f\\n\", a);",
+      "options": [
+        "Prints 10.000000",
+        "Prints 10",
+        "Prints 0.000000",
+        "Undefined behaviour: %f needs a double"
+      ],
+      "answer": 3,
+      "explanation": "Compilers warn about mismatched format specifiers.",
+      "tags": [
+        "undefined-behaviour"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "c.undefined-behaviour.24",
+      "topic": "Undefined behaviour",
+      "difficulty": 3,
+      "prompt": "Why might a compiler delete a null check that comes after a dereference?",
+      "code": null,
+      "options": [
+        "A null dereference is undefined, so it assumes p is not null",
+        "It is a compiler bug",
+        "Null checks are always removed at -O2",
+        "To save memory"
+      ],
+      "answer": 0,
+      "explanation": "This once caused a Linux kernel security bug.",
+      "tags": [
+        "undefined-behaviour"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "c.undefined-behaviour.25",
+      "topic": "Undefined behaviour",
+      "difficulty": 3,
+      "prompt": "Which of these is undefined behaviour?",
+      "code": null,
+      "options": [
+        "Comparing pointers in one array with <",
+        "Comparing pointers to two separate arrays with <",
+        "Comparing a pointer with NULL using ==",
+        "Subtracting pointers into the same array"
+      ],
+      "answer": 1,
+      "explanation": "Relational comparison needs pointers into the same object.",
+      "tags": [
+        "undefined-behaviour"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "c.undefined-behaviour.26",
+      "topic": "Undefined behaviour",
+      "difficulty": 3,
+      "prompt": "What is a data race in C11?",
+      "code": null,
+      "options": [
+        "A slow thread",
+        "Two threads reading the same value",
+        "Unsynchronised access by two threads, at least one a write",
+        "A deadlock"
+      ],
+      "answer": 2,
+      "explanation": "Data races are undefined behaviour; use atomics or locks.",
+      "tags": [
+        "undefined-behaviour"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "c.undefined-behaviour.27",
+      "topic": "Undefined behaviour",
+      "difficulty": 3,
+      "prompt": "What is wrong with the last line?",
+      "code": "int x;\nint *p = &x + 1;\n*p = 0;",
+      "options": [
+        "It writes past the object x",
+        "It needs a cast",
+        "p is null",
+        "Nothing"
+      ],
+      "answer": 0,
+      "explanation": "&x + 1 is a valid pointer, but it cannot be dereferenced.",
+      "tags": [
+        "undefined-behaviour"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "c.undefined-behaviour.28",
+      "topic": "Undefined behaviour",
+      "difficulty": 3,
+      "prompt": "Why is (a + b) / 2 risky for two large ints?",
+      "code": null,
+      "options": [
+        "Division is slow",
+        "It rounds up",
+        "It gives a double",
+        "a + b may overflow, which is undefined for int"
+      ],
+      "answer": 3,
+      "explanation": "a + (b - a) / 2 avoids it when a <= b.",
+      "tags": [
+        "undefined-behaviour"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "c.undefined-behaviour.29",
+      "topic": "Undefined behaviour",
+      "difficulty": 3,
+      "prompt": "Which of these is NOT undefined behaviour?",
+      "code": null,
+      "options": [
+        "Signed integer overflow",
+        "Converting an out-of-range value to an unsigned type",
+        "Dereferencing a null pointer",
+        "Converting an out-of-range double to int"
+      ],
+      "answer": 1,
+      "explanation": "Conversion to unsigned wraps modulo 2 to the power n.",
+      "tags": [
+        "undefined-behaviour"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "c.undefined-behaviour.30",
+      "topic": "Undefined behaviour",
+      "difficulty": 3,
+      "prompt": "What is wrong with this function?",
+      "code": "int *f(void) {\n    int *p;\n    *p = 1;\n    return p;\n}",
+      "options": [
+        "Nothing",
+        "It returns a local's address",
+        "It writes through an uninitialised pointer",
+        "It leaks memory"
+      ],
+      "answer": 2,
+      "explanation": "p was never set to point anywhere.",
+      "tags": [
+        "undefined-behaviour"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "c.standard-library-and-i-o.06",
+      "topic": "Standard library and I/O",
+      "difficulty": 1,
+      "prompt": "Which printf specifier prints a signed int in decimal?",
+      "code": null,
+      "options": [
+        "%u",
+        "%d",
+        "%x",
+        "%f"
+      ],
+      "answer": 1,
+      "explanation": "%i also works.",
+      "tags": [
+        "standard-library-and-i-o"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "c.standard-library-and-i-o.07",
+      "topic": "Standard library and I/O",
+      "difficulty": 1,
+      "prompt": "Which printf specifier prints a string?",
+      "code": null,
+      "options": [
+        "%c",
+        "%p",
+        "%s",
+        "%d"
+      ],
+      "answer": 2,
+      "explanation": "The argument must point to a '\\0'-terminated string.",
+      "tags": [
+        "standard-library-and-i-o"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "c.standard-library-and-i-o.08",
+      "topic": "Standard library and I/O",
+      "difficulty": 1,
+      "prompt": "Which printf specifier prints a single character?",
+      "code": null,
+      "options": [
+        "%ch",
+        "%s",
+        "%l",
+        "%c"
+      ],
+      "answer": 3,
+      "explanation": "The char is passed as an int.",
+      "tags": [
+        "standard-library-and-i-o"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "c.standard-library-and-i-o.09",
+      "topic": "Standard library and I/O",
+      "difficulty": 1,
+      "prompt": "Which function reads formatted input from standard input?",
+      "code": null,
+      "options": [
+        "scanf",
+        "puts",
+        "fopen",
+        "printf"
+      ],
+      "answer": 0,
+      "explanation": "It returns the number of items it read.",
+      "tags": [
+        "standard-library-and-i-o"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "c.standard-library-and-i-o.10",
+      "topic": "Standard library and I/O",
+      "difficulty": 1,
+      "prompt": "Which function opens a file?",
+      "code": null,
+      "options": [
+        "fclose",
+        "fopen",
+        "fread",
+        "fputs"
+      ],
+      "answer": 1,
+      "explanation": "It returns a FILE *.",
+      "tags": [
+        "standard-library-and-i-o"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "c.standard-library-and-i-o.11",
+      "topic": "Standard library and I/O",
+      "difficulty": 1,
+      "prompt": "What does fopen return when it fails?",
+      "code": null,
+      "options": [
+        "An empty FILE",
+        "EOF",
+        "-1",
+        "NULL"
+      ],
+      "answer": 3,
+      "explanation": "errno says why it failed.",
+      "tags": [
+        "standard-library-and-i-o"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "c.standard-library-and-i-o.12",
+      "topic": "Standard library and I/O",
+      "difficulty": 1,
+      "prompt": "What does the escape sequence \\t stand for?",
+      "code": null,
+      "options": [
+        "A tab",
+        "A newline",
+        "A null character",
+        "A backslash"
+      ],
+      "answer": 0,
+      "explanation": "\\n is a newline.",
+      "tags": [
+        "standard-library-and-i-o"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "c.standard-library-and-i-o.13",
+      "topic": "Standard library and I/O",
+      "difficulty": 1,
+      "prompt": "Which function writes a string and a newline to stdout?",
+      "code": null,
+      "options": [
+        "putchar",
+        "fputs",
+        "puts",
+        "printf"
+      ],
+      "answer": 2,
+      "explanation": "fputs does not add a newline.",
+      "tags": [
+        "standard-library-and-i-o"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "c.standard-library-and-i-o.14",
+      "topic": "Standard library and I/O",
+      "difficulty": 2,
+      "prompt": "What does the mode \"a\" mean in fopen?",
+      "code": null,
+      "options": [
+        "Open for reading",
+        "Open in binary",
+        "Open for writing and truncate",
+        "Open for appending at the end"
+      ],
+      "answer": 3,
+      "explanation": "Every write goes to the end of the file.",
+      "tags": [
+        "standard-library-and-i-o"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "c.standard-library-and-i-o.15",
+      "topic": "Standard library and I/O",
+      "difficulty": 2,
+      "prompt": "What does fopen with mode \"w\" do to an existing file?",
+      "code": null,
+      "options": [
+        "Fails",
+        "Opens it read-only",
+        "Truncates it to zero length",
+        "Appends to it"
+      ],
+      "answer": 2,
+      "explanation": "Use \"a\" to keep the old contents.",
+      "tags": [
+        "standard-library-and-i-o"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "c.standard-library-and-i-o.16",
+      "topic": "Standard library and I/O",
+      "difficulty": 2,
+      "prompt": "Which printf specifier prints a size_t?",
+      "code": null,
+      "options": [
+        "%sz",
+        "%zu",
+        "%lu",
+        "%d"
+      ],
+      "answer": 1,
+      "explanation": "z is the length modifier for size_t.",
+      "tags": [
+        "standard-library-and-i-o"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "c.standard-library-and-i-o.17",
+      "topic": "Standard library and I/O",
+      "difficulty": 2,
+      "prompt": "Which printf specifier prints a pointer?",
+      "code": null,
+      "options": [
+        "%p",
+        "%d",
+        "%x",
+        "%ptr"
+      ],
+      "answer": 0,
+      "explanation": "The argument should be a void *.",
+      "tags": [
+        "standard-library-and-i-o"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "c.standard-library-and-i-o.18",
+      "topic": "Standard library and I/O",
+      "difficulty": 2,
+      "prompt": "What does fgets(buf, n, stdin) do?",
+      "code": null,
+      "options": [
+        "Reads exactly n characters",
+        "Reads the whole file",
+        "Reads one word",
+        "Reads up to n-1 characters or to the end of a line"
+      ],
+      "answer": 3,
+      "explanation": "It keeps the newline if there is room.",
+      "tags": [
+        "standard-library-and-i-o"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "c.standard-library-and-i-o.19",
+      "topic": "Standard library and I/O",
+      "difficulty": 2,
+      "prompt": "What does qsort do?",
+      "code": null,
+      "options": [
+        "Sorts a linked list",
+        "Shuffles an array",
+        "Sorts an array using a comparison function",
+        "Searches an array"
+      ],
+      "answer": 2,
+      "explanation": "It is declared in <stdlib.h>.",
+      "tags": [
+        "standard-library-and-i-o"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "c.standard-library-and-i-o.20",
+      "topic": "Standard library and I/O",
+      "difficulty": 2,
+      "prompt": "What does bsearch require of the array?",
+      "code": null,
+      "options": [
+        "Its values must be unique",
+        "It must already be sorted",
+        "It must be a heap",
+        "Nothing"
+      ],
+      "answer": 1,
+      "explanation": "It does a binary search.",
+      "tags": [
+        "standard-library-and-i-o"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "c.standard-library-and-i-o.21",
+      "topic": "Standard library and I/O",
+      "difficulty": 2,
+      "prompt": "What is errno?",
+      "code": null,
+      "options": [
+        "A value library functions set to report what went wrong",
+        "A signal",
+        "A compiler flag",
+        "A function"
+      ],
+      "answer": 0,
+      "explanation": "perror and strerror turn it into a message.",
+      "tags": [
+        "standard-library-and-i-o"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "c.standard-library-and-i-o.22",
+      "topic": "Standard library and I/O",
+      "difficulty": 2,
+      "prompt": "Which streams are open when a C program starts?",
+      "code": null,
+      "options": [
+        "None",
+        "stdin and stdout only",
+        "stdout only",
+        "stdin, stdout and stderr"
+      ],
+      "answer": 3,
+      "explanation": "They are FILE * values in <stdio.h>.",
+      "tags": [
+        "standard-library-and-i-o"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "c.standard-library-and-i-o.23",
+      "topic": "Standard library and I/O",
+      "difficulty": 2,
+      "prompt": "Why are error messages usually sent to stderr?",
+      "code": null,
+      "options": [
+        "It is the only stream allowed",
+        "It is unbuffered and stays visible when output is redirected",
+        "It is faster",
+        "It writes to a log file"
+      ],
+      "answer": 1,
+      "explanation": "program > out.txt still shows errors.",
+      "tags": [
+        "standard-library-and-i-o"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "c.standard-library-and-i-o.24",
+      "topic": "Standard library and I/O",
+      "difficulty": 3,
+      "prompt": "Why might printf output not appear before a crash?",
+      "code": null,
+      "options": [
+        "printf runs in another thread",
+        "printf needs a newline to compile",
+        "stdout was buffered and never flushed",
+        "The OS deletes it"
+      ],
+      "answer": 2,
+      "explanation": "A terminal's stdout is usually line-buffered.",
+      "tags": [
+        "standard-library-and-i-o"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "c.standard-library-and-i-o.25",
+      "topic": "Standard library and I/O",
+      "difficulty": 3,
+      "prompt": "What does fflush(stdin) do in standard C?",
+      "code": null,
+      "options": [
+        "It is undefined behaviour",
+        "Clears the input",
+        "Flushes output",
+        "Nothing"
+      ],
+      "answer": 0,
+      "explanation": "fflush is defined only for output streams.",
+      "tags": [
+        "standard-library-and-i-o"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "c.standard-library-and-i-o.26",
+      "topic": "Standard library and I/O",
+      "difficulty": 3,
+      "prompt": "What does this print?",
+      "code": "printf(\"%5.2f|\\n\", 3.14159);",
+      "options": [
+        "\" 3.14|\"",
+        "\"3.14|\"",
+        "\"3.14159|\"",
+        "\"  3.1|\""
+      ],
+      "answer": 0,
+      "explanation": "Width 5 and 2 decimal places pad with one space.",
+      "tags": [
+        "standard-library-and-i-o"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "c.standard-library-and-i-o.27",
+      "topic": "Standard library and I/O",
+      "difficulty": 3,
+      "prompt": "What does printf return?",
+      "code": null,
+      "options": [
+        "0",
+        "The number of characters printed, or a negative value on error",
+        "Nothing",
+        "The number of arguments"
+      ],
+      "answer": 1,
+      "explanation": "It is rarely checked.",
+      "tags": [
+        "standard-library-and-i-o"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "c.standard-library-and-i-o.28",
+      "topic": "Standard library and I/O",
+      "difficulty": 3,
+      "prompt": "Which function reads raw binary data from a file?",
+      "code": null,
+      "options": [
+        "fgets",
+        "fscanf",
+        "fread",
+        "getline"
+      ],
+      "answer": 2,
+      "explanation": "Open the file with \"rb\" on systems that care.",
+      "tags": [
+        "standard-library-and-i-o"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "c.standard-library-and-i-o.29",
+      "topic": "Standard library and I/O",
+      "difficulty": 3,
+      "prompt": "What does setvbuf control?",
+      "code": null,
+      "options": [
+        "A file's position",
+        "A file's size",
+        "A file's permissions",
+        "A stream's buffering mode and buffer"
+      ],
+      "answer": 3,
+      "explanation": "Modes are full, line or no buffering.",
+      "tags": [
+        "standard-library-and-i-o"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "c.standard-library-and-i-o.30",
+      "topic": "Standard library and I/O",
+      "difficulty": 3,
+      "prompt": "What does exit(0) do that returning from a helper function does not?",
+      "code": null,
+      "options": [
+        "Nothing",
+        "Frees all heap memory",
+        "Ends the program, running atexit handlers and flushing streams",
+        "Restarts the program"
+      ],
+      "answer": 2,
+      "explanation": "_Exit ends the program without the cleanup.",
+      "tags": [
+        "standard-library-and-i-o"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "c.compilation-and-control-flow.06",
+      "topic": "Compilation and control flow",
+      "difficulty": 1,
+      "prompt": "Which loop always runs its body at least once?",
+      "code": null,
+      "options": [
+        "for",
+        "do ... while",
+        "if",
+        "while"
+      ],
+      "answer": 1,
+      "explanation": "The condition is checked after the body.",
+      "tags": [
+        "compilation-and-control-flow"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "c.compilation-and-control-flow.07",
+      "topic": "Compilation and control flow",
+      "difficulty": 1,
+      "prompt": "What does continue do inside a loop?",
+      "code": null,
+      "options": [
+        "Skips to the next iteration",
+        "Jumps to a label",
+        "Leaves the loop",
+        "Restarts the program"
+      ],
+      "answer": 0,
+      "explanation": "In a for loop, the increment still runs.",
+      "tags": [
+        "compilation-and-control-flow"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "c.compilation-and-control-flow.08",
+      "topic": "Compilation and control flow",
+      "difficulty": 1,
+      "prompt": "Which GCC command builds hello.c into a program called hello?",
+      "code": null,
+      "options": [
+        "make hello.c",
+        "gcc hello -c",
+        "gcc -run hello.c",
+        "gcc hello.c -o hello"
+      ],
+      "answer": 3,
+      "explanation": "Without -o the output is called a.out.",
+      "tags": [
+        "compilation-and-control-flow"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "c.compilation-and-control-flow.09",
+      "topic": "Compilation and control flow",
+      "difficulty": 1,
+      "prompt": "What does the -Wall flag do?",
+      "code": null,
+      "options": [
+        "Adds debug information",
+        "Turns on all optimisations",
+        "Treats warnings as errors",
+        "Turns on many useful warnings"
+      ],
+      "answer": 3,
+      "explanation": "-Wextra adds more.",
+      "tags": [
+        "compilation-and-control-flow"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "c.compilation-and-control-flow.10",
+      "topic": "Compilation and control flow",
+      "difficulty": 1,
+      "prompt": "Which flag adds debugging information for gdb?",
+      "code": null,
+      "options": [
+        "-g",
+        "-O2",
+        "-Wall",
+        "-s"
+      ],
+      "answer": 0,
+      "explanation": "-s strips symbols.",
+      "tags": [
+        "compilation-and-control-flow"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "c.compilation-and-control-flow.11",
+      "topic": "Compilation and control flow",
+      "difficulty": 1,
+      "prompt": "What extension do C header files use?",
+      "code": null,
+      "options": [
+        ".c",
+        ".hpp",
+        ".h",
+        ".o"
+      ],
+      "answer": 2,
+      "explanation": ".hpp is common for C++.",
+      "tags": [
+        "compilation-and-control-flow"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "c.compilation-and-control-flow.12",
+      "topic": "Compilation and control flow",
+      "difficulty": 1,
+      "prompt": "What does gcc -c file.c produce?",
+      "code": null,
+      "options": [
+        "A header file",
+        "An object file, file.o",
+        "An assembly file",
+        "An executable"
+      ],
+      "answer": 1,
+      "explanation": "Object files are linked later.",
+      "tags": [
+        "compilation-and-control-flow"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "c.compilation-and-control-flow.13",
+      "topic": "Compilation and control flow",
+      "difficulty": 1,
+      "prompt": "How many times does this loop body run?",
+      "code": "for (int i = 0; i < 5; i++) { }",
+      "options": [
+        "0",
+        "4",
+        "5",
+        "6"
+      ],
+      "answer": 2,
+      "explanation": "i takes the values 0 to 4.",
+      "tags": [
+        "compilation-and-control-flow"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "c.compilation-and-control-flow.14",
+      "topic": "Compilation and control flow",
+      "difficulty": 2,
+      "prompt": "What are the main stages of building a C program, in order?",
+      "code": null,
+      "options": [
+        "Preprocess, compile, assemble, link",
+        "Link, compile, assemble, preprocess",
+        "Assemble, preprocess, compile, link",
+        "Compile, link, preprocess, assemble"
+      ],
+      "answer": 0,
+      "explanation": "gcc runs them all by default.",
+      "tags": [
+        "compilation-and-control-flow"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "c.compilation-and-control-flow.15",
+      "topic": "Compilation and control flow",
+      "difficulty": 2,
+      "prompt": "What does -O2 tell GCC?",
+      "code": null,
+      "options": [
+        "Name the output 2",
+        "Optimise the code",
+        "Use warning level 2",
+        "Use the C2 standard"
+      ],
+      "answer": 1,
+      "explanation": "-O0 means no optimisation.",
+      "tags": [
+        "compilation-and-control-flow"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "c.compilation-and-control-flow.16",
+      "topic": "Compilation and control flow",
+      "difficulty": 2,
+      "prompt": "What does -Werror do?",
+      "code": null,
+      "options": [
+        "Hides warnings",
+        "Writes errors to a file",
+        "Shows only errors",
+        "Treats warnings as errors"
+      ],
+      "answer": 3,
+      "explanation": "It keeps a codebase warning-free.",
+      "tags": [
+        "compilation-and-control-flow"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "c.compilation-and-control-flow.17",
+      "topic": "Compilation and control flow",
+      "difficulty": 2,
+      "prompt": "What does this print?",
+      "code": "int i = 0;\nwhile (i < 3) i++;\nprintf(\"%d\\n\", i);",
+      "options": [
+        "0",
+        "2",
+        "3",
+        "4"
+      ],
+      "answer": 2,
+      "explanation": "The loop stops when i reaches 3.",
+      "tags": [
+        "compilation-and-control-flow"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "c.compilation-and-control-flow.18",
+      "topic": "Compilation and control flow",
+      "difficulty": 2,
+      "prompt": "What does goto do?",
+      "code": null,
+      "options": [
+        "Jumps to another file",
+        "Jumps to a labelled statement in the same function",
+        "Ends the program",
+        "Calls a function"
+      ],
+      "answer": 1,
+      "explanation": "It is often used to jump to cleanup code.",
+      "tags": [
+        "compilation-and-control-flow"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "c.compilation-and-control-flow.19",
+      "topic": "Compilation and control flow",
+      "difficulty": 2,
+      "prompt": "What is a static library on Linux usually named?",
+      "code": null,
+      "options": [
+        "name.dll",
+        "name.o",
+        "libname.so",
+        "libname.a"
+      ],
+      "answer": 3,
+      "explanation": "It is an archive of object files.",
+      "tags": [
+        "compilation-and-control-flow"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "c.compilation-and-control-flow.20",
+      "topic": "Compilation and control flow",
+      "difficulty": 2,
+      "prompt": "What is a shared library on Linux usually named?",
+      "code": null,
+      "options": [
+        "libname.so",
+        "libname.a",
+        "name.lib",
+        "name.exe"
+      ],
+      "answer": 0,
+      "explanation": "It is loaded at run time.",
+      "tags": [
+        "compilation-and-control-flow"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "c.compilation-and-control-flow.21",
+      "topic": "Compilation and control flow",
+      "difficulty": 2,
+      "prompt": "What does the -I flag tell the compiler?",
+      "code": null,
+      "options": [
+        "Where to look for header files",
+        "To include all files",
+        "To run interactively",
+        "Where to look for libraries"
+      ],
+      "answer": 0,
+      "explanation": "-L adds library directories.",
+      "tags": [
+        "compilation-and-control-flow"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "c.compilation-and-control-flow.22",
+      "topic": "Compilation and control flow",
+      "difficulty": 2,
+      "prompt": "What does a Makefile rule list?",
+      "code": null,
+      "options": [
+        "Only source files",
+        "The compiler version",
+        "Test cases",
+        "A target, its prerequisites and the commands to build it"
+      ],
+      "answer": 3,
+      "explanation": "make rebuilds a target when a prerequisite is newer.",
+      "tags": [
+        "compilation-and-control-flow"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "c.compilation-and-control-flow.23",
+      "topic": "Compilation and control flow",
+      "difficulty": 2,
+      "prompt": "What does this print?",
+      "code": "int x = 2;\nswitch (x) {\n    case 1: printf(\"one\");\n    case 2: printf(\"two\");\n    case 3: printf(\"three\"); break;\n    default: printf(\"other\");\n}",
+      "options": [
+        "other",
+        "twothree",
+        "two",
+        "twothreeother"
+      ],
+      "answer": 1,
+      "explanation": "Case 2 matches and falls through to case 3's break.",
+      "tags": [
+        "compilation-and-control-flow"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "c.compilation-and-control-flow.24",
+      "topic": "Compilation and control flow",
+      "difficulty": 3,
+      "prompt": "What does -std=c11 tell GCC?",
+      "code": null,
+      "options": [
+        "Use 11 threads",
+        "Optimise level 11",
+        "Follow the C11 standard",
+        "Use the C library from 2011"
+      ],
+      "answer": 2,
+      "explanation": "-std=gnu11 adds GNU extensions.",
+      "tags": [
+        "compilation-and-control-flow"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "c.compilation-and-control-flow.25",
+      "topic": "Compilation and control flow",
+      "difficulty": 3,
+      "prompt": "What is a translation unit?",
+      "code": null,
+      "options": [
+        "A single function",
+        "A library",
+        "An object file",
+        "A source file after preprocessing, with its includes"
+      ],
+      "answer": 3,
+      "explanation": "Each one is compiled separately.",
+      "tags": [
+        "compilation-and-control-flow"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "c.compilation-and-control-flow.26",
+      "topic": "Compilation and control flow",
+      "difficulty": 3,
+      "prompt": "What causes a \"multiple definition\" linker error?",
+      "code": null,
+      "options": [
+        "A missing semicolon",
+        "A missing header",
+        "The same non-static name is defined in two object files",
+        "Two declarations of a function"
+      ],
+      "answer": 2,
+      "explanation": "Define variables in one .c file and declare them extern in headers.",
+      "tags": [
+        "compilation-and-control-flow"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "c.compilation-and-control-flow.27",
+      "topic": "Compilation and control flow",
+      "difficulty": 3,
+      "prompt": "What does -static do when linking with GCC?",
+      "code": null,
+      "options": [
+        "Strips symbols",
+        "Copies libraries into the executable instead of loading them at run time",
+        "Turns off optimisation",
+        "Makes every function static"
+      ],
+      "answer": 1,
+      "explanation": "Static binaries are larger but self-contained.",
+      "tags": [
+        "compilation-and-control-flow"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "c.compilation-and-control-flow.28",
+      "topic": "Compilation and control flow",
+      "difficulty": 3,
+      "prompt": "What does this print?",
+      "code": "int i;\nfor (i = 0; i < 10; i += 3);\nprintf(\"%d\\n\", i);",
+      "options": [
+        "3",
+        "9",
+        "10",
+        "12"
+      ],
+      "answer": 3,
+      "explanation": "The ; after the for makes an empty loop body.",
+      "tags": [
+        "compilation-and-control-flow"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "c.compilation-and-control-flow.29",
+      "topic": "Compilation and control flow",
+      "difficulty": 3,
+      "prompt": "How many times does this loop body run?",
+      "code": "for (int i = 0, j = 12; i < j; i++, j--) { }",
+      "options": [
+        "5",
+        "6",
+        "7",
+        "12"
+      ],
+      "answer": 1,
+      "explanation": "i rises and j falls until they meet at 6.",
+      "tags": [
+        "compilation-and-control-flow"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "c.compilation-and-control-flow.30",
+      "topic": "Compilation and control flow",
+      "difficulty": 3,
+      "prompt": "What does the linker do with a name declared extern?",
+      "code": null,
+      "options": [
+        "Matches it to a definition in another object file or library",
+        "Turns it into a macro",
+        "Creates a new variable",
+        "Ignores it"
+      ],
+      "answer": 0,
+      "explanation": "If no definition is found, you get \"undefined reference\".",
       "tags": [
         "compilation-and-control-flow"
       ],

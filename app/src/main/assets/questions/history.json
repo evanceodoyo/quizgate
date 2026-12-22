@@ -1,7 +1,7 @@
 {
   "formatVersion": 1,
   "deckId": "history",
-  "deckVersion": 1,
+  "deckVersion": 2,
   "category": {
     "id": "history",
     "name": "History",
@@ -573,6 +573,5136 @@
       ],
       "answer": 0,
       "explanation": "Mansa Musa gave away so much gold in Cairo that its value there fell for years.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.031",
+      "topic": "History",
+      "difficulty": 1,
+      "prompt": "In what year did the Second World War begin in Europe?",
+      "code": null,
+      "options": [
+        "1914",
+        "1936",
+        "1939",
+        "1941"
+      ],
+      "answer": 2,
+      "explanation": "Germany invaded Poland on 1 September 1939.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.032",
+      "topic": "History",
+      "difficulty": 1,
+      "prompt": "Which country did Germany invade on 1 September 1939, starting the Second World War in Europe?",
+      "code": null,
+      "options": [
+        "France",
+        "Poland",
+        "Belgium",
+        "Czechoslovakia"
+      ],
+      "answer": 1,
+      "explanation": "Britain and France declared war on Germany two days later.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.033",
+      "topic": "History",
+      "difficulty": 1,
+      "prompt": "Which attack in December 1941 brought the United States into the Second World War?",
+      "code": null,
+      "options": [
+        "The bombing of London",
+        "The Battle of Midway",
+        "The fall of Singapore",
+        "The attack on Pearl Harbor"
+      ],
+      "answer": 3,
+      "explanation": "Japan attacked the US naval base in Hawaii on 7 December 1941.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.034",
+      "topic": "History",
+      "difficulty": 1,
+      "prompt": "What was D-Day in June 1944?",
+      "code": null,
+      "options": [
+        "The Allied invasion of Normandy",
+        "The surrender of Germany",
+        "The bombing of Hiroshima",
+        "The liberation of Paris"
+      ],
+      "answer": 0,
+      "explanation": "About 156,000 Allied troops landed in France on 6 June 1944.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.035",
+      "topic": "History",
+      "difficulty": 1,
+      "prompt": "Which Japanese city was the first to be hit by an atomic bomb, in August 1945?",
+      "code": null,
+      "options": [
+        "Osaka",
+        "Hiroshima",
+        "Nagasaki",
+        "Tokyo"
+      ],
+      "answer": 1,
+      "explanation": "The bomb was dropped on 6 August 1945; Nagasaki was hit three days later.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.036",
+      "topic": "History",
+      "difficulty": 1,
+      "prompt": "Who was the leader of Nazi Germany?",
+      "code": null,
+      "options": [
+        "Otto von Bismarck",
+        "Kaiser Wilhelm II",
+        "Benito Mussolini",
+        "Adolf Hitler"
+      ],
+      "answer": 3,
+      "explanation": "Hitler ruled Germany from 1933 until his death in 1945.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.037",
+      "topic": "History",
+      "difficulty": 1,
+      "prompt": "Who was the fascist dictator of Italy during the Second World War?",
+      "code": null,
+      "options": [
+        "Giuseppe Garibaldi",
+        "Francisco Franco",
+        "Benito Mussolini",
+        "Adolf Hitler"
+      ],
+      "answer": 2,
+      "explanation": "Mussolini ruled Italy from 1922 to 1943.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.038",
+      "topic": "History",
+      "difficulty": 1,
+      "prompt": "Who led the Soviet Union during the Second World War?",
+      "code": null,
+      "options": [
+        "Joseph Stalin",
+        "Vladimir Lenin",
+        "Nikita Khrushchev",
+        "Leon Trotsky"
+      ],
+      "answer": 0,
+      "explanation": "Stalin led the USSR from the mid-1920s until his death in 1953.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.039",
+      "topic": "History",
+      "difficulty": 1,
+      "prompt": "Who was the US president for most of the Second World War?",
+      "code": null,
+      "options": [
+        "Dwight Eisenhower",
+        "Herbert Hoover",
+        "Harry Truman",
+        "Franklin D. Roosevelt"
+      ],
+      "answer": 3,
+      "explanation": "Roosevelt died in April 1945 and Truman took over.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.040",
+      "topic": "History",
+      "difficulty": 1,
+      "prompt": "What was the Holocaust?",
+      "code": null,
+      "options": [
+        "Nazi Germany's genocide of about six million Jews",
+        "A Soviet famine",
+        "A German bombing campaign",
+        "A battle on the Eastern Front"
+      ],
+      "answer": 0,
+      "explanation": "Millions of others, including Roma and disabled people, were also murdered.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.041",
+      "topic": "History",
+      "difficulty": 1,
+      "prompt": "Whose diary, written while hiding from the Nazis in Amsterdam, became world-famous?",
+      "code": null,
+      "options": [
+        "Sophie Scholl",
+        "Anne Frank",
+        "Elie Wiesel",
+        "Corrie ten Boom"
+      ],
+      "answer": 1,
+      "explanation": "Anne Frank's family hid in a secret annexe from 1942 to 1944.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.042",
+      "topic": "History",
+      "difficulty": 1,
+      "prompt": "Which international organisation was founded in 1945 to keep world peace?",
+      "code": null,
+      "options": [
+        "The European Union",
+        "The League of Nations",
+        "The United Nations",
+        "NATO"
+      ],
+      "answer": 2,
+      "explanation": "The UN replaced the League of Nations.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.043",
+      "topic": "History",
+      "difficulty": 1,
+      "prompt": "Whose assassination in 1914 triggered the First World War?",
+      "code": null,
+      "options": [
+        "Tsar Nicholas II",
+        "King George V",
+        "Kaiser Wilhelm II",
+        "Archduke Franz Ferdinand"
+      ],
+      "answer": 3,
+      "explanation": "He was shot in Sarajevo on 28 June 1914.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.044",
+      "topic": "History",
+      "difficulty": 1,
+      "prompt": "Which pandemic killed tens of millions of people in 1918 and 1919?",
+      "code": null,
+      "options": [
+        "The Spanish flu",
+        "The Black Death",
+        "Smallpox",
+        "Cholera"
+      ],
+      "answer": 0,
+      "explanation": "It infected about a third of the world's population.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.045",
+      "topic": "History",
+      "difficulty": 1,
+      "prompt": "Which deadly plague swept through Europe in the 14th century?",
+      "code": null,
+      "options": [
+        "The Spanish flu",
+        "Smallpox",
+        "The Black Death",
+        "The Great Plague of Athens"
+      ],
+      "answer": 2,
+      "explanation": "It killed perhaps a third to a half of Europe's population.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.046",
+      "topic": "History",
+      "difficulty": 1,
+      "prompt": "Who was the French military leader who crowned himself emperor in 1804?",
+      "code": null,
+      "options": [
+        "Charles de Gaulle",
+        "Napoleon Bonaparte",
+        "Louis XIV",
+        "Charlemagne"
+      ],
+      "answer": 1,
+      "explanation": "Napoleon conquered much of Europe before his defeat.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.047",
+      "topic": "History",
+      "difficulty": 1,
+      "prompt": "At which battle was Napoleon finally defeated in 1815?",
+      "code": null,
+      "options": [
+        "Leipzig",
+        "Trafalgar",
+        "Austerlitz",
+        "Waterloo"
+      ],
+      "answer": 3,
+      "explanation": "Waterloo is in present-day Belgium.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.048",
+      "topic": "History",
+      "difficulty": 1,
+      "prompt": "Which French queen was executed by guillotine in 1793?",
+      "code": null,
+      "options": [
+        "Josephine",
+        "Joan of Arc",
+        "Marie Antoinette",
+        "Catherine de' Medici"
+      ],
+      "answer": 2,
+      "explanation": "She was the wife of King Louis XVI.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.049",
+      "topic": "History",
+      "difficulty": 1,
+      "prompt": "Which country gave the Statue of Liberty to the United States?",
+      "code": null,
+      "options": [
+        "Spain",
+        "France",
+        "Britain",
+        "Italy"
+      ],
+      "answer": 1,
+      "explanation": "It was a gift to mark the friendship between the two nations, dedicated in 1886.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.050",
+      "topic": "History",
+      "difficulty": 1,
+      "prompt": "In what year did the United States declare independence?",
+      "code": null,
+      "options": [
+        "1607",
+        "1776",
+        "1789",
+        "1812"
+      ],
+      "answer": 1,
+      "explanation": "The Declaration of Independence was adopted on 4 July 1776.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.051",
+      "topic": "History",
+      "difficulty": 1,
+      "prompt": "Which document, adopted on 4 July 1776, announced the American colonies' break from Britain?",
+      "code": null,
+      "options": [
+        "The Declaration of Independence",
+        "The Constitution",
+        "The Bill of Rights",
+        "Magna Carta"
+      ],
+      "answer": 0,
+      "explanation": "Thomas Jefferson was its main author.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.052",
+      "topic": "History",
+      "difficulty": 1,
+      "prompt": "Which US president led the country through the Civil War and ended slavery?",
+      "code": null,
+      "options": [
+        "Thomas Jefferson",
+        "George Washington",
+        "Ulysses S. Grant",
+        "Abraham Lincoln"
+      ],
+      "answer": 3,
+      "explanation": "Lincoln was assassinated in 1865, days after the war ended.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.053",
+      "topic": "History",
+      "difficulty": 1,
+      "prompt": "Between which years was the American Civil War fought?",
+      "code": null,
+      "options": [
+        "1861–1865",
+        "1914–1918",
+        "1812–1815",
+        "1775–1783"
+      ],
+      "answer": 0,
+      "explanation": "The Union defeated the Confederacy.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.054",
+      "topic": "History",
+      "difficulty": 1,
+      "prompt": "Which US president was assassinated in Dallas in 1963?",
+      "code": null,
+      "options": [
+        "Ronald Reagan",
+        "Abraham Lincoln",
+        "John F. Kennedy",
+        "Richard Nixon"
+      ],
+      "answer": 2,
+      "explanation": "Kennedy was shot while riding in a motorcade.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.055",
+      "topic": "History",
+      "difficulty": 1,
+      "prompt": "Who was the first Black president of the United States?",
+      "code": null,
+      "options": [
+        "Barack Obama",
+        "Jesse Jackson",
+        "Joe Biden",
+        "Colin Powell"
+      ],
+      "answer": 0,
+      "explanation": "Obama served two terms, from 2009 to 2017.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.056",
+      "topic": "History",
+      "difficulty": 1,
+      "prompt": "Which civil rights activist refused to give up her bus seat in Montgomery in 1955?",
+      "code": null,
+      "options": [
+        "Coretta Scott King",
+        "Maya Angelou",
+        "Rosa Parks",
+        "Harriet Tubman"
+      ],
+      "answer": 2,
+      "explanation": "Her arrest sparked the Montgomery bus boycott.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.057",
+      "topic": "History",
+      "difficulty": 1,
+      "prompt": "Which explorer reached the Americas in 1492 while trying to reach Asia?",
+      "code": null,
+      "options": [
+        "Ferdinand Magellan",
+        "Christopher Columbus",
+        "Vasco da Gama",
+        "Amerigo Vespucci"
+      ],
+      "answer": 1,
+      "explanation": "He sailed for the Spanish crown.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.058",
+      "topic": "History",
+      "difficulty": 1,
+      "prompt": "Which ship carried the Pilgrims to America in 1620?",
+      "code": null,
+      "options": [
+        "The Endeavour",
+        "The Santa María",
+        "The Beagle",
+        "The Mayflower"
+      ],
+      "answer": 3,
+      "explanation": "They founded Plymouth Colony in Massachusetts.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.059",
+      "topic": "History",
+      "difficulty": 1,
+      "prompt": "Which English king had six wives?",
+      "code": null,
+      "options": [
+        "Richard III",
+        "Edward VI",
+        "Henry VIII",
+        "Henry V"
+      ],
+      "answer": 2,
+      "explanation": "He broke with the Catholic Church to divorce his first wife.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.060",
+      "topic": "History",
+      "difficulty": 1,
+      "prompt": "Which queen ruled England from 1558 to 1603?",
+      "code": null,
+      "options": [
+        "Victoria",
+        "Elizabeth I",
+        "Anne",
+        "Mary I"
+      ],
+      "answer": 1,
+      "explanation": "Her reign is often called the Elizabethan era.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.061",
+      "topic": "History",
+      "difficulty": 1,
+      "prompt": "Which British monarch reigned for most of the 19th century?",
+      "code": null,
+      "options": [
+        "Queen Anne",
+        "King George III",
+        "Queen Elizabeth II",
+        "Queen Victoria"
+      ],
+      "answer": 3,
+      "explanation": "Victoria reigned from 1837 to 1901.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.062",
+      "topic": "History",
+      "difficulty": 1,
+      "prompt": "In which year did the Battle of Hastings take place?",
+      "code": null,
+      "options": [
+        "966",
+        "1066",
+        "1215",
+        "1415"
+      ],
+      "answer": 1,
+      "explanation": "William of Normandy defeated King Harold II.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.063",
+      "topic": "History",
+      "difficulty": 1,
+      "prompt": "Which Indian leader led a non-violent campaign for independence from Britain?",
+      "code": null,
+      "options": [
+        "Mahatma Gandhi",
+        "Muhammad Ali Jinnah",
+        "Jawaharlal Nehru",
+        "Subhas Chandra Bose"
+      ],
+      "answer": 0,
+      "explanation": "Gandhi's approach was called satyagraha, or \"truth force\".",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.064",
+      "topic": "History",
+      "difficulty": 1,
+      "prompt": "In what year did India become independent?",
+      "code": null,
+      "options": [
+        "1857",
+        "1919",
+        "1947",
+        "1950"
+      ],
+      "answer": 2,
+      "explanation": "India and Pakistan became independent on 14–15 August 1947.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.065",
+      "topic": "History",
+      "difficulty": 1,
+      "prompt": "Who led China's Communist revolution and founded the People's Republic?",
+      "code": null,
+      "options": [
+        "Chiang Kai-shek",
+        "Sun Yat-sen",
+        "Deng Xiaoping",
+        "Mao Zedong"
+      ],
+      "answer": 3,
+      "explanation": "Mao proclaimed the People's Republic in 1949.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.066",
+      "topic": "History",
+      "difficulty": 1,
+      "prompt": "Which family ruled Russia as tsars until 1917?",
+      "code": null,
+      "options": [
+        "The Romanovs",
+        "The Bourbons",
+        "The Tudors",
+        "The Habsburgs"
+      ],
+      "answer": 0,
+      "explanation": "The Romanovs ruled for about 300 years.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.067",
+      "topic": "History",
+      "difficulty": 1,
+      "prompt": "Who led the Bolsheviks to power in the Russian Revolution of 1917?",
+      "code": null,
+      "options": [
+        "Leon Trotsky",
+        "Joseph Stalin",
+        "Nicholas II",
+        "Vladimir Lenin"
+      ],
+      "answer": 3,
+      "explanation": "Lenin became the first leader of Soviet Russia.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.068",
+      "topic": "History",
+      "difficulty": 1,
+      "prompt": "Which country did Fidel Castro lead?",
+      "code": null,
+      "options": [
+        "Bolivia",
+        "Cuba",
+        "Venezuela",
+        "Mexico"
+      ],
+      "answer": 1,
+      "explanation": "Castro took power in 1959 and ruled for nearly 50 years.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.069",
+      "topic": "History",
+      "difficulty": 1,
+      "prompt": "Which country was split into East and West between 1949 and 1990?",
+      "code": null,
+      "options": [
+        "Germany",
+        "Austria",
+        "Poland",
+        "Italy"
+      ],
+      "answer": 0,
+      "explanation": "Germany reunified on 3 October 1990.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.070",
+      "topic": "History",
+      "difficulty": 1,
+      "prompt": "Which crisis in 1962 brought the US and the Soviet Union close to nuclear war?",
+      "code": null,
+      "options": [
+        "The Bay of Pigs invasion",
+        "The Suez Crisis",
+        "The Cuban Missile Crisis",
+        "The Berlin Airlift"
+      ],
+      "answer": 2,
+      "explanation": "The Soviets agreed to remove their missiles from Cuba.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.071",
+      "topic": "History",
+      "difficulty": 1,
+      "prompt": "Which war was fought on the Korean peninsula from 1950 to 1953?",
+      "code": null,
+      "options": [
+        "The Korean War",
+        "The Vietnam War",
+        "The Sino-Japanese War",
+        "The Pacific War"
+      ],
+      "answer": 0,
+      "explanation": "It ended in an armistice, not a peace treaty.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.072",
+      "topic": "History",
+      "difficulty": 1,
+      "prompt": "Which long war in South-East Asia involved US troops in the 1960s and early 1970s?",
+      "code": null,
+      "options": [
+        "The Gulf War",
+        "The Korean War",
+        "The Vietnam War",
+        "The Falklands War"
+      ],
+      "answer": 2,
+      "explanation": "The war ended with the fall of Saigon in 1975.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.073",
+      "topic": "History",
+      "difficulty": 1,
+      "prompt": "Which attacks on the United States in 2001 led to the \"war on terror\"?",
+      "code": null,
+      "options": [
+        "The Oklahoma City bombing",
+        "The Boston Marathon bombing",
+        "The Pearl Harbor attack",
+        "The September 11 attacks"
+      ],
+      "answer": 3,
+      "explanation": "Nearly 3,000 people were killed.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.074",
+      "topic": "History",
+      "difficulty": 1,
+      "prompt": "Which US president resigned in 1974 because of the Watergate scandal?",
+      "code": null,
+      "options": [
+        "Gerald Ford",
+        "Richard Nixon",
+        "Jimmy Carter",
+        "Lyndon Johnson"
+      ],
+      "answer": 1,
+      "explanation": "He is the only US president to have resigned.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.075",
+      "topic": "History",
+      "difficulty": 1,
+      "prompt": "In which country did the ancient Olympic Games begin?",
+      "code": null,
+      "options": [
+        "Egypt",
+        "Turkey",
+        "Greece",
+        "Italy"
+      ],
+      "answer": 2,
+      "explanation": "They were held at Olympia from 776 BC.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.076",
+      "topic": "History",
+      "difficulty": 1,
+      "prompt": "Which Greek city-state was famous for its tough warrior training?",
+      "code": null,
+      "options": [
+        "Corinth",
+        "Athens",
+        "Thebes",
+        "Sparta"
+      ],
+      "answer": 3,
+      "explanation": "Spartan boys began military training at age seven.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.077",
+      "topic": "History",
+      "difficulty": 1,
+      "prompt": "Which Macedonian king built a huge empire stretching to India?",
+      "code": null,
+      "options": [
+        "Alexander the Great",
+        "Ptolemy I",
+        "Philip II",
+        "Darius III"
+      ],
+      "answer": 0,
+      "explanation": "Alexander died in 323 BC, aged 32.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.078",
+      "topic": "History",
+      "difficulty": 1,
+      "prompt": "Which Roman leader was assassinated on the Ides of March in 44 BC?",
+      "code": null,
+      "options": [
+        "Augustus",
+        "Julius Caesar",
+        "Nero",
+        "Mark Antony"
+      ],
+      "answer": 1,
+      "explanation": "He was stabbed by senators including Brutus and Cassius.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.079",
+      "topic": "History",
+      "difficulty": 1,
+      "prompt": "What language did the ancient Romans speak?",
+      "code": null,
+      "options": [
+        "Greek",
+        "Latin",
+        "Etruscan",
+        "Italian"
+      ],
+      "answer": 1,
+      "explanation": "Latin is the ancestor of Italian, Spanish, French, Portuguese and Romanian.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.080",
+      "topic": "History",
+      "difficulty": 1,
+      "prompt": "Which empire built Hadrian's Wall across northern Britain?",
+      "code": null,
+      "options": [
+        "The Saxon Kingdom",
+        "The Viking Empire",
+        "The Norman Empire",
+        "The Roman Empire"
+      ],
+      "answer": 3,
+      "explanation": "Building began in AD 122.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.081",
+      "topic": "History",
+      "difficulty": 1,
+      "prompt": "Where did the Vikings come from?",
+      "code": null,
+      "options": [
+        "Scandinavia",
+        "Ireland",
+        "Germany",
+        "The Baltic states"
+      ],
+      "answer": 0,
+      "explanation": "They came from what is now Norway, Sweden and Denmark.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.082",
+      "topic": "History",
+      "difficulty": 1,
+      "prompt": "Which religious wars were fought between Christians and Muslims over the Holy Land in the Middle Ages?",
+      "code": null,
+      "options": [
+        "The Hundred Years' War",
+        "The Thirty Years' War",
+        "The Crusades",
+        "The Reconquista"
+      ],
+      "answer": 2,
+      "explanation": "The First Crusade captured Jerusalem in 1099.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.083",
+      "topic": "History",
+      "difficulty": 1,
+      "prompt": "Which French heroine led troops against the English and was burned at the stake in 1431?",
+      "code": null,
+      "options": [
+        "Marie Antoinette",
+        "Eleanor of Aquitaine",
+        "Catherine de' Medici",
+        "Joan of Arc"
+      ],
+      "answer": 3,
+      "explanation": "She was made a saint in 1920.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.084",
+      "topic": "History",
+      "difficulty": 1,
+      "prompt": "In which country did the Renaissance begin?",
+      "code": null,
+      "options": [
+        "Italy",
+        "Spain",
+        "England",
+        "France"
+      ],
+      "answer": 0,
+      "explanation": "It began in Florence in the 14th century.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.085",
+      "topic": "History",
+      "difficulty": 1,
+      "prompt": "Which empire was ruled by sultans from Constantinople (Istanbul)?",
+      "code": null,
+      "options": [
+        "The Byzantine Empire",
+        "The Persian Empire",
+        "The Ottoman Empire",
+        "The Mughal Empire"
+      ],
+      "answer": 2,
+      "explanation": "The Ottoman Empire lasted from about 1300 to 1922.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.086",
+      "topic": "History",
+      "difficulty": 1,
+      "prompt": "What were the hereditary warriors of feudal Japan called?",
+      "code": null,
+      "options": [
+        "Ninjas",
+        "Samurai",
+        "Daimyo",
+        "Shoguns"
+      ],
+      "answer": 1,
+      "explanation": "Samurai followed a code later called bushido.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.087",
+      "topic": "History",
+      "difficulty": 1,
+      "prompt": "What were the trade routes linking China with the Mediterranean called?",
+      "code": null,
+      "options": [
+        "The Spice Route",
+        "The King's Highway",
+        "The Silk Road",
+        "The Amber Road"
+      ],
+      "answer": 2,
+      "explanation": "Silk, spices, ideas and diseases all travelled along them.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.088",
+      "topic": "History",
+      "difficulty": 1,
+      "prompt": "Which Venetian merchant wrote about his travels to the court of Kublai Khan?",
+      "code": null,
+      "options": [
+        "Ibn Battuta",
+        "Zheng He",
+        "Christopher Columbus",
+        "Marco Polo"
+      ],
+      "answer": 3,
+      "explanation": "His book made Europeans curious about Asia.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.089",
+      "topic": "History",
+      "difficulty": 1,
+      "prompt": "Which ancient wonder is the only one still standing?",
+      "code": null,
+      "options": [
+        "The Statue of Zeus",
+        "The Great Pyramid of Giza",
+        "The Hanging Gardens of Babylon",
+        "The Colossus of Rhodes"
+      ],
+      "answer": 1,
+      "explanation": "It was the tallest human-made structure for nearly 4,000 years.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.090",
+      "topic": "History",
+      "difficulty": 1,
+      "prompt": "Which nurse became famous as \"the Lady with the Lamp\" in the Crimean War?",
+      "code": null,
+      "options": [
+        "Florence Nightingale",
+        "Edith Cavell",
+        "Clara Barton",
+        "Mary Seacole"
+      ],
+      "answer": 0,
+      "explanation": "She improved hygiene in military hospitals.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.091",
+      "topic": "History",
+      "difficulty": 1,
+      "prompt": "Which pilot was the first woman to fly solo across the Atlantic, in 1932?",
+      "code": null,
+      "options": [
+        "Harriet Quimby",
+        "Bessie Coleman",
+        "Amy Johnson",
+        "Amelia Earhart"
+      ],
+      "answer": 3,
+      "explanation": "She disappeared over the Pacific in 1937.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.092",
+      "topic": "History",
+      "difficulty": 1,
+      "prompt": "Which brothers made the first powered aeroplane flight in 1903?",
+      "code": null,
+      "options": [
+        "The Wright brothers",
+        "The Lumière brothers",
+        "The Grimm brothers",
+        "The Montgolfier brothers"
+      ],
+      "answer": 0,
+      "explanation": "The first flight at Kitty Hawk lasted 12 seconds.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.093",
+      "topic": "History",
+      "difficulty": 1,
+      "prompt": "Which stock market crash in 1929 helped start the Great Depression?",
+      "code": null,
+      "options": [
+        "The South Sea Bubble",
+        "Black Monday",
+        "The Wall Street Crash",
+        "The Dot-com crash"
+      ],
+      "answer": 2,
+      "explanation": "Share prices on the New York Stock Exchange collapsed in October 1929.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.094",
+      "topic": "History",
+      "difficulty": 1,
+      "prompt": "What is a recession?",
+      "code": null,
+      "options": [
+        "A government's annual budget",
+        "A period when an economy shrinks",
+        "A rise in a country's exports",
+        "A sudden rise in prices"
+      ],
+      "answer": 1,
+      "explanation": "A common rule of thumb is two quarters of falling GDP.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.095",
+      "topic": "History",
+      "difficulty": 1,
+      "prompt": "What is a tax on imported goods called?",
+      "code": null,
+      "options": [
+        "An excise refund",
+        "A tariff",
+        "A subsidy",
+        "A dividend"
+      ],
+      "answer": 1,
+      "explanation": "Tariffs make foreign goods more expensive.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.096",
+      "topic": "History",
+      "difficulty": 1,
+      "prompt": "What does \"BC\" stand for in dates such as 500 BC?",
+      "code": null,
+      "options": [
+        "Before Calendar",
+        "Before Conquest",
+        "British Chronology",
+        "Before Christ"
+      ],
+      "answer": 3,
+      "explanation": "Many historians now write BCE, \"before the common era\".",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.097",
+      "topic": "History",
+      "difficulty": 1,
+      "prompt": "Which wall divided the city of Berlin during the Cold War?",
+      "code": null,
+      "options": [
+        "The Great Wall",
+        "The Iron Wall",
+        "The Berlin Wall",
+        "Hadrian's Wall"
+      ],
+      "answer": 2,
+      "explanation": "It was built by East Germany in 1961.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.098",
+      "topic": "History",
+      "difficulty": 1,
+      "prompt": "What was the name for the line dividing communist Eastern Europe from the West?",
+      "code": null,
+      "options": [
+        "The Iron Curtain",
+        "The Cold Front",
+        "The Berlin Line",
+        "The Red Wall"
+      ],
+      "answer": 0,
+      "explanation": "Winston Churchill popularised the phrase in 1946.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.099",
+      "topic": "History",
+      "difficulty": 1,
+      "prompt": "Which people built the city of Machu Picchu?",
+      "code": null,
+      "options": [
+        "The Aztecs",
+        "The Olmecs",
+        "The Inca",
+        "The Maya"
+      ],
+      "answer": 2,
+      "explanation": "It was built in the 15th century for the emperor Pachacuti.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.100",
+      "topic": "History",
+      "difficulty": 1,
+      "prompt": "In which modern country did the Aztecs live?",
+      "code": null,
+      "options": [
+        "Mexico",
+        "Guatemala",
+        "Peru",
+        "Colombia"
+      ],
+      "answer": 0,
+      "explanation": "Their capital stood where Mexico City is today.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.101",
+      "topic": "History",
+      "difficulty": 1,
+      "prompt": "What was the Renaissance?",
+      "code": null,
+      "options": [
+        "A disease that swept Europe",
+        "A religious order of monks",
+        "A war between France and England",
+        "A revival of art and learning in Europe"
+      ],
+      "answer": 3,
+      "explanation": "The word means \"rebirth\".",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.102",
+      "topic": "History",
+      "difficulty": 1,
+      "prompt": "Which German monk started the Protestant Reformation in 1517?",
+      "code": null,
+      "options": [
+        "Jan Hus",
+        "Martin Luther",
+        "Erasmus",
+        "John Calvin"
+      ],
+      "answer": 1,
+      "explanation": "Luther protested against the sale of indulgences.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.103",
+      "topic": "History",
+      "difficulty": 1,
+      "prompt": "Which economic system is based on private ownership and free markets?",
+      "code": null,
+      "options": [
+        "Capitalism",
+        "Feudalism",
+        "Mercantilism",
+        "Communism"
+      ],
+      "answer": 0,
+      "explanation": "Capitalism relies on prices and profits to direct production.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.104",
+      "topic": "History",
+      "difficulty": 1,
+      "prompt": "Which country was ruled by emperors called tsars?",
+      "code": null,
+      "options": [
+        "Germany",
+        "Russia",
+        "Turkey",
+        "Austria"
+      ],
+      "answer": 1,
+      "explanation": "The word tsar comes from the Latin \"Caesar\".",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.105",
+      "topic": "History",
+      "difficulty": 1,
+      "prompt": "Which civilisation built the Parthenon?",
+      "code": null,
+      "options": [
+        "The Persians",
+        "The Egyptians",
+        "The Romans",
+        "The ancient Greeks"
+      ],
+      "answer": 3,
+      "explanation": "It was built in Athens in the 5th century BC.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.106",
+      "topic": "History",
+      "difficulty": 1,
+      "prompt": "Which river valley civilisation grew up between the Tigris and Euphrates?",
+      "code": null,
+      "options": [
+        "Ancient China",
+        "Ancient Egypt",
+        "Mesopotamia",
+        "The Indus Valley"
+      ],
+      "answer": 2,
+      "explanation": "Mesopotamia means \"land between the rivers\".",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.107",
+      "topic": "History",
+      "difficulty": 1,
+      "prompt": "Who was the British prime minister when the Second World War began?",
+      "code": null,
+      "options": [
+        "Stanley Baldwin",
+        "Winston Churchill",
+        "Clement Attlee",
+        "Neville Chamberlain"
+      ],
+      "answer": 3,
+      "explanation": "Churchill replaced him in May 1940.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.108",
+      "topic": "History",
+      "difficulty": 1,
+      "prompt": "Which country dropped atomic bombs on Japan in 1945?",
+      "code": null,
+      "options": [
+        "The United States",
+        "The Soviet Union",
+        "France",
+        "The United Kingdom"
+      ],
+      "answer": 0,
+      "explanation": "They were the only nuclear weapons ever used in war.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.109",
+      "topic": "History",
+      "difficulty": 1,
+      "prompt": "What did the Allies celebrate on 8 May 1945?",
+      "code": null,
+      "options": [
+        "D-Day",
+        "Victory in Europe (VE) Day",
+        "Victory over Japan Day",
+        "Armistice Day"
+      ],
+      "answer": 1,
+      "explanation": "Germany's surrender took effect that day.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.110",
+      "topic": "History",
+      "difficulty": 1,
+      "prompt": "Which country was the first to give women the vote in national elections, in 1893?",
+      "code": null,
+      "options": [
+        "Finland",
+        "The United States",
+        "New Zealand",
+        "The United Kingdom"
+      ],
+      "answer": 2,
+      "explanation": "Women in New Zealand voted for the first time that year.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.111",
+      "topic": "History",
+      "difficulty": 1,
+      "prompt": "Which British suffragette leader founded the Women's Social and Political Union?",
+      "code": null,
+      "options": [
+        "Millicent Fawcett",
+        "Emmeline Pankhurst",
+        "Emily Davison",
+        "Mary Wollstonecraft"
+      ],
+      "answer": 1,
+      "explanation": "The WSPU was founded in 1903.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.112",
+      "topic": "History",
+      "difficulty": 1,
+      "prompt": "Who wrote The Communist Manifesto with Friedrich Engels?",
+      "code": null,
+      "options": [
+        "Leon Trotsky",
+        "Adam Smith",
+        "Vladimir Lenin",
+        "Karl Marx"
+      ],
+      "answer": 3,
+      "explanation": "It was published in 1848.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.113",
+      "topic": "History",
+      "difficulty": 1,
+      "prompt": "Which Scottish economist wrote The Wealth of Nations?",
+      "code": null,
+      "options": [
+        "Adam Smith",
+        "John Maynard Keynes",
+        "David Hume",
+        "Karl Marx"
+      ],
+      "answer": 0,
+      "explanation": "It was published in 1776.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.114",
+      "topic": "History",
+      "difficulty": 1,
+      "prompt": "What is the name for the money a country's government owes?",
+      "code": null,
+      "options": [
+        "Trade surplus",
+        "GDP",
+        "National debt",
+        "Inflation"
+      ],
+      "answer": 2,
+      "explanation": "It builds up when governments spend more than they collect.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.115",
+      "topic": "History",
+      "difficulty": 1,
+      "prompt": "Which famous palace near Paris was built for Louis XIV?",
+      "code": null,
+      "options": [
+        "The Tuileries",
+        "The Louvre",
+        "Fontainebleau",
+        "Versailles"
+      ],
+      "answer": 3,
+      "explanation": "Its Hall of Mirrors hosted the signing of the 1919 treaty.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.116",
+      "topic": "History",
+      "difficulty": 1,
+      "prompt": "Which Roman city is known for its preserved ruins near Naples, along with Pompeii?",
+      "code": null,
+      "options": [
+        "Carthage",
+        "Herculaneum",
+        "Byzantium",
+        "Ostia"
+      ],
+      "answer": 1,
+      "explanation": "Herculaneum was buried by the same eruption of Vesuvius in AD 79.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.117",
+      "topic": "History",
+      "difficulty": 1,
+      "prompt": "Which leader of the Underground Railroad helped enslaved people escape to freedom?",
+      "code": null,
+      "options": [
+        "Harriet Tubman",
+        "Sojourner Truth",
+        "Frederick Douglass",
+        "Rosa Parks"
+      ],
+      "answer": 0,
+      "explanation": "She made about 13 missions back into the South.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.118",
+      "topic": "History",
+      "difficulty": 1,
+      "prompt": "In which country were the Terracotta Army figures found?",
+      "code": null,
+      "options": [
+        "Korea",
+        "Japan",
+        "China",
+        "Mongolia"
+      ],
+      "answer": 2,
+      "explanation": "They guard the tomb of the first Qin emperor.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.119",
+      "topic": "History",
+      "difficulty": 2,
+      "prompt": "Which battle in 1942–43 turned the tide against Germany on the Eastern Front?",
+      "code": null,
+      "options": [
+        "The Battle of Berlin",
+        "The Battle of Stalingrad",
+        "The Siege of Leningrad",
+        "The Battle of Kursk"
+      ],
+      "answer": 1,
+      "explanation": "The German Sixth Army surrendered in February 1943.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.120",
+      "topic": "History",
+      "difficulty": 2,
+      "prompt": "What was the code name for Germany's 1941 invasion of the Soviet Union?",
+      "code": null,
+      "options": [
+        "Operation Barbarossa",
+        "Operation Sea Lion",
+        "Operation Overlord",
+        "Operation Market Garden"
+      ],
+      "answer": 0,
+      "explanation": "It was the largest invasion in history.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.121",
+      "topic": "History",
+      "difficulty": 2,
+      "prompt": "What was the code name for the Allied invasion of Normandy?",
+      "code": null,
+      "options": [
+        "Operation Dynamo",
+        "Operation Torch",
+        "Operation Overlord",
+        "Operation Barbarossa"
+      ],
+      "answer": 2,
+      "explanation": "The landings themselves were called Operation Neptune.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.122",
+      "topic": "History",
+      "difficulty": 2,
+      "prompt": "What was the 1940 rescue of Allied troops from the beaches of France called?",
+      "code": null,
+      "options": [
+        "The Normandy retreat",
+        "The Brest withdrawal",
+        "The Calais landing",
+        "The Dunkirk evacuation"
+      ],
+      "answer": 3,
+      "explanation": "More than 330,000 soldiers were carried to Britain.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.123",
+      "topic": "History",
+      "difficulty": 2,
+      "prompt": "What was the Battle of Britain in 1940?",
+      "code": null,
+      "options": [
+        "An air battle over Britain",
+        "A naval battle in the Channel",
+        "A land battle in Kent",
+        "A bombing campaign on Germany"
+      ],
+      "answer": 0,
+      "explanation": "The RAF stopped Germany gaining control of the air.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.124",
+      "topic": "History",
+      "difficulty": 2,
+      "prompt": "What was the German air force called in the Second World War?",
+      "code": null,
+      "options": [
+        "The Gestapo",
+        "The Wehrmacht",
+        "The Luftwaffe",
+        "The Kriegsmarine"
+      ],
+      "answer": 2,
+      "explanation": "The Wehrmacht was the armed forces as a whole.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.125",
+      "topic": "History",
+      "difficulty": 2,
+      "prompt": "Which second Japanese city was hit by an atomic bomb in 1945?",
+      "code": null,
+      "options": [
+        "Yokohama",
+        "Nagasaki",
+        "Kyoto",
+        "Kobe"
+      ],
+      "answer": 1,
+      "explanation": "It was bombed on 9 August 1945.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.126",
+      "topic": "History",
+      "difficulty": 2,
+      "prompt": "Where were the post-war trials of Nazi leaders held?",
+      "code": null,
+      "options": [
+        "Berlin",
+        "Munich",
+        "The Hague",
+        "Nuremberg"
+      ],
+      "answer": 3,
+      "explanation": "The trials began in November 1945.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.127",
+      "topic": "History",
+      "difficulty": 2,
+      "prompt": "Which US plan helped rebuild Western Europe after the Second World War?",
+      "code": null,
+      "options": [
+        "The Monroe Doctrine",
+        "The New Deal",
+        "The Truman Doctrine",
+        "The Marshall Plan"
+      ],
+      "answer": 3,
+      "explanation": "It gave more than $13 billion in aid from 1948.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.128",
+      "topic": "History",
+      "difficulty": 2,
+      "prompt": "Which set of US programmes in the 1930s responded to the Great Depression?",
+      "code": null,
+      "options": [
+        "The Fair Deal",
+        "The Great Society",
+        "The New Deal",
+        "The Marshall Plan"
+      ],
+      "answer": 2,
+      "explanation": "Franklin D. Roosevelt launched it in 1933.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.129",
+      "topic": "History",
+      "difficulty": 2,
+      "prompt": "In which city was Archduke Franz Ferdinand assassinated?",
+      "code": null,
+      "options": [
+        "Belgrade",
+        "Sarajevo",
+        "Vienna",
+        "Budapest"
+      ],
+      "answer": 1,
+      "explanation": "He was killed by Gavrilo Princip.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.130",
+      "topic": "History",
+      "difficulty": 2,
+      "prompt": "Which 1916 battle had the deadliest first day in British military history?",
+      "code": null,
+      "options": [
+        "The Battle of the Somme",
+        "The Battle of Verdun",
+        "The Battle of Passchendaele",
+        "The Battle of Ypres"
+      ],
+      "answer": 0,
+      "explanation": "The British suffered about 57,000 casualties on 1 July 1916.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.131",
+      "topic": "History",
+      "difficulty": 2,
+      "prompt": "Which organisation was set up after the First World War to prevent future wars?",
+      "code": null,
+      "options": [
+        "The United Nations",
+        "NATO",
+        "The Warsaw Pact",
+        "The League of Nations"
+      ],
+      "answer": 3,
+      "explanation": "The United States never joined it.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.132",
+      "topic": "History",
+      "difficulty": 2,
+      "prompt": "Which general won the Spanish Civil War and ruled Spain until 1975?",
+      "code": null,
+      "options": [
+        "Manuel Azaña",
+        "Juan Carlos",
+        "Francisco Franco",
+        "Miguel Primo de Rivera"
+      ],
+      "answer": 2,
+      "explanation": "The civil war lasted from 1936 to 1939.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.133",
+      "topic": "History",
+      "difficulty": 2,
+      "prompt": "Which Soviet leader introduced the reforms called glasnost and perestroika?",
+      "code": null,
+      "options": [
+        "Mikhail Gorbachev",
+        "Boris Yeltsin",
+        "Yuri Andropov",
+        "Leonid Brezhnev"
+      ],
+      "answer": 0,
+      "explanation": "Glasnost means openness; perestroika means restructuring.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.134",
+      "topic": "History",
+      "difficulty": 2,
+      "prompt": "Who was the first president of the Russian Federation?",
+      "code": null,
+      "options": [
+        "Dmitry Medvedev",
+        "Boris Yeltsin",
+        "Vladimir Putin",
+        "Mikhail Gorbachev"
+      ],
+      "answer": 1,
+      "explanation": "Yeltsin was president from 1991 to 1999.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.135",
+      "topic": "History",
+      "difficulty": 2,
+      "prompt": "In what year was the People's Republic of China founded?",
+      "code": null,
+      "options": [
+        "1911",
+        "1937",
+        "1949",
+        "1966"
+      ],
+      "answer": 2,
+      "explanation": "Mao Zedong proclaimed it on 1 October 1949.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.136",
+      "topic": "History",
+      "difficulty": 2,
+      "prompt": "Which campaign of the 1960s and 1970s in China persecuted \"class enemies\"?",
+      "code": null,
+      "options": [
+        "The Cultural Revolution",
+        "The Hundred Flowers Campaign",
+        "The Great Leap Forward",
+        "The Long March"
+      ],
+      "answer": 0,
+      "explanation": "It lasted from 1966 until Mao's death in 1976.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.137",
+      "topic": "History",
+      "difficulty": 2,
+      "prompt": "What was the Long March of 1934–35?",
+      "code": null,
+      "options": [
+        "A civil rights march in the US",
+        "A retreat by China's Communist army",
+        "A protest walk led by Gandhi",
+        "A Roman military campaign"
+      ],
+      "answer": 1,
+      "explanation": "It covered roughly 10,000 km and made Mao the party's leader.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.138",
+      "topic": "History",
+      "difficulty": 2,
+      "prompt": "Which wars did Britain fight against China in the 19th century over trade?",
+      "code": null,
+      "options": [
+        "The Silk Wars",
+        "The Tea Wars",
+        "The Boxer Wars",
+        "The Opium Wars"
+      ],
+      "answer": 3,
+      "explanation": "China lost and ceded Hong Kong to Britain in 1842.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.139",
+      "topic": "History",
+      "difficulty": 2,
+      "prompt": "In what year was Hong Kong returned to China?",
+      "code": null,
+      "options": [
+        "1984",
+        "1997",
+        "1999",
+        "2001"
+      ],
+      "answer": 1,
+      "explanation": "Britain handed it over on 1 July 1997.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.140",
+      "topic": "History",
+      "difficulty": 2,
+      "prompt": "Which dynasty first unified China, in 221 BC?",
+      "code": null,
+      "options": [
+        "The Han",
+        "The Tang",
+        "The Qin",
+        "The Ming"
+      ],
+      "answer": 2,
+      "explanation": "The name \"China\" may come from Qin.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.141",
+      "topic": "History",
+      "difficulty": 2,
+      "prompt": "Which Mughal emperor built the Taj Mahal?",
+      "code": null,
+      "options": [
+        "Aurangzeb",
+        "Akbar",
+        "Babur",
+        "Shah Jahan"
+      ],
+      "answer": 3,
+      "explanation": "He built it for his wife Mumtaz Mahal, who died in 1631.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.142",
+      "topic": "History",
+      "difficulty": 2,
+      "prompt": "Which British company ruled large parts of India before 1858?",
+      "code": null,
+      "options": [
+        "The East India Company",
+        "The Hudson's Bay Company",
+        "The Virginia Company",
+        "The Royal African Company"
+      ],
+      "answer": 0,
+      "explanation": "After the 1857 rebellion, the British Crown took direct control.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.143",
+      "topic": "History",
+      "difficulty": 2,
+      "prompt": "Who was India's first prime minister?",
+      "code": null,
+      "options": [
+        "Indira Gandhi",
+        "Mahatma Gandhi",
+        "Sardar Patel",
+        "Jawaharlal Nehru"
+      ],
+      "answer": 3,
+      "explanation": "Nehru served from 1947 until his death in 1964.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.144",
+      "topic": "History",
+      "difficulty": 2,
+      "prompt": "Which new country was created by the partition of British India in 1947?",
+      "code": null,
+      "options": [
+        "Pakistan",
+        "Myanmar",
+        "Bangladesh",
+        "Sri Lanka"
+      ],
+      "answer": 0,
+      "explanation": "East Pakistan later became Bangladesh in 1971.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.145",
+      "topic": "History",
+      "difficulty": 2,
+      "prompt": "What was the 1930 protest in which Gandhi walked to the sea against a British tax?",
+      "code": null,
+      "options": [
+        "The Long March",
+        "The Salt March",
+        "The Bread March",
+        "The Quit India March"
+      ],
+      "answer": 1,
+      "explanation": "He walked about 385 km to Dandi.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.146",
+      "topic": "History",
+      "difficulty": 2,
+      "prompt": "Who was India's first female prime minister?",
+      "code": null,
+      "options": [
+        "Pratibha Patil",
+        "Sonia Gandhi",
+        "Indira Gandhi",
+        "Sarojini Naidu"
+      ],
+      "answer": 2,
+      "explanation": "Indira Gandhi was Nehru's daughter.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.147",
+      "topic": "History",
+      "difficulty": 2,
+      "prompt": "Which ancient people invented cuneiform writing?",
+      "code": null,
+      "options": [
+        "The Egyptians",
+        "The Greeks",
+        "The Sumerians",
+        "The Phoenicians"
+      ],
+      "answer": 2,
+      "explanation": "Cuneiform was pressed into clay tablets with a reed.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.148",
+      "topic": "History",
+      "difficulty": 2,
+      "prompt": "Which Babylonian king is famous for one of the earliest written law codes?",
+      "code": null,
+      "options": [
+        "Hammurabi",
+        "Sargon",
+        "Gilgamesh",
+        "Nebuchadnezzar II"
+      ],
+      "answer": 0,
+      "explanation": "The code includes the idea of \"an eye for an eye\".",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.149",
+      "topic": "History",
+      "difficulty": 2,
+      "prompt": "At which battle in 480 BC did a small Spartan-led force hold off the Persians?",
+      "code": null,
+      "options": [
+        "Plataea",
+        "Thermopylae",
+        "Salamis",
+        "Marathon"
+      ],
+      "answer": 1,
+      "explanation": "King Leonidas and his 300 Spartans died there.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.150",
+      "topic": "History",
+      "difficulty": 2,
+      "prompt": "Which battle in 490 BC gave its name to a long-distance race?",
+      "code": null,
+      "options": [
+        "Salamis",
+        "Thermopylae",
+        "Troy",
+        "Marathon"
+      ],
+      "answer": 3,
+      "explanation": "Legend says a messenger ran to Athens with news of victory.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.151",
+      "topic": "History",
+      "difficulty": 2,
+      "prompt": "Which Greek philosopher was Alexander the Great's tutor?",
+      "code": null,
+      "options": [
+        "Aristotle",
+        "Plato",
+        "Socrates",
+        "Pythagoras"
+      ],
+      "answer": 0,
+      "explanation": "Aristotle was himself a student of Plato.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.152",
+      "topic": "History",
+      "difficulty": 2,
+      "prompt": "Which Greek philosopher, Socrates's student, founded the Academy in Athens?",
+      "code": null,
+      "options": [
+        "Aristotle",
+        "Plato",
+        "Epicurus",
+        "Zeno"
+      ],
+      "answer": 1,
+      "explanation": "The Academy is often called the first university.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.153",
+      "topic": "History",
+      "difficulty": 2,
+      "prompt": "Between which two powers were the Punic Wars fought?",
+      "code": null,
+      "options": [
+        "Athens and Sparta",
+        "Greece and Persia",
+        "Rome and Persia",
+        "Rome and Carthage"
+      ],
+      "answer": 3,
+      "explanation": "Rome won all three wars.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.154",
+      "topic": "History",
+      "difficulty": 2,
+      "prompt": "Which Roman emperor legalised Christianity in 313?",
+      "code": null,
+      "options": [
+        "Augustus",
+        "Nero",
+        "Constantine",
+        "Diocletian"
+      ],
+      "answer": 2,
+      "explanation": "He also founded Constantinople as a new capital.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.155",
+      "topic": "History",
+      "difficulty": 2,
+      "prompt": "What was the Roman name for London?",
+      "code": null,
+      "options": [
+        "Lugdunum",
+        "Londinium",
+        "Eboracum",
+        "Aquae Sulis"
+      ],
+      "answer": 1,
+      "explanation": "It was founded around AD 47.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.156",
+      "topic": "History",
+      "difficulty": 2,
+      "prompt": "Who was crowned emperor of the Romans by the Pope on Christmas Day 800?",
+      "code": null,
+      "options": [
+        "Clovis",
+        "Otto the Great",
+        "Pepin the Short",
+        "Charlemagne"
+      ],
+      "answer": 3,
+      "explanation": "Charlemagne was King of the Franks.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.157",
+      "topic": "History",
+      "difficulty": 2,
+      "prompt": "Who led the Norman conquest of England in 1066?",
+      "code": null,
+      "options": [
+        "Richard the Lionheart",
+        "Harold Godwinson",
+        "William the Conqueror",
+        "Edward the Confessor"
+      ],
+      "answer": 2,
+      "explanation": "He was Duke of Normandy.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.158",
+      "topic": "History",
+      "difficulty": 2,
+      "prompt": "Between which two royal houses were the Wars of the Roses fought?",
+      "code": null,
+      "options": [
+        "Lancaster and York",
+        "Normandy and Anjou",
+        "Tudor and Stuart",
+        "Plantagenet and Windsor"
+      ],
+      "answer": 0,
+      "explanation": "Lancaster's symbol was a red rose and York's a white one.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.159",
+      "topic": "History",
+      "difficulty": 2,
+      "prompt": "In which year was the Spanish Armada defeated by England?",
+      "code": null,
+      "options": [
+        "1066",
+        "1415",
+        "1588",
+        "1666"
+      ],
+      "answer": 2,
+      "explanation": "Storms wrecked many of its ships as they fled.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.160",
+      "topic": "History",
+      "difficulty": 2,
+      "prompt": "What was the 1605 plot to blow up the English Parliament called?",
+      "code": null,
+      "options": [
+        "The Babington Plot",
+        "The Gunpowder Plot",
+        "The Popish Plot",
+        "The Rye House Plot"
+      ],
+      "answer": 1,
+      "explanation": "Guy Fawkes was caught guarding the gunpowder.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.161",
+      "topic": "History",
+      "difficulty": 2,
+      "prompt": "Who became Lord Protector of England in 1653, after the Civil War?",
+      "code": null,
+      "options": [
+        "Thomas Fairfax",
+        "Charles II",
+        "John Pym",
+        "Oliver Cromwell"
+      ],
+      "answer": 3,
+      "explanation": "Cromwell ruled until his death in 1658.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.162",
+      "topic": "History",
+      "difficulty": 2,
+      "prompt": "In what year did the Great Fire of London happen?",
+      "code": null,
+      "options": [
+        "1588",
+        "1605",
+        "1666",
+        "1702"
+      ],
+      "answer": 2,
+      "explanation": "It started in a bakery on Pudding Lane.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.163",
+      "topic": "History",
+      "difficulty": 2,
+      "prompt": "Which French king was known as the Sun King?",
+      "code": null,
+      "options": [
+        "Louis XIV",
+        "Henry IV",
+        "Francis I",
+        "Louis XVI"
+      ],
+      "answer": 0,
+      "explanation": "He reigned for 72 years, from 1643 to 1715.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.164",
+      "topic": "History",
+      "difficulty": 2,
+      "prompt": "Which event on 14 July 1789 is celebrated as France's national day?",
+      "code": null,
+      "options": [
+        "The storming of the Bastille",
+        "The Declaration of the Rights of Man",
+        "The execution of Louis XVI",
+        "The Tennis Court Oath"
+      ],
+      "answer": 0,
+      "explanation": "The Bastille was a royal fortress and prison.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.165",
+      "topic": "History",
+      "difficulty": 2,
+      "prompt": "To which island was Napoleon finally exiled after Waterloo?",
+      "code": null,
+      "options": [
+        "Malta",
+        "Elba",
+        "Corsica",
+        "Saint Helena"
+      ],
+      "answer": 3,
+      "explanation": "He died there in 1821.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.166",
+      "topic": "History",
+      "difficulty": 2,
+      "prompt": "Which Prussian statesman unified Germany in 1871?",
+      "code": null,
+      "options": [
+        "Frederick the Great",
+        "Otto von Bismarck",
+        "Klemens von Metternich",
+        "Kaiser Wilhelm I"
+      ],
+      "answer": 1,
+      "explanation": "He became the first chancellor of the German Empire.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.167",
+      "topic": "History",
+      "difficulty": 2,
+      "prompt": "Which Russian tsar was overthrown in 1917?",
+      "code": null,
+      "options": [
+        "Alexander III",
+        "Peter the Great",
+        "Alexander II",
+        "Nicholas II"
+      ],
+      "answer": 3,
+      "explanation": "He and his family were killed by the Bolsheviks in 1918.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.168",
+      "topic": "History",
+      "difficulty": 2,
+      "prompt": "Which Spanish conquistador conquered the Aztec Empire?",
+      "code": null,
+      "options": [
+        "Hernando de Soto",
+        "Hernán Cortés",
+        "Francisco Pizarro",
+        "Vasco Núñez de Balboa"
+      ],
+      "answer": 1,
+      "explanation": "Tenochtitlan fell in 1521.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.169",
+      "topic": "History",
+      "difficulty": 2,
+      "prompt": "Which Spanish conquistador conquered the Inca Empire?",
+      "code": null,
+      "options": [
+        "Francisco Pizarro",
+        "Diego de Almagro",
+        "Pedro de Valdivia",
+        "Hernán Cortés"
+      ],
+      "answer": 0,
+      "explanation": "He captured the Inca emperor Atahualpa in 1532.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.170",
+      "topic": "History",
+      "difficulty": 2,
+      "prompt": "What was the capital of the Inca Empire?",
+      "code": null,
+      "options": [
+        "Quito",
+        "Lima",
+        "Cusco",
+        "Machu Picchu"
+      ],
+      "answer": 2,
+      "explanation": "Cusco means \"navel\" in Quechua.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.171",
+      "topic": "History",
+      "difficulty": 2,
+      "prompt": "Which South American leader, known as \"the Liberator\", gave his name to Bolivia?",
+      "code": null,
+      "options": [
+        "José de San Martín",
+        "Antonio José de Sucre",
+        "Bernardo O'Higgins",
+        "Simón Bolívar"
+      ],
+      "answer": 3,
+      "explanation": "He led independence movements in five countries.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.172",
+      "topic": "History",
+      "difficulty": 2,
+      "prompt": "Which Portuguese explorer led the first expedition to sail around the world, though he died on the way?",
+      "code": null,
+      "options": [
+        "Vasco da Gama",
+        "Ferdinand Magellan",
+        "Bartolomeu Dias",
+        "Pedro Álvares Cabral"
+      ],
+      "answer": 1,
+      "explanation": "Juan Sebastián Elcano completed the voyage in 1522.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.173",
+      "topic": "History",
+      "difficulty": 2,
+      "prompt": "Which Portuguese explorer was the first European to reach India by sea, in 1498?",
+      "code": null,
+      "options": [
+        "Ferdinand Magellan",
+        "Prince Henry the Navigator",
+        "Vasco da Gama",
+        "Bartolomeu Dias"
+      ],
+      "answer": 2,
+      "explanation": "He sailed around the Cape of Good Hope.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.174",
+      "topic": "History",
+      "difficulty": 2,
+      "prompt": "Which Norse explorer reached North America around the year 1000?",
+      "code": null,
+      "options": [
+        "Leif Erikson",
+        "Erik the Red",
+        "Harald Hardrada",
+        "Ragnar Lothbrok"
+      ],
+      "answer": 0,
+      "explanation": "He called the land Vinland.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.175",
+      "topic": "History",
+      "difficulty": 2,
+      "prompt": "What was the first permanent English settlement in North America, founded in 1607?",
+      "code": null,
+      "options": [
+        "Jamestown",
+        "Roanoke",
+        "Boston",
+        "Plymouth"
+      ],
+      "answer": 0,
+      "explanation": "It was in what is now Virginia.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.176",
+      "topic": "History",
+      "difficulty": 2,
+      "prompt": "From which country did the United States buy Alaska in 1867?",
+      "code": null,
+      "options": [
+        "Spain",
+        "Britain",
+        "Canada",
+        "Russia"
+      ],
+      "answer": 3,
+      "explanation": "The US paid $7.2 million.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.177",
+      "topic": "History",
+      "difficulty": 2,
+      "prompt": "Which 1803 deal roughly doubled the size of the United States?",
+      "code": null,
+      "options": [
+        "The Alaska Purchase",
+        "The Gadsden Purchase",
+        "The Louisiana Purchase",
+        "The Oregon Treaty"
+      ],
+      "answer": 2,
+      "explanation": "The US bought the land from France for $15 million.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.178",
+      "topic": "History",
+      "difficulty": 2,
+      "prompt": "Which British captain charted the east coast of Australia in 1770?",
+      "code": null,
+      "options": [
+        "Matthew Flinders",
+        "James Cook",
+        "William Bligh",
+        "Arthur Phillip"
+      ],
+      "answer": 1,
+      "explanation": "He landed at Botany Bay.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.179",
+      "topic": "History",
+      "difficulty": 2,
+      "prompt": "Which British campaigner led the fight to abolish the slave trade?",
+      "code": null,
+      "options": [
+        "William Pitt",
+        "John Wesley",
+        "William Wilberforce",
+        "Thomas Paine"
+      ],
+      "answer": 2,
+      "explanation": "The British slave trade was abolished in 1807.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.180",
+      "topic": "History",
+      "difficulty": 2,
+      "prompt": "Which Scottish engineer greatly improved the steam engine in the 1760s and 1770s?",
+      "code": null,
+      "options": [
+        "Isambard Kingdom Brunel",
+        "James Watt",
+        "George Stephenson",
+        "Thomas Newcomen"
+      ],
+      "answer": 1,
+      "explanation": "The unit of power, the watt, is named after him.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.181",
+      "topic": "History",
+      "difficulty": 2,
+      "prompt": "Which Chinese leader opened China's economy to market reforms from 1978?",
+      "code": null,
+      "options": [
+        "Mao Zedong",
+        "Jiang Zemin",
+        "Zhou Enlai",
+        "Deng Xiaoping"
+      ],
+      "answer": 3,
+      "explanation": "His reforms led to decades of rapid growth.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.182",
+      "topic": "History",
+      "difficulty": 2,
+      "prompt": "Where did large pro-democracy protests in Beijing end in a military crackdown in 1989?",
+      "code": null,
+      "options": [
+        "Tiananmen Square",
+        "Beihai Park",
+        "Wangfujing",
+        "The Forbidden City"
+      ],
+      "answer": 0,
+      "explanation": "The army cleared the square on 4 June 1989.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.183",
+      "topic": "History",
+      "difficulty": 2,
+      "prompt": "Which communist movement ruled Cambodia from 1975 to 1979?",
+      "code": null,
+      "options": [
+        "The Khmer Rouge",
+        "The Viet Cong",
+        "The Kuomintang",
+        "The Pathet Lao"
+      ],
+      "answer": 0,
+      "explanation": "Up to two million Cambodians died under its rule.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.184",
+      "topic": "History",
+      "difficulty": 2,
+      "prompt": "Which country was created in 1948 by a declaration in Tel Aviv?",
+      "code": null,
+      "options": [
+        "Jordan",
+        "Israel",
+        "Syria",
+        "Lebanon"
+      ],
+      "answer": 1,
+      "explanation": "David Ben-Gurion read out the declaration.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.185",
+      "topic": "History",
+      "difficulty": 2,
+      "prompt": "In what year did the United Kingdom vote to leave the European Union?",
+      "code": null,
+      "options": [
+        "2008",
+        "2012",
+        "2016",
+        "2020"
+      ],
+      "answer": 2,
+      "explanation": "The UK formally left on 31 January 2020.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.186",
+      "topic": "History",
+      "difficulty": 2,
+      "prompt": "In what year did euro notes and coins enter circulation?",
+      "code": null,
+      "options": [
+        "1992",
+        "1999",
+        "2002",
+        "2008"
+      ],
+      "answer": 2,
+      "explanation": "The euro existed for accounting from 1999.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.187",
+      "topic": "History",
+      "difficulty": 2,
+      "prompt": "Which Japanese period began in 1868, when Japan rapidly modernised?",
+      "code": null,
+      "options": [
+        "The Heian period",
+        "The Showa era",
+        "The Edo period",
+        "The Meiji era"
+      ],
+      "answer": 3,
+      "explanation": "Power returned from the shogun to the emperor.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.188",
+      "topic": "History",
+      "difficulty": 2,
+      "prompt": "What was the title of the military rulers of Japan before 1868?",
+      "code": null,
+      "options": [
+        "Samurai",
+        "Daimyo",
+        "Mikado",
+        "Shogun"
+      ],
+      "answer": 3,
+      "explanation": "The Tokugawa shoguns ruled from 1603 to 1868.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.189",
+      "topic": "History",
+      "difficulty": 2,
+      "prompt": "Which Florentine banking family were great patrons of Renaissance art?",
+      "code": null,
+      "options": [
+        "The Medici",
+        "The Sforza",
+        "The Borgia",
+        "The Visconti"
+      ],
+      "answer": 0,
+      "explanation": "Lorenzo de' Medici supported Botticelli and Michelangelo.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.190",
+      "topic": "History",
+      "difficulty": 2,
+      "prompt": "Which Mongol ruler founded the Yuan dynasty in China?",
+      "code": null,
+      "options": [
+        "Tamerlane",
+        "Kublai Khan",
+        "Ögedei Khan",
+        "Genghis Khan"
+      ],
+      "answer": 1,
+      "explanation": "Kublai was Genghis Khan's grandson.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.191",
+      "topic": "History",
+      "difficulty": 2,
+      "prompt": "Which Ottoman sultan, called \"the Magnificent\", ruled at the empire's height?",
+      "code": null,
+      "options": [
+        "Mehmed II",
+        "Suleiman I",
+        "Osman I",
+        "Selim I"
+      ],
+      "answer": 1,
+      "explanation": "He reigned from 1520 to 1566.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.192",
+      "topic": "History",
+      "difficulty": 2,
+      "prompt": "What was the Byzantine Empire?",
+      "code": null,
+      "options": [
+        "The eastern Roman Empire",
+        "A Persian empire",
+        "A Greek city-state alliance",
+        "The Ottoman Empire's first name"
+      ],
+      "answer": 0,
+      "explanation": "It lasted until Constantinople fell in 1453.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.193",
+      "topic": "History",
+      "difficulty": 2,
+      "prompt": "Which Greek city-state was the birthplace of democracy?",
+      "code": null,
+      "options": [
+        "Corinth",
+        "Sparta",
+        "Athens",
+        "Thebes"
+      ],
+      "answer": 2,
+      "explanation": "Athenian democracy began around 508 BC.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.194",
+      "topic": "History",
+      "difficulty": 2,
+      "prompt": "Which economist argued that governments should spend more during recessions?",
+      "code": null,
+      "options": [
+        "Friedrich Hayek",
+        "Adam Smith",
+        "Milton Friedman",
+        "John Maynard Keynes"
+      ],
+      "answer": 3,
+      "explanation": "His ideas shaped policy after the Great Depression.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.195",
+      "topic": "History",
+      "difficulty": 2,
+      "prompt": "What does a central bank mainly do?",
+      "code": null,
+      "options": [
+        "Collects income tax",
+        "Lends to small businesses directly",
+        "Sets interest rates and manages a country's money",
+        "Runs the stock exchange"
+      ],
+      "answer": 2,
+      "explanation": "Examples are the US Federal Reserve and the Bank of England.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.196",
+      "topic": "History",
+      "difficulty": 2,
+      "prompt": "What is it called when prices fall across an economy over time?",
+      "code": null,
+      "options": [
+        "Inflation",
+        "Recession",
+        "Stagflation",
+        "Deflation"
+      ],
+      "answer": 3,
+      "explanation": "Deflation can make people delay spending, which slows the economy.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.197",
+      "topic": "History",
+      "difficulty": 2,
+      "prompt": "What was the gold standard?",
+      "code": null,
+      "options": [
+        "A system tying a currency's value to gold",
+        "A rule that banks must own gold",
+        "A tax on gold mining",
+        "A medal for economic success"
+      ],
+      "answer": 0,
+      "explanation": "Most countries had abandoned it by the 1970s.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.198",
+      "topic": "History",
+      "difficulty": 2,
+      "prompt": "Which Chinese explorer led huge treasure fleets across the Indian Ocean in the early 1400s?",
+      "code": null,
+      "options": [
+        "Ibn Battuta",
+        "Zheng He",
+        "Xuanzang",
+        "Marco Polo"
+      ],
+      "answer": 1,
+      "explanation": "His ships reached East Africa.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.199",
+      "topic": "History",
+      "difficulty": 2,
+      "prompt": "Which Moroccan traveller wrote about journeys across Africa and Asia in the 14th century?",
+      "code": null,
+      "options": [
+        "Ibn Battuta",
+        "Ibn Khaldun",
+        "Zheng He",
+        "Al-Idrisi"
+      ],
+      "answer": 0,
+      "explanation": "He travelled about 120,000 km over 30 years.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.200",
+      "topic": "History",
+      "difficulty": 2,
+      "prompt": "Which Cold War military alliance was formed by Western nations in 1949?",
+      "code": null,
+      "options": [
+        "SEATO",
+        "The Warsaw Pact",
+        "The European Union",
+        "NATO"
+      ],
+      "answer": 3,
+      "explanation": "NATO stands for the North Atlantic Treaty Organization.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.201",
+      "topic": "History",
+      "difficulty": 2,
+      "prompt": "Which military alliance did the Soviet Union form with Eastern European states in 1955?",
+      "code": null,
+      "options": [
+        "NATO",
+        "The Warsaw Pact",
+        "Comecon",
+        "The Comintern"
+      ],
+      "answer": 1,
+      "explanation": "It dissolved in 1991.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.202",
+      "topic": "History",
+      "difficulty": 2,
+      "prompt": "Which disaster happened at a Soviet nuclear power plant in 1986?",
+      "code": null,
+      "options": [
+        "Three Mile Island",
+        "Kyshtym",
+        "Chernobyl",
+        "Fukushima"
+      ],
+      "answer": 2,
+      "explanation": "The plant was in what is now northern Ukraine.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.203",
+      "topic": "History",
+      "difficulty": 2,
+      "prompt": "Which Japanese emperor reigned during the Second World War?",
+      "code": null,
+      "options": [
+        "Akihito",
+        "Meiji",
+        "Hirohito",
+        "Taisho"
+      ],
+      "answer": 2,
+      "explanation": "He announced Japan's surrender by radio in August 1945.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.204",
+      "topic": "History",
+      "difficulty": 2,
+      "prompt": "Which ship, sunk by a German submarine in 1915, turned American opinion against Germany?",
+      "code": null,
+      "options": [
+        "The Lusitania",
+        "The Britannic",
+        "The Titanic",
+        "The Bismarck"
+      ],
+      "answer": 0,
+      "explanation": "Nearly 1,200 people died, including 128 Americans.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.205",
+      "topic": "History",
+      "difficulty": 2,
+      "prompt": "Which Polish trade union, led by Lech Wałęsa, challenged communist rule in the 1980s?",
+      "code": null,
+      "options": [
+        "Freedom",
+        "Solidarity",
+        "Labour Front",
+        "Unity"
+      ],
+      "answer": 1,
+      "explanation": "Wałęsa later became president of Poland.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.206",
+      "topic": "History",
+      "difficulty": 3,
+      "prompt": "In what year did the Western Roman Empire fall?",
+      "code": null,
+      "options": [
+        "410",
+        "455",
+        "476",
+        "1453"
+      ],
+      "answer": 2,
+      "explanation": "The Germanic leader Odoacer deposed the last emperor, Romulus Augustulus.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.207",
+      "topic": "History",
+      "difficulty": 3,
+      "prompt": "Who deposed the last Western Roman emperor in 476?",
+      "code": null,
+      "options": [
+        "Theodoric",
+        "Attila",
+        "Alaric",
+        "Odoacer"
+      ],
+      "answer": 3,
+      "explanation": "Odoacer then ruled Italy as king.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.208",
+      "topic": "History",
+      "difficulty": 3,
+      "prompt": "Which Visigothic king sacked Rome in 410?",
+      "code": null,
+      "options": [
+        "Attila",
+        "Genseric",
+        "Odoacer",
+        "Alaric"
+      ],
+      "answer": 3,
+      "explanation": "It was the first time in 800 years that Rome fell to a foreign enemy.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.209",
+      "topic": "History",
+      "difficulty": 3,
+      "prompt": "Which Roman emperor divided the empire into eastern and western halves for easier rule?",
+      "code": null,
+      "options": [
+        "Hadrian",
+        "Diocletian",
+        "Constantine",
+        "Theodosius"
+      ],
+      "answer": 1,
+      "explanation": "He set up the Tetrarchy, rule by four emperors, in 293.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.210",
+      "topic": "History",
+      "difficulty": 3,
+      "prompt": "Which Athenian statesman led Athens during its golden age in the 5th century BC?",
+      "code": null,
+      "options": [
+        "Pericles",
+        "Themistocles",
+        "Cleisthenes",
+        "Solon"
+      ],
+      "answer": 0,
+      "explanation": "He oversaw the building of the Parthenon.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.211",
+      "topic": "History",
+      "difficulty": 3,
+      "prompt": "Which war was fought between Athens and Sparta from 431 to 404 BC?",
+      "code": null,
+      "options": [
+        "The Peloponnesian War",
+        "The Persian Wars",
+        "The Punic Wars",
+        "The Trojan War"
+      ],
+      "answer": 0,
+      "explanation": "Sparta won, ending Athens' dominance.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.212",
+      "topic": "History",
+      "difficulty": 3,
+      "prompt": "Which Greek historian is often called \"the Father of History\"?",
+      "code": null,
+      "options": [
+        "Plutarch",
+        "Xenophon",
+        "Herodotus",
+        "Thucydides"
+      ],
+      "answer": 2,
+      "explanation": "He wrote a history of the Persian Wars.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.213",
+      "topic": "History",
+      "difficulty": 3,
+      "prompt": "Which Persian king founded the Achaemenid Empire?",
+      "code": null,
+      "options": [
+        "Cambyses II",
+        "Darius I",
+        "Xerxes I",
+        "Cyrus the Great"
+      ],
+      "answer": 3,
+      "explanation": "He conquered Babylon in 539 BC.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.214",
+      "topic": "History",
+      "difficulty": 3,
+      "prompt": "At which naval battle in 480 BC did the Greeks defeat the Persian fleet?",
+      "code": null,
+      "options": [
+        "Actium",
+        "Salamis",
+        "Lepanto",
+        "Marathon"
+      ],
+      "answer": 1,
+      "explanation": "Themistocles lured the Persians into the narrow straits.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.215",
+      "topic": "History",
+      "difficulty": 3,
+      "prompt": "At which battle in 31 BC did Octavian defeat Mark Antony and Cleopatra?",
+      "code": null,
+      "options": [
+        "Philippi",
+        "Pharsalus",
+        "Alesia",
+        "Actium"
+      ],
+      "answer": 3,
+      "explanation": "Octavian went on to become the emperor Augustus.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.216",
+      "topic": "History",
+      "difficulty": 3,
+      "prompt": "Which Mauryan emperor turned to Buddhism after the bloody Kalinga war?",
+      "code": null,
+      "options": [
+        "Ashoka",
+        "Chandragupta Maurya",
+        "Bindusara",
+        "Harsha"
+      ],
+      "answer": 0,
+      "explanation": "His edicts were carved on pillars across India.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.217",
+      "topic": "History",
+      "difficulty": 3,
+      "prompt": "What were the two great cities of the Indus Valley civilisation?",
+      "code": null,
+      "options": [
+        "Memphis and Thebes",
+        "Harappa and Mohenjo-daro",
+        "Babylon and Nineveh",
+        "Ur and Uruk"
+      ],
+      "answer": 1,
+      "explanation": "They had planned streets and advanced drainage around 2500 BC.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.218",
+      "topic": "History",
+      "difficulty": 3,
+      "prompt": "Which Mesoamerican civilisation is often called the \"mother culture\" of the region?",
+      "code": null,
+      "options": [
+        "The Aztec",
+        "The Toltec",
+        "The Olmec",
+        "The Maya"
+      ],
+      "answer": 2,
+      "explanation": "The Olmec are known for giant carved stone heads.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.219",
+      "topic": "History",
+      "difficulty": 3,
+      "prompt": "What were the knotted cords used by the Inca to record information called?",
+      "code": null,
+      "options": [
+        "Quipu",
+        "Glyphs",
+        "Tally sticks",
+        "Codex"
+      ],
+      "answer": 0,
+      "explanation": "The Inca had no known writing system; quipus recorded numbers and perhaps more.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.220",
+      "topic": "History",
+      "difficulty": 3,
+      "prompt": "Which Chinese dynasty built most of the Great Wall that stands today?",
+      "code": null,
+      "options": [
+        "The Qin",
+        "The Song",
+        "The Han",
+        "The Ming"
+      ],
+      "answer": 3,
+      "explanation": "The Ming rebuilt the wall in brick and stone.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.221",
+      "topic": "History",
+      "difficulty": 3,
+      "prompt": "Which was the last imperial dynasty of China?",
+      "code": null,
+      "options": [
+        "The Song",
+        "The Yuan",
+        "The Qing",
+        "The Ming"
+      ],
+      "answer": 2,
+      "explanation": "It ended with the 1911 revolution.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.222",
+      "topic": "History",
+      "difficulty": 3,
+      "prompt": "Who was the last emperor of China?",
+      "code": null,
+      "options": [
+        "Kangxi",
+        "Puyi",
+        "Guangxu",
+        "Cixi"
+      ],
+      "answer": 1,
+      "explanation": "He abdicated in 1912 as a six-year-old.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.223",
+      "topic": "History",
+      "difficulty": 3,
+      "prompt": "Which 1900 uprising in China targeted foreigners and Christians?",
+      "code": null,
+      "options": [
+        "The Boxer Rebellion",
+        "The Opium War",
+        "The May Fourth Movement",
+        "The Taiping Rebellion"
+      ],
+      "answer": 0,
+      "explanation": "An eight-nation alliance put it down.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.224",
+      "topic": "History",
+      "difficulty": 3,
+      "prompt": "Which 19th-century Chinese civil war was one of the deadliest conflicts in history?",
+      "code": null,
+      "options": [
+        "The Boxer Rebellion",
+        "The Opium War",
+        "The Taiping Rebellion",
+        "The Nian Rebellion"
+      ],
+      "answer": 2,
+      "explanation": "It lasted from 1850 to 1864 and killed perhaps 20 million people.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.225",
+      "topic": "History",
+      "difficulty": 3,
+      "prompt": "In what year did the Meiji Restoration begin in Japan?",
+      "code": null,
+      "options": [
+        "1853",
+        "1868",
+        "1889",
+        "1905"
+      ],
+      "answer": 1,
+      "explanation": "It restored imperial rule and ended the shogunate.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.226",
+      "topic": "History",
+      "difficulty": 3,
+      "prompt": "Which American commodore forced Japan to open to trade in 1853–54?",
+      "code": null,
+      "options": [
+        "George Dewey",
+        "David Farragut",
+        "Oliver Hazard Perry",
+        "Matthew Perry"
+      ],
+      "answer": 3,
+      "explanation": "His \"black ships\" arrived in Edo Bay.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.227",
+      "topic": "History",
+      "difficulty": 3,
+      "prompt": "Which war of 1904–05 saw Japan defeat a European great power?",
+      "code": null,
+      "options": [
+        "The Russo-Japanese War",
+        "The Sino-Japanese War",
+        "The Crimean War",
+        "The Boxer War"
+      ],
+      "answer": 0,
+      "explanation": "Japan's victory shocked Europe.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.228",
+      "topic": "History",
+      "difficulty": 3,
+      "prompt": "What was the 1857 uprising against the East India Company in India often called?",
+      "code": null,
+      "options": [
+        "The Quit India Movement",
+        "The Bengal Revolt",
+        "The Salt Rebellion",
+        "The Indian Rebellion, or Sepoy Mutiny"
+      ],
+      "answer": 3,
+      "explanation": "Sepoys were Indian soldiers serving the company.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.229",
+      "topic": "History",
+      "difficulty": 3,
+      "prompt": "Which Mughal emperor was known for religious tolerance and founded a syncretic faith?",
+      "code": null,
+      "options": [
+        "Shah Jahan",
+        "Humayun",
+        "Akbar",
+        "Aurangzeb"
+      ],
+      "answer": 2,
+      "explanation": "His faith was called Din-i Ilahi.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.230",
+      "topic": "History",
+      "difficulty": 3,
+      "prompt": "Which book recorded a great survey of England ordered by William the Conqueror in 1086?",
+      "code": null,
+      "options": [
+        "The Anglo-Saxon Chronicle",
+        "The Domesday Book",
+        "The Book of Kells",
+        "Magna Carta"
+      ],
+      "answer": 1,
+      "explanation": "It listed land, livestock and people for taxation.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.231",
+      "topic": "History",
+      "difficulty": 3,
+      "prompt": "Which English king won the Battle of Agincourt in 1415?",
+      "code": null,
+      "options": [
+        "Edward III",
+        "Richard II",
+        "Henry IV",
+        "Henry V"
+      ],
+      "answer": 3,
+      "explanation": "English longbowmen defeated a larger French army.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.232",
+      "topic": "History",
+      "difficulty": 3,
+      "prompt": "Which king was defeated and killed at the Battle of Bosworth in 1485?",
+      "code": null,
+      "options": [
+        "Henry VI",
+        "Richard III",
+        "Henry VII",
+        "Edward IV"
+      ],
+      "answer": 1,
+      "explanation": "His remains were found under a car park in Leicester in 2012.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.233",
+      "topic": "History",
+      "difficulty": 3,
+      "prompt": "Which Scottish queen was executed on Elizabeth I's orders in 1587?",
+      "code": null,
+      "options": [
+        "Lady Jane Grey",
+        "Anne Boleyn",
+        "Mary, Queen of Scots",
+        "Mary I"
+      ],
+      "answer": 2,
+      "explanation": "She had been held prisoner in England for 19 years.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.234",
+      "topic": "History",
+      "difficulty": 3,
+      "prompt": "Which 1688 event replaced James II with William III and Mary II?",
+      "code": null,
+      "options": [
+        "The Glorious Revolution",
+        "The English Civil War",
+        "The Act of Union",
+        "The Restoration"
+      ],
+      "answer": 0,
+      "explanation": "It established the supremacy of Parliament.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.235",
+      "topic": "History",
+      "difficulty": 3,
+      "prompt": "Which treaties ended the Thirty Years' War in 1648?",
+      "code": null,
+      "options": [
+        "The Treaty of Utrecht",
+        "The Treaty of Paris",
+        "The Peace of Westphalia",
+        "The Peace of Augsburg"
+      ],
+      "answer": 2,
+      "explanation": "They are often seen as the origin of the modern state system.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.236",
+      "topic": "History",
+      "difficulty": 3,
+      "prompt": "Which French revolutionary leader is most associated with the Reign of Terror?",
+      "code": null,
+      "options": [
+        "Jean-Paul Marat",
+        "Georges Danton",
+        "Napoleon Bonaparte",
+        "Maximilien Robespierre"
+      ],
+      "answer": 3,
+      "explanation": "He was himself guillotined in 1794.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.237",
+      "topic": "History",
+      "difficulty": 3,
+      "prompt": "Which 1814–15 meeting redrew Europe's map after Napoleon's defeat?",
+      "code": null,
+      "options": [
+        "The Treaty of Versailles",
+        "The Congress of Vienna",
+        "The Congress of Berlin",
+        "The Treaty of Westphalia"
+      ],
+      "answer": 1,
+      "explanation": "Austria's Metternich was a leading figure.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.238",
+      "topic": "History",
+      "difficulty": 3,
+      "prompt": "What were the wave of European uprisings in 1848 often called?",
+      "code": null,
+      "options": [
+        "The Springtime of Nations",
+        "The Glorious Revolution",
+        "The Velvet Revolutions",
+        "The Age of Revolution"
+      ],
+      "answer": 0,
+      "explanation": "Revolts broke out in France, the German states, Austria and Italy.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.239",
+      "topic": "History",
+      "difficulty": 3,
+      "prompt": "Which general led the \"Redshirts\" in the unification of Italy?",
+      "code": null,
+      "options": [
+        "Giuseppe Garibaldi",
+        "Victor Emmanuel II",
+        "Giuseppe Mazzini",
+        "Camillo Cavour"
+      ],
+      "answer": 0,
+      "explanation": "His expedition conquered Sicily and Naples in 1860.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.240",
+      "topic": "History",
+      "difficulty": 3,
+      "prompt": "In which war did the Charge of the Light Brigade take place?",
+      "code": null,
+      "options": [
+        "The Boer War",
+        "The First World War",
+        "The Napoleonic Wars",
+        "The Crimean War"
+      ],
+      "answer": 3,
+      "explanation": "It happened at the Battle of Balaclava in 1854.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.241",
+      "topic": "History",
+      "difficulty": 3,
+      "prompt": "Which secret German telegram of 1917 offered Mexico an alliance against the US?",
+      "code": null,
+      "options": [
+        "The Ems Dispatch",
+        "The Zimmermann Telegram",
+        "The Kiel Cable",
+        "The Schlieffen Note"
+      ],
+      "answer": 1,
+      "explanation": "Its publication helped bring the US into the war.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.242",
+      "topic": "History",
+      "difficulty": 3,
+      "prompt": "Which 1938 agreement allowed Germany to take the Sudetenland from Czechoslovakia?",
+      "code": null,
+      "options": [
+        "The Treaty of Versailles",
+        "The Molotov–Ribbentrop Pact",
+        "The Munich Agreement",
+        "The Anschluss"
+      ],
+      "answer": 2,
+      "explanation": "Neville Chamberlain claimed it brought \"peace for our time\".",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.243",
+      "topic": "History",
+      "difficulty": 3,
+      "prompt": "What was the 1939 non-aggression pact between Germany and the Soviet Union called?",
+      "code": null,
+      "options": [
+        "The Tripartite Pact",
+        "The Molotov–Ribbentrop Pact",
+        "The Munich Agreement",
+        "The Treaty of Brest-Litovsk"
+      ],
+      "answer": 1,
+      "explanation": "A secret clause divided Poland between them.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.244",
+      "topic": "History",
+      "difficulty": 3,
+      "prompt": "What was the 1938 night of violence against Jews across Germany called?",
+      "code": null,
+      "options": [
+        "The Night of the Long Knives",
+        "The Final Solution",
+        "The Anschluss",
+        "Kristallnacht"
+      ],
+      "answer": 3,
+      "explanation": "The name means \"Night of Broken Glass\".",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.245",
+      "topic": "History",
+      "difficulty": 3,
+      "prompt": "Which 1942 naval battle in the Pacific was a turning point against Japan?",
+      "code": null,
+      "options": [
+        "The Battle of Okinawa",
+        "The Battle of the Coral Sea",
+        "The Battle of Midway",
+        "The Battle of Leyte Gulf"
+      ],
+      "answer": 2,
+      "explanation": "Japan lost four aircraft carriers.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.246",
+      "topic": "History",
+      "difficulty": 3,
+      "prompt": "At which 1945 conference did Roosevelt, Churchill and Stalin plan post-war Europe in Crimea?",
+      "code": null,
+      "options": [
+        "The Yalta Conference",
+        "The Tehran Conference",
+        "The Casablanca Conference",
+        "The Potsdam Conference"
+      ],
+      "answer": 0,
+      "explanation": "Yalta took place in February 1945.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.247",
+      "topic": "History",
+      "difficulty": 3,
+      "prompt": "What was the 1948–49 operation to supply West Berlin by air called?",
+      "code": null,
+      "options": [
+        "The Berlin Blockade",
+        "The Berlin Airlift",
+        "Operation Overlord",
+        "The Marshall Plan"
+      ],
+      "answer": 1,
+      "explanation": "The Soviets had blockaded land routes into the city.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.248",
+      "topic": "History",
+      "difficulty": 3,
+      "prompt": "Which line of latitude divided North and South Korea after 1945?",
+      "code": null,
+      "options": [
+        "The 17th parallel",
+        "The 49th parallel",
+        "The 38th parallel",
+        "The 42nd parallel"
+      ],
+      "answer": 2,
+      "explanation": "The 17th parallel divided Vietnam.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.249",
+      "topic": "History",
+      "difficulty": 3,
+      "prompt": "In what year did Saigon fall, ending the Vietnam War?",
+      "code": null,
+      "options": [
+        "1968",
+        "1973",
+        "1975",
+        "1979"
+      ],
+      "answer": 2,
+      "explanation": "North Vietnamese forces captured the city on 30 April 1975.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.250",
+      "topic": "History",
+      "difficulty": 3,
+      "prompt": "Which 1968 North Vietnamese campaign shocked American public opinion?",
+      "code": null,
+      "options": [
+        "The Gulf of Tonkin incident",
+        "Operation Rolling Thunder",
+        "The Battle of Dien Bien Phu",
+        "The Tet Offensive"
+      ],
+      "answer": 3,
+      "explanation": "It was launched during the lunar new year holiday.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.251",
+      "topic": "History",
+      "difficulty": 3,
+      "prompt": "At which 1954 battle did Vietnamese forces defeat the French?",
+      "code": null,
+      "options": [
+        "Dien Bien Phu",
+        "Khe Sanh",
+        "Ia Drang",
+        "Hue"
+      ],
+      "answer": 0,
+      "explanation": "The defeat ended French rule in Indochina.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.252",
+      "topic": "History",
+      "difficulty": 3,
+      "prompt": "Which treaty signed in 1957 created the European Economic Community?",
+      "code": null,
+      "options": [
+        "The Treaty of Paris",
+        "The Treaty of Rome",
+        "The Maastricht Treaty",
+        "The Lisbon Treaty"
+      ],
+      "answer": 1,
+      "explanation": "Six countries signed it.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.253",
+      "topic": "History",
+      "difficulty": 3,
+      "prompt": "Which treaty created the European Union in 1993?",
+      "code": null,
+      "options": [
+        "The Maastricht Treaty",
+        "The Lisbon Treaty",
+        "The Treaty of Nice",
+        "The Treaty of Rome"
+      ],
+      "answer": 0,
+      "explanation": "It was signed in 1992 and took effect in November 1993.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.254",
+      "topic": "History",
+      "difficulty": 3,
+      "prompt": "What was the peaceful 1989 overthrow of communism in Czechoslovakia called?",
+      "code": null,
+      "options": [
+        "The Prague Spring",
+        "The Singing Revolution",
+        "The Carnation Revolution",
+        "The Velvet Revolution"
+      ],
+      "answer": 3,
+      "explanation": "Václav Havel became president.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.255",
+      "topic": "History",
+      "difficulty": 3,
+      "prompt": "What was the 1968 period of reform in Czechoslovakia, crushed by Soviet tanks, called?",
+      "code": null,
+      "options": [
+        "The Velvet Revolution",
+        "The Prague Spring",
+        "The Hungarian Uprising",
+        "The Solidarity movement"
+      ],
+      "answer": 1,
+      "explanation": "Alexander Dubček promised \"socialism with a human face\".",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.256",
+      "topic": "History",
+      "difficulty": 3,
+      "prompt": "Who led Yugoslavia from 1945 until his death in 1980?",
+      "code": null,
+      "options": [
+        "Josip Broz Tito",
+        "Enver Hoxha",
+        "Nicolae Ceaușescu",
+        "Slobodan Milošević"
+      ],
+      "answer": 0,
+      "explanation": "Tito kept Yugoslavia independent of the Soviet bloc.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.257",
+      "topic": "History",
+      "difficulty": 3,
+      "prompt": "Who was the first woman to serve as prime minister of Israel?",
+      "code": null,
+      "options": [
+        "Shulamit Aloni",
+        "Tzipi Livni",
+        "Golda Meir",
+        "Ayelet Shaked"
+      ],
+      "answer": 2,
+      "explanation": "She was prime minister from 1969 to 1974.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.258",
+      "topic": "History",
+      "difficulty": 3,
+      "prompt": "Who was the first woman elected to lead a Muslim-majority country?",
+      "code": null,
+      "options": [
+        "Tansu Çiller",
+        "Khaleda Zia",
+        "Megawati Sukarnoputri",
+        "Benazir Bhutto"
+      ],
+      "answer": 3,
+      "explanation": "She became prime minister of Pakistan in 1988.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.259",
+      "topic": "History",
+      "difficulty": 3,
+      "prompt": "Which leader of the Haitian Revolution was a formerly enslaved man?",
+      "code": null,
+      "options": [
+        "Toussaint Louverture",
+        "Jean-Jacques Dessalines",
+        "Henri Christophe",
+        "Alexandre Pétion"
+      ],
+      "answer": 0,
+      "explanation": "Haiti became independent in 1804.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.260",
+      "topic": "History",
+      "difficulty": 3,
+      "prompt": "Which country became the first independent Black republic, in 1804?",
+      "code": null,
+      "options": [
+        "Ethiopia",
+        "Haiti",
+        "Jamaica",
+        "Liberia"
+      ],
+      "answer": 1,
+      "explanation": "Haiti won independence from France after a slave revolt.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.261",
+      "topic": "History",
+      "difficulty": 3,
+      "prompt": "Which priest's \"Cry of Dolores\" in 1810 began Mexico's fight for independence?",
+      "code": null,
+      "options": [
+        "José María Morelos",
+        "Benito Juárez",
+        "Miguel Hidalgo",
+        "Agustín de Iturbide"
+      ],
+      "answer": 2,
+      "explanation": "Mexicans celebrate it on 16 September.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.262",
+      "topic": "History",
+      "difficulty": 3,
+      "prompt": "In what year did Brazil declare independence from Portugal?",
+      "code": null,
+      "options": [
+        "1808",
+        "1822",
+        "1889",
+        "1910"
+      ],
+      "answer": 1,
+      "explanation": "Prince Pedro declared independence and became Emperor Pedro I.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.263",
+      "topic": "History",
+      "difficulty": 3,
+      "prompt": "Which Argentine general liberated Argentina, Chile and Peru from Spain?",
+      "code": null,
+      "options": [
+        "Bernardo O'Higgins",
+        "Simón Bolívar",
+        "Manuel Belgrano",
+        "José de San Martín"
+      ],
+      "answer": 3,
+      "explanation": "He crossed the Andes with his army in 1817.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.264",
+      "topic": "History",
+      "difficulty": 3,
+      "prompt": "In what year did the First Fleet arrive in Sydney Cove to found a British colony?",
+      "code": null,
+      "options": [
+        "1770",
+        "1788",
+        "1801",
+        "1824"
+      ],
+      "answer": 1,
+      "explanation": "The fleet carried about 1,400 people, many of them convicts.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.265",
+      "topic": "History",
+      "difficulty": 3,
+      "prompt": "In what year did the Australian colonies federate into one country?",
+      "code": null,
+      "options": [
+        "1788",
+        "1850",
+        "1901",
+        "1931"
+      ],
+      "answer": 2,
+      "explanation": "The Commonwealth of Australia began on 1 January 1901.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.266",
+      "topic": "History",
+      "difficulty": 3,
+      "prompt": "Which Dutch navigator was the first European known to land in Australia, in 1606?",
+      "code": null,
+      "options": [
+        "Willem Janszoon",
+        "James Cook",
+        "Abel Tasman",
+        "Dirk Hartog"
+      ],
+      "answer": 0,
+      "explanation": "He charted part of the Cape York Peninsula.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.267",
+      "topic": "History",
+      "difficulty": 3,
+      "prompt": "Which 1832 British law extended voting rights and reformed parliamentary seats?",
+      "code": null,
+      "options": [
+        "The Act of Union",
+        "The Factory Act",
+        "The Corn Laws",
+        "The Great Reform Act"
+      ],
+      "answer": 3,
+      "explanation": "It removed many \"rotten boroughs\".",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.268",
+      "topic": "History",
+      "difficulty": 3,
+      "prompt": "In what year did the British Parliament pass the act abolishing slavery in most of the British Empire?",
+      "code": null,
+      "options": [
+        "1776",
+        "1807",
+        "1833",
+        "1865"
+      ],
+      "answer": 2,
+      "explanation": "The 1807 act had abolished only the slave trade.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.269",
+      "topic": "History",
+      "difficulty": 3,
+      "prompt": "Which amendment to the US Constitution gave women the vote in 1920?",
+      "code": null,
+      "options": [
+        "The 21st Amendment",
+        "The 15th Amendment",
+        "The 13th Amendment",
+        "The 19th Amendment"
+      ],
+      "answer": 3,
+      "explanation": "The 13th Amendment had abolished slavery in 1865.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.270",
+      "topic": "History",
+      "difficulty": 3,
+      "prompt": "Who were the Luddites?",
+      "code": null,
+      "options": [
+        "Workers who smashed machinery that threatened their jobs",
+        "A Victorian religious sect",
+        "Followers of Martin Luther",
+        "A group of early economists"
+      ],
+      "answer": 0,
+      "explanation": "They were active in England from 1811 to 1816.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.271",
+      "topic": "History",
+      "difficulty": 3,
+      "prompt": "Who invented the spinning jenny, a key machine of the Industrial Revolution?",
+      "code": null,
+      "options": [
+        "Samuel Crompton",
+        "James Hargreaves",
+        "Richard Arkwright",
+        "Edmund Cartwright"
+      ],
+      "answer": 1,
+      "explanation": "It let one worker spin several threads at once.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.272",
+      "topic": "History",
+      "difficulty": 3,
+      "prompt": "What was the name of the 19th-century potato famine in Ireland?",
+      "code": null,
+      "options": [
+        "The Hungry Winter",
+        "The Long Hunger",
+        "The Great Famine",
+        "The Black Harvest"
+      ],
+      "answer": 2,
+      "explanation": "About a million people died and another million emigrated.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.273",
+      "topic": "History",
+      "difficulty": 3,
+      "prompt": "Which 1648 treaty recognised the Dutch Republic's independence from Spain?",
+      "code": null,
+      "options": [
+        "The Peace of Münster",
+        "The Treaty of Utrecht",
+        "The Treaty of Tordesillas",
+        "The Union of Utrecht"
+      ],
+      "answer": 0,
+      "explanation": "It ended the Eighty Years' War, as part of the Peace of Westphalia.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.274",
+      "topic": "History",
+      "difficulty": 3,
+      "prompt": "Which 1494 treaty divided newly found lands outside Europe between Spain and Portugal?",
+      "code": null,
+      "options": [
+        "The Treaty of Paris",
+        "The Treaty of Zaragoza",
+        "The Treaty of Utrecht",
+        "The Treaty of Tordesillas"
+      ],
+      "answer": 3,
+      "explanation": "It is why Brazil became Portuguese.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.275",
+      "topic": "History",
+      "difficulty": 3,
+      "prompt": "Which Ottoman sultan conquered Constantinople in 1453?",
+      "code": null,
+      "options": [
+        "Bayezid I",
+        "Suleiman I",
+        "Selim I",
+        "Mehmed II"
+      ],
+      "answer": 3,
+      "explanation": "He was 21 years old at the time.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.276",
+      "topic": "History",
+      "difficulty": 3,
+      "prompt": "At which 1683 siege were the Ottomans turned back from central Europe?",
+      "code": null,
+      "options": [
+        "The Siege of Buda",
+        "The Siege of Vienna",
+        "The Siege of Belgrade",
+        "The Siege of Rhodes"
+      ],
+      "answer": 1,
+      "explanation": "A relief army led by Poland's King Jan III Sobieski broke the siege.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.277",
+      "topic": "History",
+      "difficulty": 3,
+      "prompt": "Which naval battle in 1571 halted Ottoman expansion in the Mediterranean?",
+      "code": null,
+      "options": [
+        "The Battle of Lepanto",
+        "The Battle of Trafalgar",
+        "The Battle of Preveza",
+        "The Battle of Navarino"
+      ],
+      "answer": 0,
+      "explanation": "Miguel de Cervantes was wounded fighting there.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.278",
+      "topic": "History",
+      "difficulty": 3,
+      "prompt": "Which 1919 movement in China protested against the Treaty of Versailles?",
+      "code": null,
+      "options": [
+        "The Boxer Rebellion",
+        "The Long March",
+        "The May Fourth Movement",
+        "The Xinhai Revolution"
+      ],
+      "answer": 2,
+      "explanation": "Students protested the transfer of German territory in China to Japan.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.279",
+      "topic": "History",
+      "difficulty": 3,
+      "prompt": "What did economists call the combination of high inflation and stagnant growth in the 1970s?",
+      "code": null,
+      "options": [
+        "Stagflation",
+        "Depression",
+        "Hyperinflation",
+        "Deflation"
+      ],
+      "answer": 0,
+      "explanation": "Oil price shocks were a major cause.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.280",
+      "topic": "History",
+      "difficulty": 3,
+      "prompt": "In which country did hyperinflation in 1923 make banknotes nearly worthless?",
+      "code": null,
+      "options": [
+        "Italy",
+        "Germany",
+        "Hungary",
+        "Austria"
+      ],
+      "answer": 1,
+      "explanation": "At its peak, prices doubled every few days.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.281",
+      "topic": "History",
+      "difficulty": 3,
+      "prompt": "What was the Bretton Woods system set up in 1944?",
+      "code": null,
+      "options": [
+        "A plan to share gold reserves",
+        "A treaty to end the Second World War",
+        "A system of fixed exchange rates tied to the US dollar",
+        "A European free-trade zone"
+      ],
+      "answer": 2,
+      "explanation": "It also created the IMF and the World Bank.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.282",
+      "topic": "History",
+      "difficulty": 3,
+      "prompt": "Which 2008 event triggered a global financial crisis?",
+      "code": null,
+      "options": [
+        "The fall of the Berlin Wall",
+        "The Asian financial crisis",
+        "The dot-com crash",
+        "The collapse of Lehman Brothers"
+      ],
+      "answer": 3,
+      "explanation": "The US investment bank filed for bankruptcy in September 2008.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.283",
+      "topic": "History",
+      "difficulty": 3,
+      "prompt": "Which 17th-century speculative bubble in the Netherlands involved flower bulbs?",
+      "code": null,
+      "options": [
+        "Tulip mania",
+        "The South Sea Bubble",
+        "The Mississippi Bubble",
+        "Railway mania"
+      ],
+      "answer": 0,
+      "explanation": "Some single bulbs sold for more than a house.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.284",
+      "topic": "History",
+      "difficulty": 1,
+      "prompt": "From which region of France did the Normans who conquered England come?",
+      "code": null,
+      "options": [
+        "Brittany",
+        "Burgundy",
+        "Provence",
+        "Normandy"
+      ],
+      "answer": 3,
+      "explanation": "The Normans were descended from Viking settlers.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.285",
+      "topic": "History",
+      "difficulty": 1,
+      "prompt": "Which British admiral was killed while winning the Battle of Trafalgar in 1805?",
+      "code": null,
+      "options": [
+        "John Jellicoe",
+        "Horatio Nelson",
+        "Francis Drake",
+        "Walter Raleigh"
+      ],
+      "answer": 1,
+      "explanation": "His flagship was HMS Victory.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.286",
+      "topic": "History",
+      "difficulty": 2,
+      "prompt": "Which Roman emperor ordered a wall built across northern Britain in AD 122?",
+      "code": null,
+      "options": [
+        "Claudius",
+        "Antoninus Pius",
+        "Hadrian",
+        "Trajan"
+      ],
+      "answer": 2,
+      "explanation": "Antoninus Pius later built a second wall further north.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.287",
+      "topic": "History",
+      "difficulty": 2,
+      "prompt": "Which dynasty ruled Austria from Vienna for over 600 years?",
+      "code": null,
+      "options": [
+        "The Hohenzollerns",
+        "The Romanovs",
+        "The Habsburgs",
+        "The Bourbons"
+      ],
+      "answer": 2,
+      "explanation": "The Habsburg monarchy ended in 1918.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.288",
+      "topic": "History",
+      "difficulty": 2,
+      "prompt": "Which 1979 revolution overthrew the Shah of Iran?",
+      "code": null,
+      "options": [
+        "The White Revolution",
+        "The Arab Spring",
+        "The Green Movement",
+        "The Iranian Revolution"
+      ],
+      "answer": 3,
+      "explanation": "Ayatollah Khomeini returned from exile to lead the new Islamic Republic.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.289",
+      "topic": "History",
+      "difficulty": 3,
+      "prompt": "Which nephew of Napoleon ruled France as emperor from 1852 to 1870?",
+      "code": null,
+      "options": [
+        "Charles X",
+        "Napoleon III",
+        "Louis Philippe",
+        "Napoleon II"
+      ],
+      "answer": 1,
+      "explanation": "His reign ended after defeat in the Franco-Prussian War.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.290",
+      "topic": "History",
+      "difficulty": 3,
+      "prompt": "Which Mongol khanate dominated the Russian principalities for over two centuries?",
+      "code": null,
+      "options": [
+        "The Golden Horde",
+        "The Chagatai Khanate",
+        "The Yuan dynasty",
+        "The Ilkhanate"
+      ],
+      "answer": 0,
+      "explanation": "Its rule over Russia ended in 1480.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.291",
+      "topic": "History",
+      "difficulty": 3,
+      "prompt": "Which monarchs completed the Reconquista by capturing Granada in 1492?",
+      "code": null,
+      "options": [
+        "Ferdinand and Isabella",
+        "Charles V and Isabella of Portugal",
+        "Philip II and Mary I",
+        "Alfonso X and Violant"
+      ],
+      "answer": 0,
+      "explanation": "Their marriage united the crowns of Aragon and Castile.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.292",
+      "topic": "History",
+      "difficulty": 3,
+      "prompt": "Which Holy Roman Emperor stood barefoot in the snow at Canossa in 1077 to seek the Pope's forgiveness?",
+      "code": null,
+      "options": [
+        "Otto I",
+        "Frederick Barbarossa",
+        "Henry IV",
+        "Charles V"
+      ],
+      "answer": 2,
+      "explanation": "He had been excommunicated by Pope Gregory VII.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.293",
+      "topic": "History",
+      "difficulty": 3,
+      "prompt": "Which English king was forced by his barons to seal Magna Carta?",
+      "code": null,
+      "options": [
+        "Edward I",
+        "Henry II",
+        "Richard I",
+        "King John"
+      ],
+      "answer": 3,
+      "explanation": "He sealed it at Runnymede in June 1215.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.294",
+      "topic": "History",
+      "difficulty": 3,
+      "prompt": "In which Indian city did British troops carry out the Jallianwala Bagh massacre in 1919?",
+      "code": null,
+      "options": [
+        "Kolkata",
+        "Amritsar",
+        "Delhi",
+        "Lucknow"
+      ],
+      "answer": 1,
+      "explanation": "Soldiers fired on an unarmed crowd, killing hundreds.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.295",
+      "topic": "History",
+      "difficulty": 3,
+      "prompt": "Which 1918 treaty took Soviet Russia out of the First World War?",
+      "code": null,
+      "options": [
+        "The Treaty of Versailles",
+        "The Treaty of Trianon",
+        "The Treaty of Rapallo",
+        "The Treaty of Brest-Litovsk"
+      ],
+      "answer": 3,
+      "explanation": "Russia gave up large territories, including Ukraine and the Baltic lands.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.296",
+      "topic": "History",
+      "difficulty": 3,
+      "prompt": "Which Soviet leader denounced Stalin in a \"secret speech\" in 1956?",
+      "code": null,
+      "options": [
+        "Leonid Brezhnev",
+        "Vyacheslav Molotov",
+        "Nikita Khrushchev",
+        "Georgy Malenkov"
+      ],
+      "answer": 2,
+      "explanation": "The speech began a period known as de-Stalinisation.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.297",
+      "topic": "History",
+      "difficulty": 3,
+      "prompt": "Which country did the Soviet Union invade in December 1979?",
+      "code": null,
+      "options": [
+        "Afghanistan",
+        "Hungary",
+        "Czechoslovakia",
+        "Poland"
+      ],
+      "answer": 0,
+      "explanation": "Soviet troops stayed for nearly ten years.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.298",
+      "topic": "History",
+      "difficulty": 3,
+      "prompt": "What was the 1991 US-led military operation to drive Iraq out of Kuwait called?",
+      "code": null,
+      "options": [
+        "Operation Iraqi Freedom",
+        "Operation Desert Storm",
+        "Operation Enduring Freedom",
+        "Operation Restore Hope"
+      ],
+      "answer": 1,
+      "explanation": "Iraq had invaded Kuwait in August 1990.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.299",
+      "topic": "History",
+      "difficulty": 3,
+      "prompt": "Which Byzantine emperor built the great church of Hagia Sophia, completed in 537?",
+      "code": null,
+      "options": [
+        "Justinian I",
+        "Theodosius II",
+        "Constantine I",
+        "Basil II"
+      ],
+      "answer": 0,
+      "explanation": "Its dome was the largest in the world for nearly a thousand years.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.300",
+      "topic": "History",
+      "difficulty": 3,
+      "prompt": "Which Frankish leader halted an Umayyad army at the Battle of Tours in 732?",
+      "code": null,
+      "options": [
+        "Pepin the Short",
+        "Clovis I",
+        "Charles Martel",
+        "Charlemagne"
+      ],
+      "answer": 2,
+      "explanation": "He was Charlemagne's grandfather.",
       "tags": [
         "history"
       ],

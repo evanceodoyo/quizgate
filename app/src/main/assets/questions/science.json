@@ -1,7 +1,7 @@
 {
   "formatVersion": 1,
   "deckId": "science",
-  "deckVersion": 1,
+  "deckVersion": 2,
   "category": {
     "id": "science",
     "name": "Science and technology",
@@ -573,6 +573,5136 @@
       ],
       "answer": 1,
       "explanation": "Mendeleev left gaps for elements not yet discovered and correctly predicted their properties.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.031",
+      "topic": "Science and technology",
+      "difficulty": 1,
+      "prompt": "What is the chemical symbol for oxygen?",
+      "code": null,
+      "options": [
+        "Ox",
+        "Og",
+        "O",
+        "Om"
+      ],
+      "answer": 2,
+      "explanation": "Oxygen is element number 8.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.032",
+      "topic": "Science and technology",
+      "difficulty": 1,
+      "prompt": "What is the chemical symbol for iron?",
+      "code": null,
+      "options": [
+        "Fe",
+        "I",
+        "Ir",
+        "In"
+      ],
+      "answer": 0,
+      "explanation": "Fe comes from ferrum, the Latin word for iron.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.033",
+      "topic": "Science and technology",
+      "difficulty": 1,
+      "prompt": "What is the chemical symbol for silver?",
+      "code": null,
+      "options": [
+        "Si",
+        "Ag",
+        "Sl",
+        "Sv"
+      ],
+      "answer": 1,
+      "explanation": "Ag comes from argentum, the Latin word for silver.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.034",
+      "topic": "Science and technology",
+      "difficulty": 1,
+      "prompt": "What is the chemical symbol for sodium?",
+      "code": null,
+      "options": [
+        "S",
+        "Sd",
+        "So",
+        "Na"
+      ],
+      "answer": 3,
+      "explanation": "Na comes from natrium, the Latin name.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.035",
+      "topic": "Science and technology",
+      "difficulty": 1,
+      "prompt": "What is the chemical symbol for carbon?",
+      "code": null,
+      "options": [
+        "Cr",
+        "Cb",
+        "Ca",
+        "C"
+      ],
+      "answer": 3,
+      "explanation": "Ca is calcium and Cr is chromium.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.036",
+      "topic": "Science and technology",
+      "difficulty": 1,
+      "prompt": "Which gas makes party balloons float?",
+      "code": null,
+      "options": [
+        "Oxygen",
+        "Nitrogen",
+        "Helium",
+        "Hydrogen"
+      ],
+      "answer": 2,
+      "explanation": "Helium is lighter than air and does not burn.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.037",
+      "topic": "Science and technology",
+      "difficulty": 1,
+      "prompt": "Which gas do we need to breathe to stay alive?",
+      "code": null,
+      "options": [
+        "Oxygen",
+        "Nitrogen",
+        "Carbon dioxide",
+        "Helium"
+      ],
+      "answer": 0,
+      "explanation": "Our cells use oxygen to release energy from food.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.038",
+      "topic": "Science and technology",
+      "difficulty": 1,
+      "prompt": "Which gas do humans breathe out as a waste product?",
+      "code": null,
+      "options": [
+        "Methane",
+        "Carbon dioxide",
+        "Oxygen",
+        "Hydrogen"
+      ],
+      "answer": 1,
+      "explanation": "It is made when cells break down glucose for energy.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.039",
+      "topic": "Science and technology",
+      "difficulty": 1,
+      "prompt": "Which metal is liquid at room temperature?",
+      "code": null,
+      "options": [
+        "Mercury",
+        "Aluminium",
+        "Lead",
+        "Tin"
+      ],
+      "answer": 0,
+      "explanation": "Mercury melts at about −39 °C.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.040",
+      "topic": "Science and technology",
+      "difficulty": 1,
+      "prompt": "What is rust?",
+      "code": null,
+      "options": [
+        "Aluminium oxide",
+        "Carbon dust",
+        "Iron oxide",
+        "Copper sulfate"
+      ],
+      "answer": 2,
+      "explanation": "Iron rusts when it reacts with oxygen and water.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.041",
+      "topic": "Science and technology",
+      "difficulty": 1,
+      "prompt": "At what temperature does pure water freeze at sea level?",
+      "code": null,
+      "options": [
+        "32 °C",
+        "4 °C",
+        "−10 °C",
+        "0 °C"
+      ],
+      "answer": 3,
+      "explanation": "That is 32 °F on the Fahrenheit scale.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.042",
+      "topic": "Science and technology",
+      "difficulty": 1,
+      "prompt": "What is the change from liquid to gas called?",
+      "code": null,
+      "options": [
+        "Freezing",
+        "Evaporation",
+        "Melting",
+        "Condensation"
+      ],
+      "answer": 1,
+      "explanation": "Boiling is rapid evaporation throughout the liquid.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.043",
+      "topic": "Science and technology",
+      "difficulty": 1,
+      "prompt": "What is the change from gas to liquid called?",
+      "code": null,
+      "options": [
+        "Melting",
+        "Condensation",
+        "Sublimation",
+        "Evaporation"
+      ],
+      "answer": 1,
+      "explanation": "Dew forms when water vapour condenses on cool surfaces.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.044",
+      "topic": "Science and technology",
+      "difficulty": 1,
+      "prompt": "Does an acid have a pH above or below 7?",
+      "code": null,
+      "options": [
+        "Above 7",
+        "Exactly 7",
+        "Below 7",
+        "Above 14"
+      ],
+      "answer": 2,
+      "explanation": "Lower pH means more acidic; lemon juice is about pH 2.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.045",
+      "topic": "Science and technology",
+      "difficulty": 1,
+      "prompt": "Which travels faster: light or sound?",
+      "code": null,
+      "options": [
+        "Sound",
+        "They travel at the same speed",
+        "It depends on the weather",
+        "Light"
+      ],
+      "answer": 3,
+      "explanation": "That is why you see lightning before you hear thunder.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.046",
+      "topic": "Science and technology",
+      "difficulty": 1,
+      "prompt": "What instrument measures temperature?",
+      "code": null,
+      "options": [
+        "A thermometer",
+        "A hygrometer",
+        "A barometer",
+        "A speedometer"
+      ],
+      "answer": 0,
+      "explanation": "Thermo- comes from the Greek for heat.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.047",
+      "topic": "Science and technology",
+      "difficulty": 1,
+      "prompt": "What happens when the north poles of two magnets are brought together?",
+      "code": null,
+      "options": [
+        "They push apart",
+        "They lose their magnetism",
+        "They pull together",
+        "Nothing happens"
+      ],
+      "answer": 0,
+      "explanation": "Like poles repel and opposite poles attract.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.048",
+      "topic": "Science and technology",
+      "difficulty": 1,
+      "prompt": "Which of these metals is strongly attracted to a magnet?",
+      "code": null,
+      "options": [
+        "Aluminium",
+        "Iron",
+        "Copper",
+        "Gold"
+      ],
+      "answer": 1,
+      "explanation": "Iron, nickel and cobalt are magnetic.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.049",
+      "topic": "Science and technology",
+      "difficulty": 1,
+      "prompt": "How many colours are traditionally named in a rainbow?",
+      "code": null,
+      "options": [
+        "5",
+        "6",
+        "7",
+        "9"
+      ],
+      "answer": 2,
+      "explanation": "Red, orange, yellow, green, blue, indigo and violet.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.050",
+      "topic": "Science and technology",
+      "difficulty": 1,
+      "prompt": "What splits white light into a spectrum of colours?",
+      "code": null,
+      "options": [
+        "A mirror",
+        "A thermometer",
+        "A magnet",
+        "A prism"
+      ],
+      "answer": 3,
+      "explanation": "Each colour bends by a different amount as it passes through.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.051",
+      "topic": "Science and technology",
+      "difficulty": 1,
+      "prompt": "Which scientist is famous for describing gravity after watching an apple fall?",
+      "code": null,
+      "options": [
+        "Charles Darwin",
+        "Isaac Newton",
+        "Galileo Galilei",
+        "Albert Einstein"
+      ],
+      "answer": 1,
+      "explanation": "The apple story comes from Newton's own later recollection.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.052",
+      "topic": "Science and technology",
+      "difficulty": 1,
+      "prompt": "What is the unit of power, named after the steam engine pioneer James Watt?",
+      "code": null,
+      "options": [
+        "The watt",
+        "The volt",
+        "The joule",
+        "The ohm"
+      ],
+      "answer": 0,
+      "explanation": "One watt is one joule per second.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.053",
+      "topic": "Science and technology",
+      "difficulty": 1,
+      "prompt": "What unit is used to measure electrical voltage?",
+      "code": null,
+      "options": [
+        "The amp",
+        "The watt",
+        "The ohm",
+        "The volt"
+      ],
+      "answer": 3,
+      "explanation": "Mains electricity is about 230 volts in Europe and 120 volts in North America.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.054",
+      "topic": "Science and technology",
+      "difficulty": 1,
+      "prompt": "Who co-founded Microsoft with Paul Allen in 1975?",
+      "code": null,
+      "options": [
+        "Larry Page",
+        "Mark Zuckerberg",
+        "Bill Gates",
+        "Steve Jobs"
+      ],
+      "answer": 2,
+      "explanation": "Microsoft's first big product was a version of BASIC.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.055",
+      "topic": "Science and technology",
+      "difficulty": 1,
+      "prompt": "Who co-founded Apple with Steve Wozniak and Ronald Wayne in 1976?",
+      "code": null,
+      "options": [
+        "Jeff Bezos",
+        "Steve Jobs",
+        "Bill Gates",
+        "Larry Ellison"
+      ],
+      "answer": 1,
+      "explanation": "Apple started in the Jobs family garage.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.056",
+      "topic": "Science and technology",
+      "difficulty": 1,
+      "prompt": "Which company makes the iPhone?",
+      "code": null,
+      "options": [
+        "Microsoft",
+        "Samsung",
+        "Google",
+        "Apple"
+      ],
+      "answer": 3,
+      "explanation": "The first iPhone went on sale in 2007.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.057",
+      "topic": "Science and technology",
+      "difficulty": 1,
+      "prompt": "Which company develops the Android operating system?",
+      "code": null,
+      "options": [
+        "Google",
+        "Microsoft",
+        "Samsung",
+        "Apple"
+      ],
+      "answer": 0,
+      "explanation": "Android is based on the Linux kernel.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.058",
+      "topic": "Science and technology",
+      "difficulty": 1,
+      "prompt": "Which company makes the Windows operating system?",
+      "code": null,
+      "options": [
+        "Intel",
+        "Apple",
+        "Microsoft",
+        "IBM"
+      ],
+      "answer": 2,
+      "explanation": "Windows 1.0 was released in 1985.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.059",
+      "topic": "Science and technology",
+      "difficulty": 1,
+      "prompt": "Who is usually credited with inventing the telephone in 1876?",
+      "code": null,
+      "options": [
+        "Alexander Graham Bell",
+        "Guglielmo Marconi",
+        "Nikola Tesla",
+        "Thomas Edison"
+      ],
+      "answer": 0,
+      "explanation": "Bell received the first US patent for the telephone.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.060",
+      "topic": "Science and technology",
+      "difficulty": 1,
+      "prompt": "Which inventor is famous for a practical electric light bulb in 1879?",
+      "code": null,
+      "options": [
+        "Alexander Graham Bell",
+        "Nikola Tesla",
+        "Thomas Edison",
+        "Michael Faraday"
+      ],
+      "answer": 2,
+      "explanation": "Others had made bulbs before, but Edison's lasted long enough to sell.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.061",
+      "topic": "Science and technology",
+      "difficulty": 1,
+      "prompt": "What does \"AI\" stand for in technology?",
+      "code": null,
+      "options": [
+        "Automatic input",
+        "Advanced internet",
+        "Analogue interface",
+        "Artificial intelligence"
+      ],
+      "answer": 3,
+      "explanation": "AI covers systems that perform tasks that usually need human intelligence.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.062",
+      "topic": "Science and technology",
+      "difficulty": 1,
+      "prompt": "What does GPS stand for?",
+      "code": null,
+      "options": [
+        "Global Phone Signal",
+        "Global Positioning System",
+        "General Purpose Satellite",
+        "Geographic Point Service"
+      ],
+      "answer": 1,
+      "explanation": "GPS uses signals from satellites to work out your position.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.063",
+      "topic": "Science and technology",
+      "difficulty": 1,
+      "prompt": "What number system do computers use internally, with only 0 and 1?",
+      "code": null,
+      "options": [
+        "Roman numerals",
+        "Decimal",
+        "Hexadecimal",
+        "Binary"
+      ],
+      "answer": 3,
+      "explanation": "Each binary digit is called a bit.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.064",
+      "topic": "Science and technology",
+      "difficulty": 1,
+      "prompt": "What is the common keyboard layout named after its first six letters?",
+      "code": null,
+      "options": [
+        "ASDFGH",
+        "QWERTY",
+        "AZERTY",
+        "DVORAK"
+      ],
+      "answer": 1,
+      "explanation": "It was designed for typewriters in the 1870s.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.065",
+      "topic": "Science and technology",
+      "difficulty": 1,
+      "prompt": "About how many megabytes are in a gigabyte?",
+      "code": null,
+      "options": [
+        "10",
+        "100",
+        "1,000",
+        "1,000,000"
+      ],
+      "answer": 2,
+      "explanation": "In binary units, a gibibyte is 1,024 mebibytes.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.066",
+      "topic": "Science and technology",
+      "difficulty": 1,
+      "prompt": "What is the outermost solid layer of the Earth called?",
+      "code": null,
+      "options": [
+        "The crust",
+        "The mantle",
+        "The core",
+        "The atmosphere"
+      ],
+      "answer": 0,
+      "explanation": "The crust is thinnest under the oceans.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.067",
+      "topic": "Science and technology",
+      "difficulty": 1,
+      "prompt": "What is the centre of the Earth called?",
+      "code": null,
+      "options": [
+        "The core",
+        "The mantle",
+        "The lithosphere",
+        "The crust"
+      ],
+      "answer": 0,
+      "explanation": "The inner core is solid iron and nickel.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.068",
+      "topic": "Science and technology",
+      "difficulty": 1,
+      "prompt": "What is molten rock beneath the Earth's surface called?",
+      "code": null,
+      "options": [
+        "Lava",
+        "Basalt",
+        "Granite",
+        "Magma"
+      ],
+      "answer": 3,
+      "explanation": "Once it erupts onto the surface it is called lava.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.069",
+      "topic": "Science and technology",
+      "difficulty": 1,
+      "prompt": "Which layer of the atmosphere protects us from most of the Sun's ultraviolet rays?",
+      "code": null,
+      "options": [
+        "The ionosphere",
+        "The ozone layer",
+        "The troposphere",
+        "The magnetosphere"
+      ],
+      "answer": 1,
+      "explanation": "Ozone is a form of oxygen with three atoms.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.070",
+      "topic": "Science and technology",
+      "difficulty": 1,
+      "prompt": "Which scale is commonly used to describe the size of earthquakes?",
+      "code": null,
+      "options": [
+        "The pH scale",
+        "The Kelvin scale",
+        "The magnitude (Richter) scale",
+        "The Beaufort scale"
+      ],
+      "answer": 2,
+      "explanation": "Scientists now mostly use the moment magnitude scale.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.071",
+      "topic": "Science and technology",
+      "difficulty": 1,
+      "prompt": "What are clouds mostly made of?",
+      "code": null,
+      "options": [
+        "Water vapour gas only",
+        "Dust",
+        "Tiny water droplets or ice crystals",
+        "Smoke"
+      ],
+      "answer": 2,
+      "explanation": "Water vapour itself is invisible; clouds form when it condenses.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.072",
+      "topic": "Science and technology",
+      "difficulty": 1,
+      "prompt": "Which of these is a renewable source of energy?",
+      "code": null,
+      "options": [
+        "Coal",
+        "Oil",
+        "Natural gas",
+        "Solar power"
+      ],
+      "answer": 3,
+      "explanation": "Renewable sources are not used up.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.073",
+      "topic": "Science and technology",
+      "difficulty": 1,
+      "prompt": "Which of these is a fossil fuel?",
+      "code": null,
+      "options": [
+        "Wood",
+        "Coal",
+        "Uranium",
+        "Wind"
+      ],
+      "answer": 1,
+      "explanation": "Coal formed from ancient plants buried for millions of years.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.074",
+      "topic": "Science and technology",
+      "difficulty": 1,
+      "prompt": "What type of energy does a battery store?",
+      "code": null,
+      "options": [
+        "Chemical energy",
+        "Heat energy",
+        "Sound energy",
+        "Nuclear energy"
+      ],
+      "answer": 0,
+      "explanation": "It turns chemical energy into electricity when used.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.075",
+      "topic": "Science and technology",
+      "difficulty": 1,
+      "prompt": "What is glass mainly made from?",
+      "code": null,
+      "options": [
+        "Clay",
+        "Salt",
+        "Limestone only",
+        "Sand"
+      ],
+      "answer": 3,
+      "explanation": "Sand is mostly silica, which melts at high temperature.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.076",
+      "topic": "Science and technology",
+      "difficulty": 1,
+      "prompt": "Which metal is mixed with carbon to make steel?",
+      "code": null,
+      "options": [
+        "Copper",
+        "Aluminium",
+        "Iron",
+        "Tin"
+      ],
+      "answer": 2,
+      "explanation": "Steel is stronger and less brittle than pure iron.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.077",
+      "topic": "Science and technology",
+      "difficulty": 1,
+      "prompt": "What is plastic usually made from?",
+      "code": null,
+      "options": [
+        "Oil and natural gas",
+        "Rock salt",
+        "Wood pulp",
+        "Sand"
+      ],
+      "answer": 0,
+      "explanation": "Most plastics are made from chemicals refined from fossil fuels.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.078",
+      "topic": "Science and technology",
+      "difficulty": 1,
+      "prompt": "Which simple machine is a ramp?",
+      "code": null,
+      "options": [
+        "A wheel and axle",
+        "An inclined plane",
+        "A pulley",
+        "A lever"
+      ],
+      "answer": 1,
+      "explanation": "A ramp lets you lift a load with less force over a longer distance.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.079",
+      "topic": "Science and technology",
+      "difficulty": 1,
+      "prompt": "Which simple machine is a seesaw an example of?",
+      "code": null,
+      "options": [
+        "A screw",
+        "A wedge",
+        "A pulley",
+        "A lever"
+      ],
+      "answer": 3,
+      "explanation": "A lever turns about a fixed point called the fulcrum.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.080",
+      "topic": "Science and technology",
+      "difficulty": 1,
+      "prompt": "What is the force that slows down two surfaces rubbing together?",
+      "code": null,
+      "options": [
+        "Friction",
+        "Magnetism",
+        "Inertia",
+        "Gravity"
+      ],
+      "answer": 0,
+      "explanation": "Friction also produces heat.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.081",
+      "topic": "Science and technology",
+      "difficulty": 1,
+      "prompt": "What do we call the amount of matter in an object?",
+      "code": null,
+      "options": [
+        "Density",
+        "Volume",
+        "Mass",
+        "Weight"
+      ],
+      "answer": 2,
+      "explanation": "Weight is the force of gravity acting on that mass.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.082",
+      "topic": "Science and technology",
+      "difficulty": 1,
+      "prompt": "Sound cannot travel through which of these?",
+      "code": null,
+      "options": [
+        "Water",
+        "A vacuum",
+        "Steel",
+        "Air"
+      ],
+      "answer": 1,
+      "explanation": "Sound needs a medium, such as air, to travel through.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.083",
+      "topic": "Science and technology",
+      "difficulty": 1,
+      "prompt": "Which part of an atom has a positive charge?",
+      "code": null,
+      "options": [
+        "The neutron",
+        "The photon",
+        "The proton",
+        "The electron"
+      ],
+      "answer": 2,
+      "explanation": "Protons are found in the nucleus.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.084",
+      "topic": "Science and technology",
+      "difficulty": 1,
+      "prompt": "What is the centre of an atom called?",
+      "code": null,
+      "options": [
+        "The orbit",
+        "The nucleus",
+        "The shell",
+        "The electron cloud"
+      ],
+      "answer": 1,
+      "explanation": "The nucleus holds protons and neutrons.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.085",
+      "topic": "Science and technology",
+      "difficulty": 1,
+      "prompt": "What is H2O commonly called?",
+      "code": null,
+      "options": [
+        "Water",
+        "Ammonia",
+        "Hydrogen peroxide",
+        "Salt"
+      ],
+      "answer": 0,
+      "explanation": "Hydrogen peroxide is H2O2.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.086",
+      "topic": "Science and technology",
+      "difficulty": 1,
+      "prompt": "What is the common name of sodium chloride?",
+      "code": null,
+      "options": [
+        "Baking soda",
+        "Chalk",
+        "Bleach",
+        "Table salt"
+      ],
+      "answer": 3,
+      "explanation": "Its formula is NaCl.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.087",
+      "topic": "Science and technology",
+      "difficulty": 1,
+      "prompt": "What is the common name for sodium bicarbonate?",
+      "code": null,
+      "options": [
+        "Table salt",
+        "Vinegar",
+        "Baking soda",
+        "Washing soda"
+      ],
+      "answer": 2,
+      "explanation": "It releases carbon dioxide, which helps cakes rise.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.088",
+      "topic": "Science and technology",
+      "difficulty": 1,
+      "prompt": "What is the main acid in vinegar?",
+      "code": null,
+      "options": [
+        "Acetic acid",
+        "Sulfuric acid",
+        "Hydrochloric acid",
+        "Citric acid"
+      ],
+      "answer": 0,
+      "explanation": "Vinegar is usually about 4 to 8% acetic acid.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.089",
+      "topic": "Science and technology",
+      "difficulty": 1,
+      "prompt": "Which acid is found in lemons and oranges?",
+      "code": null,
+      "options": [
+        "Acetic acid",
+        "Citric acid",
+        "Lactic acid",
+        "Sulfuric acid"
+      ],
+      "answer": 1,
+      "explanation": "It gives citrus fruit its sour taste.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.090",
+      "topic": "Science and technology",
+      "difficulty": 1,
+      "prompt": "What do we call a substance made of only one type of atom?",
+      "code": null,
+      "options": [
+        "A solution",
+        "A mixture",
+        "A compound",
+        "An element"
+      ],
+      "answer": 3,
+      "explanation": "There are 118 known elements.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.091",
+      "topic": "Science and technology",
+      "difficulty": 1,
+      "prompt": "Which scientist developed the theory of evolution by natural selection?",
+      "code": null,
+      "options": [
+        "Charles Darwin",
+        "Isaac Newton",
+        "Louis Pasteur",
+        "Gregor Mendel"
+      ],
+      "answer": 0,
+      "explanation": "He published On the Origin of Species in 1859.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.092",
+      "topic": "Science and technology",
+      "difficulty": 1,
+      "prompt": "Which scientist created the first vaccine, against smallpox, in 1796?",
+      "code": null,
+      "options": [
+        "Alexander Fleming",
+        "Edward Jenner",
+        "Jonas Salk",
+        "Louis Pasteur"
+      ],
+      "answer": 1,
+      "explanation": "He used material from cowpox sores.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.093",
+      "topic": "Science and technology",
+      "difficulty": 1,
+      "prompt": "What does a microscope do?",
+      "code": null,
+      "options": [
+        "Measures temperature",
+        "Measures air pressure",
+        "Makes small things look bigger",
+        "Makes distant things look closer"
+      ],
+      "answer": 2,
+      "explanation": "Microscopes reveal cells and microbes.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.094",
+      "topic": "Science and technology",
+      "difficulty": 1,
+      "prompt": "What does a telescope do?",
+      "code": null,
+      "options": [
+        "Makes tiny things look bigger",
+        "Measures earthquakes",
+        "Measures wind speed",
+        "Makes distant things look closer"
+      ],
+      "answer": 3,
+      "explanation": "Galileo used a telescope to study the night sky in 1609.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.095",
+      "topic": "Science and technology",
+      "difficulty": 1,
+      "prompt": "What does URL stand for?",
+      "code": null,
+      "options": [
+        "Universal Remote Link",
+        "Unified Routing Layer",
+        "Uniform Resource Locator",
+        "User Registration List"
+      ],
+      "answer": 2,
+      "explanation": "A URL is the address of a resource on the web.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.096",
+      "topic": "Science and technology",
+      "difficulty": 1,
+      "prompt": "What is a small program that runs on a phone usually called?",
+      "code": null,
+      "options": [
+        "A server",
+        "An app",
+        "A chip",
+        "A widget only"
+      ],
+      "answer": 1,
+      "explanation": "App is short for application.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.097",
+      "topic": "Science and technology",
+      "difficulty": 1,
+      "prompt": "What does \"email\" stand for?",
+      "code": null,
+      "options": [
+        "Encoded mail",
+        "External mail",
+        "Express mail",
+        "Electronic mail"
+      ],
+      "answer": 3,
+      "explanation": "The first network email was sent in 1971.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.098",
+      "topic": "Science and technology",
+      "difficulty": 1,
+      "prompt": "Which symbol separates the user name and the domain in an email address?",
+      "code": null,
+      "options": [
+        "@",
+        "#",
+        "&",
+        "%"
+      ],
+      "answer": 0,
+      "explanation": "The @ is read as \"at\".",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.099",
+      "topic": "Science and technology",
+      "difficulty": 1,
+      "prompt": "What is the physical part of a computer, as opposed to software, called?",
+      "code": null,
+      "options": [
+        "Middleware",
+        "Shareware",
+        "Firmware",
+        "Hardware"
+      ],
+      "answer": 3,
+      "explanation": "Hardware includes the processor, memory and screen.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.100",
+      "topic": "Science and technology",
+      "difficulty": 1,
+      "prompt": "What is a computer's main long-term storage that keeps data when the power is off?",
+      "code": null,
+      "options": [
+        "The CPU cache",
+        "The storage drive (hard disk or SSD)",
+        "RAM",
+        "The monitor"
+      ],
+      "answer": 1,
+      "explanation": "RAM loses its contents when the power is off.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.101",
+      "topic": "Science and technology",
+      "difficulty": 1,
+      "prompt": "What is the smallest unit of a digital image on a screen?",
+      "code": null,
+      "options": [
+        "A pixel",
+        "A bit",
+        "A frame",
+        "A byte"
+      ],
+      "answer": 0,
+      "explanation": "Pixel is short for \"picture element\".",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.102",
+      "topic": "Science and technology",
+      "difficulty": 1,
+      "prompt": "What does LED stand for?",
+      "code": null,
+      "options": [
+        "Low energy display",
+        "Laser emission diode",
+        "Light-emitting diode",
+        "Liquid electric device"
+      ],
+      "answer": 2,
+      "explanation": "LEDs use far less energy than old filament bulbs.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.103",
+      "topic": "Science and technology",
+      "difficulty": 1,
+      "prompt": "Which wireless technology connects headphones to phones over short distances and is named after a Danish king?",
+      "code": null,
+      "options": [
+        "Bluetooth",
+        "NFC",
+        "Infrared",
+        "Wi-Fi"
+      ],
+      "answer": 0,
+      "explanation": "It is named after Harald \"Bluetooth\" Gormsson.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.104",
+      "topic": "Science and technology",
+      "difficulty": 1,
+      "prompt": "What is \"phishing\"?",
+      "code": null,
+      "options": [
+        "A way to speed up the internet",
+        "A type of computer virus that deletes files",
+        "A method of backing up data",
+        "Tricking people into giving away passwords or details"
+      ],
+      "answer": 3,
+      "explanation": "Phishing emails often pretend to come from banks or well-known companies.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.105",
+      "topic": "Science and technology",
+      "difficulty": 1,
+      "prompt": "What do we call software whose source code anyone can read and change?",
+      "code": null,
+      "options": [
+        "Freeware only",
+        "Malware",
+        "Open source",
+        "Proprietary software"
+      ],
+      "answer": 2,
+      "explanation": "Linux and Firefox are open-source projects.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.106",
+      "topic": "Science and technology",
+      "difficulty": 1,
+      "prompt": "What do we call software designed to harm or exploit a computer?",
+      "code": null,
+      "options": [
+        "Middleware",
+        "Malware",
+        "Shareware",
+        "Firmware"
+      ],
+      "answer": 1,
+      "explanation": "Viruses, worms and ransomware are all malware.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.107",
+      "topic": "Science and technology",
+      "difficulty": 1,
+      "prompt": "What does the \"S\" in HTTPS stand for?",
+      "code": null,
+      "options": [
+        "Standard",
+        "Secure",
+        "Server",
+        "Speed"
+      ],
+      "answer": 1,
+      "explanation": "HTTPS encrypts the data sent between your browser and a website.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.108",
+      "topic": "Science and technology",
+      "difficulty": 1,
+      "prompt": "Which device changes alternating current from one voltage to another?",
+      "code": null,
+      "options": [
+        "A diode",
+        "A capacitor",
+        "A transformer",
+        "A resistor"
+      ],
+      "answer": 2,
+      "explanation": "Transformers are used throughout the power grid.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.109",
+      "topic": "Science and technology",
+      "difficulty": 1,
+      "prompt": "What do solar panels turn sunlight into?",
+      "code": null,
+      "options": [
+        "Wind",
+        "Sound",
+        "Heat only",
+        "Electricity"
+      ],
+      "answer": 3,
+      "explanation": "They use photovoltaic cells, usually made of silicon.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.110",
+      "topic": "Science and technology",
+      "difficulty": 1,
+      "prompt": "What does a wind turbine turn the wind's energy into?",
+      "code": null,
+      "options": [
+        "Electricity",
+        "Fuel",
+        "Heat",
+        "Light"
+      ],
+      "answer": 0,
+      "explanation": "The spinning blades drive a generator.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.111",
+      "topic": "Science and technology",
+      "difficulty": 1,
+      "prompt": "Which instrument measures air pressure and helps forecast weather?",
+      "code": null,
+      "options": [
+        "A barometer",
+        "A seismometer",
+        "An anemometer",
+        "A thermometer"
+      ],
+      "answer": 0,
+      "explanation": "Falling pressure often means bad weather is coming.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.112",
+      "topic": "Science and technology",
+      "difficulty": 1,
+      "prompt": "What is the name for the movement of water between the sea, air and land?",
+      "code": null,
+      "options": [
+        "The rock cycle",
+        "The carbon cycle",
+        "The tidal cycle",
+        "The water cycle"
+      ],
+      "answer": 3,
+      "explanation": "It includes evaporation, condensation and precipitation.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.113",
+      "topic": "Science and technology",
+      "difficulty": 1,
+      "prompt": "Which inventor gave his name to a famous set of prizes?",
+      "code": null,
+      "options": [
+        "Henry Ford",
+        "Alfred Nobel",
+        "Nikola Tesla",
+        "Thomas Edison"
+      ],
+      "answer": 1,
+      "explanation": "Nobel made his fortune from inventing dynamite.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.114",
+      "topic": "Science and technology",
+      "difficulty": 1,
+      "prompt": "Which industrialist made cars affordable with the moving assembly line in 1913?",
+      "code": null,
+      "options": [
+        "Karl Benz",
+        "Ferdinand Porsche",
+        "Henry Ford",
+        "Enzo Ferrari"
+      ],
+      "answer": 2,
+      "explanation": "His Model T became the first mass-produced car.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.115",
+      "topic": "Science and technology",
+      "difficulty": 1,
+      "prompt": "Who is credited with building the first practical petrol-powered car in 1885–86?",
+      "code": null,
+      "options": [
+        "Rudolf Diesel",
+        "Karl Benz",
+        "Gottlieb Daimler",
+        "Henry Ford"
+      ],
+      "answer": 1,
+      "explanation": "The Benz Patent-Motorwagen had three wheels.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.116",
+      "topic": "Science and technology",
+      "difficulty": 1,
+      "prompt": "What does a seismometer measure?",
+      "code": null,
+      "options": [
+        "Air pressure",
+        "Rainfall",
+        "Ground movement from earthquakes",
+        "Wind speed"
+      ],
+      "answer": 2,
+      "explanation": "It records vibrations travelling through the Earth.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.117",
+      "topic": "Science and technology",
+      "difficulty": 1,
+      "prompt": "What is the boiling point of water in Fahrenheit at sea level?",
+      "code": null,
+      "options": [
+        "180 °F",
+        "273 °F",
+        "100 °F",
+        "212 °F"
+      ],
+      "answer": 3,
+      "explanation": "The Fahrenheit scale puts freezing at 32 °F.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.118",
+      "topic": "Science and technology",
+      "difficulty": 1,
+      "prompt": "Which subatomic particle has no electric charge?",
+      "code": null,
+      "options": [
+        "The neutron",
+        "The proton",
+        "The electron",
+        "The positron"
+      ],
+      "answer": 0,
+      "explanation": "Neutrons sit in the nucleus alongside protons.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.119",
+      "topic": "Science and technology",
+      "difficulty": 2,
+      "prompt": "What is the chemical symbol for potassium?",
+      "code": null,
+      "options": [
+        "Pt",
+        "K",
+        "P",
+        "Po"
+      ],
+      "answer": 1,
+      "explanation": "K comes from kalium, the Latin name; P is phosphorus.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.120",
+      "topic": "Science and technology",
+      "difficulty": 2,
+      "prompt": "What is the chemical symbol for lead?",
+      "code": null,
+      "options": [
+        "Le",
+        "Pl",
+        "Pb",
+        "Ld"
+      ],
+      "answer": 2,
+      "explanation": "Pb comes from plumbum, Latin for lead, which also gives us \"plumber\".",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.121",
+      "topic": "Science and technology",
+      "difficulty": 2,
+      "prompt": "What is the chemical symbol for mercury?",
+      "code": null,
+      "options": [
+        "Hg",
+        "Me",
+        "Mr",
+        "Mc"
+      ],
+      "answer": 0,
+      "explanation": "Hg comes from hydrargyrum, meaning \"liquid silver\".",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.122",
+      "topic": "Science and technology",
+      "difficulty": 2,
+      "prompt": "What is the chemical symbol for copper?",
+      "code": null,
+      "options": [
+        "Cp",
+        "Cr",
+        "Co",
+        "Cu"
+      ],
+      "answer": 3,
+      "explanation": "Cu comes from cuprum, from the island of Cyprus.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.123",
+      "topic": "Science and technology",
+      "difficulty": 2,
+      "prompt": "What is the chemical symbol for tin?",
+      "code": null,
+      "options": [
+        "Tn",
+        "Ti",
+        "Sn",
+        "St"
+      ],
+      "answer": 2,
+      "explanation": "Sn comes from stannum; Ti is titanium.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.124",
+      "topic": "Science and technology",
+      "difficulty": 2,
+      "prompt": "What is the atomic number of carbon?",
+      "code": null,
+      "options": [
+        "4",
+        "6",
+        "8",
+        "12"
+      ],
+      "answer": 1,
+      "explanation": "A carbon atom has six protons.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.125",
+      "topic": "Science and technology",
+      "difficulty": 2,
+      "prompt": "Which group of elements, including helium and neon, is very unreactive?",
+      "code": null,
+      "options": [
+        "The noble gases",
+        "The alkali metals",
+        "The transition metals",
+        "The halogens"
+      ],
+      "answer": 0,
+      "explanation": "Their outer electron shells are full.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.126",
+      "topic": "Science and technology",
+      "difficulty": 2,
+      "prompt": "Which group of elements includes fluorine, chlorine and iodine?",
+      "code": null,
+      "options": [
+        "The lanthanides",
+        "The alkali metals",
+        "The noble gases",
+        "The halogens"
+      ],
+      "answer": 3,
+      "explanation": "Halogen means \"salt-former\".",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.127",
+      "topic": "Science and technology",
+      "difficulty": 2,
+      "prompt": "Which group of elements includes lithium, sodium and potassium?",
+      "code": null,
+      "options": [
+        "The halogens",
+        "The alkali metals",
+        "The noble gases",
+        "The alkaline earth metals"
+      ],
+      "answer": 1,
+      "explanation": "They react strongly with water.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.128",
+      "topic": "Science and technology",
+      "difficulty": 2,
+      "prompt": "What is a substance that speeds up a chemical reaction without being used up?",
+      "code": null,
+      "options": [
+        "A reactant",
+        "A solvent",
+        "A catalyst",
+        "An inhibitor"
+      ],
+      "answer": 2,
+      "explanation": "Enzymes are biological catalysts.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.129",
+      "topic": "Science and technology",
+      "difficulty": 2,
+      "prompt": "What are atoms of the same element with different numbers of neutrons called?",
+      "code": null,
+      "options": [
+        "Isotopes",
+        "Allotropes",
+        "Isomers",
+        "Ions"
+      ],
+      "answer": 0,
+      "explanation": "Carbon-12 and carbon-14 are isotopes of carbon.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.130",
+      "topic": "Science and technology",
+      "difficulty": 2,
+      "prompt": "What is an atom that has gained or lost electrons called?",
+      "code": null,
+      "options": [
+        "A radical only",
+        "A molecule",
+        "An isotope",
+        "An ion"
+      ],
+      "answer": 3,
+      "explanation": "Losing electrons makes a positive ion.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.131",
+      "topic": "Science and technology",
+      "difficulty": 2,
+      "prompt": "What type of bond forms when atoms share electrons?",
+      "code": null,
+      "options": [
+        "An ionic bond",
+        "A metallic bond",
+        "A hydrogen bond",
+        "A covalent bond"
+      ],
+      "answer": 3,
+      "explanation": "Water molecules are held together by covalent bonds.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.132",
+      "topic": "Science and technology",
+      "difficulty": 2,
+      "prompt": "What is the change of a solid directly into a gas called?",
+      "code": null,
+      "options": [
+        "Deposition",
+        "Sublimation",
+        "Condensation",
+        "Evaporation"
+      ],
+      "answer": 1,
+      "explanation": "Dry ice (solid carbon dioxide) sublimes at room temperature.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.133",
+      "topic": "Science and technology",
+      "difficulty": 2,
+      "prompt": "Which two metals are mixed to make bronze?",
+      "code": null,
+      "options": [
+        "Tin and lead",
+        "Copper and zinc",
+        "Copper and tin",
+        "Iron and carbon"
+      ],
+      "answer": 2,
+      "explanation": "Bronze gave its name to the Bronze Age.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.134",
+      "topic": "Science and technology",
+      "difficulty": 2,
+      "prompt": "Which two metals are mixed to make brass?",
+      "code": null,
+      "options": [
+        "Copper and zinc",
+        "Iron and nickel",
+        "Zinc and lead",
+        "Copper and tin"
+      ],
+      "answer": 0,
+      "explanation": "Brass is used in musical instruments and door handles.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.135",
+      "topic": "Science and technology",
+      "difficulty": 2,
+      "prompt": "Which metal is added to steel to make it stainless?",
+      "code": null,
+      "options": [
+        "Zinc",
+        "Lead",
+        "Copper",
+        "Chromium"
+      ],
+      "answer": 3,
+      "explanation": "Chromium forms a thin protective oxide layer.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.136",
+      "topic": "Science and technology",
+      "difficulty": 2,
+      "prompt": "Which scientist discovered the elements polonium and radium?",
+      "code": null,
+      "options": [
+        "Dorothy Hodgkin",
+        "Lise Meitner",
+        "Marie Curie",
+        "Rosalind Franklin"
+      ],
+      "answer": 2,
+      "explanation": "She won Nobel Prizes in both physics and chemistry.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.137",
+      "topic": "Science and technology",
+      "difficulty": 2,
+      "prompt": "Which scientist discovered X-rays in 1895?",
+      "code": null,
+      "options": [
+        "Wilhelm Röntgen",
+        "Ernest Rutherford",
+        "Henri Becquerel",
+        "Marie Curie"
+      ],
+      "answer": 0,
+      "explanation": "He won the first Nobel Prize in Physics in 1901.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.138",
+      "topic": "Science and technology",
+      "difficulty": 2,
+      "prompt": "Which scientist discovered the atomic nucleus in 1911?",
+      "code": null,
+      "options": [
+        "Niels Bohr",
+        "Ernest Rutherford",
+        "James Chadwick",
+        "J. J. Thomson"
+      ],
+      "answer": 1,
+      "explanation": "His gold foil experiment showed most of an atom is empty space.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.139",
+      "topic": "Science and technology",
+      "difficulty": 2,
+      "prompt": "Which scientist discovered the electron in 1897?",
+      "code": null,
+      "options": [
+        "J. J. Thomson",
+        "Niels Bohr",
+        "Ernest Rutherford",
+        "Michael Faraday"
+      ],
+      "answer": 0,
+      "explanation": "He proposed the \"plum pudding\" model of the atom.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.140",
+      "topic": "Science and technology",
+      "difficulty": 2,
+      "prompt": "What is the SI unit of force?",
+      "code": null,
+      "options": [
+        "The pascal",
+        "The joule",
+        "The newton",
+        "The watt"
+      ],
+      "answer": 2,
+      "explanation": "One newton accelerates 1 kg at 1 metre per second squared.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.141",
+      "topic": "Science and technology",
+      "difficulty": 2,
+      "prompt": "What is the SI unit of energy?",
+      "code": null,
+      "options": [
+        "The newton",
+        "The joule",
+        "The watt",
+        "The volt"
+      ],
+      "answer": 1,
+      "explanation": "It is named after James Prescott Joule.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.142",
+      "topic": "Science and technology",
+      "difficulty": 2,
+      "prompt": "What is the SI unit of electric current?",
+      "code": null,
+      "options": [
+        "The volt",
+        "The ohm",
+        "The coulomb",
+        "The ampere"
+      ],
+      "answer": 3,
+      "explanation": "It is one of the seven SI base units.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.143",
+      "topic": "Science and technology",
+      "difficulty": 2,
+      "prompt": "What is the SI unit of frequency?",
+      "code": null,
+      "options": [
+        "The tesla",
+        "The joule",
+        "The hertz",
+        "The decibel"
+      ],
+      "answer": 2,
+      "explanation": "One hertz is one cycle per second.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.144",
+      "topic": "Science and technology",
+      "difficulty": 2,
+      "prompt": "What is the SI unit of pressure?",
+      "code": null,
+      "options": [
+        "The pascal",
+        "The bar",
+        "The atmosphere",
+        "The newton"
+      ],
+      "answer": 0,
+      "explanation": "It is named after Blaise Pascal.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.145",
+      "topic": "Science and technology",
+      "difficulty": 2,
+      "prompt": "What is the SI base unit of temperature?",
+      "code": null,
+      "options": [
+        "The calorie",
+        "The degree Celsius",
+        "The degree Fahrenheit",
+        "The kelvin"
+      ],
+      "answer": 3,
+      "explanation": "0 K is absolute zero.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.146",
+      "topic": "Science and technology",
+      "difficulty": 2,
+      "prompt": "In E = mc², what does the c stand for?",
+      "code": null,
+      "options": [
+        "The speed of sound",
+        "The speed of light",
+        "A constant of gravity",
+        "The charge of an electron"
+      ],
+      "answer": 1,
+      "explanation": "The equation links mass and energy.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.147",
+      "topic": "Science and technology",
+      "difficulty": 2,
+      "prompt": "What does Ohm's law describe?",
+      "code": null,
+      "options": [
+        "How gases expand when heated",
+        "How magnets attract",
+        "How light bends in water",
+        "The link between voltage, current and resistance"
+      ],
+      "answer": 3,
+      "explanation": "It is usually written V = IR.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.148",
+      "topic": "Science and technology",
+      "difficulty": 2,
+      "prompt": "Which scientist discovered electromagnetic induction in 1831?",
+      "code": null,
+      "options": [
+        "James Clerk Maxwell",
+        "Nikola Tesla",
+        "Michael Faraday",
+        "André-Marie Ampère"
+      ],
+      "answer": 2,
+      "explanation": "This principle powers electric generators.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.149",
+      "topic": "Science and technology",
+      "difficulty": 2,
+      "prompt": "Which physicist's equations of the 1860s unified electricity, magnetism and light?",
+      "code": null,
+      "options": [
+        "Heinrich Hertz",
+        "James Clerk Maxwell",
+        "Max Planck",
+        "Michael Faraday"
+      ],
+      "answer": 1,
+      "explanation": "He showed light is an electromagnetic wave.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.150",
+      "topic": "Science and technology",
+      "difficulty": 2,
+      "prompt": "What principle explains why a boat floats?",
+      "code": null,
+      "options": [
+        "Archimedes' principle",
+        "Bernoulli's principle",
+        "Pascal's principle",
+        "Newton's third law"
+      ],
+      "answer": 0,
+      "explanation": "An object is pushed up by a force equal to the weight of fluid it displaces.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.151",
+      "topic": "Science and technology",
+      "difficulty": 2,
+      "prompt": "What is the change in pitch of a siren as it passes you called?",
+      "code": null,
+      "options": [
+        "Interference",
+        "Resonance",
+        "Refraction",
+        "The Doppler effect"
+      ],
+      "answer": 3,
+      "explanation": "Sound waves bunch up as the source approaches and spread out as it leaves.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.152",
+      "topic": "Science and technology",
+      "difficulty": 2,
+      "prompt": "What is the bending of light as it passes from air into water called?",
+      "code": null,
+      "options": [
+        "Diffraction",
+        "Reflection",
+        "Refraction",
+        "Dispersion"
+      ],
+      "answer": 2,
+      "explanation": "It makes a straw look bent in a glass of water.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.153",
+      "topic": "Science and technology",
+      "difficulty": 2,
+      "prompt": "Which effect keeps light trapped inside optical fibres?",
+      "code": null,
+      "options": [
+        "Total internal reflection",
+        "Polarisation",
+        "Diffraction",
+        "Absorption"
+      ],
+      "answer": 0,
+      "explanation": "The light bounces along the inside of the glass.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.154",
+      "topic": "Science and technology",
+      "difficulty": 2,
+      "prompt": "Which colour of visible light has the longest wavelength?",
+      "code": null,
+      "options": [
+        "Violet",
+        "Red",
+        "Green",
+        "Blue"
+      ],
+      "answer": 1,
+      "explanation": "Violet has the shortest wavelength.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.155",
+      "topic": "Science and technology",
+      "difficulty": 2,
+      "prompt": "Which kind of electromagnetic radiation do TV remote controls usually use?",
+      "code": null,
+      "options": [
+        "Microwaves",
+        "X-rays",
+        "Infrared",
+        "Ultraviolet"
+      ],
+      "answer": 2,
+      "explanation": "Infrared light is invisible to our eyes.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.156",
+      "topic": "Science and technology",
+      "difficulty": 2,
+      "prompt": "Does sound travel faster in air or in water?",
+      "code": null,
+      "options": [
+        "At the same speed in both",
+        "Sound cannot travel in water",
+        "In air",
+        "In water"
+      ],
+      "answer": 3,
+      "explanation": "Sound moves about four times faster in water than in air.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.157",
+      "topic": "Science and technology",
+      "difficulty": 2,
+      "prompt": "About how fast does sound travel in air at room temperature?",
+      "code": null,
+      "options": [
+        "34 m/s",
+        "343 m/s",
+        "300,000 km/s",
+        "3,430 m/s"
+      ],
+      "answer": 1,
+      "explanation": "That is about 1,235 km/h.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.158",
+      "topic": "Science and technology",
+      "difficulty": 2,
+      "prompt": "What is Newton's first law of motion about?",
+      "code": null,
+      "options": [
+        "Inertia: objects keep doing what they are doing unless a force acts",
+        "Every action has an equal and opposite reaction",
+        "Force equals mass times acceleration",
+        "Gravity weakens with distance"
+      ],
+      "answer": 0,
+      "explanation": "It is also called the law of inertia.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.159",
+      "topic": "Science and technology",
+      "difficulty": 2,
+      "prompt": "Which of Newton's laws says that every action has an equal and opposite reaction?",
+      "code": null,
+      "options": [
+        "The first law",
+        "The third law",
+        "The second law",
+        "The law of gravitation"
+      ],
+      "answer": 1,
+      "explanation": "Rockets work by pushing gas backwards.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.160",
+      "topic": "Science and technology",
+      "difficulty": 2,
+      "prompt": "Which element is most widely used to make computer chips?",
+      "code": null,
+      "options": [
+        "Silicon",
+        "Germanium",
+        "Carbon",
+        "Copper"
+      ],
+      "answer": 0,
+      "explanation": "Silicon is a semiconductor.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.161",
+      "topic": "Science and technology",
+      "difficulty": 2,
+      "prompt": "Which device, invented at Bell Labs in 1947, is the building block of modern electronics?",
+      "code": null,
+      "options": [
+        "The integrated circuit",
+        "The microprocessor",
+        "The vacuum tube",
+        "The transistor"
+      ],
+      "answer": 3,
+      "explanation": "Modern chips contain billions of transistors.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.162",
+      "topic": "Science and technology",
+      "difficulty": 2,
+      "prompt": "Which prediction says that the number of transistors on a chip doubles about every two years?",
+      "code": null,
+      "options": [
+        "Murphy's law",
+        "Metcalfe's law",
+        "Moore's law",
+        "Amdahl's law"
+      ],
+      "answer": 2,
+      "explanation": "Gordon Moore, a co-founder of Intel, made the observation in 1965.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.163",
+      "topic": "Science and technology",
+      "difficulty": 2,
+      "prompt": "Which British mathematician is considered a father of theoretical computer science?",
+      "code": null,
+      "options": [
+        "Charles Babbage",
+        "Alan Turing",
+        "John von Neumann",
+        "Claude Shannon"
+      ],
+      "answer": 1,
+      "explanation": "He described the Turing machine in 1936.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.164",
+      "topic": "Science and technology",
+      "difficulty": 2,
+      "prompt": "Which test checks whether a machine's conversation can pass as human?",
+      "code": null,
+      "options": [
+        "The Lovelace test",
+        "The Babbage test",
+        "The Shannon test",
+        "The Turing test"
+      ],
+      "answer": 3,
+      "explanation": "Turing proposed it in 1950 as the \"imitation game\".",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.165",
+      "topic": "Science and technology",
+      "difficulty": 2,
+      "prompt": "Which German cipher machine did Allied codebreakers crack during the Second World War?",
+      "code": null,
+      "options": [
+        "Colossus",
+        "Lorenz Alpha",
+        "Enigma",
+        "Purple Star"
+      ],
+      "answer": 2,
+      "explanation": "Codebreakers at Bletchley Park read many Enigma messages.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.166",
+      "topic": "Science and technology",
+      "difficulty": 2,
+      "prompt": "Which English inventor designed the Analytical Engine, a mechanical general-purpose computer?",
+      "code": null,
+      "options": [
+        "Charles Babbage",
+        "George Boole",
+        "Alan Turing",
+        "Ada Lovelace"
+      ],
+      "answer": 0,
+      "explanation": "It was designed in the 1830s but never completed.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.167",
+      "topic": "Science and technology",
+      "difficulty": 2,
+      "prompt": "Which US Navy computer scientist helped create COBOL and popularised the term \"bug\"?",
+      "code": null,
+      "options": [
+        "Margaret Hamilton",
+        "Ada Lovelace",
+        "Katherine Johnson",
+        "Grace Hopper"
+      ],
+      "answer": 3,
+      "explanation": "A moth found in a relay in 1947 was taped into the logbook.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.168",
+      "topic": "Science and technology",
+      "difficulty": 2,
+      "prompt": "Which programming language was created by Guido van Rossum?",
+      "code": null,
+      "options": [
+        "Python",
+        "Ruby",
+        "Perl",
+        "Java"
+      ],
+      "answer": 0,
+      "explanation": "It was first released in 1991 and named after Monty Python.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.169",
+      "topic": "Science and technology",
+      "difficulty": 2,
+      "prompt": "Which programming language did Brendan Eich create in 1995?",
+      "code": null,
+      "options": [
+        "Python",
+        "PHP",
+        "JavaScript",
+        "Java"
+      ],
+      "answer": 2,
+      "explanation": "He wrote the first version in about ten days.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.170",
+      "topic": "Science and technology",
+      "difficulty": 2,
+      "prompt": "Which company first developed the Java programming language?",
+      "code": null,
+      "options": [
+        "Oracle",
+        "Sun Microsystems",
+        "Microsoft",
+        "IBM"
+      ],
+      "answer": 1,
+      "explanation": "James Gosling led the team; Oracle later bought Sun.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.171",
+      "topic": "Science and technology",
+      "difficulty": 2,
+      "prompt": "Which early network, started in 1969, was a forerunner of the internet?",
+      "code": null,
+      "options": [
+        "Usenet",
+        "Ethernet",
+        "BITNET",
+        "ARPANET"
+      ],
+      "answer": 3,
+      "explanation": "It was funded by the US Department of Defense.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.172",
+      "topic": "Science and technology",
+      "difficulty": 2,
+      "prompt": "Which set of protocols, designed by Vint Cerf and Bob Kahn, underpins the internet?",
+      "code": null,
+      "options": [
+        "USB/HDMI",
+        "TCP/IP",
+        "FTP/SMTP",
+        "HTTP/HTML"
+      ],
+      "answer": 1,
+      "explanation": "TCP/IP became ARPANET's standard on 1 January 1983.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.173",
+      "topic": "Science and technology",
+      "difficulty": 2,
+      "prompt": "Which system translates website names into IP addresses?",
+      "code": null,
+      "options": [
+        "DNS",
+        "FTP",
+        "VPN",
+        "HTTP"
+      ],
+      "answer": 0,
+      "explanation": "DNS stands for Domain Name System.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.174",
+      "topic": "Science and technology",
+      "difficulty": 2,
+      "prompt": "At which research centre was the World Wide Web invented?",
+      "code": null,
+      "options": [
+        "MIT",
+        "Bell Labs",
+        "CERN",
+        "Xerox PARC"
+      ],
+      "answer": 2,
+      "explanation": "CERN is near Geneva, on the France–Switzerland border.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.175",
+      "topic": "Science and technology",
+      "difficulty": 2,
+      "prompt": "What does HTML stand for?",
+      "code": null,
+      "options": [
+        "High Transfer Markup Language",
+        "HyperText Machine Language",
+        "Home Tool Markup Language",
+        "HyperText Markup Language"
+      ],
+      "answer": 3,
+      "explanation": "HTML describes the structure of web pages.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.176",
+      "topic": "Science and technology",
+      "difficulty": 2,
+      "prompt": "What does USB stand for?",
+      "code": null,
+      "options": [
+        "Universal Serial Bus",
+        "Unified Signal Bridge",
+        "Universal Storage Box",
+        "United System Board"
+      ],
+      "answer": 0,
+      "explanation": "USB was introduced in 1996.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.177",
+      "topic": "Science and technology",
+      "difficulty": 2,
+      "prompt": "What does PDF stand for?",
+      "code": null,
+      "options": [
+        "Printed Document File",
+        "Portable Document Format",
+        "Page Design File",
+        "Public Data Format"
+      ],
+      "answer": 1,
+      "explanation": "Adobe created the format in 1993.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.178",
+      "topic": "Science and technology",
+      "difficulty": 2,
+      "prompt": "In which year was Google founded?",
+      "code": null,
+      "options": [
+        "1994",
+        "1998",
+        "2001",
+        "2004"
+      ],
+      "answer": 1,
+      "explanation": "Larry Page and Sergey Brin founded Google in September 1998.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.179",
+      "topic": "Science and technology",
+      "difficulty": 2,
+      "prompt": "Who founded Amazon in 1994?",
+      "code": null,
+      "options": [
+        "Larry Page",
+        "Jack Ma",
+        "Jeff Bezos",
+        "Elon Musk"
+      ],
+      "answer": 2,
+      "explanation": "Amazon began as an online bookstore.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.180",
+      "topic": "Science and technology",
+      "difficulty": 2,
+      "prompt": "Who launched Facebook from a Harvard dorm room in 2004?",
+      "code": null,
+      "options": [
+        "Mark Zuckerberg",
+        "Kevin Systrom",
+        "Jack Dorsey",
+        "Evan Spiegel"
+      ],
+      "answer": 0,
+      "explanation": "It was first open only to Harvard students.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.181",
+      "topic": "Science and technology",
+      "difficulty": 2,
+      "prompt": "Which cryptocurrency was launched in 2009 by the pseudonymous Satoshi Nakamoto?",
+      "code": null,
+      "options": [
+        "Dogecoin",
+        "Litecoin",
+        "Ethereum",
+        "Bitcoin"
+      ],
+      "answer": 3,
+      "explanation": "Satoshi Nakamoto's real identity is still unknown.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.182",
+      "topic": "Science and technology",
+      "difficulty": 2,
+      "prompt": "What does a GPU mainly do?",
+      "code": null,
+      "options": [
+        "Stores files permanently",
+        "Supplies power",
+        "Processes graphics and parallel calculations",
+        "Connects to the internet"
+      ],
+      "answer": 2,
+      "explanation": "GPUs are now also used heavily to train AI models.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.183",
+      "topic": "Science and technology",
+      "difficulty": 2,
+      "prompt": "What does SSD stand for in computer storage?",
+      "code": null,
+      "options": [
+        "Single-sided disk",
+        "Solid-state drive",
+        "Super-speed disk",
+        "System storage device"
+      ],
+      "answer": 1,
+      "explanation": "SSDs have no moving parts.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.184",
+      "topic": "Science and technology",
+      "difficulty": 2,
+      "prompt": "Which number base uses the digits 0–9 and the letters A–F?",
+      "code": null,
+      "options": [
+        "Binary",
+        "Octal",
+        "Decimal",
+        "Hexadecimal"
+      ],
+      "answer": 3,
+      "explanation": "Hexadecimal is base 16.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.185",
+      "topic": "Science and technology",
+      "difficulty": 2,
+      "prompt": "Which character encoding standard aims to cover every writing system, including emoji?",
+      "code": null,
+      "options": [
+        "Unicode",
+        "EBCDIC",
+        "Base64",
+        "ASCII"
+      ],
+      "answer": 0,
+      "explanation": "ASCII only covers 128 characters.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.186",
+      "topic": "Science and technology",
+      "difficulty": 2,
+      "prompt": "Which Italian inventor is credited with developing long-distance radio in the 1890s?",
+      "code": null,
+      "options": [
+        "Enrico Fermi",
+        "Alessandro Volta",
+        "Guglielmo Marconi",
+        "Galileo Galilei"
+      ],
+      "answer": 2,
+      "explanation": "He sent a radio signal across the Atlantic in 1901.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.187",
+      "topic": "Science and technology",
+      "difficulty": 2,
+      "prompt": "Which code of dots and dashes was used with the electric telegraph?",
+      "code": null,
+      "options": [
+        "Binary",
+        "Braille",
+        "Semaphore",
+        "Morse code"
+      ],
+      "answer": 3,
+      "explanation": "SOS is ··· ––– ···.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.188",
+      "topic": "Science and technology",
+      "difficulty": 2,
+      "prompt": "Which Scottish inventor demonstrated an early television system in 1926?",
+      "code": null,
+      "options": [
+        "John Logie Baird",
+        "Robert Watson-Watt",
+        "James Watt",
+        "Alexander Graham Bell"
+      ],
+      "answer": 0,
+      "explanation": "His system was mechanical, using spinning discs.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.189",
+      "topic": "Science and technology",
+      "difficulty": 2,
+      "prompt": "Which kitchen appliance was invented after an engineer noticed radar melting a chocolate bar?",
+      "code": null,
+      "options": [
+        "The induction hob",
+        "The toaster",
+        "The microwave oven",
+        "The refrigerator"
+      ],
+      "answer": 2,
+      "explanation": "Percy Spencer patented it in 1945.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.190",
+      "topic": "Science and technology",
+      "difficulty": 2,
+      "prompt": "Which device, first built by Theodore Maiman in 1960, produces a narrow beam of light?",
+      "code": null,
+      "options": [
+        "The fibre-optic cable",
+        "The laser",
+        "The photocell",
+        "The LED"
+      ],
+      "answer": 1,
+      "explanation": "Laser stands for light amplification by stimulated emission of radiation.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.191",
+      "topic": "Science and technology",
+      "difficulty": 2,
+      "prompt": "Who discovered radioactivity in uranium in 1896?",
+      "code": null,
+      "options": [
+        "Henri Becquerel",
+        "Ernest Rutherford",
+        "Wilhelm Röntgen",
+        "Marie Curie"
+      ],
+      "answer": 0,
+      "explanation": "He shared the 1903 Nobel Prize with Marie and Pierre Curie.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.192",
+      "topic": "Science and technology",
+      "difficulty": 2,
+      "prompt": "Which French scientist developed pasteurisation and a rabies vaccine?",
+      "code": null,
+      "options": [
+        "Edward Jenner",
+        "Robert Koch",
+        "Joseph Lister",
+        "Louis Pasteur"
+      ],
+      "answer": 3,
+      "explanation": "Pasteurisation heats food to kill microbes.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.193",
+      "topic": "Science and technology",
+      "difficulty": 2,
+      "prompt": "Which French chemist is called the father of modern chemistry and named oxygen?",
+      "code": null,
+      "options": [
+        "John Dalton",
+        "Robert Boyle",
+        "Antoine Lavoisier",
+        "Joseph Priestley"
+      ],
+      "answer": 2,
+      "explanation": "He was executed during the French Revolution in 1794.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.194",
+      "topic": "Science and technology",
+      "difficulty": 2,
+      "prompt": "Which English scientist proposed modern atomic theory in the early 1800s?",
+      "code": null,
+      "options": [
+        "Isaac Newton",
+        "John Dalton",
+        "Robert Boyle",
+        "Humphry Davy"
+      ],
+      "answer": 1,
+      "explanation": "Dalton said each element is made of its own kind of atom.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.195",
+      "topic": "Science and technology",
+      "difficulty": 2,
+      "prompt": "What type of rock forms when lava or magma cools?",
+      "code": null,
+      "options": [
+        "Igneous rock",
+        "Metamorphic rock",
+        "Sedimentary rock",
+        "Limestone"
+      ],
+      "answer": 0,
+      "explanation": "Granite and basalt are igneous rocks.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.196",
+      "topic": "Science and technology",
+      "difficulty": 2,
+      "prompt": "In which type of rock are fossils most often found?",
+      "code": null,
+      "options": [
+        "Igneous rock",
+        "Metamorphic rock",
+        "Volcanic glass",
+        "Sedimentary rock"
+      ],
+      "answer": 3,
+      "explanation": "Sediment buries remains before they can decay.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.197",
+      "topic": "Science and technology",
+      "difficulty": 2,
+      "prompt": "What type of rock is marble?",
+      "code": null,
+      "options": [
+        "Igneous rock",
+        "Metamorphic rock",
+        "Sedimentary rock",
+        "Volcanic rock"
+      ],
+      "answer": 1,
+      "explanation": "Marble forms when limestone is changed by heat and pressure.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.198",
+      "topic": "Science and technology",
+      "difficulty": 2,
+      "prompt": "What is the theory that Earth's outer shell is split into moving pieces called?",
+      "code": null,
+      "options": [
+        "Continental erosion",
+        "Magnetic drift",
+        "Plate tectonics",
+        "Global uplift"
+      ],
+      "answer": 2,
+      "explanation": "The plates move a few centimetres a year.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.199",
+      "topic": "Science and technology",
+      "difficulty": 2,
+      "prompt": "What instrument measures wind speed?",
+      "code": null,
+      "options": [
+        "A rain gauge",
+        "A hygrometer",
+        "A barometer",
+        "An anemometer"
+      ],
+      "answer": 3,
+      "explanation": "Most have spinning cups.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.200",
+      "topic": "Science and technology",
+      "difficulty": 2,
+      "prompt": "What does a hygrometer measure?",
+      "code": null,
+      "options": [
+        "Wind speed",
+        "Air pressure",
+        "Humidity",
+        "Rainfall"
+      ],
+      "answer": 2,
+      "explanation": "Humidity is the amount of water vapour in the air.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.201",
+      "topic": "Science and technology",
+      "difficulty": 2,
+      "prompt": "Which process splits heavy atoms such as uranium to release energy in nuclear power stations?",
+      "code": null,
+      "options": [
+        "Electrolysis",
+        "Nuclear fission",
+        "Nuclear fusion",
+        "Combustion"
+      ],
+      "answer": 1,
+      "explanation": "A chain reaction keeps the process going.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.202",
+      "topic": "Science and technology",
+      "difficulty": 2,
+      "prompt": "Which renewable energy source uses heat from inside the Earth?",
+      "code": null,
+      "options": [
+        "Geothermal energy",
+        "Tidal energy",
+        "Hydroelectric energy",
+        "Biomass energy"
+      ],
+      "answer": 0,
+      "explanation": "Iceland gets much of its heat and power this way.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.203",
+      "topic": "Science and technology",
+      "difficulty": 2,
+      "prompt": "What kind of batteries power most smartphones and electric cars?",
+      "code": null,
+      "options": [
+        "Alkaline",
+        "Lead-acid",
+        "Lithium-ion",
+        "Nickel-cadmium"
+      ],
+      "answer": 2,
+      "explanation": "Their inventors won the 2019 Nobel Prize in Chemistry.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.204",
+      "topic": "Science and technology",
+      "difficulty": 2,
+      "prompt": "What is the density of pure water, roughly?",
+      "code": null,
+      "options": [
+        "0.1 grams per cubic centimetre",
+        "1 gram per cubic centimetre",
+        "10 grams per cubic centimetre",
+        "100 grams per litre"
+      ],
+      "answer": 1,
+      "explanation": "That is about 1,000 kg per cubic metre.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.205",
+      "topic": "Science and technology",
+      "difficulty": 3,
+      "prompt": "How many base units are there in the International System of Units (SI)?",
+      "code": null,
+      "options": [
+        "5",
+        "6",
+        "7",
+        "10"
+      ],
+      "answer": 2,
+      "explanation": "They are the metre, kilogram, second, ampere, kelvin, mole and candela.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.206",
+      "topic": "Science and technology",
+      "difficulty": 3,
+      "prompt": "Since 2019, which constant has been used to define the kilogram?",
+      "code": null,
+      "options": [
+        "The Planck constant",
+        "Avogadro's number",
+        "The speed of light",
+        "The gravitational constant"
+      ],
+      "answer": 0,
+      "explanation": "Before that, the kilogram was a metal cylinder kept near Paris.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.207",
+      "topic": "Science and technology",
+      "difficulty": 3,
+      "prompt": "How is the metre defined today?",
+      "code": null,
+      "options": [
+        "By the wavelength of red light",
+        "By a platinum bar in Paris",
+        "By a fraction of Earth's circumference",
+        "By the distance light travels in a set fraction of a second"
+      ],
+      "answer": 3,
+      "explanation": "Light travels one metre in 1/299,792,458 of a second.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.208",
+      "topic": "Science and technology",
+      "difficulty": 3,
+      "prompt": "Which particle, predicted in 1964, was found at CERN in 2012?",
+      "code": null,
+      "options": [
+        "The muon",
+        "The positron",
+        "The neutrino",
+        "The Higgs boson"
+      ],
+      "answer": 3,
+      "explanation": "It explains how some particles get their mass.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.209",
+      "topic": "Science and technology",
+      "difficulty": 3,
+      "prompt": "Which is the strongest of the four fundamental forces?",
+      "code": null,
+      "options": [
+        "The weak nuclear force",
+        "The strong nuclear force",
+        "Gravity",
+        "Electromagnetism"
+      ],
+      "answer": 1,
+      "explanation": "It holds quarks together inside protons and neutrons.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.210",
+      "topic": "Science and technology",
+      "difficulty": 3,
+      "prompt": "What are protons and neutrons made of?",
+      "code": null,
+      "options": [
+        "Quarks",
+        "Leptons",
+        "Electrons",
+        "Photons"
+      ],
+      "answer": 0,
+      "explanation": "Each contains three quarks.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.211",
+      "topic": "Science and technology",
+      "difficulty": 3,
+      "prompt": "Which principle says you cannot know both a particle's exact position and momentum?",
+      "code": null,
+      "options": [
+        "Heisenberg's uncertainty principle",
+        "Bohr's correspondence principle",
+        "Planck's principle",
+        "Pauli's exclusion principle"
+      ],
+      "answer": 0,
+      "explanation": "Werner Heisenberg formulated it in 1927.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.212",
+      "topic": "Science and technology",
+      "difficulty": 3,
+      "prompt": "Which physicist's thought experiment involves a cat that is both alive and dead?",
+      "code": null,
+      "options": [
+        "Niels Bohr",
+        "Werner Heisenberg",
+        "Erwin Schrödinger",
+        "Paul Dirac"
+      ],
+      "answer": 2,
+      "explanation": "He meant it to show how strange quantum theory seemed.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.213",
+      "topic": "Science and technology",
+      "difficulty": 3,
+      "prompt": "Which principle says no two electrons in an atom can have the same set of quantum numbers?",
+      "code": null,
+      "options": [
+        "Hund's rule",
+        "The Pauli exclusion principle",
+        "The uncertainty principle",
+        "The Aufbau principle"
+      ],
+      "answer": 1,
+      "explanation": "It explains the structure of the periodic table.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.214",
+      "topic": "Science and technology",
+      "difficulty": 3,
+      "prompt": "Which physicist proposed that energy comes in small packets called quanta, in 1900?",
+      "code": null,
+      "options": [
+        "Ernest Rutherford",
+        "Niels Bohr",
+        "Albert Einstein",
+        "Max Planck"
+      ],
+      "answer": 3,
+      "explanation": "This was the start of quantum theory.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.215",
+      "topic": "Science and technology",
+      "difficulty": 3,
+      "prompt": "For what work did Albert Einstein receive the Nobel Prize in Physics?",
+      "code": null,
+      "options": [
+        "The theory of relativity",
+        "Explaining the photoelectric effect",
+        "Brownian motion",
+        "E = mc²"
+      ],
+      "answer": 1,
+      "explanation": "He received the 1921 prize; relativity was still debated.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.216",
+      "topic": "Science and technology",
+      "difficulty": 3,
+      "prompt": "Who discovered the neutron in 1932?",
+      "code": null,
+      "options": [
+        "James Chadwick",
+        "J. J. Thomson",
+        "Enrico Fermi",
+        "Ernest Rutherford"
+      ],
+      "answer": 0,
+      "explanation": "He won the 1935 Nobel Prize in Physics.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.217",
+      "topic": "Science and technology",
+      "difficulty": 3,
+      "prompt": "Which physicist helped explain nuclear fission in 1938–39 but was left out of the Nobel Prize?",
+      "code": null,
+      "options": [
+        "Marie Curie",
+        "Chien-Shiung Wu",
+        "Lise Meitner",
+        "Irène Joliot-Curie"
+      ],
+      "answer": 2,
+      "explanation": "Element 109, meitnerium, is named after her.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.218",
+      "topic": "Science and technology",
+      "difficulty": 3,
+      "prompt": "Which law says that the pressure of a gas rises with temperature at constant volume?",
+      "code": null,
+      "options": [
+        "Avogadro's law",
+        "Charles's law",
+        "Boyle's law",
+        "Gay-Lussac's law"
+      ],
+      "answer": 3,
+      "explanation": "Charles's law links volume and temperature instead.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.219",
+      "topic": "Science and technology",
+      "difficulty": 3,
+      "prompt": "Which law says that a gas's volume rises with temperature at constant pressure?",
+      "code": null,
+      "options": [
+        "Charles's law",
+        "Gay-Lussac's law",
+        "Boyle's law",
+        "Hooke's law"
+      ],
+      "answer": 0,
+      "explanation": "Volume is proportional to absolute temperature.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.220",
+      "topic": "Science and technology",
+      "difficulty": 3,
+      "prompt": "Which law says the extension of a spring is proportional to the force on it?",
+      "code": null,
+      "options": [
+        "Boyle's law",
+        "Hooke's law",
+        "Ohm's law",
+        "Coulomb's law"
+      ],
+      "answer": 1,
+      "explanation": "It holds up to the spring's elastic limit.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.221",
+      "topic": "Science and technology",
+      "difficulty": 3,
+      "prompt": "Which law describes the force between two electric charges?",
+      "code": null,
+      "options": [
+        "Ampère's law",
+        "Gauss's law",
+        "Faraday's law",
+        "Coulomb's law"
+      ],
+      "answer": 3,
+      "explanation": "The force falls with the square of the distance.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.222",
+      "topic": "Science and technology",
+      "difficulty": 3,
+      "prompt": "What is the time it takes for half of a radioactive sample to decay called?",
+      "code": null,
+      "options": [
+        "Its mean life",
+        "Its activity",
+        "Its half-life",
+        "Its decay constant"
+      ],
+      "answer": 2,
+      "explanation": "Carbon-14 has a half-life of about 5,730 years.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.223",
+      "topic": "Science and technology",
+      "difficulty": 3,
+      "prompt": "Which isotope is used to date once-living material up to about 50,000 years old?",
+      "code": null,
+      "options": [
+        "Carbon-14",
+        "Uranium-238",
+        "Carbon-12",
+        "Potassium-40"
+      ],
+      "answer": 0,
+      "explanation": "Living things stop taking in carbon-14 when they die.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.224",
+      "topic": "Science and technology",
+      "difficulty": 3,
+      "prompt": "Which element has the highest melting point of all metals?",
+      "code": null,
+      "options": [
+        "Platinum",
+        "Iron",
+        "Tungsten",
+        "Titanium"
+      ],
+      "answer": 2,
+      "explanation": "Tungsten melts at about 3,422 °C.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.225",
+      "topic": "Science and technology",
+      "difficulty": 3,
+      "prompt": "Which is the most electronegative element?",
+      "code": null,
+      "options": [
+        "Chlorine",
+        "Oxygen",
+        "Nitrogen",
+        "Fluorine"
+      ],
+      "answer": 3,
+      "explanation": "It pulls electrons towards itself more strongly than any other element.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.226",
+      "topic": "Science and technology",
+      "difficulty": 3,
+      "prompt": "Which is the densest naturally occurring element?",
+      "code": null,
+      "options": [
+        "Uranium",
+        "Osmium",
+        "Gold",
+        "Lead"
+      ],
+      "answer": 1,
+      "explanation": "Osmium is about twice as dense as lead.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.227",
+      "topic": "Science and technology",
+      "difficulty": 3,
+      "prompt": "Which element has the chemical symbol W?",
+      "code": null,
+      "options": [
+        "Yttrium",
+        "Tungsten",
+        "Vanadium",
+        "Xenon"
+      ],
+      "answer": 1,
+      "explanation": "W comes from wolfram, another name for tungsten.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.228",
+      "topic": "Science and technology",
+      "difficulty": 3,
+      "prompt": "Which material is a single layer of carbon atoms in a honeycomb pattern?",
+      "code": null,
+      "options": [
+        "Graphene",
+        "Diamond",
+        "Fullerene",
+        "Graphite"
+      ],
+      "answer": 0,
+      "explanation": "Its discoverers won the 2010 Nobel Prize in Physics.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.229",
+      "topic": "Science and technology",
+      "difficulty": 3,
+      "prompt": "Which carbon molecule, shaped like a football, was discovered in 1985?",
+      "code": null,
+      "options": [
+        "Nanotube",
+        "Diamondoid",
+        "Graphene",
+        "Buckminsterfullerene (C60)"
+      ],
+      "answer": 3,
+      "explanation": "It is named after the architect Buckminster Fuller.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.230",
+      "topic": "Science and technology",
+      "difficulty": 3,
+      "prompt": "Which chemist invented Kevlar, the fibre used in bulletproof vests?",
+      "code": null,
+      "options": [
+        "Percy Julian",
+        "Wallace Carothers",
+        "Stephanie Kwolek",
+        "Roy Plunkett"
+      ],
+      "answer": 2,
+      "explanation": "She developed it at DuPont in 1965.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.231",
+      "topic": "Science and technology",
+      "difficulty": 3,
+      "prompt": "Which nonstick plastic did Roy Plunkett discover by accident in 1938?",
+      "code": null,
+      "options": [
+        "Polystyrene",
+        "Bakelite",
+        "Nylon",
+        "Teflon (PTFE)"
+      ],
+      "answer": 3,
+      "explanation": "PTFE is short for polytetrafluoroethylene.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.232",
+      "topic": "Science and technology",
+      "difficulty": 3,
+      "prompt": "Which was the first fully synthetic plastic, invented in 1907?",
+      "code": null,
+      "options": [
+        "Bakelite",
+        "Celluloid",
+        "Nylon",
+        "PVC"
+      ],
+      "answer": 0,
+      "explanation": "Leo Baekeland made it from phenol and formaldehyde.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.233",
+      "topic": "Science and technology",
+      "difficulty": 3,
+      "prompt": "Which synthetic fibre was invented by Wallace Carothers at DuPont in 1935?",
+      "code": null,
+      "options": [
+        "Rayon",
+        "Nylon",
+        "Polyester",
+        "Acrylic"
+      ],
+      "answer": 1,
+      "explanation": "Nylon stockings went on sale in 1940.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.234",
+      "topic": "Science and technology",
+      "difficulty": 3,
+      "prompt": "Which industrial process makes ammonia from nitrogen and hydrogen?",
+      "code": null,
+      "options": [
+        "The Bessemer process",
+        "The Solvay process",
+        "The Haber process",
+        "The contact process"
+      ],
+      "answer": 2,
+      "explanation": "It made mass-produced fertiliser possible.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.235",
+      "topic": "Science and technology",
+      "difficulty": 3,
+      "prompt": "Which 19th-century process first made cheap steel by blowing air through molten iron?",
+      "code": null,
+      "options": [
+        "The Siemens process",
+        "The Haber process",
+        "The Bessemer process",
+        "The Hall–Héroult process"
+      ],
+      "answer": 2,
+      "explanation": "Henry Bessemer patented it in 1856.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.236",
+      "topic": "Science and technology",
+      "difficulty": 3,
+      "prompt": "Which process extracts aluminium from its ore using electricity?",
+      "code": null,
+      "options": [
+        "The blast furnace",
+        "The Hall–Héroult process",
+        "The Haber process",
+        "The Bessemer process"
+      ],
+      "answer": 1,
+      "explanation": "Before 1886, aluminium was more expensive than silver.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.237",
+      "topic": "Science and technology",
+      "difficulty": 3,
+      "prompt": "Which scale of hardness ranks talc as 1 and diamond as 10?",
+      "code": null,
+      "options": [
+        "The Mohs scale",
+        "The Brinell scale",
+        "The Richter scale",
+        "The Rockwell scale"
+      ],
+      "answer": 0,
+      "explanation": "Friedrich Mohs devised it in 1812.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.238",
+      "topic": "Science and technology",
+      "difficulty": 3,
+      "prompt": "Which is the most common mineral in Earth's continental crust?",
+      "code": null,
+      "options": [
+        "Quartz",
+        "Mica",
+        "Calcite",
+        "Feldspar"
+      ],
+      "answer": 3,
+      "explanation": "Feldspars make up about half of the crust.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.239",
+      "topic": "Science and technology",
+      "difficulty": 3,
+      "prompt": "What is the boundary between Earth's crust and mantle called?",
+      "code": null,
+      "options": [
+        "The lithosphere",
+        "The Gutenberg discontinuity",
+        "The Mohorovičić discontinuity (Moho)",
+        "The asthenosphere"
+      ],
+      "answer": 2,
+      "explanation": "It was found in 1909 from earthquake waves.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.240",
+      "topic": "Science and technology",
+      "difficulty": 3,
+      "prompt": "Which part of Earth's interior is liquid?",
+      "code": null,
+      "options": [
+        "The lower mantle",
+        "The inner core",
+        "The crust",
+        "The outer core"
+      ],
+      "answer": 3,
+      "explanation": "Movements in the liquid outer core generate Earth's magnetic field.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.241",
+      "topic": "Science and technology",
+      "difficulty": 3,
+      "prompt": "Which supercontinent existed about 335 to 175 million years ago?",
+      "code": null,
+      "options": [
+        "Rodinia",
+        "Pangaea",
+        "Gondwana",
+        "Laurasia"
+      ],
+      "answer": 1,
+      "explanation": "Alfred Wegener proposed it in his theory of continental drift.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.242",
+      "topic": "Science and technology",
+      "difficulty": 3,
+      "prompt": "Which German scientist proposed continental drift in 1912?",
+      "code": null,
+      "options": [
+        "Alfred Wegener",
+        "James Hutton",
+        "Charles Lyell",
+        "Arthur Holmes"
+      ],
+      "answer": 0,
+      "explanation": "His idea was rejected until plate tectonics was accepted in the 1960s.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.243",
+      "topic": "Science and technology",
+      "difficulty": 3,
+      "prompt": "Which scale describes wind strength from 0 (calm) to 12 (hurricane force)?",
+      "code": null,
+      "options": [
+        "The Fujita scale",
+        "The Saffir–Simpson scale",
+        "The Mercalli scale",
+        "The Beaufort scale"
+      ],
+      "answer": 3,
+      "explanation": "Francis Beaufort created it in 1805.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.244",
+      "topic": "Science and technology",
+      "difficulty": 3,
+      "prompt": "Which layer of the atmosphere contains the ozone layer?",
+      "code": null,
+      "options": [
+        "The mesosphere",
+        "The troposphere",
+        "The stratosphere",
+        "The thermosphere"
+      ],
+      "answer": 2,
+      "explanation": "The stratosphere lies above the layer where weather happens.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.245",
+      "topic": "Science and technology",
+      "difficulty": 3,
+      "prompt": "Which effect makes winds curve because of Earth's rotation?",
+      "code": null,
+      "options": [
+        "The Coriolis effect",
+        "The Doppler effect",
+        "The albedo effect",
+        "The greenhouse effect"
+      ],
+      "answer": 0,
+      "explanation": "It turns winds right in the Northern Hemisphere and left in the Southern.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.246",
+      "topic": "Science and technology",
+      "difficulty": 3,
+      "prompt": "Which mathematician founded information theory in 1948?",
+      "code": null,
+      "options": [
+        "Norbert Wiener",
+        "Claude Shannon",
+        "Alan Turing",
+        "John von Neumann"
+      ],
+      "answer": 1,
+      "explanation": "He introduced the \"bit\" as a unit of information.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.247",
+      "topic": "Science and technology",
+      "difficulty": 3,
+      "prompt": "Which mathematician's algebra of true and false underlies digital logic?",
+      "code": null,
+      "options": [
+        "George Boole",
+        "Gottfried Leibniz",
+        "Blaise Pascal",
+        "Augustus De Morgan"
+      ],
+      "answer": 0,
+      "explanation": "He published his laws of thought in 1854.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.248",
+      "topic": "Science and technology",
+      "difficulty": 3,
+      "prompt": "Which computer architecture stores programs and data in the same memory?",
+      "code": null,
+      "options": [
+        "The Harvard architecture",
+        "The RISC architecture",
+        "The von Neumann architecture",
+        "The Turing architecture"
+      ],
+      "answer": 2,
+      "explanation": "It is named after John von Neumann's 1945 report.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.249",
+      "topic": "Science and technology",
+      "difficulty": 3,
+      "prompt": "Which codebreaking computer, built in 1943–44 at Bletchley Park, was among the first electronic computers?",
+      "code": null,
+      "options": [
+        "Manchester Baby",
+        "Colossus",
+        "ENIAC",
+        "EDSAC"
+      ],
+      "answer": 1,
+      "explanation": "It was used against the German Lorenz cipher.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.250",
+      "topic": "Science and technology",
+      "difficulty": 3,
+      "prompt": "Which 1948 machine was the first to run a program stored in electronic memory?",
+      "code": null,
+      "options": [
+        "ENIAC",
+        "UNIVAC I",
+        "Colossus",
+        "The Manchester Baby"
+      ],
+      "answer": 3,
+      "explanation": "Its first program ran on 21 June 1948.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.251",
+      "topic": "Science and technology",
+      "difficulty": 3,
+      "prompt": "Which two engineers independently invented the integrated circuit around 1958–59?",
+      "code": null,
+      "options": [
+        "John Bardeen and Walter Brattain",
+        "Bill Gates and Paul Allen",
+        "Jack Kilby and Robert Noyce",
+        "Steve Jobs and Steve Wozniak"
+      ],
+      "answer": 2,
+      "explanation": "Kilby received the Nobel Prize in Physics in 2000.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.252",
+      "topic": "Science and technology",
+      "difficulty": 3,
+      "prompt": "Which company released the first commercial microprocessor, the 4004, in 1971?",
+      "code": null,
+      "options": [
+        "IBM",
+        "Intel",
+        "Motorola",
+        "Texas Instruments"
+      ],
+      "answer": 1,
+      "explanation": "It had about 2,300 transistors.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.253",
+      "topic": "Science and technology",
+      "difficulty": 3,
+      "prompt": "Which operating system was developed at Bell Labs by Ken Thompson and Dennis Ritchie?",
+      "code": null,
+      "options": [
+        "CP/M",
+        "MS-DOS",
+        "Linux",
+        "Unix"
+      ],
+      "answer": 3,
+      "explanation": "Development began in 1969.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.254",
+      "topic": "Science and technology",
+      "difficulty": 3,
+      "prompt": "Who sent the first networked email between computers, in 1971?",
+      "code": null,
+      "options": [
+        "Ray Tomlinson",
+        "Bob Kahn",
+        "Tim Berners-Lee",
+        "Vint Cerf"
+      ],
+      "answer": 0,
+      "explanation": "He chose the @ symbol to separate user and host.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.255",
+      "topic": "Science and technology",
+      "difficulty": 3,
+      "prompt": "Which Japanese company invented the QR code in 1994?",
+      "code": null,
+      "options": [
+        "Denso Wave",
+        "Toshiba",
+        "Nintendo",
+        "Sony"
+      ],
+      "answer": 0,
+      "explanation": "It was first used to track car parts.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.256",
+      "topic": "Science and technology",
+      "difficulty": 3,
+      "prompt": "What is the main standard family behind Wi-Fi?",
+      "code": null,
+      "options": [
+        "ISO 9001",
+        "IEEE 802.3",
+        "RFC 2616",
+        "IEEE 802.11"
+      ],
+      "answer": 3,
+      "explanation": "802.3 is the standard for wired Ethernet.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.257",
+      "topic": "Science and technology",
+      "difficulty": 3,
+      "prompt": "Which kind of encryption uses a public key to encrypt and a private key to decrypt?",
+      "code": null,
+      "options": [
+        "Hashing",
+        "Asymmetric encryption",
+        "Symmetric encryption",
+        "Steganography"
+      ],
+      "answer": 1,
+      "explanation": "RSA is a well-known example.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.258",
+      "topic": "Science and technology",
+      "difficulty": 3,
+      "prompt": "Which three cryptographers gave their initials to the RSA algorithm?",
+      "code": null,
+      "options": [
+        "Ritchie, Stallman and Andreessen",
+        "Rivest, Stroustrup and Abelson",
+        "Rivest, Shamir and Adleman",
+        "Rogers, Smith and Allen"
+      ],
+      "answer": 2,
+      "explanation": "They published it in 1977.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.259",
+      "topic": "Science and technology",
+      "difficulty": 3,
+      "prompt": "What is a \"zero-day\" vulnerability?",
+      "code": null,
+      "options": [
+        "A flaw unknown to the vendor, with no fix yet",
+        "A bug found on the day software is released",
+        "A password that expires daily",
+        "A virus that deletes itself after one day"
+      ],
+      "answer": 0,
+      "explanation": "The vendor has had \"zero days\" to fix it.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.260",
+      "topic": "Science and technology",
+      "difficulty": 3,
+      "prompt": "Which scientist gave the first public demonstration of anaesthesia with ether, in 1846?",
+      "code": null,
+      "options": [
+        "Crawford Long",
+        "John Snow",
+        "Joseph Lister",
+        "William Morton"
+      ],
+      "answer": 3,
+      "explanation": "The demonstration took place in Boston.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.261",
+      "topic": "Science and technology",
+      "difficulty": 3,
+      "prompt": "Which surgeon introduced antiseptic surgery using carbolic acid in the 1860s?",
+      "code": null,
+      "options": [
+        "William Morton",
+        "Joseph Lister",
+        "Ignaz Semmelweis",
+        "Louis Pasteur"
+      ],
+      "answer": 1,
+      "explanation": "Mouthwash Listerine is named after him.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.262",
+      "topic": "Science and technology",
+      "difficulty": 3,
+      "prompt": "Which doctor traced an 1854 cholera outbreak in London to a water pump?",
+      "code": null,
+      "options": [
+        "Robert Koch",
+        "Edward Jenner",
+        "John Snow",
+        "Joseph Lister"
+      ],
+      "answer": 2,
+      "explanation": "He removed the pump handle on Broad Street.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.263",
+      "topic": "Science and technology",
+      "difficulty": 3,
+      "prompt": "Which German doctor identified the bacteria that cause tuberculosis and cholera?",
+      "code": null,
+      "options": [
+        "Emil von Behring",
+        "Paul Ehrlich",
+        "Rudolf Virchow",
+        "Robert Koch"
+      ],
+      "answer": 3,
+      "explanation": "He won the Nobel Prize in 1905.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.264",
+      "topic": "Science and technology",
+      "difficulty": 3,
+      "prompt": "Which scientist's X-ray images were key to discovering DNA's double helix?",
+      "code": null,
+      "options": [
+        "Barbara McClintock",
+        "Marie Curie",
+        "Rosalind Franklin",
+        "Dorothy Hodgkin"
+      ],
+      "answer": 2,
+      "explanation": "Her \"Photo 51\" showed the helix shape.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.265",
+      "topic": "Science and technology",
+      "difficulty": 3,
+      "prompt": "Which technique, invented by Kary Mullis in 1983, copies DNA millions of times?",
+      "code": null,
+      "options": [
+        "PCR (polymerase chain reaction)",
+        "CRISPR",
+        "Gel electrophoresis",
+        "Sanger sequencing"
+      ],
+      "answer": 0,
+      "explanation": "It became essential for medical tests.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.266",
+      "topic": "Science and technology",
+      "difficulty": 3,
+      "prompt": "Which gene-editing tool won Jennifer Doudna and Emmanuelle Charpentier the 2020 Nobel Prize?",
+      "code": null,
+      "options": [
+        "RNA interference",
+        "CRISPR-Cas9",
+        "Recombinant DNA",
+        "PCR"
+      ],
+      "answer": 1,
+      "explanation": "It lets scientists cut DNA at precise places.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.267",
+      "topic": "Science and technology",
+      "difficulty": 3,
+      "prompt": "Which effect causes a voltage across a conductor in a magnetic field when current flows?",
+      "code": null,
+      "options": [
+        "The photoelectric effect",
+        "The Seebeck effect",
+        "The Hall effect",
+        "The Peltier effect"
+      ],
+      "answer": 2,
+      "explanation": "Hall sensors are used in phones and cars.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.268",
+      "topic": "Science and technology",
+      "difficulty": 3,
+      "prompt": "Which effect turns a temperature difference directly into a voltage?",
+      "code": null,
+      "options": [
+        "The Seebeck effect",
+        "The Hall effect",
+        "The Peltier effect",
+        "The Joule effect"
+      ],
+      "answer": 0,
+      "explanation": "Thermocouples use it to measure temperature.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.269",
+      "topic": "Science and technology",
+      "difficulty": 3,
+      "prompt": "What do we call materials that conduct electricity with zero resistance when very cold?",
+      "code": null,
+      "options": [
+        "Semiconductors",
+        "Superconductors",
+        "Dielectrics",
+        "Insulators"
+      ],
+      "answer": 1,
+      "explanation": "MRI scanners use superconducting magnets.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.270",
+      "topic": "Science and technology",
+      "difficulty": 3,
+      "prompt": "At what temperature are the Celsius and Fahrenheit scales equal?",
+      "code": null,
+      "options": [
+        "0°",
+        "−32°",
+        "100°",
+        "−40°"
+      ],
+      "answer": 3,
+      "explanation": "−40 °C is the same as −40 °F.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.271",
+      "topic": "Science and technology",
+      "difficulty": 3,
+      "prompt": "What is the speed of light in a vacuum, exactly, in metres per second?",
+      "code": null,
+      "options": [
+        "186,282,000",
+        "299,792,000",
+        "299,792,458",
+        "300,000,000"
+      ],
+      "answer": 2,
+      "explanation": "The value is exact because the metre is defined from it.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.272",
+      "topic": "Science and technology",
+      "difficulty": 3,
+      "prompt": "Which SI unit measures the health effect of a radiation dose?",
+      "code": null,
+      "options": [
+        "The sievert",
+        "The becquerel",
+        "The curie",
+        "The tesla"
+      ],
+      "answer": 0,
+      "explanation": "Background radiation is a few millisieverts a year.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.273",
+      "topic": "Science and technology",
+      "difficulty": 3,
+      "prompt": "What is the SI unit of magnetic flux density?",
+      "code": null,
+      "options": [
+        "The gauss",
+        "The henry",
+        "The weber",
+        "The tesla"
+      ],
+      "answer": 3,
+      "explanation": "It is named after Nikola Tesla.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.274",
+      "topic": "Science and technology",
+      "difficulty": 3,
+      "prompt": "Which electrical component stores energy in an electric field?",
+      "code": null,
+      "options": [
+        "A resistor",
+        "A capacitor",
+        "An inductor",
+        "A diode"
+      ],
+      "answer": 1,
+      "explanation": "An inductor stores energy in a magnetic field.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.275",
+      "topic": "Science and technology",
+      "difficulty": 3,
+      "prompt": "Which component lets current flow in only one direction?",
+      "code": null,
+      "options": [
+        "An inductor",
+        "A diode",
+        "A capacitor",
+        "A resistor"
+      ],
+      "answer": 1,
+      "explanation": "Diodes are used to turn AC into DC.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.276",
+      "topic": "Science and technology",
+      "difficulty": 3,
+      "prompt": "Which inventor championed alternating current against Edison's direct current?",
+      "code": null,
+      "options": [
+        "Alexander Graham Bell",
+        "Thomas Edison",
+        "Nikola Tesla",
+        "Michael Faraday"
+      ],
+      "answer": 2,
+      "explanation": "Westinghouse's company backed Tesla's AC system.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.277",
+      "topic": "Science and technology",
+      "difficulty": 1,
+      "prompt": "Which machine turns movement into electricity, as in a bicycle dynamo?",
+      "code": null,
+      "options": [
+        "A battery",
+        "A motor",
+        "A transformer",
+        "A generator"
+      ],
+      "answer": 3,
+      "explanation": "A motor does the opposite: it turns electricity into movement.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.278",
+      "topic": "Science and technology",
+      "difficulty": 1,
+      "prompt": "Which of these materials conducts electricity best?",
+      "code": null,
+      "options": [
+        "Copper",
+        "Plastic",
+        "Wood",
+        "Rubber"
+      ],
+      "answer": 0,
+      "explanation": "Copper is used in most electrical wiring.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.279",
+      "topic": "Science and technology",
+      "difficulty": 2,
+      "prompt": "Who invented the first electric battery, the voltaic pile, in 1800?",
+      "code": null,
+      "options": [
+        "Michael Faraday",
+        "Alessandro Volta",
+        "Luigi Galvani",
+        "Benjamin Franklin"
+      ],
+      "answer": 1,
+      "explanation": "The unit of voltage, the volt, is named after him.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.280",
+      "topic": "Science and technology",
+      "difficulty": 2,
+      "prompt": "Which element is the most abundant in the universe?",
+      "code": null,
+      "options": [
+        "Carbon",
+        "Oxygen",
+        "Helium",
+        "Hydrogen"
+      ],
+      "answer": 3,
+      "explanation": "About three-quarters of ordinary matter by mass is hydrogen.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.281",
+      "topic": "Science and technology",
+      "difficulty": 2,
+      "prompt": "About what percentage of the air we breathe is oxygen?",
+      "code": null,
+      "options": [
+        "1%",
+        "21%",
+        "50%",
+        "78%"
+      ],
+      "answer": 1,
+      "explanation": "Nitrogen makes up about 78%.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.282",
+      "topic": "Science and technology",
+      "difficulty": 2,
+      "prompt": "What is a mixture of two or more metals called?",
+      "code": null,
+      "options": [
+        "An alloy",
+        "An ore",
+        "A compound",
+        "A polymer"
+      ],
+      "answer": 0,
+      "explanation": "Steel, bronze and brass are alloys.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.283",
+      "topic": "Science and technology",
+      "difficulty": 3,
+      "prompt": "What is the atomic number of gold?",
+      "code": null,
+      "options": [
+        "47",
+        "79",
+        "82",
+        "92"
+      ],
+      "answer": 1,
+      "explanation": "Silver is 47, lead 82 and uranium 92.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.284",
+      "topic": "Science and technology",
+      "difficulty": 3,
+      "prompt": "Which radioactive noble gas can build up in basements and cause lung cancer?",
+      "code": null,
+      "options": [
+        "Krypton",
+        "Argon",
+        "Radon",
+        "Xenon"
+      ],
+      "answer": 2,
+      "explanation": "It comes from the decay of uranium in rocks and soil.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.285",
+      "topic": "Science and technology",
+      "difficulty": 3,
+      "prompt": "Which element was discovered in the Sun's spectrum before it was found on Earth?",
+      "code": null,
+      "options": [
+        "Helium",
+        "Hydrogen",
+        "Argon",
+        "Neon"
+      ],
+      "answer": 0,
+      "explanation": "Its name comes from helios, Greek for Sun.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.286",
+      "topic": "Science and technology",
+      "difficulty": 3,
+      "prompt": "Which American scientist won Nobel Prizes for both Chemistry and Peace?",
+      "code": null,
+      "options": [
+        "Richard Feynman",
+        "Robert Oppenheimer",
+        "Linus Pauling",
+        "Glenn Seaborg"
+      ],
+      "answer": 2,
+      "explanation": "He won in 1954 and 1962, both unshared.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.287",
+      "topic": "Science and technology",
+      "difficulty": 3,
+      "prompt": "Which letter of the alphabet does not appear in any element symbol?",
+      "code": null,
+      "options": [
+        "Z",
+        "X",
+        "Q",
+        "J"
+      ],
+      "answer": 3,
+      "explanation": "Q last appeared in the temporary symbol Uuq, which became flerovium (Fl) in 2012.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.288",
+      "topic": "Science and technology",
+      "difficulty": 3,
+      "prompt": "What is the chemical formula of table sugar (sucrose)?",
+      "code": null,
+      "options": [
+        "CH4",
+        "C2H5OH",
+        "C6H12O6",
+        "C12H22O11"
+      ],
+      "answer": 3,
+      "explanation": "C6H12O6 is glucose.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.289",
+      "topic": "Science and technology",
+      "difficulty": 3,
+      "prompt": "What is the chemical formula of methane?",
+      "code": null,
+      "options": [
+        "CH4",
+        "CO2",
+        "NH3",
+        "C2H6"
+      ],
+      "answer": 0,
+      "explanation": "Methane is the main part of natural gas.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.290",
+      "topic": "Science and technology",
+      "difficulty": 3,
+      "prompt": "What is the common name for nitrous oxide?",
+      "code": null,
+      "options": [
+        "Tear gas",
+        "Marsh gas",
+        "Laughing gas",
+        "Mustard gas"
+      ],
+      "answer": 2,
+      "explanation": "It is used as a mild anaesthetic.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.291",
+      "topic": "Science and technology",
+      "difficulty": 3,
+      "prompt": "What is a chemical reaction that releases heat called?",
+      "code": null,
+      "options": [
+        "Catalytic",
+        "Endothermic",
+        "Isothermic",
+        "Exothermic"
+      ],
+      "answer": 3,
+      "explanation": "Burning is exothermic; melting ice is endothermic.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.292",
+      "topic": "Science and technology",
+      "difficulty": 3,
+      "prompt": "Which physicist built the first nuclear reactor, Chicago Pile-1, in 1942?",
+      "code": null,
+      "options": [
+        "Enrico Fermi",
+        "Robert Oppenheimer",
+        "Leo Szilard",
+        "Niels Bohr"
+      ],
+      "answer": 0,
+      "explanation": "It produced the first controlled nuclear chain reaction.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.293",
+      "topic": "Science and technology",
+      "difficulty": 3,
+      "prompt": "What was the code name of the US project that built the first atomic bombs?",
+      "code": null,
+      "options": [
+        "Operation Paperclip",
+        "Project Apollo",
+        "The Manhattan Project",
+        "Project Trinity"
+      ],
+      "answer": 2,
+      "explanation": "Trinity was the name of the first test, in July 1945.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.294",
+      "topic": "Science and technology",
+      "difficulty": 3,
+      "prompt": "Who directed the Los Alamos laboratory during the Manhattan Project?",
+      "code": null,
+      "options": [
+        "Leslie Groves",
+        "Robert Oppenheimer",
+        "Enrico Fermi",
+        "Edward Teller"
+      ],
+      "answer": 1,
+      "explanation": "General Groves led the project overall.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.295",
+      "topic": "Science and technology",
+      "difficulty": 3,
+      "prompt": "Which SI unit measures the amount of a substance?",
+      "code": null,
+      "options": [
+        "The litre",
+        "The kilogram",
+        "The candela",
+        "The mole"
+      ],
+      "answer": 3,
+      "explanation": "One mole contains Avogadro's number of particles.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.296",
+      "topic": "Science and technology",
+      "difficulty": 3,
+      "prompt": "Who first measured the gravitational constant, in 1798?",
+      "code": null,
+      "options": [
+        "Robert Hooke",
+        "Isaac Newton",
+        "Henry Cavendish",
+        "Pierre-Simon Laplace"
+      ],
+      "answer": 2,
+      "explanation": "He used a delicate torsion balance.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.297",
+      "topic": "Science and technology",
+      "difficulty": 3,
+      "prompt": "Which physicist measured the charge of the electron using falling oil drops?",
+      "code": null,
+      "options": [
+        "Robert Millikan",
+        "Max Planck",
+        "Ernest Rutherford",
+        "J. J. Thomson"
+      ],
+      "answer": 0,
+      "explanation": "The experiment was done in 1909.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.298",
+      "topic": "Science and technology",
+      "difficulty": 3,
+      "prompt": "What does RADAR stand for?",
+      "code": null,
+      "options": [
+        "Radiation detection array",
+        "Radio detection and ranging",
+        "Range and direction alert receiver",
+        "Rapid data relay"
+      ],
+      "answer": 1,
+      "explanation": "Radar bounces radio waves off objects to find them.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.299",
+      "topic": "Science and technology",
+      "difficulty": 3,
+      "prompt": "Which Scottish engineer led the development of radar for Britain's air defence in the 1930s?",
+      "code": null,
+      "options": [
+        "John Logie Baird",
+        "Robert Watson-Watt",
+        "Frank Whittle",
+        "Alan Turing"
+      ],
+      "answer": 1,
+      "explanation": "Radar helped Britain win the Battle of Britain.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.300",
+      "topic": "Science and technology",
+      "difficulty": 3,
+      "prompt": "Which 1993 web browser, made at the NCSA, made the web popular?",
+      "code": null,
+      "options": [
+        "Opera",
+        "Internet Explorer",
+        "Netscape Navigator",
+        "Mosaic"
+      ],
+      "answer": 3,
+      "explanation": "Its developers went on to create Netscape.",
       "tags": [
         "science"
       ],

@@ -1,7 +1,7 @@
 {
   "formatVersion": 1,
   "deckId": "space",
-  "deckVersion": 1,
+  "deckVersion": 2,
   "category": {
     "id": "space",
     "name": "Space",
@@ -573,6 +573,5136 @@
       ],
       "answer": 2,
       "explanation": "The Oort Cloud is a far more distant, roughly spherical shell; the asteroid belt lies between Mars and Jupiter.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.031",
+      "topic": "Space",
+      "difficulty": 1,
+      "prompt": "Which planet is third from the Sun?",
+      "code": null,
+      "options": [
+        "Earth",
+        "Venus",
+        "Mars",
+        "Mercury"
+      ],
+      "answer": 0,
+      "explanation": "The order is Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus, Neptune.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.032",
+      "topic": "Space",
+      "difficulty": 1,
+      "prompt": "Which planet is farthest from the Sun?",
+      "code": null,
+      "options": [
+        "Saturn",
+        "Neptune",
+        "Uranus",
+        "Pluto"
+      ],
+      "answer": 1,
+      "explanation": "Pluto is now classed as a dwarf planet.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.033",
+      "topic": "Space",
+      "difficulty": 1,
+      "prompt": "Which is the smallest planet in the Solar System?",
+      "code": null,
+      "options": [
+        "Venus",
+        "Pluto",
+        "Mars",
+        "Mercury"
+      ],
+      "answer": 3,
+      "explanation": "Mercury is only a little larger than our Moon.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.034",
+      "topic": "Space",
+      "difficulty": 1,
+      "prompt": "Which planet lies between Earth and Jupiter?",
+      "code": null,
+      "options": [
+        "Mercury",
+        "Venus",
+        "Mars",
+        "Saturn"
+      ],
+      "answer": 2,
+      "explanation": "Mars is the fourth planet from the Sun.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.035",
+      "topic": "Space",
+      "difficulty": 1,
+      "prompt": "Which planet is named after the king of the Roman gods?",
+      "code": null,
+      "options": [
+        "Jupiter",
+        "Mars",
+        "Neptune",
+        "Saturn"
+      ],
+      "answer": 0,
+      "explanation": "Fittingly, it is the largest planet.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.036",
+      "topic": "Space",
+      "difficulty": 1,
+      "prompt": "Which planet is named after the Roman goddess of love and beauty?",
+      "code": null,
+      "options": [
+        "Mercury",
+        "Venus",
+        "Uranus",
+        "Neptune"
+      ],
+      "answer": 1,
+      "explanation": "Venus is the brightest planet in our sky.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.037",
+      "topic": "Space",
+      "difficulty": 1,
+      "prompt": "Which planet is named after the Roman god of the sea?",
+      "code": null,
+      "options": [
+        "Uranus",
+        "Jupiter",
+        "Saturn",
+        "Neptune"
+      ],
+      "answer": 3,
+      "explanation": "Its deep blue colour fits the name.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.038",
+      "topic": "Space",
+      "difficulty": 1,
+      "prompt": "Which planet is named after the swift messenger of the Roman gods?",
+      "code": null,
+      "options": [
+        "Mars",
+        "Venus",
+        "Mercury",
+        "Jupiter"
+      ],
+      "answer": 2,
+      "explanation": "Mercury orbits the Sun faster than any other planet.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.039",
+      "topic": "Space",
+      "difficulty": 1,
+      "prompt": "What kind of object is the Sun?",
+      "code": null,
+      "options": [
+        "A comet",
+        "A galaxy",
+        "A planet",
+        "A star"
+      ],
+      "answer": 3,
+      "explanation": "The Sun is an ordinary star, much closer to us than any other.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.040",
+      "topic": "Space",
+      "difficulty": 1,
+      "prompt": "What is a \"shooting star\" really?",
+      "code": null,
+      "options": [
+        "A meteor burning up in the atmosphere",
+        "A satellite exploding",
+        "A comet passing by",
+        "A star falling from the sky"
+      ],
+      "answer": 0,
+      "explanation": "Most meteors are grains of dust no bigger than sand.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.041",
+      "topic": "Space",
+      "difficulty": 1,
+      "prompt": "What is a space rock that survives its fall and lands on the ground called?",
+      "code": null,
+      "options": [
+        "A meteor",
+        "An asteroid belt",
+        "A meteorite",
+        "A comet"
+      ],
+      "answer": 2,
+      "explanation": "Before it hits the atmosphere, it is a meteoroid.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.042",
+      "topic": "Space",
+      "difficulty": 1,
+      "prompt": "What is a pattern of stars in the night sky called?",
+      "code": null,
+      "options": [
+        "A galaxy",
+        "A constellation",
+        "A cluster of planets",
+        "A nebula"
+      ],
+      "answer": 1,
+      "explanation": "Constellations are named star groupings such as Orion.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.043",
+      "topic": "Space",
+      "difficulty": 1,
+      "prompt": "Which constellation is known as the Hunter?",
+      "code": null,
+      "options": [
+        "Orion",
+        "Taurus",
+        "Cassiopeia",
+        "Leo"
+      ],
+      "answer": 0,
+      "explanation": "Orion's Belt is a line of three bright stars.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.044",
+      "topic": "Space",
+      "difficulty": 1,
+      "prompt": "Which star stays almost still in the northern sky and is used to find north?",
+      "code": null,
+      "options": [
+        "Vega",
+        "Betelgeuse",
+        "Sirius",
+        "Polaris, the North Star"
+      ],
+      "answer": 3,
+      "explanation": "Polaris lies almost directly above Earth's North Pole.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.045",
+      "topic": "Space",
+      "difficulty": 1,
+      "prompt": "What causes day and night on Earth?",
+      "code": null,
+      "options": [
+        "Earth orbiting the Sun",
+        "The Moon blocking the Sun",
+        "Earth spinning on its axis",
+        "Clouds covering the Sun"
+      ],
+      "answer": 2,
+      "explanation": "One full spin takes about 24 hours.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.046",
+      "topic": "Space",
+      "difficulty": 1,
+      "prompt": "Why do we have a leap year every four years?",
+      "code": null,
+      "options": [
+        "The Sun moves across the galaxy",
+        "Earth's orbit takes about 365¼ days",
+        "To keep months the same length",
+        "The Moon slows Earth down"
+      ],
+      "answer": 1,
+      "explanation": "The extra day each four years catches up the quarter days.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.047",
+      "topic": "Space",
+      "difficulty": 1,
+      "prompt": "What is a solar eclipse?",
+      "code": null,
+      "options": [
+        "When the Moon passes between Earth and the Sun",
+        "When a comet blocks the Sun",
+        "When the Sun goes behind a cloud",
+        "When Earth passes between the Sun and the Moon"
+      ],
+      "answer": 0,
+      "explanation": "During a total eclipse the sky goes dark in the day.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.048",
+      "topic": "Space",
+      "difficulty": 1,
+      "prompt": "What is a lunar eclipse?",
+      "code": null,
+      "options": [
+        "When the Moon moves behind the Sun",
+        "When the Moon is hidden by clouds",
+        "When the Moon blocks the Sun",
+        "When Earth's shadow falls on the Moon"
+      ],
+      "answer": 3,
+      "explanation": "The Moon often turns a coppery red during a total lunar eclipse.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.049",
+      "topic": "Space",
+      "difficulty": 1,
+      "prompt": "What mainly causes the ocean tides on Earth?",
+      "code": null,
+      "options": [
+        "Underwater volcanoes",
+        "Earth's magnetic field",
+        "The Moon's gravity",
+        "The wind"
+      ],
+      "answer": 2,
+      "explanation": "The Sun's gravity also plays a smaller part.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.050",
+      "topic": "Space",
+      "difficulty": 1,
+      "prompt": "Who was the second person to walk on the Moon?",
+      "code": null,
+      "options": [
+        "Michael Collins",
+        "Buzz Aldrin",
+        "Yuri Gagarin",
+        "John Glenn"
+      ],
+      "answer": 1,
+      "explanation": "He followed Neil Armstrong out of the lunar module.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.051",
+      "topic": "Space",
+      "difficulty": 1,
+      "prompt": "Which mission made the first crewed Moon landing?",
+      "code": null,
+      "options": [
+        "Apollo 13",
+        "Apollo 11",
+        "Gemini 4",
+        "Apollo 1"
+      ],
+      "answer": 1,
+      "explanation": "The lunar module Eagle landed on 20 July 1969.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.052",
+      "topic": "Space",
+      "difficulty": 1,
+      "prompt": "In what year did humans first land on the Moon?",
+      "code": null,
+      "options": [
+        "1961",
+        "1969",
+        "1972",
+        "1975"
+      ],
+      "answer": 1,
+      "explanation": "Apollo 11 landed in July 1969.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.053",
+      "topic": "Space",
+      "difficulty": 1,
+      "prompt": "Which astronaut stayed in lunar orbit while Armstrong and Aldrin walked on the Moon?",
+      "code": null,
+      "options": [
+        "Michael Collins",
+        "Jim Lovell",
+        "John Glenn",
+        "Alan Shepard"
+      ],
+      "answer": 0,
+      "explanation": "He piloted the command module Columbia.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.054",
+      "topic": "Space",
+      "difficulty": 1,
+      "prompt": "What is the name of the US space agency?",
+      "code": null,
+      "options": [
+        "JAXA",
+        "ESA",
+        "NASA",
+        "ISRO"
+      ],
+      "answer": 2,
+      "explanation": "NASA was founded in 1958.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.055",
+      "topic": "Space",
+      "difficulty": 1,
+      "prompt": "What is the European Space Agency usually called?",
+      "code": null,
+      "options": [
+        "NASA",
+        "EUSA",
+        "Eurospace",
+        "ESA"
+      ],
+      "answer": 3,
+      "explanation": "ESA was founded in 1975.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.056",
+      "topic": "Space",
+      "difficulty": 1,
+      "prompt": "What does ISS stand for?",
+      "code": null,
+      "options": [
+        "Inner Solar Station",
+        "International Satellite System",
+        "International Space Station",
+        "Interstellar Space Ship"
+      ],
+      "answer": 2,
+      "explanation": "Astronauts have lived on it continuously since 2000.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.057",
+      "topic": "Space",
+      "difficulty": 1,
+      "prompt": "What is a galaxy?",
+      "code": null,
+      "options": [
+        "A huge system of stars, gas and dust held together by gravity",
+        "A cloud of gas where stars are born",
+        "A very bright comet",
+        "A group of planets around one star"
+      ],
+      "answer": 0,
+      "explanation": "There are hundreds of billions of galaxies.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.058",
+      "topic": "Space",
+      "difficulty": 1,
+      "prompt": "What is the theory that the universe began expanding from a hot, dense state called?",
+      "code": null,
+      "options": [
+        "The Big Crunch",
+        "The Nebular Hypothesis",
+        "The Steady State",
+        "The Big Bang"
+      ],
+      "answer": 3,
+      "explanation": "It happened about 13.8 billion years ago.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.059",
+      "topic": "Space",
+      "difficulty": 1,
+      "prompt": "Where is the asteroid belt?",
+      "code": null,
+      "options": [
+        "Between Mars and Jupiter",
+        "Beyond Neptune",
+        "Between Earth and Mars",
+        "Between Venus and Earth"
+      ],
+      "answer": 0,
+      "explanation": "It contains millions of rocky objects.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.060",
+      "topic": "Space",
+      "difficulty": 1,
+      "prompt": "What is a comet mostly made of?",
+      "code": null,
+      "options": [
+        "Solid iron",
+        "Hot gas",
+        "Molten rock",
+        "Ice and dust"
+      ],
+      "answer": 3,
+      "explanation": "Comets grow tails when the Sun heats them.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.061",
+      "topic": "Space",
+      "difficulty": 1,
+      "prompt": "Which comet returns to view from Earth about every 76 years?",
+      "code": null,
+      "options": [
+        "Comet Hale–Bopp",
+        "Comet Shoemaker–Levy 9",
+        "Halley's Comet",
+        "Comet NEOWISE"
+      ],
+      "answer": 2,
+      "explanation": "It was last seen in 1986 and is due back in 2061.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.062",
+      "topic": "Space",
+      "difficulty": 1,
+      "prompt": "What causes the northern lights (aurora borealis)?",
+      "code": null,
+      "options": [
+        "Moonlight reflecting off ice",
+        "Particles from the Sun hitting the upper atmosphere",
+        "Volcanic ash in the sky",
+        "City lights reflecting off clouds"
+      ],
+      "answer": 1,
+      "explanation": "The particles make oxygen and nitrogen glow.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.063",
+      "topic": "Space",
+      "difficulty": 1,
+      "prompt": "What are the southern lights called?",
+      "code": null,
+      "options": [
+        "The aurora australis",
+        "The southern cross",
+        "The zodiacal light",
+        "The aurora borealis"
+      ],
+      "answer": 0,
+      "explanation": "They are seen around Antarctica and the far south.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.064",
+      "topic": "Space",
+      "difficulty": 1,
+      "prompt": "Why does Mars look red?",
+      "code": null,
+      "options": [
+        "Its atmosphere is made of red gas",
+        "Its surface is covered in iron oxide (rust)",
+        "It has red oceans",
+        "It is very hot"
+      ],
+      "answer": 1,
+      "explanation": "Fine rusty dust covers the planet.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.065",
+      "topic": "Space",
+      "difficulty": 1,
+      "prompt": "What do we call the planets Mercury, Venus, Earth and Mars?",
+      "code": null,
+      "options": [
+        "The gas giants",
+        "The dwarf planets",
+        "The ice giants",
+        "The rocky (terrestrial) planets"
+      ],
+      "answer": 3,
+      "explanation": "They have solid, rocky surfaces.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.066",
+      "topic": "Space",
+      "difficulty": 1,
+      "prompt": "Which two planets have no moons?",
+      "code": null,
+      "options": [
+        "Mars and Venus",
+        "Mercury and Mars",
+        "Mercury and Venus",
+        "Venus and Neptune"
+      ],
+      "answer": 2,
+      "explanation": "Mars has two small moons, Phobos and Deimos.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.067",
+      "topic": "Space",
+      "difficulty": 1,
+      "prompt": "What is Earth's only natural satellite?",
+      "code": null,
+      "options": [
+        "The Moon",
+        "The ISS",
+        "Sputnik",
+        "Phobos"
+      ],
+      "answer": 0,
+      "explanation": "The Moon is about a quarter of Earth's width.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.068",
+      "topic": "Space",
+      "difficulty": 1,
+      "prompt": "Which dog became the first animal to orbit Earth, in 1957?",
+      "code": null,
+      "options": [
+        "Strelka",
+        "Lassie",
+        "Laika",
+        "Belka"
+      ],
+      "answer": 2,
+      "explanation": "She flew aboard the Soviet Sputnik 2.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.069",
+      "topic": "Space",
+      "difficulty": 1,
+      "prompt": "What do astronauts on the ISS appear to experience?",
+      "code": null,
+      "options": [
+        "Extra-strong gravity",
+        "Constant darkness",
+        "Freezing cold all the time",
+        "Weightlessness"
+      ],
+      "answer": 3,
+      "explanation": "They are actually falling around Earth together with the station.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.070",
+      "topic": "Space",
+      "difficulty": 1,
+      "prompt": "What do the craters on the Moon mostly come from?",
+      "code": null,
+      "options": [
+        "Astronaut footprints",
+        "Impacts from asteroids and meteoroids",
+        "Old volcanoes only",
+        "Earthquakes"
+      ],
+      "answer": 1,
+      "explanation": "With almost no air, the Moon has no weather to wear craters away.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.071",
+      "topic": "Space",
+      "difficulty": 1,
+      "prompt": "Which side of the Moon always faces Earth?",
+      "code": null,
+      "options": [
+        "The north pole",
+        "It changes every night",
+        "No side; it keeps turning",
+        "The same side, called the near side"
+      ],
+      "answer": 3,
+      "explanation": "The Moon spins once for every orbit, so we always see the same face.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.072",
+      "topic": "Space",
+      "difficulty": 1,
+      "prompt": "In which US state is NASA's Kennedy Space Center?",
+      "code": null,
+      "options": [
+        "Alabama",
+        "Texas",
+        "Florida",
+        "California"
+      ],
+      "answer": 2,
+      "explanation": "Apollo and Space Shuttle missions launched from there.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.073",
+      "topic": "Space",
+      "difficulty": 1,
+      "prompt": "Which space telescope, launched in 1990, is named after an American astronomer?",
+      "code": null,
+      "options": [
+        "Kepler",
+        "Hubble",
+        "James Webb",
+        "Spitzer"
+      ],
+      "answer": 1,
+      "explanation": "Edwin Hubble showed that the universe is expanding.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.074",
+      "topic": "Space",
+      "difficulty": 1,
+      "prompt": "What is a nebula?",
+      "code": null,
+      "options": [
+        "A cloud of gas and dust in space",
+        "A dying galaxy",
+        "A small planet",
+        "A type of comet"
+      ],
+      "answer": 0,
+      "explanation": "New stars are born inside many nebulae.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.075",
+      "topic": "Space",
+      "difficulty": 1,
+      "prompt": "What is a planet orbiting a star other than the Sun called?",
+      "code": null,
+      "options": [
+        "A planetoid",
+        "A dwarf planet",
+        "An exoplanet",
+        "A moon"
+      ],
+      "answer": 2,
+      "explanation": "Thousands of exoplanets have been confirmed.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.076",
+      "topic": "Space",
+      "difficulty": 1,
+      "prompt": "Which gas giant is the second-largest planet?",
+      "code": null,
+      "options": [
+        "Uranus",
+        "Saturn",
+        "Jupiter",
+        "Neptune"
+      ],
+      "answer": 1,
+      "explanation": "Saturn is about nine times wider than Earth.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.077",
+      "topic": "Space",
+      "difficulty": 1,
+      "prompt": "What powers the Sun?",
+      "code": null,
+      "options": [
+        "Nuclear fusion",
+        "Burning coal",
+        "Electricity",
+        "Nuclear fission"
+      ],
+      "answer": 0,
+      "explanation": "In its core, hydrogen nuclei fuse into helium.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.078",
+      "topic": "Space",
+      "difficulty": 1,
+      "prompt": "What is the hot, outer atmosphere of the Sun, visible during a total eclipse, called?",
+      "code": null,
+      "options": [
+        "The halo",
+        "The photosphere",
+        "The core",
+        "The corona"
+      ],
+      "answer": 3,
+      "explanation": "The corona is over a million degrees Celsius.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.079",
+      "topic": "Space",
+      "difficulty": 1,
+      "prompt": "What are the dark, cooler patches on the Sun's surface called?",
+      "code": null,
+      "options": [
+        "Craters",
+        "Solar flares",
+        "Coronal holes",
+        "Sunspots"
+      ],
+      "answer": 3,
+      "explanation": "They come and go in a cycle of about 11 years.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.080",
+      "topic": "Space",
+      "difficulty": 1,
+      "prompt": "What is space junk?",
+      "code": null,
+      "options": [
+        "Waste thrown out by astronauts only",
+        "Old satellites, rocket parts and debris in orbit",
+        "Rocks from the asteroid belt",
+        "Dust from comets"
+      ],
+      "answer": 1,
+      "explanation": "Tens of thousands of pieces are tracked.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.081",
+      "topic": "Space",
+      "difficulty": 1,
+      "prompt": "What is a rover?",
+      "code": null,
+      "options": [
+        "A vehicle that drives on another world's surface",
+        "A rocket's first stage",
+        "A satellite that orbits Earth",
+        "A type of space telescope"
+      ],
+      "answer": 0,
+      "explanation": "NASA has landed several rovers on Mars.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.082",
+      "topic": "Space",
+      "difficulty": 1,
+      "prompt": "What is the boundary between Earth's atmosphere and space most often said to be?",
+      "code": null,
+      "options": [
+        "The edge of the Moon's orbit",
+        "1,000 km up",
+        "The Kármán line, 100 km up",
+        "10 km up"
+      ],
+      "answer": 2,
+      "explanation": "It is a convention, since the atmosphere fades gradually.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.083",
+      "topic": "Space",
+      "difficulty": 1,
+      "prompt": "Which planet is a gas giant made mostly of hydrogen and helium?",
+      "code": null,
+      "options": [
+        "Earth",
+        "Mercury",
+        "Mars",
+        "Jupiter"
+      ],
+      "answer": 3,
+      "explanation": "Jupiter has no solid surface to stand on.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.084",
+      "topic": "Space",
+      "difficulty": 1,
+      "prompt": "Which planet would float in water if there were a big enough bath?",
+      "code": null,
+      "options": [
+        "Saturn",
+        "Mercury",
+        "Neptune",
+        "Jupiter"
+      ],
+      "answer": 0,
+      "explanation": "Saturn's average density is less than water's.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.085",
+      "topic": "Space",
+      "difficulty": 1,
+      "prompt": "What do we call a group of stars like the Plough or Big Dipper that is part of a larger constellation?",
+      "code": null,
+      "options": [
+        "A nebula",
+        "A cluster",
+        "An asterism",
+        "A galaxy"
+      ],
+      "answer": 2,
+      "explanation": "Orion's Belt is another famous asterism.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.086",
+      "topic": "Space",
+      "difficulty": 1,
+      "prompt": "Which force keeps the planets in orbit around the Sun?",
+      "code": null,
+      "options": [
+        "Solar wind",
+        "Gravity",
+        "Friction",
+        "Magnetism"
+      ],
+      "answer": 1,
+      "explanation": "Isaac Newton showed the same force drops apples and holds the Moon.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.087",
+      "topic": "Space",
+      "difficulty": 1,
+      "prompt": "What do we call a person trained to travel into space in Russia's programme?",
+      "code": null,
+      "options": [
+        "An astronaut",
+        "A spationaut",
+        "A taikonaut",
+        "A cosmonaut"
+      ],
+      "answer": 3,
+      "explanation": "Chinese space travellers are sometimes called taikonauts.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.088",
+      "topic": "Space",
+      "difficulty": 1,
+      "prompt": "Which country launched the first artificial satellite and the first person into space?",
+      "code": null,
+      "options": [
+        "France",
+        "The United States",
+        "The Soviet Union",
+        "China"
+      ],
+      "answer": 2,
+      "explanation": "Sputnik flew in 1957 and Gagarin in 1961.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.089",
+      "topic": "Space",
+      "difficulty": 1,
+      "prompt": "Which country landed a probe near the Moon's south pole for the first time, in 2023?",
+      "code": null,
+      "options": [
+        "Japan",
+        "India",
+        "China",
+        "The United States"
+      ],
+      "answer": 1,
+      "explanation": "Chandrayaan-3's lander Vikram touched down in August 2023.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.090",
+      "topic": "Space",
+      "difficulty": 1,
+      "prompt": "Which country first landed a spacecraft on the far side of the Moon, in 2019?",
+      "code": null,
+      "options": [
+        "China",
+        "India",
+        "Russia",
+        "The United States"
+      ],
+      "answer": 0,
+      "explanation": "Chang'e 4 carried the Yutu-2 rover.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.091",
+      "topic": "Space",
+      "difficulty": 1,
+      "prompt": "What is the large, permanently crewed space station built by China called?",
+      "code": null,
+      "options": [
+        "Skylab",
+        "Salyut",
+        "Tiangong",
+        "Mir"
+      ],
+      "answer": 2,
+      "explanation": "Tiangong means \"Heavenly Palace\".",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.092",
+      "topic": "Space",
+      "difficulty": 1,
+      "prompt": "What was the name of the Soviet/Russian space station that orbited from 1986 to 2001?",
+      "code": null,
+      "options": [
+        "Mir",
+        "Tiangong",
+        "Skylab",
+        "Salyut 1"
+      ],
+      "answer": 0,
+      "explanation": "Mir means \"peace\" or \"world\" in Russian.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.093",
+      "topic": "Space",
+      "difficulty": 1,
+      "prompt": "Which US space station was launched in 1973?",
+      "code": null,
+      "options": [
+        "Freedom",
+        "Skylab",
+        "Salyut",
+        "Mir"
+      ],
+      "answer": 1,
+      "explanation": "It fell back to Earth in 1979, partly over Australia.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.094",
+      "topic": "Space",
+      "difficulty": 1,
+      "prompt": "What was NASA's reusable spacecraft that flew from 1981 to 2011?",
+      "code": null,
+      "options": [
+        "Orion",
+        "Apollo",
+        "Gemini",
+        "The Space Shuttle"
+      ],
+      "answer": 3,
+      "explanation": "Five shuttles flew a total of 135 missions.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.095",
+      "topic": "Space",
+      "difficulty": 1,
+      "prompt": "Which huge rocket launched the Apollo Moon missions?",
+      "code": null,
+      "options": [
+        "Saturn V",
+        "Falcon Heavy",
+        "Titan II",
+        "Atlas"
+      ],
+      "answer": 0,
+      "explanation": "It remains one of the most powerful rockets ever flown.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.096",
+      "topic": "Space",
+      "difficulty": 1,
+      "prompt": "Which company's Crew Dragon became the first private spacecraft to carry astronauts to the ISS, in 2020?",
+      "code": null,
+      "options": [
+        "Boeing",
+        "Blue Origin",
+        "SpaceX",
+        "Virgin Galactic"
+      ],
+      "answer": 2,
+      "explanation": "The Demo-2 mission launched in May 2020.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.097",
+      "topic": "Space",
+      "difficulty": 1,
+      "prompt": "Which Russian spacecraft has carried crews to space since the 1960s?",
+      "code": null,
+      "options": [
+        "Buran",
+        "Mir",
+        "Vostok",
+        "Soyuz"
+      ],
+      "answer": 3,
+      "explanation": "Soyuz is the most-flown crewed spacecraft in history.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.098",
+      "topic": "Space",
+      "difficulty": 1,
+      "prompt": "What is the very bright point of light often seen just after sunset in the west, called the \"evening star\"?",
+      "code": null,
+      "options": [
+        "Jupiter",
+        "Venus",
+        "Sirius",
+        "Polaris"
+      ],
+      "answer": 1,
+      "explanation": "Venus is the third-brightest object in the sky after the Sun and Moon.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.099",
+      "topic": "Space",
+      "difficulty": 1,
+      "prompt": "Which phase of the Moon shows its whole sunlit side?",
+      "code": null,
+      "options": [
+        "New Moon",
+        "Crescent",
+        "Full Moon",
+        "First quarter"
+      ],
+      "answer": 2,
+      "explanation": "A full Moon rises around sunset.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.100",
+      "topic": "Space",
+      "difficulty": 1,
+      "prompt": "Which phase of the Moon can we barely see at all?",
+      "code": null,
+      "options": [
+        "New Moon",
+        "Last quarter",
+        "Gibbous Moon",
+        "Full Moon"
+      ],
+      "answer": 0,
+      "explanation": "The Moon is between Earth and the Sun, so its lit side faces away.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.101",
+      "topic": "Space",
+      "difficulty": 1,
+      "prompt": "Which planet's moon Titan has lakes of liquid methane?",
+      "code": null,
+      "options": [
+        "Uranus",
+        "Saturn",
+        "Jupiter",
+        "Neptune"
+      ],
+      "answer": 1,
+      "explanation": "Titan is the only moon with a thick atmosphere.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.102",
+      "topic": "Space",
+      "difficulty": 1,
+      "prompt": "About how much of Earth's gravity would you feel on the Moon?",
+      "code": null,
+      "options": [
+        "About the same",
+        "About twice as much",
+        "About half",
+        "About one-sixth"
+      ],
+      "answer": 3,
+      "explanation": "You could jump about six times higher.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.103",
+      "topic": "Space",
+      "difficulty": 1,
+      "prompt": "What do we call the path a planet follows around the Sun?",
+      "code": null,
+      "options": [
+        "A rotation",
+        "A spiral",
+        "An orbit",
+        "An axis"
+      ],
+      "answer": 2,
+      "explanation": "Planetary orbits are slightly stretched circles called ellipses.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.104",
+      "topic": "Space",
+      "difficulty": 1,
+      "prompt": "What is the imaginary line a planet spins around called?",
+      "code": null,
+      "options": [
+        "Its meridian",
+        "Its equator",
+        "Its orbit",
+        "Its axis"
+      ],
+      "answer": 3,
+      "explanation": "Earth's axis is tilted by about 23.4°.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.105",
+      "topic": "Space",
+      "difficulty": 1,
+      "prompt": "Which instrument do astronomers use to collect light from distant objects?",
+      "code": null,
+      "options": [
+        "A periscope",
+        "A telescope",
+        "A microscope",
+        "A stethoscope"
+      ],
+      "answer": 1,
+      "explanation": "Larger telescopes collect more light and see fainter objects.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.106",
+      "topic": "Space",
+      "difficulty": 1,
+      "prompt": "Which kind of telescope uses curved mirrors instead of lenses?",
+      "code": null,
+      "options": [
+        "A reflecting telescope",
+        "A periscope",
+        "A refracting telescope",
+        "A radio telescope"
+      ],
+      "answer": 0,
+      "explanation": "Isaac Newton built an early reflecting telescope in 1668.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.107",
+      "topic": "Space",
+      "difficulty": 1,
+      "prompt": "What is the name of NASA's programme to return humans to the Moon?",
+      "code": null,
+      "options": [
+        "Apollo",
+        "Gemini",
+        "Artemis",
+        "Mercury"
+      ],
+      "answer": 2,
+      "explanation": "In Greek myth, Artemis is Apollo's twin sister.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.108",
+      "topic": "Space",
+      "difficulty": 1,
+      "prompt": "Which planet has a day that lasts only about 10 hours?",
+      "code": null,
+      "options": [
+        "Jupiter",
+        "Mercury",
+        "Venus",
+        "Mars"
+      ],
+      "answer": 0,
+      "explanation": "Jupiter spins faster than any other planet.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.109",
+      "topic": "Space",
+      "difficulty": 1,
+      "prompt": "What colour is Neptune?",
+      "code": null,
+      "options": [
+        "Green-brown",
+        "Yellow",
+        "Red",
+        "Deep blue"
+      ],
+      "answer": 3,
+      "explanation": "Methane in its atmosphere absorbs red light.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.110",
+      "topic": "Space",
+      "difficulty": 1,
+      "prompt": "Which mission flew past Pluto in 2015, sending back the first close-up pictures?",
+      "code": null,
+      "options": [
+        "Juno",
+        "New Horizons",
+        "Voyager 2",
+        "Cassini"
+      ],
+      "answer": 1,
+      "explanation": "It revealed a heart-shaped plain of nitrogen ice.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.111",
+      "topic": "Space",
+      "difficulty": 1,
+      "prompt": "Which two spacecraft, launched in 1977, are now in interstellar space?",
+      "code": null,
+      "options": [
+        "Pioneer 10 and Pioneer 11",
+        "Viking 1 and Viking 2",
+        "Spirit and Opportunity",
+        "Voyager 1 and Voyager 2"
+      ],
+      "answer": 3,
+      "explanation": "They carry Golden Records with sounds and images of Earth.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.112",
+      "topic": "Space",
+      "difficulty": 1,
+      "prompt": "What did the Golden Records on the Voyager probes contain?",
+      "code": null,
+      "options": [
+        "Sounds and images from Earth",
+        "Gold samples from Earth",
+        "Spare computer parts",
+        "Maps of other galaxies"
+      ],
+      "answer": 0,
+      "explanation": "They were meant as a message to any alien finders.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.113",
+      "topic": "Space",
+      "difficulty": 1,
+      "prompt": "Which NASA rover landed on Mars in February 2021 to search for signs of ancient life?",
+      "code": null,
+      "options": [
+        "Sojourner",
+        "Perseverance",
+        "Curiosity",
+        "Opportunity"
+      ],
+      "answer": 1,
+      "explanation": "It collects rock samples for a future return mission.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.114",
+      "topic": "Space",
+      "difficulty": 1,
+      "prompt": "Which small NASA helicopter made the first powered flight on another planet, in 2021?",
+      "code": null,
+      "options": [
+        "Perseverance",
+        "Dragonfly",
+        "Ingenuity",
+        "Zephyr"
+      ],
+      "answer": 2,
+      "explanation": "It flew on Mars 72 times.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.115",
+      "topic": "Space",
+      "difficulty": 2,
+      "prompt": "About how far is the Moon from Earth on average?",
+      "code": null,
+      "options": [
+        "38,400 km",
+        "384,000 km",
+        "150 million km",
+        "3.8 million km"
+      ],
+      "answer": 1,
+      "explanation": "Light takes just over a second to cross that distance.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.116",
+      "topic": "Space",
+      "difficulty": 2,
+      "prompt": "About how far is Earth from the Sun on average?",
+      "code": null,
+      "options": [
+        "384,000 km",
+        "15 million km",
+        "150 million km",
+        "1.5 billion km"
+      ],
+      "answer": 2,
+      "explanation": "This distance is called one astronomical unit.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.117",
+      "topic": "Space",
+      "difficulty": 2,
+      "prompt": "What is the average distance between Earth and the Sun called?",
+      "code": null,
+      "options": [
+        "An astronomical unit (AU)",
+        "A light-year",
+        "A solar mile",
+        "A parsec"
+      ],
+      "answer": 0,
+      "explanation": "1 AU is about 150 million km.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.118",
+      "topic": "Space",
+      "difficulty": 2,
+      "prompt": "About how old is the Sun?",
+      "code": null,
+      "options": [
+        "460 million years",
+        "13.8 billion years",
+        "46 million years",
+        "4.6 billion years"
+      ],
+      "answer": 3,
+      "explanation": "It is roughly halfway through its life.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.119",
+      "topic": "Space",
+      "difficulty": 2,
+      "prompt": "What is the Sun mostly made of?",
+      "code": null,
+      "options": [
+        "Hydrogen",
+        "Carbon",
+        "Iron",
+        "Oxygen"
+      ],
+      "answer": 0,
+      "explanation": "Hydrogen makes up about three-quarters of its mass; most of the rest is helium.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.120",
+      "topic": "Space",
+      "difficulty": 2,
+      "prompt": "What type of star is the Sun?",
+      "code": null,
+      "options": [
+        "A blue supergiant",
+        "A white dwarf",
+        "A yellow dwarf",
+        "A red giant"
+      ],
+      "answer": 2,
+      "explanation": "Astronomers class it as a G-type main-sequence star.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.121",
+      "topic": "Space",
+      "difficulty": 2,
+      "prompt": "What colour are the hottest stars?",
+      "code": null,
+      "options": [
+        "Yellow",
+        "Blue",
+        "Orange",
+        "Red"
+      ],
+      "answer": 1,
+      "explanation": "Cooler stars glow red; the hottest glow blue-white.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.122",
+      "topic": "Space",
+      "difficulty": 2,
+      "prompt": "Which is the brightest star in the night sky?",
+      "code": null,
+      "options": [
+        "Polaris",
+        "Betelgeuse",
+        "Vega",
+        "Sirius"
+      ],
+      "answer": 3,
+      "explanation": "Sirius is in the constellation Canis Major, the Great Dog.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.123",
+      "topic": "Space",
+      "difficulty": 2,
+      "prompt": "Which red supergiant star marks Orion's shoulder?",
+      "code": null,
+      "options": [
+        "Betelgeuse",
+        "Aldebaran",
+        "Rigel",
+        "Sirius"
+      ],
+      "answer": 0,
+      "explanation": "Betelgeuse will one day explode as a supernova.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.124",
+      "topic": "Space",
+      "difficulty": 2,
+      "prompt": "Which constellation contains the Big Dipper (the Plough)?",
+      "code": null,
+      "options": [
+        "Ursa Minor",
+        "Cassiopeia",
+        "Orion",
+        "Ursa Major"
+      ],
+      "answer": 3,
+      "explanation": "Ursa Major means \"Great Bear\".",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.125",
+      "topic": "Space",
+      "difficulty": 2,
+      "prompt": "How many constellations are officially recognised?",
+      "code": null,
+      "options": [
+        "12",
+        "48",
+        "88",
+        "100"
+      ],
+      "answer": 2,
+      "explanation": "The International Astronomical Union set the list in 1922.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.126",
+      "topic": "Space",
+      "difficulty": 2,
+      "prompt": "Which small, bright constellation appears on the flags of Australia and New Zealand?",
+      "code": null,
+      "options": [
+        "Orion",
+        "The Southern Cross (Crux)",
+        "The Plough",
+        "Cassiopeia"
+      ],
+      "answer": 1,
+      "explanation": "It is the smallest of the 88 constellations.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.127",
+      "topic": "Space",
+      "difficulty": 2,
+      "prompt": "Which star cluster in Taurus is known as the Seven Sisters?",
+      "code": null,
+      "options": [
+        "The Beehive",
+        "Omega Centauri",
+        "The Hyades",
+        "The Pleiades"
+      ],
+      "answer": 3,
+      "explanation": "In Japan it is called Subaru.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.128",
+      "topic": "Space",
+      "difficulty": 2,
+      "prompt": "What are the two small galaxies visible from the Southern Hemisphere called?",
+      "code": null,
+      "options": [
+        "The Andromeda Twins",
+        "The Pleiades",
+        "The Magellanic Clouds",
+        "The Southern Spirals"
+      ],
+      "answer": 2,
+      "explanation": "They orbit the Milky Way.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.129",
+      "topic": "Space",
+      "difficulty": 2,
+      "prompt": "What shape is the Milky Way galaxy?",
+      "code": null,
+      "options": [
+        "A barred spiral",
+        "An elliptical blob",
+        "A ring",
+        "An irregular cloud"
+      ],
+      "answer": 0,
+      "explanation": "A bar of stars crosses its central bulge.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.130",
+      "topic": "Space",
+      "difficulty": 2,
+      "prompt": "What causes Earth's seasons?",
+      "code": null,
+      "options": [
+        "The Moon's orbit",
+        "The tilt of Earth's axis",
+        "Earth's changing distance from the Sun",
+        "Changes in the Sun's brightness"
+      ],
+      "answer": 1,
+      "explanation": "Earth is actually closest to the Sun in early January.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.131",
+      "topic": "Space",
+      "difficulty": 2,
+      "prompt": "What is an equinox?",
+      "code": null,
+      "options": [
+        "The longest day of the year",
+        "The shortest day of the year",
+        "A day when day and night are about equal everywhere",
+        "A total eclipse"
+      ],
+      "answer": 2,
+      "explanation": "Equinoxes happen around 20 March and 22 September.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.132",
+      "topic": "Space",
+      "difficulty": 2,
+      "prompt": "What is a solstice?",
+      "code": null,
+      "options": [
+        "A day of equal day and night",
+        "The day with the longest or shortest daylight of the year",
+        "The Moon's closest approach",
+        "A meteor shower"
+      ],
+      "answer": 1,
+      "explanation": "Solstices fall around 21 June and 21 December.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.133",
+      "topic": "Space",
+      "difficulty": 2,
+      "prompt": "About how long is the full cycle of the Moon's phases?",
+      "code": null,
+      "options": [
+        "29.5 days",
+        "14 days",
+        "365 days",
+        "7 days"
+      ],
+      "answer": 0,
+      "explanation": "This is a lunar month; the Moon orbits in 27.3 days relative to the stars.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.134",
+      "topic": "Space",
+      "difficulty": 2,
+      "prompt": "Why do we always see the same side of the Moon?",
+      "code": null,
+      "options": [
+        "It does not spin at all",
+        "The far side is always dark",
+        "Earth's shadow hides the other side",
+        "It is tidally locked to Earth"
+      ],
+      "answer": 3,
+      "explanation": "The far side gets just as much sunlight as the near side.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.135",
+      "topic": "Space",
+      "difficulty": 2,
+      "prompt": "In which area of the Moon did Apollo 11 land?",
+      "code": null,
+      "options": [
+        "The Sea of Serenity",
+        "The Sea of Tranquility",
+        "The Sea of Crises",
+        "The Ocean of Storms"
+      ],
+      "answer": 1,
+      "explanation": "The \"seas\" are dark plains of old lava.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.136",
+      "topic": "Space",
+      "difficulty": 2,
+      "prompt": "How many people have walked on the Moon?",
+      "code": null,
+      "options": [
+        "6",
+        "12",
+        "18",
+        "24"
+      ],
+      "answer": 1,
+      "explanation": "They landed on six Apollo missions between 1969 and 1972.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.137",
+      "topic": "Space",
+      "difficulty": 2,
+      "prompt": "Who was the first American in space, in 1961?",
+      "code": null,
+      "options": [
+        "John Glenn",
+        "Neil Armstrong",
+        "Alan Shepard",
+        "Gus Grissom"
+      ],
+      "answer": 2,
+      "explanation": "His flight lasted about 15 minutes.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.138",
+      "topic": "Space",
+      "difficulty": 2,
+      "prompt": "Who was the first American to orbit Earth, in 1962?",
+      "code": null,
+      "options": [
+        "Scott Carpenter",
+        "Neil Armstrong",
+        "Alan Shepard",
+        "John Glenn"
+      ],
+      "answer": 3,
+      "explanation": "He flew again on the Space Shuttle at age 77.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.139",
+      "topic": "Space",
+      "difficulty": 2,
+      "prompt": "Who made the first spacewalk, in 1965?",
+      "code": null,
+      "options": [
+        "Alexei Leonov",
+        "Valentina Tereshkova",
+        "Ed White",
+        "Yuri Gagarin"
+      ],
+      "answer": 0,
+      "explanation": "He spent about 12 minutes outside his spacecraft.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.140",
+      "topic": "Space",
+      "difficulty": 2,
+      "prompt": "Who was the first American woman in space, in 1983?",
+      "code": null,
+      "options": [
+        "Sally Ride",
+        "Eileen Collins",
+        "Mae Jemison",
+        "Christa McAuliffe"
+      ],
+      "answer": 0,
+      "explanation": "She flew on the Space Shuttle Challenger.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.141",
+      "topic": "Space",
+      "difficulty": 2,
+      "prompt": "Which Space Shuttle broke apart shortly after launch in 1986?",
+      "code": null,
+      "options": [
+        "Discovery",
+        "Columbia",
+        "Challenger",
+        "Atlantis"
+      ],
+      "answer": 2,
+      "explanation": "All seven crew members died.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.142",
+      "topic": "Space",
+      "difficulty": 2,
+      "prompt": "What is a spacewalk officially called?",
+      "code": null,
+      "options": [
+        "An orbital excursion",
+        "A lunar step",
+        "A zero-g walk",
+        "An extravehicular activity (EVA)"
+      ],
+      "answer": 3,
+      "explanation": "Astronauts on the ISS make regular EVAs for repairs.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.143",
+      "topic": "Space",
+      "difficulty": 2,
+      "prompt": "About how long does the ISS take to orbit Earth once?",
+      "code": null,
+      "options": [
+        "About 10 minutes",
+        "About 90 minutes",
+        "About 24 hours",
+        "About a week"
+      ],
+      "answer": 1,
+      "explanation": "The crew sees about 16 sunrises a day.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.144",
+      "topic": "Space",
+      "difficulty": 2,
+      "prompt": "About how fast does the ISS travel?",
+      "code": null,
+      "options": [
+        "About 280 km/h",
+        "About 2,800 km/h",
+        "About 28,000 km/h",
+        "About 280,000 km/h"
+      ],
+      "answer": 2,
+      "explanation": "That is about 7.7 km every second.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.145",
+      "topic": "Space",
+      "difficulty": 2,
+      "prompt": "What does NASA stand for?",
+      "code": null,
+      "options": [
+        "National Aeronautics and Space Administration",
+        "National Aerospace Safety Authority",
+        "North American Space Agency",
+        "National Astronomy and Science Association"
+      ],
+      "answer": 0,
+      "explanation": "It replaced an older agency called NACA.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.146",
+      "topic": "Space",
+      "difficulty": 2,
+      "prompt": "Which astronomer first saw four large moons of Jupiter, in 1610?",
+      "code": null,
+      "options": [
+        "Johannes Kepler",
+        "Tycho Brahe",
+        "Nicolaus Copernicus",
+        "Galileo Galilei"
+      ],
+      "answer": 3,
+      "explanation": "They are now called the Galilean moons.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.147",
+      "topic": "Space",
+      "difficulty": 2,
+      "prompt": "Which of these is one of Jupiter's four large Galilean moons?",
+      "code": null,
+      "options": [
+        "Triton",
+        "Titan",
+        "Phobos",
+        "Europa"
+      ],
+      "answer": 3,
+      "explanation": "The four are Io, Europa, Ganymede and Callisto.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.148",
+      "topic": "Space",
+      "difficulty": 2,
+      "prompt": "Which moon of Jupiter is thought to have a salty ocean beneath its icy crust?",
+      "code": null,
+      "options": [
+        "Io",
+        "Europa",
+        "Callisto",
+        "Titan"
+      ],
+      "answer": 1,
+      "explanation": "It is one of the best places to look for life beyond Earth.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.149",
+      "topic": "Space",
+      "difficulty": 2,
+      "prompt": "What are the two moons of Mars called?",
+      "code": null,
+      "options": [
+        "Phobos and Deimos",
+        "Io and Europa",
+        "Titan and Rhea",
+        "Triton and Nereid"
+      ],
+      "answer": 0,
+      "explanation": "Their names mean \"fear\" and \"dread\".",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.150",
+      "topic": "Space",
+      "difficulty": 2,
+      "prompt": "What is Olympus Mons?",
+      "code": null,
+      "options": [
+        "A crater on Mercury",
+        "A mountain on the Moon",
+        "The tallest volcano in the Solar System, on Mars",
+        "Jupiter's largest storm"
+      ],
+      "answer": 2,
+      "explanation": "It is about two and a half times the height of Everest.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.151",
+      "topic": "Space",
+      "difficulty": 2,
+      "prompt": "Which of these planets has no rings?",
+      "code": null,
+      "options": [
+        "Neptune",
+        "Mars",
+        "Jupiter",
+        "Uranus"
+      ],
+      "answer": 1,
+      "explanation": "All four giant planets have ring systems, though only Saturn's are bright.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.152",
+      "topic": "Space",
+      "difficulty": 2,
+      "prompt": "Which two planets are called ice giants?",
+      "code": null,
+      "options": [
+        "Saturn and Uranus",
+        "Mars and Mercury",
+        "Uranus and Neptune",
+        "Jupiter and Saturn"
+      ],
+      "answer": 2,
+      "explanation": "They contain lots of water, ammonia and methane ices.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.153",
+      "topic": "Space",
+      "difficulty": 2,
+      "prompt": "Which astronomer proposed in 1543 that Earth orbits the Sun?",
+      "code": null,
+      "options": [
+        "Ptolemy",
+        "Tycho Brahe",
+        "Galileo Galilei",
+        "Nicolaus Copernicus"
+      ],
+      "answer": 3,
+      "explanation": "His book was published as he was dying.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.154",
+      "topic": "Space",
+      "difficulty": 2,
+      "prompt": "Which ancient astronomer's Earth-centred model was accepted for over 1,400 years?",
+      "code": null,
+      "options": [
+        "Ptolemy",
+        "Hipparchus",
+        "Aristarchus",
+        "Eratosthenes"
+      ],
+      "answer": 0,
+      "explanation": "His Almagest was written in the 2nd century AD.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.155",
+      "topic": "Space",
+      "difficulty": 2,
+      "prompt": "Who discovered Uranus in 1781?",
+      "code": null,
+      "options": [
+        "Galileo Galilei",
+        "Johannes Kepler",
+        "Edmond Halley",
+        "William Herschel"
+      ],
+      "answer": 3,
+      "explanation": "It was the first planet found with a telescope.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.156",
+      "topic": "Space",
+      "difficulty": 2,
+      "prompt": "Which astronomer showed in the 1920s that the universe is expanding?",
+      "code": null,
+      "options": [
+        "Edwin Hubble",
+        "Carl Sagan",
+        "Albert Einstein",
+        "Stephen Hawking"
+      ],
+      "answer": 0,
+      "explanation": "Distant galaxies are moving away from us faster than nearer ones.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.157",
+      "topic": "Space",
+      "difficulty": 2,
+      "prompt": "What does it mean when light from a galaxy is \"redshifted\"?",
+      "code": null,
+      "options": [
+        "The galaxy is made of red stars",
+        "The galaxy is moving away from us",
+        "The galaxy is moving towards us",
+        "The galaxy is very hot"
+      ],
+      "answer": 1,
+      "explanation": "The light's wavelengths are stretched towards red.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.158",
+      "topic": "Space",
+      "difficulty": 2,
+      "prompt": "What is the invisible matter that makes up most of the mass of galaxies called?",
+      "code": null,
+      "options": [
+        "Black matter",
+        "Dark energy",
+        "Dark matter",
+        "Antimatter"
+      ],
+      "answer": 2,
+      "explanation": "We detect it only through its gravity.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.159",
+      "topic": "Space",
+      "difficulty": 2,
+      "prompt": "What is a supernova?",
+      "code": null,
+      "options": [
+        "A very large planet",
+        "A newly formed star",
+        "The explosion of a star",
+        "A bright comet"
+      ],
+      "answer": 2,
+      "explanation": "A supernova can briefly outshine an entire galaxy.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.160",
+      "topic": "Space",
+      "difficulty": 2,
+      "prompt": "What will the Sun eventually become after its red giant phase?",
+      "code": null,
+      "options": [
+        "A white dwarf",
+        "A black hole",
+        "A neutron star",
+        "A supernova"
+      ],
+      "answer": 0,
+      "explanation": "The Sun is not massive enough to explode as a supernova.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.161",
+      "topic": "Space",
+      "difficulty": 2,
+      "prompt": "What is the largest object in the asteroid belt?",
+      "code": null,
+      "options": [
+        "Vesta",
+        "Ceres",
+        "Eros",
+        "Pallas"
+      ],
+      "answer": 1,
+      "explanation": "Ceres is classed as a dwarf planet.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.162",
+      "topic": "Space",
+      "difficulty": 2,
+      "prompt": "What is the \"habitable zone\" around a star?",
+      "code": null,
+      "options": [
+        "The region where comets form",
+        "The star's hottest region",
+        "The area inside its corona",
+        "The region where liquid water could exist on a planet"
+      ],
+      "answer": 3,
+      "explanation": "It is also called the Goldilocks zone.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.163",
+      "topic": "Space",
+      "difficulty": 2,
+      "prompt": "Which telescope mission found thousands of exoplanets between 2009 and 2018?",
+      "code": null,
+      "options": [
+        "Spitzer",
+        "Kepler",
+        "Gaia",
+        "Hubble"
+      ],
+      "answer": 1,
+      "explanation": "It watched for tiny dips in starlight as planets passed in front of stars.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.164",
+      "topic": "Space",
+      "difficulty": 2,
+      "prompt": "About how long ago did an asteroid impact help wipe out the dinosaurs?",
+      "code": null,
+      "options": [
+        "66 million years ago",
+        "6,600 years ago",
+        "660 million years ago",
+        "6.6 million years ago"
+      ],
+      "answer": 0,
+      "explanation": "The crater, Chicxulub, lies under Mexico's Yucatán Peninsula.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.165",
+      "topic": "Space",
+      "difficulty": 2,
+      "prompt": "Which planet has a day longer than its year?",
+      "code": null,
+      "options": [
+        "Mars",
+        "Mercury",
+        "Venus",
+        "Uranus"
+      ],
+      "answer": 2,
+      "explanation": "Venus takes 243 Earth days to spin once but 225 to orbit the Sun.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.166",
+      "topic": "Space",
+      "difficulty": 2,
+      "prompt": "Which way does Venus spin compared with most planets?",
+      "code": null,
+      "options": [
+        "It does not spin",
+        "Top to bottom",
+        "The same way",
+        "Backwards (retrograde)"
+      ],
+      "answer": 3,
+      "explanation": "On Venus, the Sun rises in the west.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.167",
+      "topic": "Space",
+      "difficulty": 2,
+      "prompt": "What is Earth's magnetic field's main protective job?",
+      "code": null,
+      "options": [
+        "Producing the seasons",
+        "Holding in the atmosphere's oxygen",
+        "Deflecting charged particles from the Sun",
+        "Keeping the Moon in orbit"
+      ],
+      "answer": 2,
+      "explanation": "Without it, the solar wind would strip away much of our atmosphere.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.168",
+      "topic": "Space",
+      "difficulty": 2,
+      "prompt": "What is the stream of charged particles flowing out from the Sun called?",
+      "code": null,
+      "options": [
+        "The solar wind",
+        "The corona",
+        "A solar eclipse",
+        "A sunspot"
+      ],
+      "answer": 0,
+      "explanation": "It causes auroras when it reaches Earth.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.169",
+      "topic": "Space",
+      "difficulty": 2,
+      "prompt": "Which Russian launch site in Kazakhstan sent Sputnik and Gagarin into space?",
+      "code": null,
+      "options": [
+        "Vostochny",
+        "Baikonur Cosmodrome",
+        "Kapustin Yar",
+        "Plesetsk"
+      ],
+      "answer": 1,
+      "explanation": "Russia still leases it from Kazakhstan.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.170",
+      "topic": "Space",
+      "difficulty": 2,
+      "prompt": "Who was the first Chinese person in space, in 2003?",
+      "code": null,
+      "options": [
+        "Liu Yang",
+        "Zhai Zhigang",
+        "Wang Yaping",
+        "Yang Liwei"
+      ],
+      "answer": 3,
+      "explanation": "He flew aboard Shenzhou 5.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.171",
+      "topic": "Space",
+      "difficulty": 2,
+      "prompt": "Which Indian mission made India the first Asian nation to reach Mars orbit, in 2014?",
+      "code": null,
+      "options": [
+        "Chandrayaan-1",
+        "Gaganyaan",
+        "Mangalyaan (Mars Orbiter Mission)",
+        "Aditya-L1"
+      ],
+      "answer": 2,
+      "explanation": "India was also the first country to reach Mars orbit on its first attempt.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.172",
+      "topic": "Space",
+      "difficulty": 2,
+      "prompt": "What is the name of Pluto's largest moon?",
+      "code": null,
+      "options": [
+        "Charon",
+        "Hydra",
+        "Nix",
+        "Triton"
+      ],
+      "answer": 0,
+      "explanation": "Charon is so large that Pluto and Charon orbit a point between them.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.173",
+      "topic": "Space",
+      "difficulty": 2,
+      "prompt": "Which planet's largest moon, Triton, orbits backwards?",
+      "code": null,
+      "options": [
+        "Saturn",
+        "Neptune",
+        "Jupiter",
+        "Uranus"
+      ],
+      "answer": 1,
+      "explanation": "Triton may be a captured object from the Kuiper Belt.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.174",
+      "topic": "Space",
+      "difficulty": 2,
+      "prompt": "Which moon is the most volcanically active body in the Solar System?",
+      "code": null,
+      "options": [
+        "Europa",
+        "Enceladus",
+        "Titan",
+        "Io"
+      ],
+      "answer": 3,
+      "explanation": "Tidal heating from Jupiter keeps its interior molten.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.175",
+      "topic": "Space",
+      "difficulty": 2,
+      "prompt": "Which planet has the strongest winds, over 2,000 km/h?",
+      "code": null,
+      "options": [
+        "Saturn",
+        "Neptune",
+        "Jupiter",
+        "Venus"
+      ],
+      "answer": 1,
+      "explanation": "Its winds are the fastest recorded in the Solar System.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.176",
+      "topic": "Space",
+      "difficulty": 2,
+      "prompt": "Which spacecraft ended its mission in 2017 by diving into Saturn?",
+      "code": null,
+      "options": [
+        "Voyager 2",
+        "Juno",
+        "Galileo",
+        "Cassini"
+      ],
+      "answer": 3,
+      "explanation": "It studied Saturn and its moons for 13 years.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.177",
+      "topic": "Space",
+      "difficulty": 2,
+      "prompt": "Which spacecraft has been orbiting Jupiter since 2016?",
+      "code": null,
+      "options": [
+        "Juno",
+        "Pioneer 10",
+        "Galileo",
+        "Cassini"
+      ],
+      "answer": 0,
+      "explanation": "It studies Jupiter's interior and magnetic field.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.178",
+      "topic": "Space",
+      "difficulty": 2,
+      "prompt": "In which year did Voyager 1 launch?",
+      "code": null,
+      "options": [
+        "1969",
+        "1977",
+        "1984",
+        "1990"
+      ],
+      "answer": 1,
+      "explanation": "It is the most distant human-made object.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.179",
+      "topic": "Space",
+      "difficulty": 2,
+      "prompt": "Which famous image shows Earth as a tiny dot, taken by Voyager 1 in 1990?",
+      "code": null,
+      "options": [
+        "The Blue Marble",
+        "Pillars of Creation",
+        "The Pale Blue Dot",
+        "Earthrise"
+      ],
+      "answer": 2,
+      "explanation": "Carl Sagan asked for the photo to be taken.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.180",
+      "topic": "Space",
+      "difficulty": 2,
+      "prompt": "Which famous 1968 photo shows Earth rising over the Moon's horizon?",
+      "code": null,
+      "options": [
+        "Earthrise",
+        "The Blue Marble",
+        "The Pale Blue Dot",
+        "Moonset"
+      ],
+      "answer": 0,
+      "explanation": "It was taken by Bill Anders on Apollo 8.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.181",
+      "topic": "Space",
+      "difficulty": 2,
+      "prompt": "Which mission was the first to carry humans around the Moon, in 1968?",
+      "code": null,
+      "options": [
+        "Apollo 11",
+        "Gemini 12",
+        "Apollo 7",
+        "Apollo 8"
+      ],
+      "answer": 3,
+      "explanation": "Its crew read from Genesis on Christmas Eve.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.182",
+      "topic": "Space",
+      "difficulty": 2,
+      "prompt": "Which ESA mission landed a probe on a comet in 2014?",
+      "code": null,
+      "options": [
+        "BepiColombo",
+        "Giotto",
+        "Rosetta",
+        "Huygens"
+      ],
+      "answer": 2,
+      "explanation": "Its lander Philae bounced before coming to rest.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.183",
+      "topic": "Space",
+      "difficulty": 2,
+      "prompt": "Which probe landed on Saturn's moon Titan in 2005?",
+      "code": null,
+      "options": [
+        "Huygens",
+        "Galileo",
+        "Philae",
+        "Viking 1"
+      ],
+      "answer": 0,
+      "explanation": "It is the most distant landing ever made.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.184",
+      "topic": "Space",
+      "difficulty": 2,
+      "prompt": "Which NASA rover landed on Mars in 2012 in Gale Crater?",
+      "code": null,
+      "options": [
+        "Opportunity",
+        "Curiosity",
+        "Perseverance",
+        "Spirit"
+      ],
+      "answer": 1,
+      "explanation": "It is about the size of a small car.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.185",
+      "topic": "Space",
+      "difficulty": 2,
+      "prompt": "Where is the European Space Agency's main launch site?",
+      "code": null,
+      "options": [
+        "Paris, France",
+        "Seville, Spain",
+        "Kourou, French Guiana",
+        "Bremen, Germany"
+      ],
+      "answer": 2,
+      "explanation": "Its position near the equator helps rockets reach orbit.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.186",
+      "topic": "Space",
+      "difficulty": 2,
+      "prompt": "Which meteor shower peaks every August?",
+      "code": null,
+      "options": [
+        "The Leonids",
+        "The Geminids",
+        "The Quadrantids",
+        "The Perseids"
+      ],
+      "answer": 3,
+      "explanation": "The Perseids come from dust left by Comet Swift–Tuttle.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.187",
+      "topic": "Space",
+      "difficulty": 2,
+      "prompt": "Which space telescope studies the universe mainly in infrared light?",
+      "code": null,
+      "options": [
+        "Kepler",
+        "Hubble only",
+        "Chandra",
+        "James Webb"
+      ],
+      "answer": 3,
+      "explanation": "Infrared light passes through dust and shows very distant galaxies.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.188",
+      "topic": "Space",
+      "difficulty": 2,
+      "prompt": "Which space telescope observes X-rays from hot objects such as black holes?",
+      "code": null,
+      "options": [
+        "Spitzer",
+        "Hubble",
+        "Chandra",
+        "Kepler"
+      ],
+      "answer": 2,
+      "explanation": "X-rays are absorbed by Earth's atmosphere, so they must be observed from space.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.189",
+      "topic": "Space",
+      "difficulty": 3,
+      "prompt": "What is a parsec, approximately?",
+      "code": null,
+      "options": [
+        "1 astronomical unit",
+        "3.26 light-years",
+        "1 light-year",
+        "100 light-years"
+      ],
+      "answer": 1,
+      "explanation": "It comes from \"parallax of one arcsecond\".",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.190",
+      "topic": "Space",
+      "difficulty": 3,
+      "prompt": "Which astronomer discovered the first pulsar, in 1967?",
+      "code": null,
+      "options": [
+        "Jocelyn Bell Burnell",
+        "Henrietta Leavitt",
+        "Cecilia Payne-Gaposchkin",
+        "Vera Rubin"
+      ],
+      "answer": 0,
+      "explanation": "She was a graduate student at the time.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.191",
+      "topic": "Space",
+      "difficulty": 3,
+      "prompt": "What is a pulsar?",
+      "code": null,
+      "options": [
+        "A star that changes size",
+        "A young star still forming",
+        "A rapidly spinning neutron star that sends out beams of radiation",
+        "A black hole eating a star"
+      ],
+      "answer": 2,
+      "explanation": "The beams sweep past Earth like a lighthouse.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.192",
+      "topic": "Space",
+      "difficulty": 3,
+      "prompt": "Whose observations of galaxy rotation in the 1970s gave strong evidence for dark matter?",
+      "code": null,
+      "options": [
+        "Jocelyn Bell Burnell",
+        "Carolyn Porco",
+        "Sara Seager",
+        "Vera Rubin"
+      ],
+      "answer": 3,
+      "explanation": "Stars at a galaxy's edge orbit too fast for the visible mass alone.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.193",
+      "topic": "Space",
+      "difficulty": 3,
+      "prompt": "Which astronomer discovered that the Sun is made mostly of hydrogen and helium?",
+      "code": null,
+      "options": [
+        "Henrietta Leavitt",
+        "Cecilia Payne-Gaposchkin",
+        "Williamina Fleming",
+        "Annie Jump Cannon"
+      ],
+      "answer": 1,
+      "explanation": "Her 1925 thesis overturned the idea that the Sun had Earth's composition.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.194",
+      "topic": "Space",
+      "difficulty": 3,
+      "prompt": "Whose discovery about variable stars let astronomers measure distances to other galaxies?",
+      "code": null,
+      "options": [
+        "Henrietta Leavitt",
+        "Edwin Hubble",
+        "Harlow Shapley",
+        "Annie Jump Cannon"
+      ],
+      "answer": 0,
+      "explanation": "She found the link between Cepheid stars' brightness and their pulsing period.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.195",
+      "topic": "Space",
+      "difficulty": 3,
+      "prompt": "Which Belgian priest and physicist first proposed what became the Big Bang theory?",
+      "code": null,
+      "options": [
+        "Edwin Hubble",
+        "Alexander Friedmann",
+        "Georges Lemaître",
+        "Fred Hoyle"
+      ],
+      "answer": 2,
+      "explanation": "Fred Hoyle, a critic, coined the name \"Big Bang\" in 1949.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.196",
+      "topic": "Space",
+      "difficulty": 3,
+      "prompt": "Who discovered the cosmic microwave background radiation in 1965?",
+      "code": null,
+      "options": [
+        "Arno Penzias and Robert Wilson",
+        "Stephen Hawking and Roger Penrose",
+        "Edwin Hubble and Milton Humason",
+        "George Gamow and Ralph Alpher"
+      ],
+      "answer": 0,
+      "explanation": "They first thought the signal was caused by pigeons in their antenna.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.197",
+      "topic": "Space",
+      "difficulty": 3,
+      "prompt": "What is the cosmic microwave background?",
+      "code": null,
+      "options": [
+        "Light from the Milky Way's centre",
+        "Leftover radiation from the early universe",
+        "Microwaves from the Sun",
+        "Radio signals from other civilisations"
+      ],
+      "answer": 1,
+      "explanation": "It was released about 380,000 years after the Big Bang.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.198",
+      "topic": "Space",
+      "difficulty": 3,
+      "prompt": "What is the supermassive black hole at the centre of the Milky Way called?",
+      "code": null,
+      "options": [
+        "Cygnus X-1",
+        "Andromeda X",
+        "M87*",
+        "Sagittarius A*"
+      ],
+      "answer": 3,
+      "explanation": "It has about four million times the Sun's mass.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.199",
+      "topic": "Space",
+      "difficulty": 3,
+      "prompt": "In which galaxy was the black hole in the first-ever black hole image, released in 2019?",
+      "code": null,
+      "options": [
+        "Andromeda",
+        "M87",
+        "The Large Magellanic Cloud",
+        "The Milky Way"
+      ],
+      "answer": 1,
+      "explanation": "The Event Horizon Telescope linked radio dishes around the world.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.200",
+      "topic": "Space",
+      "difficulty": 3,
+      "prompt": "What is the mysterious force thought to be speeding up the expansion of the universe called?",
+      "code": null,
+      "options": [
+        "Dark matter",
+        "Antigravity",
+        "The Higgs field",
+        "Dark energy"
+      ],
+      "answer": 3,
+      "explanation": "It may make up about 68% of the universe's energy.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.201",
+      "topic": "Space",
+      "difficulty": 3,
+      "prompt": "What is the dense remnant left when a massive star's core collapses, if it is not a black hole?",
+      "code": null,
+      "options": [
+        "A neutron star",
+        "A white dwarf",
+        "A red dwarf",
+        "A brown dwarf"
+      ],
+      "answer": 0,
+      "explanation": "A teaspoon of neutron-star matter would weigh billions of tonnes.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.202",
+      "topic": "Space",
+      "difficulty": 3,
+      "prompt": "What is a \"brown dwarf\"?",
+      "code": null,
+      "options": [
+        "A small rocky planet",
+        "A dying red giant",
+        "An object too small to sustain hydrogen fusion, between a planet and a star",
+        "The core of a burnt-out galaxy"
+      ],
+      "answer": 2,
+      "explanation": "Brown dwarfs glow faintly from the heat of their formation.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.203",
+      "topic": "Space",
+      "difficulty": 3,
+      "prompt": "What is the theoretical limit, about 1.4 solar masses, above which a white dwarf cannot exist?",
+      "code": null,
+      "options": [
+        "The Roche limit",
+        "The Eddington limit",
+        "The Schwarzschild radius",
+        "The Chandrasekhar limit"
+      ],
+      "answer": 3,
+      "explanation": "Subrahmanyan Chandrasekhar shared the 1983 Nobel Prize in Physics.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.204",
+      "topic": "Space",
+      "difficulty": 3,
+      "prompt": "What is the Roche limit?",
+      "code": null,
+      "options": [
+        "The maximum size of a star",
+        "The distance within which tidal forces tear a moon apart",
+        "The speed needed to escape a planet",
+        "The edge of the Solar System"
+      ],
+      "answer": 1,
+      "explanation": "Saturn's rings lie mostly within its Roche limit.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.205",
+      "topic": "Space",
+      "difficulty": 3,
+      "prompt": "About what is Earth's escape velocity?",
+      "code": null,
+      "options": [
+        "1.1 km/s",
+        "7.9 km/s",
+        "11.2 km/s",
+        "30 km/s"
+      ],
+      "answer": 2,
+      "explanation": "7.9 km/s is roughly the speed needed to orbit just above the atmosphere.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.206",
+      "topic": "Space",
+      "difficulty": 3,
+      "prompt": "About how high does a geostationary satellite orbit above the equator?",
+      "code": null,
+      "options": [
+        "About 35,800 km",
+        "About 2,000 km",
+        "About 400 km",
+        "About 384,000 km"
+      ],
+      "answer": 0,
+      "explanation": "At that height, one orbit takes exactly one day.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.207",
+      "topic": "Space",
+      "difficulty": 3,
+      "prompt": "At roughly what altitude does the ISS orbit?",
+      "code": null,
+      "options": [
+        "About 4,000 km",
+        "About 36,000 km",
+        "About 400 km",
+        "About 40 km"
+      ],
+      "answer": 2,
+      "explanation": "Thin air at that height still slowly drags it down.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.208",
+      "topic": "Space",
+      "difficulty": 3,
+      "prompt": "Which famous image from the Hubble Space Telescope shows columns of gas in the Eagle Nebula?",
+      "code": null,
+      "options": [
+        "The Horsehead Nebula",
+        "The Hubble Deep Field",
+        "The Cat's Eye",
+        "The Pillars of Creation"
+      ],
+      "answer": 3,
+      "explanation": "It was first taken in 1995 and again by Webb in 2022.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.209",
+      "topic": "Space",
+      "difficulty": 3,
+      "prompt": "Which bright nebula in Orion's Sword can be seen with the naked eye?",
+      "code": null,
+      "options": [
+        "The Eagle Nebula",
+        "The Orion Nebula",
+        "The Ring Nebula",
+        "The Crab Nebula"
+      ],
+      "answer": 1,
+      "explanation": "It is one of the closest regions of star formation to Earth.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.210",
+      "topic": "Space",
+      "difficulty": 3,
+      "prompt": "Which nebula is the remains of a supernova recorded by Chinese astronomers in 1054?",
+      "code": null,
+      "options": [
+        "The Crab Nebula",
+        "The Orion Nebula",
+        "The Ring Nebula",
+        "The Veil Nebula"
+      ],
+      "answer": 0,
+      "explanation": "A pulsar spins at its centre.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.211",
+      "topic": "Space",
+      "difficulty": 3,
+      "prompt": "What is the apparent path of the Sun across the sky over a year called?",
+      "code": null,
+      "options": [
+        "The ecliptic",
+        "The meridian",
+        "The celestial equator",
+        "The zenith"
+      ],
+      "answer": 0,
+      "explanation": "The planets also stay close to the ecliptic.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.212",
+      "topic": "Space",
+      "difficulty": 3,
+      "prompt": "What are the two bands of charged particles trapped by Earth's magnetic field called?",
+      "code": null,
+      "options": [
+        "The auroral belts",
+        "The Kuiper belts",
+        "The Van Allen belts",
+        "The Oort belts"
+      ],
+      "answer": 2,
+      "explanation": "They were discovered by Explorer 1 in 1958.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.213",
+      "topic": "Space",
+      "difficulty": 3,
+      "prompt": "What is the distant, spherical shell of icy bodies thought to surround the Solar System?",
+      "code": null,
+      "options": [
+        "The Kuiper Belt",
+        "The heliosphere",
+        "The asteroid belt",
+        "The Oort Cloud"
+      ],
+      "answer": 3,
+      "explanation": "It may stretch a light-year or more from the Sun.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.214",
+      "topic": "Space",
+      "difficulty": 3,
+      "prompt": "Which dwarf planet, discovered in 2005, led to Pluto being reclassified?",
+      "code": null,
+      "options": [
+        "Ceres",
+        "Eris",
+        "Makemake",
+        "Haumea"
+      ],
+      "answer": 1,
+      "explanation": "Eris is about as large as Pluto and more massive.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.215",
+      "topic": "Space",
+      "difficulty": 3,
+      "prompt": "Who discovered Pluto in 1930?",
+      "code": null,
+      "options": [
+        "Clyde Tombaugh",
+        "Gerard Kuiper",
+        "William Herschel",
+        "Percival Lowell"
+      ],
+      "answer": 0,
+      "explanation": "He compared photographic plates taken days apart.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.216",
+      "topic": "Space",
+      "difficulty": 3,
+      "prompt": "Which planet was found in 1846 after its position was predicted by mathematics?",
+      "code": null,
+      "options": [
+        "Pluto",
+        "Uranus",
+        "Neptune",
+        "Saturn"
+      ],
+      "answer": 2,
+      "explanation": "Urbain Le Verrier predicted it and Johann Galle spotted it.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.217",
+      "topic": "Space",
+      "difficulty": 3,
+      "prompt": "Which Danish astronomer made precise naked-eye observations that Kepler later used?",
+      "code": null,
+      "options": [
+        "Nicolaus Copernicus",
+        "Tycho Brahe",
+        "Ole Rømer",
+        "Christiaan Huygens"
+      ],
+      "answer": 1,
+      "explanation": "He worked on the island of Hven without a telescope.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.218",
+      "topic": "Space",
+      "difficulty": 3,
+      "prompt": "In what year was Galileo tried by the Inquisition for supporting a Sun-centred universe?",
+      "code": null,
+      "options": [
+        "1543",
+        "1610",
+        "1633",
+        "1687"
+      ],
+      "answer": 2,
+      "explanation": "He spent the rest of his life under house arrest.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.219",
+      "topic": "Space",
+      "difficulty": 3,
+      "prompt": "Who made the first measurement of the speed of light, using Jupiter's moons, in 1676?",
+      "code": null,
+      "options": [
+        "Galileo Galilei",
+        "Christiaan Huygens",
+        "Isaac Newton",
+        "Ole Rømer"
+      ],
+      "answer": 3,
+      "explanation": "Eclipses of Io came early or late depending on Earth's distance from Jupiter.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.220",
+      "topic": "Space",
+      "difficulty": 3,
+      "prompt": "Which Dutch scientist first correctly explained Saturn's rings, in the 1650s?",
+      "code": null,
+      "options": [
+        "Johannes Kepler",
+        "Giovanni Cassini",
+        "Galileo Galilei",
+        "Christiaan Huygens"
+      ],
+      "answer": 3,
+      "explanation": "He also discovered Titan.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.221",
+      "topic": "Space",
+      "difficulty": 3,
+      "prompt": "What is the large gap in Saturn's rings called?",
+      "code": null,
+      "options": [
+        "The Cassini Division",
+        "The Roche Division",
+        "The Encke Gap",
+        "The Huygens Gap"
+      ],
+      "answer": 0,
+      "explanation": "It was discovered by Giovanni Cassini in 1675.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.222",
+      "topic": "Space",
+      "difficulty": 3,
+      "prompt": "Which moon of Saturn sprays jets of water ice from its south pole?",
+      "code": null,
+      "options": [
+        "Mimas",
+        "Enceladus",
+        "Iapetus",
+        "Titan"
+      ],
+      "answer": 1,
+      "explanation": "The jets feed Saturn's E ring.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.223",
+      "topic": "Space",
+      "difficulty": 3,
+      "prompt": "Which Saturn moon has a huge crater that makes it look like the Death Star?",
+      "code": null,
+      "options": [
+        "Dione",
+        "Rhea",
+        "Enceladus",
+        "Mimas"
+      ],
+      "answer": 3,
+      "explanation": "The crater, Herschel, is about a third of the moon's width.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.224",
+      "topic": "Space",
+      "difficulty": 3,
+      "prompt": "What is the huge canyon system on Mars called?",
+      "code": null,
+      "options": [
+        "Olympus Mons",
+        "Tharsis",
+        "Valles Marineris",
+        "Hellas Planitia"
+      ],
+      "answer": 2,
+      "explanation": "It would stretch across the United States.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.225",
+      "topic": "Space",
+      "difficulty": 3,
+      "prompt": "Which was the first spacecraft to make a soft landing on the Moon, in 1966?",
+      "code": null,
+      "options": [
+        "Apollo 11",
+        "Luna 9",
+        "Surveyor 1",
+        "Ranger 7"
+      ],
+      "answer": 1,
+      "explanation": "It sent back the first pictures from the lunar surface.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.226",
+      "topic": "Space",
+      "difficulty": 3,
+      "prompt": "Which was the first spacecraft to land on another planet and send data, in 1970?",
+      "code": null,
+      "options": [
+        "Venera 7",
+        "Mariner 2",
+        "Viking 1",
+        "Mars 3"
+      ],
+      "answer": 0,
+      "explanation": "It transmitted from the surface of Venus for about 20 minutes.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.227",
+      "topic": "Space",
+      "difficulty": 3,
+      "prompt": "Which was the first rover to drive on Mars, in 1997?",
+      "code": null,
+      "options": [
+        "Sojourner",
+        "Spirit",
+        "Opportunity",
+        "Curiosity"
+      ],
+      "answer": 0,
+      "explanation": "It was about the size of a microwave oven.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.228",
+      "topic": "Space",
+      "difficulty": 3,
+      "prompt": "Which Mars rover, planned for 90 days, kept working for almost 15 years?",
+      "code": null,
+      "options": [
+        "Sojourner",
+        "Opportunity",
+        "Curiosity",
+        "Spirit"
+      ],
+      "answer": 1,
+      "explanation": "It stopped in 2018 after a planet-wide dust storm.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.229",
+      "topic": "Space",
+      "difficulty": 3,
+      "prompt": "Which Japanese missions brought back samples from asteroids?",
+      "code": null,
+      "options": [
+        "Akatsuki and Kaguya",
+        "Hitomi and Suzaku",
+        "Hinode and Akari",
+        "Hayabusa and Hayabusa2"
+      ],
+      "answer": 3,
+      "explanation": "Hayabusa2 returned samples from Ryugu in 2020.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.230",
+      "topic": "Space",
+      "difficulty": 3,
+      "prompt": "Which spacecraft was the first to fly past Jupiter, in 1973?",
+      "code": null,
+      "options": [
+        "Galileo",
+        "Mariner 10",
+        "Pioneer 10",
+        "Voyager 1"
+      ],
+      "answer": 2,
+      "explanation": "It was also the first to cross the asteroid belt.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.231",
+      "topic": "Space",
+      "difficulty": 3,
+      "prompt": "Which spacecraft is the only one to have visited Uranus and Neptune?",
+      "code": null,
+      "options": [
+        "New Horizons",
+        "Voyager 1",
+        "Pioneer 11",
+        "Voyager 2"
+      ],
+      "answer": 3,
+      "explanation": "It flew past Uranus in 1986 and Neptune in 1989.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.232",
+      "topic": "Space",
+      "difficulty": 3,
+      "prompt": "Which Apollo astronaut was the last person to walk on the Moon, in 1972?",
+      "code": null,
+      "options": [
+        "Harrison Schmitt",
+        "Alan Bean",
+        "Eugene Cernan",
+        "John Young"
+      ],
+      "answer": 2,
+      "explanation": "He left on Apollo 17 on 14 December 1972.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.233",
+      "topic": "Space",
+      "difficulty": 3,
+      "prompt": "Which Apollo mission's crew died in a launch pad fire in 1967?",
+      "code": null,
+      "options": [
+        "Apollo 13",
+        "Apollo 1",
+        "Gemini 8",
+        "Apollo 7"
+      ],
+      "answer": 1,
+      "explanation": "Gus Grissom, Ed White and Roger Chaffee died in the fire.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.234",
+      "topic": "Space",
+      "difficulty": 3,
+      "prompt": "Which Space Shuttle broke apart on re-entry in 2003?",
+      "code": null,
+      "options": [
+        "Columbia",
+        "Challenger",
+        "Discovery",
+        "Endeavour"
+      ],
+      "answer": 0,
+      "explanation": "Damage to its wing during launch let hot gas in.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.235",
+      "topic": "Space",
+      "difficulty": 3,
+      "prompt": "Who was the first woman to walk in space, in 1984?",
+      "code": null,
+      "options": [
+        "Kathryn Sullivan",
+        "Valentina Tereshkova",
+        "Svetlana Savitskaya",
+        "Sally Ride"
+      ],
+      "answer": 2,
+      "explanation": "Kathryn Sullivan became the first American woman to do so later that year.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.236",
+      "topic": "Space",
+      "difficulty": 3,
+      "prompt": "Who was the first African American woman in space, in 1992?",
+      "code": null,
+      "options": [
+        "Mae Jemison",
+        "Stephanie Wilson",
+        "Ellen Ochoa",
+        "Sally Ride"
+      ],
+      "answer": 0,
+      "explanation": "She flew on Space Shuttle Endeavour.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.237",
+      "topic": "Space",
+      "difficulty": 3,
+      "prompt": "Who became the first paying space tourist, visiting the ISS in 2001?",
+      "code": null,
+      "options": [
+        "Mark Shuttleworth",
+        "Dennis Tito",
+        "Elon Musk",
+        "Richard Branson"
+      ],
+      "answer": 1,
+      "explanation": "He reportedly paid about $20 million.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.238",
+      "topic": "Space",
+      "difficulty": 3,
+      "prompt": "In which year did a SpaceX Falcon 9 booster first land upright after an orbital launch?",
+      "code": null,
+      "options": [
+        "2010",
+        "2012",
+        "2015",
+        "2018"
+      ],
+      "answer": 2,
+      "explanation": "It landed at Cape Canaveral on 21 December 2015.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.239",
+      "topic": "Space",
+      "difficulty": 3,
+      "prompt": "Which two Swiss astronomers found the first exoplanet around a Sun-like star, in 1995?",
+      "code": null,
+      "options": [
+        "Bill Borucki and David Koch",
+        "Aleksander Wolszczan and Dale Frail",
+        "Geoff Marcy and Paul Butler",
+        "Michel Mayor and Didier Queloz"
+      ],
+      "answer": 3,
+      "explanation": "The planet, 51 Pegasi b, is a \"hot Jupiter\".",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.240",
+      "topic": "Space",
+      "difficulty": 3,
+      "prompt": "Which nearby star system, about 40 light-years away, has seven Earth-sized planets?",
+      "code": null,
+      "options": [
+        "Kepler-22",
+        "Alpha Centauri",
+        "Tau Ceti",
+        "TRAPPIST-1"
+      ],
+      "answer": 3,
+      "explanation": "Several of its planets lie in the habitable zone.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.241",
+      "topic": "Space",
+      "difficulty": 3,
+      "prompt": "About how long does the Sun take to orbit the centre of the Milky Way?",
+      "code": null,
+      "options": [
+        "About 230 million years",
+        "About 2.3 billion years",
+        "About 23 million years",
+        "About 23,000 years"
+      ],
+      "answer": 0,
+      "explanation": "This is sometimes called a galactic year.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.242",
+      "topic": "Space",
+      "difficulty": 3,
+      "prompt": "About how fast is the Moon moving away from Earth?",
+      "code": null,
+      "options": [
+        "About 3.8 mm per century",
+        "About 3.8 cm per year",
+        "It is not moving away",
+        "About 38 metres per year"
+      ],
+      "answer": 1,
+      "explanation": "Laser reflectors left by Apollo astronauts measure this.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.243",
+      "topic": "Space",
+      "difficulty": 3,
+      "prompt": "What are the dark, smooth plains on the Moon made of?",
+      "code": null,
+      "options": [
+        "Dried-up seabeds",
+        "Coal deposits",
+        "Ice covered with dust",
+        "Solidified basalt lava"
+      ],
+      "answer": 3,
+      "explanation": "Early astronomers thought they were seas, so they named them maria.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.244",
+      "topic": "Space",
+      "difficulty": 3,
+      "prompt": "Where in space does the James Webb Space Telescope orbit?",
+      "code": null,
+      "options": [
+        "Around the Sun–Earth L2 point",
+        "Around Mars",
+        "Around the Moon",
+        "In low Earth orbit"
+      ],
+      "answer": 0,
+      "explanation": "L2 lets it keep the Sun, Earth and Moon behind its sunshield.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.245",
+      "topic": "Space",
+      "difficulty": 3,
+      "prompt": "What was unusual about the 1908 Tunguska event in Siberia?",
+      "code": null,
+      "options": [
+        "A comet landed intact",
+        "A meteorite made the largest crater on Earth",
+        "An airburst flattened about 2,000 km² of forest without leaving a crater",
+        "A satellite crashed"
+      ],
+      "answer": 2,
+      "explanation": "A space rock probably exploded several kilometres above the ground.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.246",
+      "topic": "Space",
+      "difficulty": 3,
+      "prompt": "Which spacecraft, launched in 2018, has flown closer to the Sun than any other?",
+      "code": null,
+      "options": [
+        "Helios 2",
+        "Parker Solar Probe",
+        "SOHO",
+        "Solar Orbiter"
+      ],
+      "answer": 1,
+      "explanation": "It is also the fastest human-made object.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.247",
+      "topic": "Space",
+      "difficulty": 3,
+      "prompt": "Which star is the closest to the Solar System after the three stars of the Alpha Centauri system?",
+      "code": null,
+      "options": [
+        "Barnard's Star",
+        "Sirius",
+        "Vega",
+        "Wolf 359"
+      ],
+      "answer": 0,
+      "explanation": "It lies about 6 light-years away.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.248",
+      "topic": "Space",
+      "difficulty": 3,
+      "prompt": "What do astronomers call a star's brightness as seen from Earth?",
+      "code": null,
+      "options": [
+        "Luminosity",
+        "Absolute magnitude",
+        "Apparent magnitude",
+        "Parallax"
+      ],
+      "answer": 2,
+      "explanation": "On this scale, lower numbers mean brighter stars.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.249",
+      "topic": "Space",
+      "difficulty": 3,
+      "prompt": "What is the boundary where the Sun's solar wind meets interstellar space called?",
+      "code": null,
+      "options": [
+        "The Kármán line",
+        "The heliopause",
+        "The Oort Cloud",
+        "The magnetopause"
+      ],
+      "answer": 1,
+      "explanation": "Voyager 1 crossed it in 2012.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.250",
+      "topic": "Space",
+      "difficulty": 3,
+      "prompt": "Which dwarf planet in the Kuiper Belt is shaped like a stretched egg and spins every four hours?",
+      "code": null,
+      "options": [
+        "Makemake",
+        "Eris",
+        "Sedna",
+        "Haumea"
+      ],
+      "answer": 3,
+      "explanation": "It also has a ring.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.251",
+      "topic": "Space",
+      "difficulty": 1,
+      "prompt": "Which planet is wrapped in thick clouds of sulfuric acid?",
+      "code": null,
+      "options": [
+        "Neptune",
+        "Mars",
+        "Venus",
+        "Mercury"
+      ],
+      "answer": 2,
+      "explanation": "The clouds reflect so much sunlight that Venus shines brightly in our sky.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.252",
+      "topic": "Space",
+      "difficulty": 1,
+      "prompt": "Which planet is fifth from the Sun?",
+      "code": null,
+      "options": [
+        "Mars",
+        "Uranus",
+        "Saturn",
+        "Jupiter"
+      ],
+      "answer": 3,
+      "explanation": "Jupiter lies beyond the asteroid belt.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.253",
+      "topic": "Space",
+      "difficulty": 1,
+      "prompt": "What do we call the Moon when it looks like a thin curved sliver?",
+      "code": null,
+      "options": [
+        "A crescent",
+        "A half Moon",
+        "A gibbous Moon",
+        "A full Moon"
+      ],
+      "answer": 0,
+      "explanation": "Crescents appear just before and after a new Moon.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.254",
+      "topic": "Space",
+      "difficulty": 1,
+      "prompt": "What is it called when many meteors appear in the sky over a few nights?",
+      "code": null,
+      "options": [
+        "An aurora",
+        "A meteor shower",
+        "A comet storm",
+        "A solar flare"
+      ],
+      "answer": 1,
+      "explanation": "They happen when Earth passes through dust left by a comet.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.255",
+      "topic": "Space",
+      "difficulty": 1,
+      "prompt": "What do we call the Sun together with its planets, moons, asteroids and comets?",
+      "code": null,
+      "options": [
+        "The universe",
+        "The galaxy cluster",
+        "The Milky Way",
+        "The Solar System"
+      ],
+      "answer": 3,
+      "explanation": "It formed about 4.6 billion years ago.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.256",
+      "topic": "Space",
+      "difficulty": 1,
+      "prompt": "Which planet did NASA's Viking landers reach in 1976?",
+      "code": null,
+      "options": [
+        "Venus",
+        "Mars",
+        "Jupiter",
+        "The Moon"
+      ],
+      "answer": 1,
+      "explanation": "They searched the soil for signs of life.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.257",
+      "topic": "Space",
+      "difficulty": 2,
+      "prompt": "Which planet has a six-sided (hexagonal) storm at its north pole?",
+      "code": null,
+      "options": [
+        "Saturn",
+        "Jupiter",
+        "Neptune",
+        "Uranus"
+      ],
+      "answer": 0,
+      "explanation": "Each side of the hexagon is wider than Earth.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.258",
+      "topic": "Space",
+      "difficulty": 2,
+      "prompt": "What is India's space agency called?",
+      "code": null,
+      "options": [
+        "JAXA",
+        "CNSA",
+        "ISRO",
+        "DRDO"
+      ],
+      "answer": 2,
+      "explanation": "It stands for Indian Space Research Organisation.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.259",
+      "topic": "Space",
+      "difficulty": 2,
+      "prompt": "What is Japan's space agency called?",
+      "code": null,
+      "options": [
+        "JSA",
+        "JAXA",
+        "NASDA-K",
+        "ISRO"
+      ],
+      "answer": 1,
+      "explanation": "It stands for Japan Aerospace Exploration Agency.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.260",
+      "topic": "Space",
+      "difficulty": 2,
+      "prompt": "What was the name of the first US programme to send astronauts into space?",
+      "code": null,
+      "options": [
+        "Project Mercury",
+        "Project Vanguard",
+        "Project Apollo",
+        "Project Gemini"
+      ],
+      "answer": 0,
+      "explanation": "It flew six crewed missions between 1961 and 1963.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.261",
+      "topic": "Space",
+      "difficulty": 2,
+      "prompt": "Which NASA programme of two-person flights came between Mercury and Apollo?",
+      "code": null,
+      "options": [
+        "Voyager",
+        "Skylab",
+        "Artemis",
+        "Gemini"
+      ],
+      "answer": 3,
+      "explanation": "Gemini practised spacewalks and docking.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.262",
+      "topic": "Space",
+      "difficulty": 2,
+      "prompt": "What was the name of the Apollo 11 lunar module?",
+      "code": null,
+      "options": [
+        "Intrepid",
+        "Falcon",
+        "Eagle",
+        "Columbia"
+      ],
+      "answer": 2,
+      "explanation": "\"The Eagle has landed,\" Armstrong reported.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.263",
+      "topic": "Space",
+      "difficulty": 2,
+      "prompt": "What do we call the Moon's phase when more than half but not all of it is lit?",
+      "code": null,
+      "options": [
+        "New",
+        "Crescent",
+        "Quarter",
+        "Gibbous"
+      ],
+      "answer": 3,
+      "explanation": "Gibbous comes from a Latin word meaning \"humped\".",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.264",
+      "topic": "Space",
+      "difficulty": 2,
+      "prompt": "In star names such as Alpha Centauri, what does \"Alpha\" usually mean?",
+      "code": null,
+      "options": [
+        "It was the first star discovered",
+        "It is the brightest star in that constellation",
+        "It is the closest star to the Sun",
+        "It is the oldest star"
+      ],
+      "answer": 1,
+      "explanation": "Greek letters were assigned roughly in order of brightness.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.265",
+      "topic": "Space",
+      "difficulty": 2,
+      "prompt": "What is a black hole?",
+      "code": null,
+      "options": [
+        "A dark gap between galaxies",
+        "A dead planet",
+        "A region where gravity is so strong that not even light escapes",
+        "A hole in the ozone layer"
+      ],
+      "answer": 2,
+      "explanation": "Black holes form when very massive stars collapse.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.266",
+      "topic": "Space",
+      "difficulty": 2,
+      "prompt": "Which physicist predicted that black holes slowly give off radiation?",
+      "code": null,
+      "options": [
+        "Stephen Hawking",
+        "Kip Thorne",
+        "Roger Penrose",
+        "Albert Einstein"
+      ],
+      "answer": 0,
+      "explanation": "This is called Hawking radiation.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.267",
+      "topic": "Space",
+      "difficulty": 2,
+      "prompt": "Which astronomer presented the 1980 TV series Cosmos?",
+      "code": null,
+      "options": [
+        "Carl Sagan",
+        "Neil deGrasse Tyson",
+        "Patrick Moore",
+        "Brian Cox"
+      ],
+      "answer": 0,
+      "explanation": "Neil deGrasse Tyson hosted a new version in 2014.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.268",
+      "topic": "Space",
+      "difficulty": 2,
+      "prompt": "What are Saturn's rings mostly made of?",
+      "code": null,
+      "options": [
+        "Gas",
+        "Chunks of water ice",
+        "Rock and metal",
+        "Dust from the Sun"
+      ],
+      "answer": 1,
+      "explanation": "The pieces range from tiny grains to boulders.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.269",
+      "topic": "Space",
+      "difficulty": 2,
+      "prompt": "What is a \"blue moon\" usually taken to mean?",
+      "code": null,
+      "options": [
+        "A Moon during an eclipse",
+        "A Moon that looks blue",
+        "A Moon seen during the day",
+        "A second full Moon in one calendar month"
+      ],
+      "answer": 3,
+      "explanation": "They happen about every two to three years.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.270",
+      "topic": "Space",
+      "difficulty": 2,
+      "prompt": "What is a \"supermoon\"?",
+      "code": null,
+      "options": [
+        "A Moon larger than usual because of the atmosphere",
+        "A Moon during a solar eclipse",
+        "A full Moon near its closest point to Earth",
+        "Two full Moons in one month"
+      ],
+      "answer": 2,
+      "explanation": "It can look about 14% bigger than the smallest full Moon.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.271",
+      "topic": "Space",
+      "difficulty": 2,
+      "prompt": "Which comet broke apart and crashed into Jupiter in 1994?",
+      "code": null,
+      "options": [
+        "Hale–Bopp",
+        "Halley's Comet",
+        "Comet Encke",
+        "Shoemaker–Levy 9"
+      ],
+      "answer": 3,
+      "explanation": "The impacts left dark scars larger than Earth.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.272",
+      "topic": "Space",
+      "difficulty": 2,
+      "prompt": "What is SETI?",
+      "code": null,
+      "options": [
+        "A space station",
+        "The search for extraterrestrial intelligence",
+        "A Mars rover",
+        "A star catalogue"
+      ],
+      "answer": 1,
+      "explanation": "SETI researchers listen for radio signals from other civilisations.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.273",
+      "topic": "Space",
+      "difficulty": 3,
+      "prompt": "About how hot is the visible surface of the Sun?",
+      "code": null,
+      "options": [
+        "About 15 million °C",
+        "About 550 °C",
+        "About 5,500 °C",
+        "About 55,000 °C"
+      ],
+      "answer": 2,
+      "explanation": "The core is about 15 million °C.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.274",
+      "topic": "Space",
+      "difficulty": 3,
+      "prompt": "About how long does light from the Moon take to reach Earth?",
+      "code": null,
+      "options": [
+        "About 1.3 seconds",
+        "About 1 minute",
+        "About 0.01 seconds",
+        "About 8 minutes"
+      ],
+      "answer": 0,
+      "explanation": "Radio delays made talking with Apollo crews feel slightly slow.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.275",
+      "topic": "Space",
+      "difficulty": 3,
+      "prompt": "Which planet's moon Miranda has cliffs about 20 km high?",
+      "code": null,
+      "options": [
+        "Uranus",
+        "Neptune",
+        "Saturn",
+        "Jupiter"
+      ],
+      "answer": 0,
+      "explanation": "The cliff, Verona Rupes, may be the tallest in the Solar System.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.276",
+      "topic": "Space",
+      "difficulty": 3,
+      "prompt": "Which planet is closest to Earth when averaged over time?",
+      "code": null,
+      "options": [
+        "Mars",
+        "Venus",
+        "Jupiter",
+        "Mercury"
+      ],
+      "answer": 3,
+      "explanation": "Venus comes closest at times, but spends long periods on the far side of the Sun.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.277",
+      "topic": "Space",
+      "difficulty": 3,
+      "prompt": "On which mission was the Lunar Roving Vehicle first driven on the Moon?",
+      "code": null,
+      "options": [
+        "Apollo 17",
+        "Apollo 13",
+        "Apollo 15",
+        "Apollo 11"
+      ],
+      "answer": 2,
+      "explanation": "Astronauts drove it in 1971.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.278",
+      "topic": "Space",
+      "difficulty": 3,
+      "prompt": "Which planet had a \"Great Dark Spot\" storm photographed by Voyager 2 in 1989?",
+      "code": null,
+      "options": [
+        "Uranus",
+        "Neptune",
+        "Jupiter",
+        "Saturn"
+      ],
+      "answer": 1,
+      "explanation": "It had vanished when Hubble looked in 1994.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.279",
+      "topic": "Space",
+      "difficulty": 3,
+      "prompt": "What is the point in the Moon's orbit closest to Earth called?",
+      "code": null,
+      "options": [
+        "Perigee",
+        "Apogee",
+        "Aphelion",
+        "Perihelion"
+      ],
+      "answer": 0,
+      "explanation": "Perihelion is a planet's closest point to the Sun.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.280",
+      "topic": "Space",
+      "difficulty": 3,
+      "prompt": "Which large array of radio telescopes sits on a high plateau in Chile's Atacama Desert?",
+      "code": null,
+      "options": [
+        "The Very Large Array",
+        "ALMA",
+        "FAST",
+        "Arecibo"
+      ],
+      "answer": 1,
+      "explanation": "The dry, high site lets it observe millimetre wavelengths.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.281",
+      "topic": "Space",
+      "difficulty": 3,
+      "prompt": "Which country built FAST, the world's largest single-dish radio telescope?",
+      "code": null,
+      "options": [
+        "Russia",
+        "The United States",
+        "China",
+        "Australia"
+      ],
+      "answer": 2,
+      "explanation": "Its dish is 500 metres across.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.282",
+      "topic": "Space",
+      "difficulty": 3,
+      "prompt": "Which equation estimates the number of civilisations in our galaxy we might contact?",
+      "code": null,
+      "options": [
+        "The Rocket equation",
+        "The Friedmann equation",
+        "The Fermi equation",
+        "The Drake equation"
+      ],
+      "answer": 3,
+      "explanation": "Frank Drake wrote it in 1961.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.283",
+      "topic": "Space",
+      "difficulty": 3,
+      "prompt": "What is the contradiction between the likely number of alien civilisations and the lack of evidence for them called?",
+      "code": null,
+      "options": [
+        "The Drake paradox",
+        "The Fermi paradox",
+        "The Sagan paradox",
+        "The Olbers paradox"
+      ],
+      "answer": 1,
+      "explanation": "Enrico Fermi reportedly asked, \"Where is everybody?\"",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.284",
+      "topic": "Space",
+      "difficulty": 3,
+      "prompt": "Which mission returned the first samples from the far side of the Moon, in 2024?",
+      "code": null,
+      "options": [
+        "Luna 25",
+        "Artemis I",
+        "Chang'e 6",
+        "Chang'e 5"
+      ],
+      "answer": 2,
+      "explanation": "It landed in the South Pole–Aitken basin.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.285",
+      "topic": "Space",
+      "difficulty": 3,
+      "prompt": "Which NASA mission crashed into the asteroid moonlet Dimorphos in 2022 to test planetary defence?",
+      "code": null,
+      "options": [
+        "DART",
+        "Psyche",
+        "Lucy",
+        "OSIRIS-REx"
+      ],
+      "answer": 0,
+      "explanation": "The impact shortened Dimorphos's orbit by about 32 minutes.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.286",
+      "topic": "Space",
+      "difficulty": 3,
+      "prompt": "Which NASA mission brought samples from asteroid Bennu back to Earth in 2023?",
+      "code": null,
+      "options": [
+        "DART",
+        "Dawn",
+        "Hayabusa2",
+        "OSIRIS-REx"
+      ],
+      "answer": 3,
+      "explanation": "The capsule landed in the Utah desert.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.287",
+      "topic": "Space",
+      "difficulty": 3,
+      "prompt": "What was the first known interstellar object seen passing through the Solar System, in 2017?",
+      "code": null,
+      "options": [
+        "Arrokoth",
+        "ʻOumuamua",
+        "Sedna",
+        "Borisov"
+      ],
+      "answer": 1,
+      "explanation": "Its name is Hawaiian for \"scout\".",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.288",
+      "topic": "Space",
+      "difficulty": 3,
+      "prompt": "Which observatory first detected gravitational waves, in 2015?",
+      "code": null,
+      "options": [
+        "Chandra",
+        "Hubble",
+        "LIGO",
+        "ALMA"
+      ],
+      "answer": 2,
+      "explanation": "Three of its founders won the 2017 Nobel Prize in Physics.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.289",
+      "topic": "Space",
+      "difficulty": 3,
+      "prompt": "What produced the first gravitational waves ever detected?",
+      "code": null,
+      "options": [
+        "Two black holes merging",
+        "Two neutron stars merging",
+        "A supernova in the Milky Way",
+        "The Big Bang"
+      ],
+      "answer": 0,
+      "explanation": "The black holes were about 1.3 billion light-years away.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.290",
+      "topic": "Space",
+      "difficulty": 3,
+      "prompt": "Which kind of exploding star do astronomers use as a \"standard candle\" to measure huge distances?",
+      "code": null,
+      "options": [
+        "A nova in a binary system",
+        "A pulsar",
+        "A red dwarf flare",
+        "A Type Ia supernova"
+      ],
+      "answer": 3,
+      "explanation": "Such supernovae revealed that the universe's expansion is speeding up.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.291",
+      "topic": "Space",
+      "difficulty": 3,
+      "prompt": "What does a Hertzsprung–Russell diagram plot?",
+      "code": null,
+      "options": [
+        "Galaxies' speed against their distance",
+        "Stars' brightness against their temperature",
+        "Planets' size against their distance",
+        "Comets' orbits against time"
+      ],
+      "answer": 1,
+      "explanation": "Most stars fall along a band called the main sequence.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.292",
+      "topic": "Space",
+      "difficulty": 3,
+      "prompt": "What is a \"main-sequence\" star?",
+      "code": null,
+      "options": [
+        "A star that has run out of fuel",
+        "A star in a binary pair",
+        "A star fusing hydrogen into helium in its core",
+        "A star at the centre of a galaxy"
+      ],
+      "answer": 2,
+      "explanation": "The Sun is a main-sequence star.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.293",
+      "topic": "Space",
+      "difficulty": 3,
+      "prompt": "What is the Local Group?",
+      "code": null,
+      "options": [
+        "The planets nearest the Sun",
+        "A cluster of comets",
+        "The stars within 10 light-years",
+        "The group of galaxies that includes the Milky Way and Andromeda"
+      ],
+      "answer": 3,
+      "explanation": "It contains dozens of mostly small galaxies.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.294",
+      "topic": "Space",
+      "difficulty": 3,
+      "prompt": "Which NASA spacecraft orbited both Vesta and Ceres?",
+      "code": null,
+      "options": [
+        "Dawn",
+        "NEAR Shoemaker",
+        "Psyche",
+        "Rosetta"
+      ],
+      "answer": 0,
+      "explanation": "It was the first to orbit two different bodies beyond Earth.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.295",
+      "topic": "Space",
+      "difficulty": 3,
+      "prompt": "About what is the temperature of the cosmic microwave background?",
+      "code": null,
+      "options": [
+        "About 0 K",
+        "About 2.7 K (−270 °C)",
+        "About 273 K",
+        "About 27 K"
+      ],
+      "answer": 1,
+      "explanation": "It is almost perfectly even in every direction.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.296",
+      "topic": "Space",
+      "difficulty": 3,
+      "prompt": "Roughly how many stars are in the Milky Way?",
+      "code": null,
+      "options": [
+        "100 to 400 billion",
+        "1 to 4 million",
+        "100 to 400 trillion",
+        "1 to 4 billion"
+      ],
+      "answer": 0,
+      "explanation": "Estimates vary because many stars are faint or hidden by dust.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.297",
+      "topic": "Space",
+      "difficulty": 3,
+      "prompt": "Which two dogs were the first animals to orbit Earth and return alive, in 1960?",
+      "code": null,
+      "options": [
+        "Tsygan and Dezik",
+        "Ham and Enos",
+        "Laika and Belka",
+        "Belka and Strelka"
+      ],
+      "answer": 3,
+      "explanation": "They flew aboard Sputnik 5.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.298",
+      "topic": "Space",
+      "difficulty": 3,
+      "prompt": "Which Soviet probe took the first photographs of the Moon's far side, in 1959?",
+      "code": null,
+      "options": [
+        "Lunokhod 1",
+        "Zond 5",
+        "Luna 3",
+        "Luna 9"
+      ],
+      "answer": 2,
+      "explanation": "The pictures were blurry but showed far fewer dark \"seas\" than the near side.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.299",
+      "topic": "Space",
+      "difficulty": 3,
+      "prompt": "What was the first space station ever launched, in 1971?",
+      "code": null,
+      "options": [
+        "Skylab",
+        "Salyut 1",
+        "Mir",
+        "Almaz 1"
+      ],
+      "answer": 1,
+      "explanation": "Its first crew died during their return to Earth.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.300",
+      "topic": "Space",
+      "difficulty": 3,
+      "prompt": "Which planet did Mariner 2 fly past in 1962, the first successful visit to another planet?",
+      "code": null,
+      "options": [
+        "Jupiter",
+        "Mars",
+        "Venus",
+        "Mercury"
+      ],
+      "answer": 2,
+      "explanation": "It measured Venus's very high surface temperature.",
       "tags": [
         "space"
       ],

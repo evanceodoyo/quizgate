@@ -1,7 +1,7 @@
 {
   "formatVersion": 1,
   "deckId": "geography",
-  "deckVersion": 1,
+  "deckVersion": 2,
   "category": {
     "id": "geography",
     "name": "Geography",
@@ -573,6 +573,5136 @@
       ],
       "answer": 2,
       "explanation": "The northern side of Everest is in the Tibet Autonomous Region of China.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.031",
+      "topic": "Geography",
+      "difficulty": 1,
+      "prompt": "What is the capital of France?",
+      "code": null,
+      "options": [
+        "Marseille",
+        "Nice",
+        "Lyon",
+        "Paris"
+      ],
+      "answer": 3,
+      "explanation": "Paris has been France's capital for most of its history and is its largest city.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.032",
+      "topic": "Geography",
+      "difficulty": 1,
+      "prompt": "What is the capital of Italy?",
+      "code": null,
+      "options": [
+        "Venice",
+        "Milan",
+        "Rome",
+        "Naples"
+      ],
+      "answer": 2,
+      "explanation": "Rome became the capital of a unified Italy in 1871.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.033",
+      "topic": "Geography",
+      "difficulty": 1,
+      "prompt": "What is the capital of Spain?",
+      "code": null,
+      "options": [
+        "Seville",
+        "Barcelona",
+        "Valencia",
+        "Madrid"
+      ],
+      "answer": 3,
+      "explanation": "Madrid sits near the geographic centre of Spain.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.034",
+      "topic": "Geography",
+      "difficulty": 1,
+      "prompt": "What is the capital of Germany?",
+      "code": null,
+      "options": [
+        "Berlin",
+        "Munich",
+        "Hamburg",
+        "Frankfurt"
+      ],
+      "answer": 0,
+      "explanation": "Berlin became the capital of reunified Germany in 1990.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.035",
+      "topic": "Geography",
+      "difficulty": 1,
+      "prompt": "What is the capital of the United Kingdom?",
+      "code": null,
+      "options": [
+        "Edinburgh",
+        "London",
+        "Birmingham",
+        "Manchester"
+      ],
+      "answer": 1,
+      "explanation": "London is the capital of both England and the United Kingdom.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.036",
+      "topic": "Geography",
+      "difficulty": 1,
+      "prompt": "What is the capital of the United States?",
+      "code": null,
+      "options": [
+        "Washington, D.C.",
+        "Los Angeles",
+        "Chicago",
+        "New York City"
+      ],
+      "answer": 0,
+      "explanation": "Washington, D.C. was founded in 1790 to be the national capital.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.037",
+      "topic": "Geography",
+      "difficulty": 1,
+      "prompt": "What is the capital of China?",
+      "code": null,
+      "options": [
+        "Hong Kong",
+        "Shanghai",
+        "Beijing",
+        "Guangzhou"
+      ],
+      "answer": 2,
+      "explanation": "Beijing has been the capital of the People's Republic of China since 1949.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.038",
+      "topic": "Geography",
+      "difficulty": 1,
+      "prompt": "What is the capital of India?",
+      "code": null,
+      "options": [
+        "Kolkata",
+        "Mumbai",
+        "Bengaluru",
+        "New Delhi"
+      ],
+      "answer": 3,
+      "explanation": "New Delhi was inaugurated as the capital in 1931; Mumbai is the largest city.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.039",
+      "topic": "Geography",
+      "difficulty": 1,
+      "prompt": "What is the capital of Russia?",
+      "code": null,
+      "options": [
+        "Novosibirsk",
+        "Kazan",
+        "Saint Petersburg",
+        "Moscow"
+      ],
+      "answer": 3,
+      "explanation": "Moscow became the capital again in 1918, replacing Saint Petersburg.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.040",
+      "topic": "Geography",
+      "difficulty": 1,
+      "prompt": "What is the capital of Brazil?",
+      "code": null,
+      "options": [
+        "Rio de Janeiro",
+        "São Paulo",
+        "Brasília",
+        "Salvador"
+      ],
+      "answer": 2,
+      "explanation": "Brasília was purpose-built and became the capital in 1960.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.041",
+      "topic": "Geography",
+      "difficulty": 1,
+      "prompt": "What is the capital of Argentina?",
+      "code": null,
+      "options": [
+        "Rosario",
+        "Buenos Aires",
+        "Mendoza",
+        "Córdoba"
+      ],
+      "answer": 1,
+      "explanation": "Buenos Aires lies on the Río de la Plata estuary.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.042",
+      "topic": "Geography",
+      "difficulty": 1,
+      "prompt": "What is the capital of Mexico?",
+      "code": null,
+      "options": [
+        "Mexico City",
+        "Cancún",
+        "Guadalajara",
+        "Monterrey"
+      ],
+      "answer": 0,
+      "explanation": "Mexico City was built on the site of the Aztec capital Tenochtitlan.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.043",
+      "topic": "Geography",
+      "difficulty": 1,
+      "prompt": "What is the capital of Ireland?",
+      "code": null,
+      "options": [
+        "Dublin",
+        "Belfast",
+        "Cork",
+        "Galway"
+      ],
+      "answer": 0,
+      "explanation": "Dublin is Ireland's capital; Belfast is the capital of Northern Ireland, part of the UK.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.044",
+      "topic": "Geography",
+      "difficulty": 1,
+      "prompt": "What is the capital of Greece?",
+      "code": null,
+      "options": [
+        "Athens",
+        "Corinth",
+        "Thessaloniki",
+        "Sparta"
+      ],
+      "answer": 0,
+      "explanation": "Athens is one of the oldest continuously inhabited cities in the world.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.045",
+      "topic": "Geography",
+      "difficulty": 1,
+      "prompt": "What is the capital of Portugal?",
+      "code": null,
+      "options": [
+        "Coimbra",
+        "Faro",
+        "Lisbon",
+        "Porto"
+      ],
+      "answer": 2,
+      "explanation": "Lisbon sits where the Tagus river meets the Atlantic.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.046",
+      "topic": "Geography",
+      "difficulty": 1,
+      "prompt": "What is the capital of South Korea?",
+      "code": null,
+      "options": [
+        "Seoul",
+        "Incheon",
+        "Busan",
+        "Daegu"
+      ],
+      "answer": 0,
+      "explanation": "Seoul is home to about half of South Korea's population, counting its metropolitan area.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.047",
+      "topic": "Geography",
+      "difficulty": 1,
+      "prompt": "What is the capital of Thailand?",
+      "code": null,
+      "options": [
+        "Chiang Mai",
+        "Pattaya",
+        "Bangkok",
+        "Phuket"
+      ],
+      "answer": 2,
+      "explanation": "Bangkok is Thailand's capital and by far its largest city.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.048",
+      "topic": "Geography",
+      "difficulty": 1,
+      "prompt": "What is the capital of Norway?",
+      "code": null,
+      "options": [
+        "Stavanger",
+        "Bergen",
+        "Trondheim",
+        "Oslo"
+      ],
+      "answer": 3,
+      "explanation": "Oslo sits at the head of the Oslofjord.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.049",
+      "topic": "Geography",
+      "difficulty": 1,
+      "prompt": "What is the capital of Sweden?",
+      "code": null,
+      "options": [
+        "Uppsala",
+        "Gothenburg",
+        "Stockholm",
+        "Malmö"
+      ],
+      "answer": 2,
+      "explanation": "Stockholm is built across 14 islands.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.050",
+      "topic": "Geography",
+      "difficulty": 1,
+      "prompt": "What is the capital of the Netherlands?",
+      "code": null,
+      "options": [
+        "Utrecht",
+        "Rotterdam",
+        "Amsterdam",
+        "Eindhoven"
+      ],
+      "answer": 2,
+      "explanation": "Amsterdam is the constitutional capital, though the government sits in The Hague.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.051",
+      "topic": "Geography",
+      "difficulty": 1,
+      "prompt": "Which country is famous for the Eiffel Tower?",
+      "code": null,
+      "options": [
+        "Italy",
+        "France",
+        "Belgium",
+        "Switzerland"
+      ],
+      "answer": 1,
+      "explanation": "The Eiffel Tower was completed in Paris in 1889.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.052",
+      "topic": "Geography",
+      "difficulty": 1,
+      "prompt": "In which country is the Colosseum?",
+      "code": null,
+      "options": [
+        "Greece",
+        "Turkey",
+        "Spain",
+        "Italy"
+      ],
+      "answer": 3,
+      "explanation": "The Colosseum is in Rome and was completed in AD 80.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.053",
+      "topic": "Geography",
+      "difficulty": 1,
+      "prompt": "In which country would you find the Great Wall?",
+      "code": null,
+      "options": [
+        "Japan",
+        "Korea",
+        "Mongolia",
+        "China"
+      ],
+      "answer": 3,
+      "explanation": "The Great Wall stretches across northern China.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.054",
+      "topic": "Geography",
+      "difficulty": 1,
+      "prompt": "In which country is the Taj Mahal?",
+      "code": null,
+      "options": [
+        "Iran",
+        "India",
+        "Bangladesh",
+        "Pakistan"
+      ],
+      "answer": 1,
+      "explanation": "The Taj Mahal is in Agra, in northern India.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.055",
+      "topic": "Geography",
+      "difficulty": 1,
+      "prompt": "In which city is the Statue of Liberty?",
+      "code": null,
+      "options": [
+        "New York City",
+        "Philadelphia",
+        "Washington, D.C.",
+        "Boston"
+      ],
+      "answer": 0,
+      "explanation": "It stands on Liberty Island in New York Harbor.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.056",
+      "topic": "Geography",
+      "difficulty": 1,
+      "prompt": "In which city is Big Ben?",
+      "code": null,
+      "options": [
+        "Edinburgh",
+        "Dublin",
+        "Paris",
+        "London"
+      ],
+      "answer": 3,
+      "explanation": "Big Ben is the bell in the clock tower of the Palace of Westminster.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.057",
+      "topic": "Geography",
+      "difficulty": 1,
+      "prompt": "In which country is Machu Picchu?",
+      "code": null,
+      "options": [
+        "Peru",
+        "Bolivia",
+        "Chile",
+        "Ecuador"
+      ],
+      "answer": 0,
+      "explanation": "Machu Picchu is an Inca citadel high in the Peruvian Andes.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.058",
+      "topic": "Geography",
+      "difficulty": 1,
+      "prompt": "In which city is the Sydney Opera House?",
+      "code": null,
+      "options": [
+        "Melbourne",
+        "Brisbane",
+        "Sydney",
+        "Perth"
+      ],
+      "answer": 2,
+      "explanation": "As the name says, it is on Sydney Harbour in Australia.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.059",
+      "topic": "Geography",
+      "difficulty": 1,
+      "prompt": "What is the highest mountain in the world above sea level?",
+      "code": null,
+      "options": [
+        "Mount Everest",
+        "K2",
+        "Mont Blanc",
+        "Kangchenjunga"
+      ],
+      "answer": 0,
+      "explanation": "Everest rises about 8,849 metres above sea level.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.060",
+      "topic": "Geography",
+      "difficulty": 1,
+      "prompt": "What is the largest continent by area?",
+      "code": null,
+      "options": [
+        "Asia",
+        "Europe",
+        "Africa",
+        "North America"
+      ],
+      "answer": 0,
+      "explanation": "Asia covers about 30% of Earth's land area.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.061",
+      "topic": "Geography",
+      "difficulty": 1,
+      "prompt": "What is the smallest continent by area?",
+      "code": null,
+      "options": [
+        "Australia",
+        "Europe",
+        "South America",
+        "Antarctica"
+      ],
+      "answer": 0,
+      "explanation": "Australia, or Oceania's mainland, is the smallest continent.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.062",
+      "topic": "Geography",
+      "difficulty": 1,
+      "prompt": "Which continent is the South Pole on?",
+      "code": null,
+      "options": [
+        "South America",
+        "Australia",
+        "Africa",
+        "Antarctica"
+      ],
+      "answer": 3,
+      "explanation": "The South Pole lies on the Antarctic ice sheet.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.063",
+      "topic": "Geography",
+      "difficulty": 1,
+      "prompt": "Which is the coldest continent?",
+      "code": null,
+      "options": [
+        "Antarctica",
+        "Asia",
+        "North America",
+        "Europe"
+      ],
+      "answer": 0,
+      "explanation": "Antarctica holds the record low of about −89 °C.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.064",
+      "topic": "Geography",
+      "difficulty": 1,
+      "prompt": "Which ocean lies between Europe and North America?",
+      "code": null,
+      "options": [
+        "The Arctic Ocean",
+        "The Indian Ocean",
+        "The Pacific Ocean",
+        "The Atlantic Ocean"
+      ],
+      "answer": 3,
+      "explanation": "The Atlantic separates the Americas from Europe and Africa.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.065",
+      "topic": "Geography",
+      "difficulty": 1,
+      "prompt": "Which is the smallest of the five oceans?",
+      "code": null,
+      "options": [
+        "The Southern Ocean",
+        "The Arctic Ocean",
+        "The Atlantic Ocean",
+        "The Indian Ocean"
+      ],
+      "answer": 1,
+      "explanation": "The Arctic Ocean is the smallest and shallowest ocean.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.066",
+      "topic": "Geography",
+      "difficulty": 1,
+      "prompt": "On which continent is Egypt mainly located?",
+      "code": null,
+      "options": [
+        "Africa",
+        "Asia",
+        "Europe",
+        "Oceania"
+      ],
+      "answer": 0,
+      "explanation": "Egypt is in north-east Africa, with the Sinai Peninsula in Asia.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.067",
+      "topic": "Geography",
+      "difficulty": 1,
+      "prompt": "Which country is shaped like a boot?",
+      "code": null,
+      "options": [
+        "Portugal",
+        "Greece",
+        "Chile",
+        "Italy"
+      ],
+      "answer": 3,
+      "explanation": "The Italian peninsula is often described as a boot kicking Sicily.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.068",
+      "topic": "Geography",
+      "difficulty": 1,
+      "prompt": "What is the longest river in the United States?",
+      "code": null,
+      "options": [
+        "The Colorado River",
+        "The Rio Grande",
+        "The Missouri River",
+        "The Mississippi River"
+      ],
+      "answer": 2,
+      "explanation": "The Missouri is slightly longer than the Mississippi, which it joins.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.069",
+      "topic": "Geography",
+      "difficulty": 1,
+      "prompt": "Which river flows through London?",
+      "code": null,
+      "options": [
+        "The Seine",
+        "The Thames",
+        "The Severn",
+        "The Avon"
+      ],
+      "answer": 1,
+      "explanation": "The Thames flows east through London to the North Sea.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.070",
+      "topic": "Geography",
+      "difficulty": 1,
+      "prompt": "Which river flows through Paris?",
+      "code": null,
+      "options": [
+        "The Rhine",
+        "The Rhône",
+        "The Seine",
+        "The Loire"
+      ],
+      "answer": 2,
+      "explanation": "The Seine runs through the centre of Paris to the English Channel.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.071",
+      "topic": "Geography",
+      "difficulty": 1,
+      "prompt": "Which river flows through Egypt?",
+      "code": null,
+      "options": [
+        "The Niger",
+        "The Zambezi",
+        "The Nile",
+        "The Congo"
+      ],
+      "answer": 2,
+      "explanation": "Almost all of Egypt's people live along the Nile valley and delta.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.072",
+      "topic": "Geography",
+      "difficulty": 1,
+      "prompt": "Which country has the city of Toronto?",
+      "code": null,
+      "options": [
+        "Australia",
+        "The United States",
+        "Canada",
+        "The United Kingdom"
+      ],
+      "answer": 2,
+      "explanation": "Toronto is Canada's largest city, in the province of Ontario.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.073",
+      "topic": "Geography",
+      "difficulty": 1,
+      "prompt": "What is the largest country in South America by area?",
+      "code": null,
+      "options": [
+        "Brazil",
+        "Colombia",
+        "Peru",
+        "Argentina"
+      ],
+      "answer": 0,
+      "explanation": "Brazil covers nearly half of South America.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.074",
+      "topic": "Geography",
+      "difficulty": 1,
+      "prompt": "What is the largest island in the world?",
+      "code": null,
+      "options": [
+        "Borneo",
+        "Australia",
+        "Greenland",
+        "Madagascar"
+      ],
+      "answer": 2,
+      "explanation": "Australia is counted as a continent, which makes Greenland the largest island.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.075",
+      "topic": "Geography",
+      "difficulty": 1,
+      "prompt": "Hawaii is a state of which country?",
+      "code": null,
+      "options": [
+        "Australia",
+        "New Zealand",
+        "Japan",
+        "The United States"
+      ],
+      "answer": 3,
+      "explanation": "Hawaii became the 50th US state in 1959.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.076",
+      "topic": "Geography",
+      "difficulty": 1,
+      "prompt": "What is the national language of Brazil?",
+      "code": null,
+      "options": [
+        "English",
+        "Spanish",
+        "Portuguese",
+        "French"
+      ],
+      "answer": 2,
+      "explanation": "Brazil was a Portuguese colony, unlike most of South America.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.077",
+      "topic": "Geography",
+      "difficulty": 1,
+      "prompt": "Which country has the most people in Europe?",
+      "code": null,
+      "options": [
+        "France",
+        "Germany",
+        "Russia",
+        "The United Kingdom"
+      ],
+      "answer": 2,
+      "explanation": "Russia has about 145 million people, most of them in its European part.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.078",
+      "topic": "Geography",
+      "difficulty": 1,
+      "prompt": "What is the name of the imaginary line that divides Earth into northern and southern halves?",
+      "code": null,
+      "options": [
+        "The equator",
+        "The Arctic Circle",
+        "The prime meridian",
+        "The Tropic of Cancer"
+      ],
+      "answer": 0,
+      "explanation": "The equator is at 0° latitude.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.079",
+      "topic": "Geography",
+      "difficulty": 1,
+      "prompt": "What is a piece of land completely surrounded by water called?",
+      "code": null,
+      "options": [
+        "An island",
+        "An isthmus",
+        "A peninsula",
+        "A cape"
+      ],
+      "answer": 0,
+      "explanation": "A peninsula is surrounded by water on three sides; an island on all sides.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.080",
+      "topic": "Geography",
+      "difficulty": 1,
+      "prompt": "Which US state is the largest by area?",
+      "code": null,
+      "options": [
+        "Montana",
+        "California",
+        "Texas",
+        "Alaska"
+      ],
+      "answer": 3,
+      "explanation": "Alaska is more than twice the size of Texas.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.081",
+      "topic": "Geography",
+      "difficulty": 1,
+      "prompt": "In which country is the city of Istanbul?",
+      "code": null,
+      "options": [
+        "Egypt",
+        "Turkey",
+        "Iran",
+        "Greece"
+      ],
+      "answer": 1,
+      "explanation": "Istanbul is Turkey's largest city, though Ankara is the capital.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.082",
+      "topic": "Geography",
+      "difficulty": 1,
+      "prompt": "What is the capital of Switzerland?",
+      "code": null,
+      "options": [
+        "Basel",
+        "Geneva",
+        "Zurich",
+        "Bern"
+      ],
+      "answer": 3,
+      "explanation": "Bern is the federal city; Zurich is the largest city.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.083",
+      "topic": "Geography",
+      "difficulty": 1,
+      "prompt": "What is the capital of Austria?",
+      "code": null,
+      "options": [
+        "Innsbruck",
+        "Salzburg",
+        "Graz",
+        "Vienna"
+      ],
+      "answer": 3,
+      "explanation": "Vienna lies on the Danube.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.084",
+      "topic": "Geography",
+      "difficulty": 1,
+      "prompt": "What is the capital of Poland?",
+      "code": null,
+      "options": [
+        "Kraków",
+        "Gdańsk",
+        "Warsaw",
+        "Wrocław"
+      ],
+      "answer": 2,
+      "explanation": "Warsaw replaced Kraków as the capital in the late 16th century.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.085",
+      "topic": "Geography",
+      "difficulty": 1,
+      "prompt": "What is the capital of Denmark?",
+      "code": null,
+      "options": [
+        "Copenhagen",
+        "Aarhus",
+        "Aalborg",
+        "Odense"
+      ],
+      "answer": 0,
+      "explanation": "Copenhagen sits on the islands of Zealand and Amager.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.086",
+      "topic": "Geography",
+      "difficulty": 1,
+      "prompt": "What is the capital of Finland?",
+      "code": null,
+      "options": [
+        "Helsinki",
+        "Oulu",
+        "Turku",
+        "Tampere"
+      ],
+      "answer": 0,
+      "explanation": "Helsinki has been the capital since 1812.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.087",
+      "topic": "Geography",
+      "difficulty": 1,
+      "prompt": "What is the capital of Belgium?",
+      "code": null,
+      "options": [
+        "Bruges",
+        "Antwerp",
+        "Ghent",
+        "Brussels"
+      ],
+      "answer": 3,
+      "explanation": "Brussels also hosts the main institutions of the European Union.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.088",
+      "topic": "Geography",
+      "difficulty": 1,
+      "prompt": "What is the capital of Indonesia?",
+      "code": null,
+      "options": [
+        "Bandung",
+        "Bali",
+        "Surabaya",
+        "Jakarta"
+      ],
+      "answer": 3,
+      "explanation": "Jakarta is the capital, though a new capital, Nusantara, is being built on Borneo.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.089",
+      "topic": "Geography",
+      "difficulty": 1,
+      "prompt": "What is the capital of Vietnam?",
+      "code": null,
+      "options": [
+        "Hue",
+        "Ho Chi Minh City",
+        "Hanoi",
+        "Da Nang"
+      ],
+      "answer": 2,
+      "explanation": "Hanoi is the capital; Ho Chi Minh City is the largest city.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.090",
+      "topic": "Geography",
+      "difficulty": 1,
+      "prompt": "What is the capital of Chile?",
+      "code": null,
+      "options": [
+        "Concepción",
+        "Santiago",
+        "Antofagasta",
+        "Valparaíso"
+      ],
+      "answer": 1,
+      "explanation": "Santiago sits in a valley between the Andes and the coastal range.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.091",
+      "topic": "Geography",
+      "difficulty": 1,
+      "prompt": "What is the capital of Peru?",
+      "code": null,
+      "options": [
+        "Arequipa",
+        "Lima",
+        "Cusco",
+        "Trujillo"
+      ],
+      "answer": 1,
+      "explanation": "Lima was founded by Francisco Pizarro in 1535.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.092",
+      "topic": "Geography",
+      "difficulty": 1,
+      "prompt": "What is the capital of Colombia?",
+      "code": null,
+      "options": [
+        "Cartagena",
+        "Bogotá",
+        "Medellín",
+        "Cali"
+      ],
+      "answer": 1,
+      "explanation": "Bogotá sits on a high plateau about 2,600 metres up in the Andes.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.093",
+      "topic": "Geography",
+      "difficulty": 1,
+      "prompt": "What is the capital of Cuba?",
+      "code": null,
+      "options": [
+        "Camagüey",
+        "Havana",
+        "Varadero",
+        "Santiago de Cuba"
+      ],
+      "answer": 1,
+      "explanation": "Havana is Cuba's capital and largest city.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.094",
+      "topic": "Geography",
+      "difficulty": 1,
+      "prompt": "What is the capital of Saudi Arabia?",
+      "code": null,
+      "options": [
+        "Mecca",
+        "Riyadh",
+        "Jeddah",
+        "Medina"
+      ],
+      "answer": 1,
+      "explanation": "Riyadh is the capital; Mecca is Islam's holiest city.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.095",
+      "topic": "Geography",
+      "difficulty": 1,
+      "prompt": "What is the capital of Iran?",
+      "code": null,
+      "options": [
+        "Tabriz",
+        "Isfahan",
+        "Tehran",
+        "Shiraz"
+      ],
+      "answer": 2,
+      "explanation": "Tehran has been the capital since 1786.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.096",
+      "topic": "Geography",
+      "difficulty": 1,
+      "prompt": "What is the capital of Pakistan?",
+      "code": null,
+      "options": [
+        "Islamabad",
+        "Karachi",
+        "Lahore",
+        "Peshawar"
+      ],
+      "answer": 0,
+      "explanation": "Islamabad was built in the 1960s to replace Karachi as the capital.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.097",
+      "topic": "Geography",
+      "difficulty": 1,
+      "prompt": "What is the capital of Jordan?",
+      "code": null,
+      "options": [
+        "Aqaba",
+        "Irbid",
+        "Petra",
+        "Amman"
+      ],
+      "answer": 3,
+      "explanation": "Amman is Jordan's capital and largest city.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.098",
+      "topic": "Geography",
+      "difficulty": 1,
+      "prompt": "Which country has Tokyo, Osaka and Kyoto?",
+      "code": null,
+      "options": [
+        "Taiwan",
+        "South Korea",
+        "China",
+        "Japan"
+      ],
+      "answer": 3,
+      "explanation": "All three are major cities on Japan's main island, Honshu.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.099",
+      "topic": "Geography",
+      "difficulty": 1,
+      "prompt": "Which country has the cities of Sydney, Melbourne and Perth?",
+      "code": null,
+      "options": [
+        "Australia",
+        "South Africa",
+        "New Zealand",
+        "Canada"
+      ],
+      "answer": 0,
+      "explanation": "They are three of Australia's state capitals.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.100",
+      "topic": "Geography",
+      "difficulty": 1,
+      "prompt": "Which country is directly north of the United States?",
+      "code": null,
+      "options": [
+        "Mexico",
+        "Greenland",
+        "Canada",
+        "Russia"
+      ],
+      "answer": 2,
+      "explanation": "Canada shares the long northern border with the US.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.101",
+      "topic": "Geography",
+      "difficulty": 1,
+      "prompt": "Which country is directly south of the United States?",
+      "code": null,
+      "options": [
+        "Colombia",
+        "Cuba",
+        "Guatemala",
+        "Mexico"
+      ],
+      "answer": 3,
+      "explanation": "Mexico shares the US southern border.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.102",
+      "topic": "Geography",
+      "difficulty": 1,
+      "prompt": "Which sea separates Europe from Africa in the north?",
+      "code": null,
+      "options": [
+        "The Black Sea",
+        "The Red Sea",
+        "The Mediterranean Sea",
+        "The Caspian Sea"
+      ],
+      "answer": 2,
+      "explanation": "The Mediterranean lies between southern Europe and North Africa.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.103",
+      "topic": "Geography",
+      "difficulty": 1,
+      "prompt": "What is the name of the large desert in the south-western United States and northern Mexico?",
+      "code": null,
+      "options": [
+        "The Atacama Desert",
+        "The Kalahari Desert",
+        "The Sonoran Desert",
+        "The Gobi Desert"
+      ],
+      "answer": 2,
+      "explanation": "The Sonoran Desert covers parts of Arizona, California and Mexico.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.104",
+      "topic": "Geography",
+      "difficulty": 1,
+      "prompt": "Which mountain range runs along the border of France, Italy and Switzerland?",
+      "code": null,
+      "options": [
+        "The Andes",
+        "The Urals",
+        "The Rockies",
+        "The Alps"
+      ],
+      "answer": 3,
+      "explanation": "The Alps are Europe's highest mountain range.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.105",
+      "topic": "Geography",
+      "difficulty": 1,
+      "prompt": "In which country is the city of Venice, famous for its canals?",
+      "code": null,
+      "options": [
+        "Italy",
+        "Croatia",
+        "Greece",
+        "France"
+      ],
+      "answer": 0,
+      "explanation": "Venice is built on more than 100 small islands in a lagoon.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.106",
+      "topic": "Geography",
+      "difficulty": 1,
+      "prompt": "Which ocean lies off the west coast of the United States?",
+      "code": null,
+      "options": [
+        "The Arctic Ocean",
+        "The Pacific Ocean",
+        "The Atlantic Ocean",
+        "The Indian Ocean"
+      ],
+      "answer": 1,
+      "explanation": "California, Oregon and Washington all face the Pacific.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.107",
+      "topic": "Geography",
+      "difficulty": 1,
+      "prompt": "Which country has a red maple leaf on its flag?",
+      "code": null,
+      "options": [
+        "Switzerland",
+        "Japan",
+        "Austria",
+        "Canada"
+      ],
+      "answer": 3,
+      "explanation": "The maple leaf flag was adopted in 1965.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.108",
+      "topic": "Geography",
+      "difficulty": 1,
+      "prompt": "Which country's flag is a red circle on a white background?",
+      "code": null,
+      "options": [
+        "Bangladesh",
+        "Japan",
+        "China",
+        "South Korea"
+      ],
+      "answer": 1,
+      "explanation": "The red disc represents the sun.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.109",
+      "topic": "Geography",
+      "difficulty": 1,
+      "prompt": "What colour are the stars on the flag of the United States?",
+      "code": null,
+      "options": [
+        "Red",
+        "White",
+        "Gold",
+        "Blue"
+      ],
+      "answer": 1,
+      "explanation": "The 50 white stars sit on a blue field, one for each state.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.110",
+      "topic": "Geography",
+      "difficulty": 1,
+      "prompt": "How many stars are on the flag of the United States?",
+      "code": null,
+      "options": [
+        "13",
+        "48",
+        "50",
+        "52"
+      ],
+      "answer": 2,
+      "explanation": "There is one star for each of the 50 states; the 13 stripes stand for the original colonies.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.111",
+      "topic": "Geography",
+      "difficulty": 1,
+      "prompt": "What is the largest city in the United States by population?",
+      "code": null,
+      "options": [
+        "Chicago",
+        "Los Angeles",
+        "Houston",
+        "New York City"
+      ],
+      "answer": 3,
+      "explanation": "New York City has about 8 million residents.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.112",
+      "topic": "Geography",
+      "difficulty": 1,
+      "prompt": "On which continent is Brazil?",
+      "code": null,
+      "options": [
+        "South America",
+        "Europe",
+        "North America",
+        "Africa"
+      ],
+      "answer": 0,
+      "explanation": "Brazil covers nearly half of South America.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.113",
+      "topic": "Geography",
+      "difficulty": 1,
+      "prompt": "Which line of longitude passes through Greenwich in London?",
+      "code": null,
+      "options": [
+        "The Tropic of Capricorn",
+        "The equator",
+        "The International Date Line",
+        "The prime meridian"
+      ],
+      "answer": 3,
+      "explanation": "The prime meridian is defined as 0° longitude.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.114",
+      "topic": "Geography",
+      "difficulty": 1,
+      "prompt": "Which country is home to the city of Dubai?",
+      "code": null,
+      "options": [
+        "The United Arab Emirates",
+        "Saudi Arabia",
+        "Qatar",
+        "Oman"
+      ],
+      "answer": 0,
+      "explanation": "Dubai is one of the seven emirates of the UAE.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.115",
+      "topic": "Geography",
+      "difficulty": 1,
+      "prompt": "In which country is the city of Barcelona?",
+      "code": null,
+      "options": [
+        "France",
+        "Spain",
+        "Portugal",
+        "Italy"
+      ],
+      "answer": 1,
+      "explanation": "Barcelona is the capital of Catalonia, in north-east Spain.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.116",
+      "topic": "Geography",
+      "difficulty": 1,
+      "prompt": "Which country is made up of England, Scotland, Wales and Northern Ireland?",
+      "code": null,
+      "options": [
+        "The British Isles",
+        "The United Kingdom",
+        "Great Britain",
+        "Ireland"
+      ],
+      "answer": 1,
+      "explanation": "Great Britain is the island; the United Kingdom also includes Northern Ireland.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.117",
+      "topic": "Geography",
+      "difficulty": 1,
+      "prompt": "What is the capital of Scotland?",
+      "code": null,
+      "options": [
+        "Glasgow",
+        "Aberdeen",
+        "Edinburgh",
+        "Dundee"
+      ],
+      "answer": 2,
+      "explanation": "Edinburgh is the capital; Glasgow is the largest city.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.118",
+      "topic": "Geography",
+      "difficulty": 1,
+      "prompt": "What is the capital of Wales?",
+      "code": null,
+      "options": [
+        "Newport",
+        "Bangor",
+        "Cardiff",
+        "Swansea"
+      ],
+      "answer": 2,
+      "explanation": "Cardiff became the capital of Wales in 1955.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.119",
+      "topic": "Geography",
+      "difficulty": 1,
+      "prompt": "Which country is home to the kangaroo and the koala?",
+      "code": null,
+      "options": [
+        "New Zealand",
+        "Australia",
+        "South Africa",
+        "Brazil"
+      ],
+      "answer": 1,
+      "explanation": "Both are marsupials native to Australia.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.120",
+      "topic": "Geography",
+      "difficulty": 1,
+      "prompt": "Which river runs through the Grand Canyon?",
+      "code": null,
+      "options": [
+        "The Snake River",
+        "The Columbia River",
+        "The Mississippi River",
+        "The Colorado River"
+      ],
+      "answer": 3,
+      "explanation": "The Colorado River carved the canyon over millions of years.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.121",
+      "topic": "Geography",
+      "difficulty": 2,
+      "prompt": "What is the capital of Romania?",
+      "code": null,
+      "options": [
+        "Constanța",
+        "Cluj-Napoca",
+        "Timișoara",
+        "Bucharest"
+      ],
+      "answer": 3,
+      "explanation": "Bucharest is Romania's capital and largest city.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.122",
+      "topic": "Geography",
+      "difficulty": 2,
+      "prompt": "What is the capital of Cambodia?",
+      "code": null,
+      "options": [
+        "Sihanoukville",
+        "Phnom Penh",
+        "Siem Reap",
+        "Battambang"
+      ],
+      "answer": 1,
+      "explanation": "Phnom Penh lies where the Mekong and Tonlé Sap rivers meet.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.123",
+      "topic": "Geography",
+      "difficulty": 2,
+      "prompt": "What is the capital of Myanmar?",
+      "code": null,
+      "options": [
+        "Bagan",
+        "Yangon",
+        "Naypyidaw",
+        "Mandalay"
+      ],
+      "answer": 2,
+      "explanation": "The government moved from Yangon to the purpose-built Naypyidaw in 2005–2006.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.124",
+      "topic": "Geography",
+      "difficulty": 2,
+      "prompt": "Which is the largest city and commercial capital of Sri Lanka?",
+      "code": null,
+      "options": [
+        "Jaffna",
+        "Kandy",
+        "Colombo",
+        "Galle"
+      ],
+      "answer": 2,
+      "explanation": "Colombo is the commercial capital; the legislature sits in nearby Sri Jayawardenepura Kotte.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.125",
+      "topic": "Geography",
+      "difficulty": 2,
+      "prompt": "What is the capital of Hungary?",
+      "code": null,
+      "options": [
+        "Szeged",
+        "Debrecen",
+        "Pécs",
+        "Budapest"
+      ],
+      "answer": 3,
+      "explanation": "Budapest was formed in 1873 by joining Buda, Óbuda and Pest.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.126",
+      "topic": "Geography",
+      "difficulty": 2,
+      "prompt": "What is the capital of the Czech Republic?",
+      "code": null,
+      "options": [
+        "Plzeň",
+        "Ostrava",
+        "Prague",
+        "Brno"
+      ],
+      "answer": 2,
+      "explanation": "Prague sits on the Vltava river.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.127",
+      "topic": "Geography",
+      "difficulty": 2,
+      "prompt": "What is the capital of Croatia?",
+      "code": null,
+      "options": [
+        "Dubrovnik",
+        "Zagreb",
+        "Rijeka",
+        "Split"
+      ],
+      "answer": 1,
+      "explanation": "Zagreb is in the north of Croatia, away from the coast.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.128",
+      "topic": "Geography",
+      "difficulty": 2,
+      "prompt": "What is the capital of Ukraine?",
+      "code": null,
+      "options": [
+        "Odesa",
+        "Lviv",
+        "Kyiv",
+        "Kharkiv"
+      ],
+      "answer": 2,
+      "explanation": "Kyiv lies on the Dnipro river.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.129",
+      "topic": "Geography",
+      "difficulty": 2,
+      "prompt": "What is the capital of Iceland?",
+      "code": null,
+      "options": [
+        "Keflavík",
+        "Reykjavík",
+        "Húsavík",
+        "Akureyri"
+      ],
+      "answer": 1,
+      "explanation": "Reykjavík is the world's northernmost capital of a sovereign state.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.130",
+      "topic": "Geography",
+      "difficulty": 2,
+      "prompt": "What is the capital of Ecuador?",
+      "code": null,
+      "options": [
+        "Cuenca",
+        "Quito",
+        "Manta",
+        "Guayaquil"
+      ],
+      "answer": 1,
+      "explanation": "Quito sits about 2,850 metres up, close to the equator.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.131",
+      "topic": "Geography",
+      "difficulty": 2,
+      "prompt": "What is the capital of Uruguay?",
+      "code": null,
+      "options": [
+        "Montevideo",
+        "Punta del Este",
+        "Colonia",
+        "Salto"
+      ],
+      "answer": 0,
+      "explanation": "Montevideo is home to about a third of Uruguay's people.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.132",
+      "topic": "Geography",
+      "difficulty": 2,
+      "prompt": "What is the constitutional capital of Bolivia?",
+      "code": null,
+      "options": [
+        "Sucre",
+        "Santa Cruz",
+        "Cochabamba",
+        "La Paz"
+      ],
+      "answer": 0,
+      "explanation": "Sucre is the constitutional capital; the government sits in La Paz.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.133",
+      "topic": "Geography",
+      "difficulty": 2,
+      "prompt": "What is the capital of Afghanistan?",
+      "code": null,
+      "options": [
+        "Kandahar",
+        "Kabul",
+        "Mazar-i-Sharif",
+        "Herat"
+      ],
+      "answer": 1,
+      "explanation": "Kabul lies in a valley in the Hindu Kush.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.134",
+      "topic": "Geography",
+      "difficulty": 2,
+      "prompt": "What is the capital of Iraq?",
+      "code": null,
+      "options": [
+        "Baghdad",
+        "Basra",
+        "Erbil",
+        "Mosul"
+      ],
+      "answer": 0,
+      "explanation": "Baghdad lies on the Tigris.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.135",
+      "topic": "Geography",
+      "difficulty": 2,
+      "prompt": "What is the capital of Bangladesh?",
+      "code": null,
+      "options": [
+        "Sylhet",
+        "Khulna",
+        "Chittagong",
+        "Dhaka"
+      ],
+      "answer": 3,
+      "explanation": "Dhaka is one of the most densely populated cities in the world.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.136",
+      "topic": "Geography",
+      "difficulty": 2,
+      "prompt": "What is the capital of Nepal?",
+      "code": null,
+      "options": [
+        "Kathmandu",
+        "Pokhara",
+        "Lalitpur",
+        "Biratnagar"
+      ],
+      "answer": 0,
+      "explanation": "Kathmandu lies in a valley in the Himalayan foothills.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.137",
+      "topic": "Geography",
+      "difficulty": 2,
+      "prompt": "What is the capital of Mongolia?",
+      "code": null,
+      "options": [
+        "Erdenet",
+        "Ulaanbaatar",
+        "Darkhan",
+        "Kharkhorin"
+      ],
+      "answer": 1,
+      "explanation": "About half of Mongolia's people live in Ulaanbaatar.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.138",
+      "topic": "Geography",
+      "difficulty": 2,
+      "prompt": "Which river flows through Vienna, Budapest and Belgrade?",
+      "code": null,
+      "options": [
+        "The Vistula",
+        "The Rhine",
+        "The Danube",
+        "The Elbe"
+      ],
+      "answer": 2,
+      "explanation": "The Danube passes through or along ten countries.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.139",
+      "topic": "Geography",
+      "difficulty": 2,
+      "prompt": "Which river flows through Rome?",
+      "code": null,
+      "options": [
+        "The Adige",
+        "The Tiber",
+        "The Arno",
+        "The Po"
+      ],
+      "answer": 1,
+      "explanation": "Legend says Romulus and Remus were set adrift on the Tiber.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.140",
+      "topic": "Geography",
+      "difficulty": 2,
+      "prompt": "Which river flows through Cologne and Basel?",
+      "code": null,
+      "options": [
+        "The Rhine",
+        "The Main",
+        "The Elbe",
+        "The Danube"
+      ],
+      "answer": 0,
+      "explanation": "The Rhine flows from the Swiss Alps to the North Sea.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.141",
+      "topic": "Geography",
+      "difficulty": 2,
+      "prompt": "Which river is sacred in Hinduism and flows past Varanasi?",
+      "code": null,
+      "options": [
+        "The Godavari",
+        "The Indus",
+        "The Ganges",
+        "The Brahmaputra"
+      ],
+      "answer": 2,
+      "explanation": "The Ganges flows from the Himalayas to the Bay of Bengal.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.142",
+      "topic": "Geography",
+      "difficulty": 2,
+      "prompt": "What is the longest river in Asia?",
+      "code": null,
+      "options": [
+        "The Ganges",
+        "The Yellow River",
+        "The Mekong",
+        "The Yangtze"
+      ],
+      "answer": 3,
+      "explanation": "The Yangtze is about 6,300 km long and flows entirely within China.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.143",
+      "topic": "Geography",
+      "difficulty": 2,
+      "prompt": "What is the longest river in Europe?",
+      "code": null,
+      "options": [
+        "The Dnieper",
+        "The Volga",
+        "The Danube",
+        "The Rhine"
+      ],
+      "answer": 1,
+      "explanation": "The Volga flows about 3,500 km through Russia to the Caspian Sea.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.144",
+      "topic": "Geography",
+      "difficulty": 2,
+      "prompt": "Which river forms much of the border between the United States and Mexico?",
+      "code": null,
+      "options": [
+        "The Pecos River",
+        "The Rio Grande",
+        "The Gila River",
+        "The Colorado River"
+      ],
+      "answer": 1,
+      "explanation": "Mexicans call it the Río Bravo del Norte.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.145",
+      "topic": "Geography",
+      "difficulty": 2,
+      "prompt": "What is the capital of Serbia?",
+      "code": null,
+      "options": [
+        "Belgrade",
+        "Niš",
+        "Kragujevac",
+        "Novi Sad"
+      ],
+      "answer": 0,
+      "explanation": "Belgrade sits where the Sava meets the Danube.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.146",
+      "topic": "Geography",
+      "difficulty": 2,
+      "prompt": "What is the largest lake in the world by surface area?",
+      "code": null,
+      "options": [
+        "Lake Superior",
+        "Lake Baikal",
+        "The Caspian Sea",
+        "Lake Victoria"
+      ],
+      "answer": 2,
+      "explanation": "Despite its name, the Caspian Sea is a lake: it has no outlet to the ocean.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.147",
+      "topic": "Geography",
+      "difficulty": 2,
+      "prompt": "What is the largest freshwater lake by surface area?",
+      "code": null,
+      "options": [
+        "Lake Superior",
+        "Lake Victoria",
+        "Lake Baikal",
+        "Lake Huron"
+      ],
+      "answer": 0,
+      "explanation": "Lake Superior covers about 82,000 square kilometres.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.148",
+      "topic": "Geography",
+      "difficulty": 2,
+      "prompt": "How many Great Lakes are there in North America?",
+      "code": null,
+      "options": [
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "answer": 2,
+      "explanation": "Superior, Michigan, Huron, Erie and Ontario.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.149",
+      "topic": "Geography",
+      "difficulty": 2,
+      "prompt": "Which Great Lake lies entirely within the United States?",
+      "code": null,
+      "options": [
+        "Lake Michigan",
+        "Lake Ontario",
+        "Lake Superior",
+        "Lake Erie"
+      ],
+      "answer": 0,
+      "explanation": "The other four are shared with Canada.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.150",
+      "topic": "Geography",
+      "difficulty": 2,
+      "prompt": "What is the highest uninterrupted waterfall in the world?",
+      "code": null,
+      "options": [
+        "Angel Falls",
+        "Niagara Falls",
+        "Iguazu Falls",
+        "Victoria Falls"
+      ],
+      "answer": 0,
+      "explanation": "Angel Falls in Venezuela drops about 979 metres.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.151",
+      "topic": "Geography",
+      "difficulty": 2,
+      "prompt": "Which waterfalls lie on the border between Argentina and Brazil?",
+      "code": null,
+      "options": [
+        "Kaieteur Falls",
+        "Angel Falls",
+        "Iguazu Falls",
+        "Victoria Falls"
+      ],
+      "answer": 2,
+      "explanation": "Iguazu is a system of about 275 falls.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.152",
+      "topic": "Geography",
+      "difficulty": 2,
+      "prompt": "Which sea lies between Saudi Arabia and Egypt?",
+      "code": null,
+      "options": [
+        "The Mediterranean Sea",
+        "The Dead Sea",
+        "The Arabian Sea",
+        "The Red Sea"
+      ],
+      "answer": 3,
+      "explanation": "The Red Sea connects to the Mediterranean through the Suez Canal.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.153",
+      "topic": "Geography",
+      "difficulty": 2,
+      "prompt": "Which canal connects the Mediterranean Sea and the Red Sea?",
+      "code": null,
+      "options": [
+        "The Kiel Canal",
+        "The Suez Canal",
+        "The Corinth Canal",
+        "The Panama Canal"
+      ],
+      "answer": 1,
+      "explanation": "The Suez Canal opened in 1869.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.154",
+      "topic": "Geography",
+      "difficulty": 2,
+      "prompt": "Which canal connects the Atlantic and Pacific Oceans through Central America?",
+      "code": null,
+      "options": [
+        "The Kiel Canal",
+        "The Nicaragua Canal",
+        "The Suez Canal",
+        "The Panama Canal"
+      ],
+      "answer": 3,
+      "explanation": "The Panama Canal opened in 1914.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.155",
+      "topic": "Geography",
+      "difficulty": 2,
+      "prompt": "Which sea is so salty that people float easily in it?",
+      "code": null,
+      "options": [
+        "The Caspian Sea",
+        "The Red Sea",
+        "The Aral Sea",
+        "The Dead Sea"
+      ],
+      "answer": 3,
+      "explanation": "The Dead Sea is about ten times saltier than the ocean.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.156",
+      "topic": "Geography",
+      "difficulty": 2,
+      "prompt": "Which body of water separates Great Britain from France?",
+      "code": null,
+      "options": [
+        "The Bay of Biscay",
+        "The English Channel",
+        "The Irish Sea",
+        "The North Sea"
+      ],
+      "answer": 1,
+      "explanation": "At its narrowest, the Strait of Dover, it is about 33 km wide.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.157",
+      "topic": "Geography",
+      "difficulty": 2,
+      "prompt": "Which strait separates Asia from North America?",
+      "code": null,
+      "options": [
+        "The Strait of Hormuz",
+        "The Bering Strait",
+        "The Strait of Magellan",
+        "The Davis Strait"
+      ],
+      "answer": 1,
+      "explanation": "The Bering Strait lies between Russia and Alaska.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.158",
+      "topic": "Geography",
+      "difficulty": 2,
+      "prompt": "Which mountain range separates Europe from Asia in Russia?",
+      "code": null,
+      "options": [
+        "The Carpathians",
+        "The Ural Mountains",
+        "The Caucasus",
+        "The Altai Mountains"
+      ],
+      "answer": 1,
+      "explanation": "The Urals run north to south for about 2,500 km.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.159",
+      "topic": "Geography",
+      "difficulty": 2,
+      "prompt": "Which mountain range runs down western North America from Canada to New Mexico?",
+      "code": null,
+      "options": [
+        "The Cascades",
+        "The Sierra Madre",
+        "The Rocky Mountains",
+        "The Appalachian Mountains"
+      ],
+      "answer": 2,
+      "explanation": "The Rockies stretch over 4,800 km.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.160",
+      "topic": "Geography",
+      "difficulty": 2,
+      "prompt": "Which mountain range runs along the eastern United States?",
+      "code": null,
+      "options": [
+        "The Sierra Nevada",
+        "The Cascades",
+        "The Appalachian Mountains",
+        "The Rocky Mountains"
+      ],
+      "answer": 2,
+      "explanation": "The Appalachians are among the oldest mountains on Earth.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.161",
+      "topic": "Geography",
+      "difficulty": 2,
+      "prompt": "What is the highest mountain in North America?",
+      "code": null,
+      "options": [
+        "Pico de Orizaba",
+        "Mount Logan",
+        "Mount Whitney",
+        "Denali"
+      ],
+      "answer": 3,
+      "explanation": "Denali in Alaska rises about 6,190 metres.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.162",
+      "topic": "Geography",
+      "difficulty": 2,
+      "prompt": "What is the highest mountain in South America?",
+      "code": null,
+      "options": [
+        "Aconcagua",
+        "Chimborazo",
+        "Huascarán",
+        "Ojos del Salado"
+      ],
+      "answer": 0,
+      "explanation": "Aconcagua in Argentina is about 6,961 metres high.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.163",
+      "topic": "Geography",
+      "difficulty": 2,
+      "prompt": "What is the highest mountain in Western Europe?",
+      "code": null,
+      "options": [
+        "Monte Rosa",
+        "The Eiger",
+        "Mont Blanc",
+        "The Matterhorn"
+      ],
+      "answer": 2,
+      "explanation": "Mont Blanc, on the France–Italy border, is about 4,806 metres high.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.164",
+      "topic": "Geography",
+      "difficulty": 2,
+      "prompt": "What is the second-highest mountain in the world?",
+      "code": null,
+      "options": [
+        "Kangchenjunga",
+        "K2",
+        "Lhotse",
+        "Makalu"
+      ],
+      "answer": 1,
+      "explanation": "K2, on the Pakistan–China border, is about 8,611 metres high.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.165",
+      "topic": "Geography",
+      "difficulty": 2,
+      "prompt": "Which country has the most active volcanoes?",
+      "code": null,
+      "options": [
+        "Iceland",
+        "Indonesia",
+        "Italy",
+        "Japan"
+      ],
+      "answer": 1,
+      "explanation": "Indonesia has well over 100 active volcanoes.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.166",
+      "topic": "Geography",
+      "difficulty": 2,
+      "prompt": "What is the name of the ring of volcanoes and earthquake zones around the Pacific?",
+      "code": null,
+      "options": [
+        "The Ring of Fire",
+        "The Volcanic Circle",
+        "The Fire Arc",
+        "The Pacific Belt"
+      ],
+      "answer": 0,
+      "explanation": "About 75% of Earth's volcanoes lie along the Ring of Fire.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.167",
+      "topic": "Geography",
+      "difficulty": 2,
+      "prompt": "Which desert covers much of Mongolia and northern China?",
+      "code": null,
+      "options": [
+        "The Taklamakan Desert",
+        "The Thar Desert",
+        "The Gobi Desert",
+        "The Karakum Desert"
+      ],
+      "answer": 2,
+      "explanation": "The Gobi is a cold desert with harsh winters.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.168",
+      "topic": "Geography",
+      "difficulty": 2,
+      "prompt": "Which is the driest non-polar desert in the world?",
+      "code": null,
+      "options": [
+        "The Gobi Desert",
+        "The Namib Desert",
+        "The Atacama Desert",
+        "The Sahara"
+      ],
+      "answer": 2,
+      "explanation": "Parts of the Atacama in Chile have had no recorded rain for years.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.169",
+      "topic": "Geography",
+      "difficulty": 2,
+      "prompt": "Which desert lies in north-western India and Pakistan?",
+      "code": null,
+      "options": [
+        "The Negev Desert",
+        "The Kalahari Desert",
+        "The Gobi Desert",
+        "The Thar Desert"
+      ],
+      "answer": 3,
+      "explanation": "The Thar is also called the Great Indian Desert.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.170",
+      "topic": "Geography",
+      "difficulty": 2,
+      "prompt": "Which is the largest rainforest in the world?",
+      "code": null,
+      "options": [
+        "The Congo Basin",
+        "The Daintree",
+        "Borneo's rainforest",
+        "The Amazon"
+      ],
+      "answer": 3,
+      "explanation": "The Amazon covers about 5.5 million square kilometres.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.171",
+      "topic": "Geography",
+      "difficulty": 2,
+      "prompt": "Which country contains most of the Amazon rainforest?",
+      "code": null,
+      "options": [
+        "Venezuela",
+        "Peru",
+        "Brazil",
+        "Colombia"
+      ],
+      "answer": 2,
+      "explanation": "About 60% of the Amazon is in Brazil.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.172",
+      "topic": "Geography",
+      "difficulty": 2,
+      "prompt": "Which country is both a continent and a country?",
+      "code": null,
+      "options": [
+        "Greenland",
+        "Antarctica",
+        "Australia",
+        "India"
+      ],
+      "answer": 2,
+      "explanation": "Australia is the only nation that occupies a whole continent.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.173",
+      "topic": "Geography",
+      "difficulty": 2,
+      "prompt": "Which two countries share the island of Hispaniola?",
+      "code": null,
+      "options": [
+        "Trinidad and Tobago",
+        "Cuba and Jamaica",
+        "Puerto Rico and Haiti",
+        "Haiti and the Dominican Republic"
+      ],
+      "answer": 3,
+      "explanation": "Haiti covers the western third, the Dominican Republic the rest.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.174",
+      "topic": "Geography",
+      "difficulty": 2,
+      "prompt": "Which two countries share the island of Ireland?",
+      "code": null,
+      "options": [
+        "Ireland and Wales",
+        "Ireland and Scotland",
+        "Ireland and Iceland",
+        "Ireland and the United Kingdom"
+      ],
+      "answer": 3,
+      "explanation": "Northern Ireland is part of the United Kingdom.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.175",
+      "topic": "Geography",
+      "difficulty": 2,
+      "prompt": "Which island is divided between Indonesia, Malaysia and Brunei?",
+      "code": null,
+      "options": [
+        "Sumatra",
+        "New Guinea",
+        "Borneo",
+        "Java"
+      ],
+      "answer": 2,
+      "explanation": "Borneo is the third-largest island in the world.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.176",
+      "topic": "Geography",
+      "difficulty": 2,
+      "prompt": "Which island is shared by Indonesia and Papua New Guinea?",
+      "code": null,
+      "options": [
+        "Timor",
+        "Borneo",
+        "Sulawesi",
+        "New Guinea"
+      ],
+      "answer": 3,
+      "explanation": "New Guinea is the second-largest island in the world.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.177",
+      "topic": "Geography",
+      "difficulty": 2,
+      "prompt": "Which European country has the most islands?",
+      "code": null,
+      "options": [
+        "Norway",
+        "Finland",
+        "Sweden",
+        "Greece"
+      ],
+      "answer": 2,
+      "explanation": "Sweden has over 260,000 islands, most of them tiny.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.178",
+      "topic": "Geography",
+      "difficulty": 2,
+      "prompt": "What is the largest island in the Mediterranean Sea?",
+      "code": null,
+      "options": [
+        "Sardinia",
+        "Crete",
+        "Cyprus",
+        "Sicily"
+      ],
+      "answer": 3,
+      "explanation": "Sicily covers about 25,700 square kilometres.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.179",
+      "topic": "Geography",
+      "difficulty": 2,
+      "prompt": "Which country is made up of four main islands: Honshu, Hokkaido, Kyushu and Shikoku?",
+      "code": null,
+      "options": [
+        "Japan",
+        "The Philippines",
+        "New Zealand",
+        "Indonesia"
+      ],
+      "answer": 0,
+      "explanation": "Honshu is the largest and holds Tokyo.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.180",
+      "topic": "Geography",
+      "difficulty": 2,
+      "prompt": "What are New Zealand's two main islands called?",
+      "code": null,
+      "options": [
+        "East Island and West Island",
+        "Big Island and Little Island",
+        "Upper Island and Lower Island",
+        "North Island and South Island"
+      ],
+      "answer": 3,
+      "explanation": "The South Island is larger, but the North Island has more people.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.181",
+      "topic": "Geography",
+      "difficulty": 2,
+      "prompt": "Which US state is made up entirely of islands?",
+      "code": null,
+      "options": [
+        "Florida",
+        "Alaska",
+        "Rhode Island",
+        "Hawaii"
+      ],
+      "answer": 3,
+      "explanation": "Hawaii is an archipelago in the central Pacific.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.182",
+      "topic": "Geography",
+      "difficulty": 2,
+      "prompt": "What is the capital of the US state of California?",
+      "code": null,
+      "options": [
+        "San Francisco",
+        "Sacramento",
+        "Los Angeles",
+        "San Diego"
+      ],
+      "answer": 1,
+      "explanation": "Sacramento has been the capital since 1854.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.183",
+      "topic": "Geography",
+      "difficulty": 2,
+      "prompt": "What is the capital of the Canadian province of Quebec?",
+      "code": null,
+      "options": [
+        "Laval",
+        "Quebec City",
+        "Montreal",
+        "Gatineau"
+      ],
+      "answer": 1,
+      "explanation": "Quebec City is one of the oldest European settlements in North America.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.184",
+      "topic": "Geography",
+      "difficulty": 2,
+      "prompt": "Which country has the most time zones, counting overseas territories?",
+      "code": null,
+      "options": [
+        "France",
+        "The United States",
+        "Russia",
+        "China"
+      ],
+      "answer": 0,
+      "explanation": "France's territories give it 12 time zones; Russia has 11.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.185",
+      "topic": "Geography",
+      "difficulty": 2,
+      "prompt": "How many time zones does China officially use?",
+      "code": null,
+      "options": [
+        "1",
+        "3",
+        "4",
+        "5"
+      ],
+      "answer": 0,
+      "explanation": "All of China uses Beijing time despite spanning about five geographic time zones.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.186",
+      "topic": "Geography",
+      "difficulty": 2,
+      "prompt": "What is the main language spoken in Austria?",
+      "code": null,
+      "options": [
+        "German",
+        "Austrian",
+        "Czech",
+        "Hungarian"
+      ],
+      "answer": 0,
+      "explanation": "Austrian German differs slightly from German in Germany.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.187",
+      "topic": "Geography",
+      "difficulty": 2,
+      "prompt": "Which four languages are official in Switzerland?",
+      "code": null,
+      "options": [
+        "German, Italian, Romansh and Spanish",
+        "German, French, Italian and Romansh",
+        "German, French, Dutch and Italian",
+        "German, French, Italian and English"
+      ],
+      "answer": 1,
+      "explanation": "Romansh is spoken by a small minority in Graubünden.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.188",
+      "topic": "Geography",
+      "difficulty": 2,
+      "prompt": "In which country is the city of Medellín?",
+      "code": null,
+      "options": [
+        "Colombia",
+        "Peru",
+        "Venezuela",
+        "Mexico"
+      ],
+      "answer": 0,
+      "explanation": "Medellín is Colombia's second-largest city.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.189",
+      "topic": "Geography",
+      "difficulty": 2,
+      "prompt": "What is the official language of Argentina?",
+      "code": null,
+      "options": [
+        "Spanish",
+        "Portuguese",
+        "Italian",
+        "English"
+      ],
+      "answer": 0,
+      "explanation": "Spanish is the official language, though many Argentines have Italian ancestry.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.190",
+      "topic": "Geography",
+      "difficulty": 2,
+      "prompt": "Which country has the Euro as its currency?",
+      "code": null,
+      "options": [
+        "Switzerland",
+        "Sweden",
+        "Germany",
+        "Norway"
+      ],
+      "answer": 2,
+      "explanation": "Switzerland, Sweden and Norway keep their own currencies.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.191",
+      "topic": "Geography",
+      "difficulty": 2,
+      "prompt": "What is the currency of the United Kingdom?",
+      "code": null,
+      "options": [
+        "The pound sterling",
+        "The euro",
+        "The dollar",
+        "The franc"
+      ],
+      "answer": 0,
+      "explanation": "The pound is the oldest currency still in use.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.192",
+      "topic": "Geography",
+      "difficulty": 2,
+      "prompt": "What is the currency of India?",
+      "code": null,
+      "options": [
+        "The dinar",
+        "The rupiah",
+        "The taka",
+        "The rupee"
+      ],
+      "answer": 3,
+      "explanation": "The Indian rupee's symbol, ₹, was adopted in 2010.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.193",
+      "topic": "Geography",
+      "difficulty": 2,
+      "prompt": "What is the currency of South Africa?",
+      "code": null,
+      "options": [
+        "The rand",
+        "The shilling",
+        "The kwacha",
+        "The naira"
+      ],
+      "answer": 0,
+      "explanation": "The rand is named after the Witwatersrand, the ridge where gold was found.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.194",
+      "topic": "Geography",
+      "difficulty": 2,
+      "prompt": "What is the currency of Brazil?",
+      "code": null,
+      "options": [
+        "The real",
+        "The bolívar",
+        "The cruzeiro",
+        "The peso"
+      ],
+      "answer": 0,
+      "explanation": "The real was introduced in 1994.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.195",
+      "topic": "Geography",
+      "difficulty": 2,
+      "prompt": "What is the International Date Line roughly based on?",
+      "code": null,
+      "options": [
+        "The prime meridian",
+        "The Tropic of Capricorn",
+        "The 180° meridian",
+        "The equator"
+      ],
+      "answer": 2,
+      "explanation": "It zigzags around islands but mostly follows 180° longitude.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.196",
+      "topic": "Geography",
+      "difficulty": 2,
+      "prompt": "Which country lies on both the equator and the Tropic of Capricorn?",
+      "code": null,
+      "options": [
+        "Australia",
+        "Brazil",
+        "Indonesia",
+        "Kenya"
+      ],
+      "answer": 1,
+      "explanation": "Brazil stretches from north of the equator to south of the Tropic of Capricorn.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.197",
+      "topic": "Geography",
+      "difficulty": 2,
+      "prompt": "Which of these countries does the equator pass through?",
+      "code": null,
+      "options": [
+        "Panama",
+        "Ecuador",
+        "Peru",
+        "Venezuela"
+      ],
+      "answer": 1,
+      "explanation": "Ecuador is named after the equator, which passes just north of Quito.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.198",
+      "topic": "Geography",
+      "difficulty": 2,
+      "prompt": "Which country is home to the ancient city of Petra?",
+      "code": null,
+      "options": [
+        "Israel",
+        "Jordan",
+        "Egypt",
+        "Syria"
+      ],
+      "answer": 1,
+      "explanation": "Petra was carved into rose-coloured rock by the Nabataeans.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.199",
+      "topic": "Geography",
+      "difficulty": 2,
+      "prompt": "In which country is the temple complex of Angkor Wat?",
+      "code": null,
+      "options": [
+        "Thailand",
+        "Vietnam",
+        "Cambodia",
+        "Laos"
+      ],
+      "answer": 2,
+      "explanation": "Angkor Wat is the largest religious monument in the world.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.200",
+      "topic": "Geography",
+      "difficulty": 2,
+      "prompt": "In which country are the ancient ruins of Chichén Itzá?",
+      "code": null,
+      "options": [
+        "Belize",
+        "Peru",
+        "Guatemala",
+        "Mexico"
+      ],
+      "answer": 3,
+      "explanation": "Chichén Itzá is a Maya city on the Yucatán Peninsula.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.201",
+      "topic": "Geography",
+      "difficulty": 2,
+      "prompt": "In which city is the Sagrada Família?",
+      "code": null,
+      "options": [
+        "Seville",
+        "Madrid",
+        "Barcelona",
+        "Valencia"
+      ],
+      "answer": 2,
+      "explanation": "Antoni Gaudí's basilica has been under construction since 1882.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.202",
+      "topic": "Geography",
+      "difficulty": 2,
+      "prompt": "In which city is the Brandenburg Gate?",
+      "code": null,
+      "options": [
+        "Munich",
+        "Hamburg",
+        "Vienna",
+        "Berlin"
+      ],
+      "answer": 3,
+      "explanation": "The gate became a symbol of German reunification.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.203",
+      "topic": "Geography",
+      "difficulty": 2,
+      "prompt": "In which city is the Golden Gate Bridge?",
+      "code": null,
+      "options": [
+        "San Francisco",
+        "San Diego",
+        "Seattle",
+        "Los Angeles"
+      ],
+      "answer": 0,
+      "explanation": "It spans the strait between San Francisco Bay and the Pacific.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.204",
+      "topic": "Geography",
+      "difficulty": 2,
+      "prompt": "In which country is Mount Fuji?",
+      "code": null,
+      "options": [
+        "China",
+        "The Philippines",
+        "Japan",
+        "South Korea"
+      ],
+      "answer": 2,
+      "explanation": "Mount Fuji is Japan's highest peak at about 3,776 metres.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.205",
+      "topic": "Geography",
+      "difficulty": 2,
+      "prompt": "In which country is Table Mountain?",
+      "code": null,
+      "options": [
+        "Namibia",
+        "South Africa",
+        "Australia",
+        "Argentina"
+      ],
+      "answer": 1,
+      "explanation": "Table Mountain overlooks Cape Town.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.206",
+      "topic": "Geography",
+      "difficulty": 2,
+      "prompt": "In which country is Uluru, the large sandstone rock?",
+      "code": null,
+      "options": [
+        "South Africa",
+        "New Zealand",
+        "The United States",
+        "Australia"
+      ],
+      "answer": 3,
+      "explanation": "Uluru, also called Ayers Rock, is sacred to the Anangu people.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.207",
+      "topic": "Geography",
+      "difficulty": 2,
+      "prompt": "On which border does the Matterhorn stand?",
+      "code": null,
+      "options": [
+        "Switzerland and Italy",
+        "France and Italy",
+        "Austria and Switzerland",
+        "Germany and Austria"
+      ],
+      "answer": 0,
+      "explanation": "The Matterhorn stands on the border between Switzerland and Italy.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.208",
+      "topic": "Geography",
+      "difficulty": 2,
+      "prompt": "In which country is Stonehenge?",
+      "code": null,
+      "options": [
+        "Scotland",
+        "England",
+        "Ireland",
+        "France"
+      ],
+      "answer": 1,
+      "explanation": "Stonehenge is on Salisbury Plain in Wiltshire.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.209",
+      "topic": "Geography",
+      "difficulty": 2,
+      "prompt": "Which European country is known as the Emerald Isle?",
+      "code": null,
+      "options": [
+        "Wales",
+        "Scotland",
+        "Iceland",
+        "Ireland"
+      ],
+      "answer": 3,
+      "explanation": "The name refers to Ireland's green landscape.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.210",
+      "topic": "Geography",
+      "difficulty": 3,
+      "prompt": "What is the capital of Bhutan?",
+      "code": null,
+      "options": [
+        "Phuntsholing",
+        "Paro",
+        "Thimphu",
+        "Punakha"
+      ],
+      "answer": 2,
+      "explanation": "Thimphu has no traffic lights; police direct traffic by hand.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.211",
+      "topic": "Geography",
+      "difficulty": 3,
+      "prompt": "What is the capital of Laos?",
+      "code": null,
+      "options": [
+        "Savannakhet",
+        "Vientiane",
+        "Pakse",
+        "Luang Prabang"
+      ],
+      "answer": 1,
+      "explanation": "Vientiane lies on the Mekong, across from Thailand.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.212",
+      "topic": "Geography",
+      "difficulty": 3,
+      "prompt": "What is the capital of Uzbekistan?",
+      "code": null,
+      "options": [
+        "Tashkent",
+        "Samarkand",
+        "Bukhara",
+        "Khiva"
+      ],
+      "answer": 0,
+      "explanation": "Tashkent is the largest city in Central Asia.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.213",
+      "topic": "Geography",
+      "difficulty": 3,
+      "prompt": "What is the capital of Azerbaijan?",
+      "code": null,
+      "options": [
+        "Baku",
+        "Yerevan",
+        "Tbilisi",
+        "Ganja"
+      ],
+      "answer": 0,
+      "explanation": "Baku lies on the Caspian Sea and is below sea level.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.214",
+      "topic": "Geography",
+      "difficulty": 3,
+      "prompt": "What is the capital of Georgia, the country?",
+      "code": null,
+      "options": [
+        "Yerevan",
+        "Batumi",
+        "Kutaisi",
+        "Tbilisi"
+      ],
+      "answer": 3,
+      "explanation": "Tbilisi lies on the Kura River.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.215",
+      "topic": "Geography",
+      "difficulty": 3,
+      "prompt": "What is the capital of Armenia?",
+      "code": null,
+      "options": [
+        "Yerevan",
+        "Gyumri",
+        "Tbilisi",
+        "Baku"
+      ],
+      "answer": 0,
+      "explanation": "Yerevan is older than Rome, founded as Erebuni in 782 BC.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.216",
+      "topic": "Geography",
+      "difficulty": 3,
+      "prompt": "What is the capital of Slovenia?",
+      "code": null,
+      "options": [
+        "Maribor",
+        "Bled",
+        "Koper",
+        "Ljubljana"
+      ],
+      "answer": 3,
+      "explanation": "Ljubljana's symbol is a dragon.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.217",
+      "topic": "Geography",
+      "difficulty": 3,
+      "prompt": "What is the capital of Lithuania?",
+      "code": null,
+      "options": [
+        "Kaunas",
+        "Klaipėda",
+        "Riga",
+        "Vilnius"
+      ],
+      "answer": 3,
+      "explanation": "Vilnius's old town is a UNESCO World Heritage Site.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.218",
+      "topic": "Geography",
+      "difficulty": 3,
+      "prompt": "What is the capital of Estonia?",
+      "code": null,
+      "options": [
+        "Pärnu",
+        "Tartu",
+        "Riga",
+        "Tallinn"
+      ],
+      "answer": 3,
+      "explanation": "Tallinn faces Helsinki across the Gulf of Finland.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.219",
+      "topic": "Geography",
+      "difficulty": 3,
+      "prompt": "What is the capital of Bosnia and Herzegovina?",
+      "code": null,
+      "options": [
+        "Banja Luka",
+        "Sarajevo",
+        "Tuzla",
+        "Mostar"
+      ],
+      "answer": 1,
+      "explanation": "Sarajevo hosted the 1984 Winter Olympics.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.220",
+      "topic": "Geography",
+      "difficulty": 3,
+      "prompt": "What is the capital of Malta?",
+      "code": null,
+      "options": [
+        "Birkirkara",
+        "Valletta",
+        "Sliema",
+        "Mdina"
+      ],
+      "answer": 1,
+      "explanation": "Valletta is one of the smallest capitals in the EU.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.221",
+      "topic": "Geography",
+      "difficulty": 3,
+      "prompt": "What is the capital of Cyprus?",
+      "code": null,
+      "options": [
+        "Larnaca",
+        "Nicosia",
+        "Paphos",
+        "Limassol"
+      ],
+      "answer": 1,
+      "explanation": "Nicosia is divided between the Republic of Cyprus and the Turkish-held north.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.222",
+      "topic": "Geography",
+      "difficulty": 3,
+      "prompt": "What is the capital of Luxembourg?",
+      "code": null,
+      "options": [
+        "Echternach",
+        "Esch-sur-Alzette",
+        "Luxembourg City",
+        "Differdange"
+      ],
+      "answer": 2,
+      "explanation": "Luxembourg City is one of the EU's three official capitals.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.223",
+      "topic": "Geography",
+      "difficulty": 3,
+      "prompt": "What is the capital of Costa Rica?",
+      "code": null,
+      "options": [
+        "Limón",
+        "Cartago",
+        "San José",
+        "Alajuela"
+      ],
+      "answer": 2,
+      "explanation": "San José sits in the Central Valley.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.224",
+      "topic": "Geography",
+      "difficulty": 3,
+      "prompt": "What is the capital of Jamaica?",
+      "code": null,
+      "options": [
+        "Montego Bay",
+        "Spanish Town",
+        "Ocho Rios",
+        "Kingston"
+      ],
+      "answer": 3,
+      "explanation": "Kingston has one of the world's largest natural harbours.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.225",
+      "topic": "Geography",
+      "difficulty": 3,
+      "prompt": "What is the capital of Guyana?",
+      "code": null,
+      "options": [
+        "Paramaribo",
+        "Georgetown",
+        "Linden",
+        "Cayenne"
+      ],
+      "answer": 1,
+      "explanation": "Guyana is the only English-speaking country in South America.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.226",
+      "topic": "Geography",
+      "difficulty": 3,
+      "prompt": "Which river is the longest in Australia?",
+      "code": null,
+      "options": [
+        "The Murrumbidgee River",
+        "The Murray River",
+        "The Lachlan River",
+        "The Darling River"
+      ],
+      "answer": 1,
+      "explanation": "The Murray flows about 2,500 km to the Southern Ocean.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.227",
+      "topic": "Geography",
+      "difficulty": 3,
+      "prompt": "Which river flows through Warsaw and Kraków?",
+      "code": null,
+      "options": [
+        "The Dnieper",
+        "The Elbe",
+        "The Vistula",
+        "The Oder"
+      ],
+      "answer": 2,
+      "explanation": "The Vistula is Poland's longest river.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.228",
+      "topic": "Geography",
+      "difficulty": 3,
+      "prompt": "Which river flows through Prague?",
+      "code": null,
+      "options": [
+        "The Vltava",
+        "The Elbe",
+        "The Danube",
+        "The Morava"
+      ],
+      "answer": 0,
+      "explanation": "The Vltava is the Czech Republic's longest river and joins the Elbe.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.229",
+      "topic": "Geography",
+      "difficulty": 3,
+      "prompt": "Which river flows through Lisbon?",
+      "code": null,
+      "options": [
+        "The Ebro",
+        "The Douro",
+        "The Tagus",
+        "The Guadiana"
+      ],
+      "answer": 2,
+      "explanation": "The Tagus is the longest river on the Iberian Peninsula.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.230",
+      "topic": "Geography",
+      "difficulty": 3,
+      "prompt": "Which river is formed by the meeting of the Blue Nile and the White Nile?",
+      "code": null,
+      "options": [
+        "The Nile",
+        "The Congo",
+        "The Atbara",
+        "The Niger"
+      ],
+      "answer": 0,
+      "explanation": "They meet at Khartoum in Sudan.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.231",
+      "topic": "Geography",
+      "difficulty": 3,
+      "prompt": "Which river flows through Bangkok?",
+      "code": null,
+      "options": [
+        "The Chao Phraya",
+        "The Salween",
+        "The Mekong",
+        "The Irrawaddy"
+      ],
+      "answer": 0,
+      "explanation": "The Chao Phraya flows into the Gulf of Thailand.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.232",
+      "topic": "Geography",
+      "difficulty": 3,
+      "prompt": "Which river flows through Florence?",
+      "code": null,
+      "options": [
+        "The Tiber",
+        "The Arno",
+        "The Adige",
+        "The Po"
+      ],
+      "answer": 1,
+      "explanation": "The Ponte Vecchio crosses the Arno in Florence.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.233",
+      "topic": "Geography",
+      "difficulty": 3,
+      "prompt": "Which two rivers join to form the Shatt al-Arab?",
+      "code": null,
+      "options": [
+        "The Nile and the Jordan",
+        "The Amu Darya and the Syr Darya",
+        "The Indus and the Ganges",
+        "The Tigris and the Euphrates"
+      ],
+      "answer": 3,
+      "explanation": "The Shatt al-Arab flows into the Persian Gulf.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.234",
+      "topic": "Geography",
+      "difficulty": 3,
+      "prompt": "Which lake has shrunk dramatically since the 1960s because of irrigation?",
+      "code": null,
+      "options": [
+        "Lake Baikal",
+        "The Caspian Sea",
+        "The Aral Sea",
+        "Lake Balkhash"
+      ],
+      "answer": 2,
+      "explanation": "Soviet irrigation projects diverted the rivers that fed it.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.235",
+      "topic": "Geography",
+      "difficulty": 3,
+      "prompt": "Which is the highest navigable lake in the world?",
+      "code": null,
+      "options": [
+        "Lake Baikal",
+        "Lake Como",
+        "Lake Tahoe",
+        "Lake Titicaca"
+      ],
+      "answer": 3,
+      "explanation": "Lake Titicaca lies about 3,800 metres up on the Peru–Bolivia border.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.236",
+      "topic": "Geography",
+      "difficulty": 3,
+      "prompt": "Which lake is the source of the White Nile?",
+      "code": null,
+      "options": [
+        "Lake Victoria",
+        "Lake Turkana",
+        "Lake Tana",
+        "Lake Albert"
+      ],
+      "answer": 0,
+      "explanation": "The White Nile leaves Lake Victoria at Jinja in Uganda.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.237",
+      "topic": "Geography",
+      "difficulty": 3,
+      "prompt": "Which Canadian lake is the largest lake entirely within Canada?",
+      "code": null,
+      "options": [
+        "Great Slave Lake",
+        "Lake Athabasca",
+        "Great Bear Lake",
+        "Lake Winnipeg"
+      ],
+      "answer": 2,
+      "explanation": "Great Bear Lake lies on the Arctic Circle.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.238",
+      "topic": "Geography",
+      "difficulty": 3,
+      "prompt": "Which sea has no coastline?",
+      "code": null,
+      "options": [
+        "The Sargasso Sea",
+        "The Coral Sea",
+        "The Tasman Sea",
+        "The Weddell Sea"
+      ],
+      "answer": 0,
+      "explanation": "The Sargasso Sea is bounded by ocean currents in the North Atlantic.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.239",
+      "topic": "Geography",
+      "difficulty": 3,
+      "prompt": "Which sea lies between Australia and New Zealand?",
+      "code": null,
+      "options": [
+        "The Tasman Sea",
+        "The Arafura Sea",
+        "The Timor Sea",
+        "The Coral Sea"
+      ],
+      "answer": 0,
+      "explanation": "It is named after the Dutch explorer Abel Tasman.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.240",
+      "topic": "Geography",
+      "difficulty": 3,
+      "prompt": "Which sea lies between Italy and the Balkan Peninsula?",
+      "code": null,
+      "options": [
+        "The Tyrrhenian Sea",
+        "The Adriatic Sea",
+        "The Aegean Sea",
+        "The Ionian Sea"
+      ],
+      "answer": 1,
+      "explanation": "Venice, Split and Dubrovnik lie on the Adriatic.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.241",
+      "topic": "Geography",
+      "difficulty": 3,
+      "prompt": "Which sea lies between Greece and Turkey?",
+      "code": null,
+      "options": [
+        "The Adriatic Sea",
+        "The Ionian Sea",
+        "The Aegean Sea",
+        "The Sea of Marmara"
+      ],
+      "answer": 2,
+      "explanation": "The Aegean holds thousands of Greek islands.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.242",
+      "topic": "Geography",
+      "difficulty": 3,
+      "prompt": "Which strait connects the Persian Gulf to the Gulf of Oman?",
+      "code": null,
+      "options": [
+        "The Strait of Hormuz",
+        "The Bab-el-Mandeb",
+        "The Bosporus",
+        "The Strait of Malacca"
+      ],
+      "answer": 0,
+      "explanation": "A large share of the world's oil passes through it.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.243",
+      "topic": "Geography",
+      "difficulty": 3,
+      "prompt": "Which strait connects the Red Sea to the Gulf of Aden?",
+      "code": null,
+      "options": [
+        "The Suez Canal",
+        "The Strait of Hormuz",
+        "The Strait of Tiran",
+        "The Bab-el-Mandeb"
+      ],
+      "answer": 3,
+      "explanation": "It lies between Yemen and Djibouti.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.244",
+      "topic": "Geography",
+      "difficulty": 3,
+      "prompt": "Which strait separates the Malay Peninsula from Sumatra?",
+      "code": null,
+      "options": [
+        "The Sunda Strait",
+        "The Strait of Malacca",
+        "The Lombok Strait",
+        "The Makassar Strait"
+      ],
+      "answer": 1,
+      "explanation": "It is one of the busiest shipping lanes in the world.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.245",
+      "topic": "Geography",
+      "difficulty": 3,
+      "prompt": "Which strait separates mainland South America from Tierra del Fuego?",
+      "code": null,
+      "options": [
+        "The Beagle Channel",
+        "The Strait of Magellan",
+        "The Drake Passage",
+        "The Bering Strait"
+      ],
+      "answer": 1,
+      "explanation": "Magellan sailed through it in 1520.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.246",
+      "topic": "Geography",
+      "difficulty": 3,
+      "prompt": "What is the stretch of water between Cape Horn and Antarctica called?",
+      "code": null,
+      "options": [
+        "The Strait of Magellan",
+        "The Drake Passage",
+        "The Ross Sea",
+        "The Weddell Sea"
+      ],
+      "answer": 1,
+      "explanation": "The Drake Passage is known for very rough seas.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.247",
+      "topic": "Geography",
+      "difficulty": 3,
+      "prompt": "Which mountain range forms the border between Chile and Argentina?",
+      "code": null,
+      "options": [
+        "The Patagonian Hills",
+        "The Altiplano",
+        "The Andes",
+        "The Sierra Madre"
+      ],
+      "answer": 2,
+      "explanation": "The Chile–Argentina border is among the longest in the world.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.248",
+      "topic": "Geography",
+      "difficulty": 3,
+      "prompt": "Which mountain range runs through Morocco, Algeria and Tunisia?",
+      "code": null,
+      "options": [
+        "The Drakensberg",
+        "The Ahaggar Mountains",
+        "The Atlas Mountains",
+        "The Rif Mountains only"
+      ],
+      "answer": 2,
+      "explanation": "The Atlas Mountains separate the coast from the Sahara.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.249",
+      "topic": "Geography",
+      "difficulty": 3,
+      "prompt": "In which mountain range is K2?",
+      "code": null,
+      "options": [
+        "The Himalayas",
+        "The Karakoram",
+        "The Hindu Kush",
+        "The Pamirs"
+      ],
+      "answer": 1,
+      "explanation": "K2 lies in the Karakoram on the Pakistan–China border.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.250",
+      "topic": "Geography",
+      "difficulty": 3,
+      "prompt": "What is the highest mountain in Japan?",
+      "code": null,
+      "options": [
+        "Mount Fuji",
+        "Mount Ontake",
+        "Mount Kita",
+        "Mount Aso"
+      ],
+      "answer": 0,
+      "explanation": "Mount Fuji is about 3,776 metres high.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.251",
+      "topic": "Geography",
+      "difficulty": 3,
+      "prompt": "What is the highest mountain in Oceania, including New Guinea?",
+      "code": null,
+      "options": [
+        "Aoraki / Mount Cook",
+        "Mount Kosciuszko",
+        "Mount Wilhelm",
+        "Puncak Jaya"
+      ],
+      "answer": 3,
+      "explanation": "Puncak Jaya in Indonesian New Guinea is about 4,884 metres high.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.252",
+      "topic": "Geography",
+      "difficulty": 3,
+      "prompt": "What is the highest mountain in mainland Australia?",
+      "code": null,
+      "options": [
+        "Mount Ossa",
+        "Mount Kosciuszko",
+        "Uluru",
+        "Mount Bogong"
+      ],
+      "answer": 1,
+      "explanation": "Mount Kosciuszko is about 2,228 metres high.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.253",
+      "topic": "Geography",
+      "difficulty": 3,
+      "prompt": "What is the highest mountain in New Zealand?",
+      "code": null,
+      "options": [
+        "Mount Aspiring",
+        "Mount Taranaki",
+        "Mount Ruapehu",
+        "Aoraki / Mount Cook"
+      ],
+      "answer": 3,
+      "explanation": "Aoraki / Mount Cook is about 3,724 metres high.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.254",
+      "topic": "Geography",
+      "difficulty": 3,
+      "prompt": "What is the highest mountain in Antarctica?",
+      "code": null,
+      "options": [
+        "Mount Terror",
+        "Mount Vinson",
+        "Mount Erebus",
+        "Mount Kirkpatrick"
+      ],
+      "answer": 1,
+      "explanation": "Mount Vinson rises about 4,892 metres.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.255",
+      "topic": "Geography",
+      "difficulty": 3,
+      "prompt": "What is the highest mountain in Europe, if the Caucasus is counted as Europe?",
+      "code": null,
+      "options": [
+        "Dykh-Tau",
+        "Mount Elbrus",
+        "Mont Blanc",
+        "Mount Kazbek"
+      ],
+      "answer": 1,
+      "explanation": "Mount Elbrus in Russia is about 5,642 metres high.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.256",
+      "topic": "Geography",
+      "difficulty": 3,
+      "prompt": "Which volcano destroyed Pompeii?",
+      "code": null,
+      "options": [
+        "Stromboli",
+        "Mount Etna",
+        "Mount Olympus",
+        "Mount Vesuvius"
+      ],
+      "answer": 3,
+      "explanation": "Vesuvius erupted in AD 79.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.257",
+      "topic": "Geography",
+      "difficulty": 3,
+      "prompt": "Which is the most active volcano in Europe?",
+      "code": null,
+      "options": [
+        "Mount Vesuvius",
+        "Mount Etna",
+        "Hekla",
+        "Stromboli"
+      ],
+      "answer": 1,
+      "explanation": "Etna, on Sicily, erupts frequently.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.258",
+      "topic": "Geography",
+      "difficulty": 3,
+      "prompt": "Which country's highest point is the lowest of any country, at about 2.4 metres?",
+      "code": null,
+      "options": [
+        "The Maldives",
+        "The Netherlands",
+        "Bangladesh",
+        "Tuvalu"
+      ],
+      "answer": 0,
+      "explanation": "The Maldives is the flattest country in the world.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.259",
+      "topic": "Geography",
+      "difficulty": 3,
+      "prompt": "In which ocean is the Challenger Deep, the deepest known point on Earth?",
+      "code": null,
+      "options": [
+        "The Indian Ocean",
+        "The Pacific Ocean",
+        "The Southern Ocean",
+        "The Atlantic Ocean"
+      ],
+      "answer": 1,
+      "explanation": "It lies in the Mariana Trench, nearly 11,000 metres down.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.260",
+      "topic": "Geography",
+      "difficulty": 3,
+      "prompt": "Which is the only country to border both the Atlantic and Indian Oceans?",
+      "code": null,
+      "options": [
+        "South Africa",
+        "Australia",
+        "Mozambique",
+        "Madagascar"
+      ],
+      "answer": 0,
+      "explanation": "South Africa's coast runs from the Atlantic west to the Indian Ocean east.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.261",
+      "topic": "Geography",
+      "difficulty": 3,
+      "prompt": "How many countries share a land border with China?",
+      "code": null,
+      "options": [
+        "8",
+        "10",
+        "14",
+        "18"
+      ],
+      "answer": 2,
+      "explanation": "They include India, Russia, Mongolia, Vietnam and Pakistan.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.262",
+      "topic": "Geography",
+      "difficulty": 3,
+      "prompt": "Which two South American countries do not border Brazil?",
+      "code": null,
+      "options": [
+        "Colombia and Venezuela",
+        "Argentina and Uruguay",
+        "Chile and Ecuador",
+        "Peru and Bolivia"
+      ],
+      "answer": 2,
+      "explanation": "Brazil borders every other South American country.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.263",
+      "topic": "Geography",
+      "difficulty": 2,
+      "prompt": "Into which sea does the Danube flow?",
+      "code": null,
+      "options": [
+        "The Adriatic Sea",
+        "The Baltic Sea",
+        "The Black Sea",
+        "The North Sea"
+      ],
+      "answer": 2,
+      "explanation": "The Danube ends in a large delta in Romania and Ukraine.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.264",
+      "topic": "Geography",
+      "difficulty": 3,
+      "prompt": "Which European microstate is completely surrounded by Italy, other than Vatican City?",
+      "code": null,
+      "options": [
+        "Liechtenstein",
+        "San Marino",
+        "Andorra",
+        "Monaco"
+      ],
+      "answer": 1,
+      "explanation": "San Marino claims to be the world's oldest republic, founded in 301.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.265",
+      "topic": "Geography",
+      "difficulty": 3,
+      "prompt": "Which microstate lies in the Pyrenees between France and Spain?",
+      "code": null,
+      "options": [
+        "Liechtenstein",
+        "Monaco",
+        "Andorra",
+        "San Marino"
+      ],
+      "answer": 2,
+      "explanation": "Andorra's co-princes are the French president and a Spanish bishop.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.266",
+      "topic": "Geography",
+      "difficulty": 3,
+      "prompt": "Which is the largest landlocked country in the world?",
+      "code": null,
+      "options": [
+        "Bolivia",
+        "Kazakhstan",
+        "Mongolia",
+        "Chad"
+      ],
+      "answer": 1,
+      "explanation": "Kazakhstan covers about 2.7 million square kilometres.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.267",
+      "topic": "Geography",
+      "difficulty": 3,
+      "prompt": "Which South American countries are landlocked?",
+      "code": null,
+      "options": [
+        "Bolivia and Uruguay",
+        "Bolivia and Paraguay",
+        "Bolivia only",
+        "Paraguay and Ecuador"
+      ],
+      "answer": 1,
+      "explanation": "Bolivia lost its coastline to Chile in the War of the Pacific.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.268",
+      "topic": "Geography",
+      "difficulty": 3,
+      "prompt": "What is the capital of Albania?",
+      "code": null,
+      "options": [
+        "Tirana",
+        "Durrës",
+        "Shkodër",
+        "Vlorë"
+      ],
+      "answer": 0,
+      "explanation": "Tirana became the capital in 1920.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.269",
+      "topic": "Geography",
+      "difficulty": 3,
+      "prompt": "Which is the second-largest country in the world by total area?",
+      "code": null,
+      "options": [
+        "China",
+        "The United States",
+        "Brazil",
+        "Canada"
+      ],
+      "answer": 3,
+      "explanation": "Canada covers about 10 million square kilometres, behind only Russia.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.270",
+      "topic": "Geography",
+      "difficulty": 3,
+      "prompt": "What is the most densely populated country in the world?",
+      "code": null,
+      "options": [
+        "Malta",
+        "Monaco",
+        "Singapore",
+        "Bangladesh"
+      ],
+      "answer": 1,
+      "explanation": "Monaco packs about 38,000 people into 2 square kilometres.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.271",
+      "topic": "Geography",
+      "difficulty": 3,
+      "prompt": "What is the least densely populated country in the world?",
+      "code": null,
+      "options": [
+        "Australia",
+        "Canada",
+        "Iceland",
+        "Mongolia"
+      ],
+      "answer": 3,
+      "explanation": "Mongolia has about two people per square kilometre.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.272",
+      "topic": "Geography",
+      "difficulty": 3,
+      "prompt": "Which city is the capital of the Australian state of Queensland?",
+      "code": null,
+      "options": [
+        "Cairns",
+        "Townsville",
+        "Gold Coast",
+        "Brisbane"
+      ],
+      "answer": 3,
+      "explanation": "Brisbane hosts the 2032 Summer Olympics.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.273",
+      "topic": "Geography",
+      "difficulty": 3,
+      "prompt": "Which Canadian province is the largest by area?",
+      "code": null,
+      "options": [
+        "Alberta",
+        "Quebec",
+        "British Columbia",
+        "Ontario"
+      ],
+      "answer": 1,
+      "explanation": "Quebec is the largest province; Nunavut, a territory, is larger still.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.274",
+      "topic": "Geography",
+      "difficulty": 3,
+      "prompt": "What is the largest Canadian territory by area?",
+      "code": null,
+      "options": [
+        "Labrador",
+        "Yukon",
+        "Nunavut",
+        "Northwest Territories"
+      ],
+      "answer": 2,
+      "explanation": "Nunavut was created in 1999 from part of the Northwest Territories.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.275",
+      "topic": "Geography",
+      "difficulty": 3,
+      "prompt": "Which US state has the longest coastline?",
+      "code": null,
+      "options": [
+        "California",
+        "Hawaii",
+        "Florida",
+        "Alaska"
+      ],
+      "answer": 3,
+      "explanation": "Alaska's coastline is longer than all other states' combined.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.276",
+      "topic": "Geography",
+      "difficulty": 3,
+      "prompt": "What are the Faroe Islands a self-governing territory of?",
+      "code": null,
+      "options": [
+        "Denmark",
+        "Iceland",
+        "Norway",
+        "The United Kingdom"
+      ],
+      "answer": 0,
+      "explanation": "The Faroes lie between Iceland and Norway.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.277",
+      "topic": "Geography",
+      "difficulty": 3,
+      "prompt": "Greenland is an autonomous territory of which country?",
+      "code": null,
+      "options": [
+        "Denmark",
+        "Canada",
+        "Iceland",
+        "Norway"
+      ],
+      "answer": 0,
+      "explanation": "Greenland has had self-rule within the Danish realm since 1979.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.278",
+      "topic": "Geography",
+      "difficulty": 3,
+      "prompt": "Which country owns the Canary Islands?",
+      "code": null,
+      "options": [
+        "France",
+        "Morocco",
+        "Portugal",
+        "Spain"
+      ],
+      "answer": 3,
+      "explanation": "The Canary Islands lie off the coast of Morocco.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.279",
+      "topic": "Geography",
+      "difficulty": 3,
+      "prompt": "Which country owns the island of Corsica?",
+      "code": null,
+      "options": [
+        "Italy",
+        "Spain",
+        "Greece",
+        "France"
+      ],
+      "answer": 3,
+      "explanation": "Corsica was the birthplace of Napoleon.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.280",
+      "topic": "Geography",
+      "difficulty": 3,
+      "prompt": "Which country owns the Galápagos Islands?",
+      "code": null,
+      "options": [
+        "Peru",
+        "Chile",
+        "Colombia",
+        "Ecuador"
+      ],
+      "answer": 3,
+      "explanation": "They lie about 1,000 km west of Ecuador's coast.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.281",
+      "topic": "Geography",
+      "difficulty": 3,
+      "prompt": "Which country owns Easter Island?",
+      "code": null,
+      "options": [
+        "France",
+        "New Zealand",
+        "Chile",
+        "Peru"
+      ],
+      "answer": 2,
+      "explanation": "Easter Island is famous for its moai statues.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.282",
+      "topic": "Geography",
+      "difficulty": 3,
+      "prompt": "Which country owns the Falkland Islands?",
+      "code": null,
+      "options": [
+        "Chile",
+        "Uruguay",
+        "The United Kingdom",
+        "Argentina"
+      ],
+      "answer": 2,
+      "explanation": "Argentina also claims the islands, which it calls the Malvinas.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.283",
+      "topic": "Geography",
+      "difficulty": 3,
+      "prompt": "Which country has more than 7,000 islands, including Luzon and Mindanao?",
+      "code": null,
+      "options": [
+        "The Philippines",
+        "Indonesia",
+        "Malaysia",
+        "Japan"
+      ],
+      "answer": 0,
+      "explanation": "The Philippines has about 7,600 islands.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.284",
+      "topic": "Geography",
+      "difficulty": 3,
+      "prompt": "What is the term for a narrow strip of land connecting two larger land areas?",
+      "code": null,
+      "options": [
+        "An isthmus",
+        "An archipelago",
+        "A peninsula",
+        "A strait"
+      ],
+      "answer": 0,
+      "explanation": "The Isthmus of Panama links North and South America.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.285",
+      "topic": "Geography",
+      "difficulty": 3,
+      "prompt": "What is a group of islands called?",
+      "code": null,
+      "options": [
+        "An isthmus",
+        "An archipelago",
+        "An atoll",
+        "A delta"
+      ],
+      "answer": 1,
+      "explanation": "Indonesia is the world's largest archipelagic state.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.286",
+      "topic": "Geography",
+      "difficulty": 3,
+      "prompt": "What is a ring-shaped coral reef around a lagoon called?",
+      "code": null,
+      "options": [
+        "An atoll",
+        "An estuary",
+        "A fjord",
+        "A delta"
+      ],
+      "answer": 0,
+      "explanation": "Atolls often form on top of sunken volcanoes.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.287",
+      "topic": "Geography",
+      "difficulty": 3,
+      "prompt": "What is a long, narrow inlet with steep sides carved by a glacier called?",
+      "code": null,
+      "options": [
+        "A fjord",
+        "An oxbow lake",
+        "A delta",
+        "An estuary"
+      ],
+      "answer": 0,
+      "explanation": "Norway's coast is famous for its fjords.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.288",
+      "topic": "Geography",
+      "difficulty": 3,
+      "prompt": "What is the fan-shaped landform at a river's mouth called?",
+      "code": null,
+      "options": [
+        "A delta",
+        "A tributary",
+        "A fjord",
+        "A meander"
+      ],
+      "answer": 0,
+      "explanation": "The Nile and Mississippi have large deltas.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.289",
+      "topic": "Geography",
+      "difficulty": 3,
+      "prompt": "Which is the largest country entirely in Europe?",
+      "code": null,
+      "options": [
+        "Ukraine",
+        "Germany",
+        "France",
+        "Spain"
+      ],
+      "answer": 0,
+      "explanation": "Russia and Turkey are larger but extend into Asia.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.290",
+      "topic": "Geography",
+      "difficulty": 3,
+      "prompt": "Which is the largest country in South-East Asia by area?",
+      "code": null,
+      "options": [
+        "Myanmar",
+        "Thailand",
+        "Malaysia",
+        "Indonesia"
+      ],
+      "answer": 3,
+      "explanation": "Indonesia covers about 1.9 million square kilometres.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.291",
+      "topic": "Geography",
+      "difficulty": 3,
+      "prompt": "Which country has the world's tallest building, the Burj Khalifa?",
+      "code": null,
+      "options": [
+        "Malaysia",
+        "The United Arab Emirates",
+        "Qatar",
+        "Saudi Arabia"
+      ],
+      "answer": 1,
+      "explanation": "The Burj Khalifa in Dubai is about 828 metres tall.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.292",
+      "topic": "Geography",
+      "difficulty": 3,
+      "prompt": "Which Asian country was formerly known as Siam?",
+      "code": null,
+      "options": [
+        "Myanmar",
+        "Laos",
+        "Cambodia",
+        "Thailand"
+      ],
+      "answer": 3,
+      "explanation": "Siam became Thailand in 1939.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.293",
+      "topic": "Geography",
+      "difficulty": 3,
+      "prompt": "Which country was formerly known as Ceylon?",
+      "code": null,
+      "options": [
+        "Bangladesh",
+        "The Maldives",
+        "Sri Lanka",
+        "Myanmar"
+      ],
+      "answer": 2,
+      "explanation": "Ceylon became Sri Lanka in 1972.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.294",
+      "topic": "Geography",
+      "difficulty": 3,
+      "prompt": "Which country was formerly known as Persia?",
+      "code": null,
+      "options": [
+        "Iraq",
+        "Iran",
+        "Turkey",
+        "Afghanistan"
+      ],
+      "answer": 1,
+      "explanation": "Persia officially became Iran in 1935.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.295",
+      "topic": "Geography",
+      "difficulty": 3,
+      "prompt": "Which country was formerly called Burma?",
+      "code": null,
+      "options": [
+        "Myanmar",
+        "Thailand",
+        "Cambodia",
+        "Bangladesh"
+      ],
+      "answer": 0,
+      "explanation": "The name changed to Myanmar in 1989.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.296",
+      "topic": "Geography",
+      "difficulty": 3,
+      "prompt": "Which country was formerly called Zaire?",
+      "code": null,
+      "options": [
+        "Republic of the Congo",
+        "DR Congo",
+        "Angola",
+        "Zambia"
+      ],
+      "answer": 1,
+      "explanation": "Zaire became the Democratic Republic of the Congo in 1997.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.297",
+      "topic": "Geography",
+      "difficulty": 3,
+      "prompt": "Which city was formerly called Constantinople?",
+      "code": null,
+      "options": [
+        "Istanbul",
+        "Izmir",
+        "Athens",
+        "Ankara"
+      ],
+      "answer": 0,
+      "explanation": "It was officially renamed Istanbul in 1930.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.298",
+      "topic": "Geography",
+      "difficulty": 3,
+      "prompt": "Which city was formerly called Bombay?",
+      "code": null,
+      "options": [
+        "Mumbai",
+        "Kolkata",
+        "Chennai",
+        "Pune"
+      ],
+      "answer": 0,
+      "explanation": "Bombay was renamed Mumbai in 1995.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.299",
+      "topic": "Geography",
+      "difficulty": 3,
+      "prompt": "Which city was formerly called Saigon?",
+      "code": null,
+      "options": [
+        "Da Nang",
+        "Hue",
+        "Ho Chi Minh City",
+        "Hanoi"
+      ],
+      "answer": 2,
+      "explanation": "Saigon was renamed in 1976 after reunification.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.300",
+      "topic": "Geography",
+      "difficulty": 3,
+      "prompt": "Which city was formerly called Edo?",
+      "code": null,
+      "options": [
+        "Kyoto",
+        "Nagoya",
+        "Tokyo",
+        "Osaka"
+      ],
+      "answer": 2,
+      "explanation": "Edo became Tokyo, \"eastern capital\", in 1868.",
       "tags": [
         "geography"
       ],

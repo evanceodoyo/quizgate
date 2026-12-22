@@ -1,7 +1,7 @@
 {
   "formatVersion": 1,
   "deckId": "africa",
-  "deckVersion": 1,
+  "deckVersion": 2,
   "category": {
     "id": "africa",
     "name": "Africa",
@@ -573,6 +573,5136 @@
       ],
       "answer": 3,
       "explanation": "Great Zimbabwe was built from about the 11th to the 15th century and gave the modern country its name.",
+      "tags": [
+        "africa"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "africa.031",
+      "topic": "Africa",
+      "difficulty": 1,
+      "prompt": "What is the capital of Ghana?",
+      "code": null,
+      "options": [
+        "Tamale",
+        "Kumasi",
+        "Takoradi",
+        "Accra"
+      ],
+      "answer": 3,
+      "explanation": "Accra lies on the Gulf of Guinea coast.",
+      "tags": [
+        "africa"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "africa.032",
+      "topic": "Africa",
+      "difficulty": 1,
+      "prompt": "What is the capital of Rwanda?",
+      "code": null,
+      "options": [
+        "Butare",
+        "Musanze",
+        "Gisenyi",
+        "Kigali"
+      ],
+      "answer": 3,
+      "explanation": "Kigali sits in the centre of the country among rolling hills.",
+      "tags": [
+        "africa"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "africa.033",
+      "topic": "Africa",
+      "difficulty": 1,
+      "prompt": "What is the capital of Senegal?",
+      "code": null,
+      "options": [
+        "Thiès",
+        "Touba",
+        "Dakar",
+        "Saint-Louis"
+      ],
+      "answer": 2,
+      "explanation": "Dakar is on the Cap-Vert peninsula, the westernmost point of mainland Africa.",
+      "tags": [
+        "africa"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "africa.034",
+      "topic": "Africa",
+      "difficulty": 1,
+      "prompt": "What is the capital of Zimbabwe?",
+      "code": null,
+      "options": [
+        "Harare",
+        "Gweru",
+        "Mutare",
+        "Bulawayo"
+      ],
+      "answer": 0,
+      "explanation": "Harare was called Salisbury until 1982.",
+      "tags": [
+        "africa"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "africa.035",
+      "topic": "Africa",
+      "difficulty": 1,
+      "prompt": "What is the capital of Zambia?",
+      "code": null,
+      "options": [
+        "Livingstone",
+        "Lusaka",
+        "Ndola",
+        "Kitwe"
+      ],
+      "answer": 1,
+      "explanation": "Lusaka became the capital in 1935.",
+      "tags": [
+        "africa"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "africa.036",
+      "topic": "Africa",
+      "difficulty": 1,
+      "prompt": "What is the capital of Algeria?",
+      "code": null,
+      "options": [
+        "Tunis",
+        "Constantine",
+        "Oran",
+        "Algiers"
+      ],
+      "answer": 3,
+      "explanation": "Algiers is known for its white buildings rising from the bay.",
+      "tags": [
+        "africa"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "africa.037",
+      "topic": "Africa",
+      "difficulty": 1,
+      "prompt": "What is the capital of Tunisia?",
+      "code": null,
+      "options": [
+        "Sfax",
+        "Carthage",
+        "Sousse",
+        "Tunis"
+      ],
+      "answer": 3,
+      "explanation": "The ruins of ancient Carthage lie on the edge of Tunis.",
+      "tags": [
+        "africa"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "africa.038",
+      "topic": "Africa",
+      "difficulty": 1,
+      "prompt": "What is the capital of Libya?",
+      "code": null,
+      "options": [
+        "Benghazi",
+        "Tripoli",
+        "Sirte",
+        "Misrata"
+      ],
+      "answer": 1,
+      "explanation": "Tripoli is on the Mediterranean coast in the north-west.",
+      "tags": [
+        "africa"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "africa.039",
+      "topic": "Africa",
+      "difficulty": 1,
+      "prompt": "What is the capital of Sudan?",
+      "code": null,
+      "options": [
+        "Omdurman",
+        "Juba",
+        "Khartoum",
+        "Port Sudan"
+      ],
+      "answer": 2,
+      "explanation": "Khartoum lies where the Blue Nile and White Nile meet.",
+      "tags": [
+        "africa"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "africa.040",
+      "topic": "Africa",
+      "difficulty": 1,
+      "prompt": "What is the capital of Somalia?",
+      "code": null,
+      "options": [
+        "Hargeisa",
+        "Mogadishu",
+        "Berbera",
+        "Kismayo"
+      ],
+      "answer": 1,
+      "explanation": "Mogadishu is on the Indian Ocean coast.",
+      "tags": [
+        "africa"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "africa.041",
+      "topic": "Africa",
+      "difficulty": 1,
+      "prompt": "What is the capital of Angola?",
+      "code": null,
+      "options": [
+        "Lobito",
+        "Luanda",
+        "Huambo",
+        "Benguela"
+      ],
+      "answer": 1,
+      "explanation": "Luanda was founded by the Portuguese in 1576.",
+      "tags": [
+        "africa"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "africa.042",
+      "topic": "Africa",
+      "difficulty": 1,
+      "prompt": "What is the capital of the Democratic Republic of the Congo?",
+      "code": null,
+      "options": [
+        "Goma",
+        "Lubumbashi",
+        "Kisangani",
+        "Kinshasa"
+      ],
+      "answer": 3,
+      "explanation": "Kinshasa lies on the Congo River, opposite Brazzaville.",
+      "tags": [
+        "africa"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "africa.043",
+      "topic": "Africa",
+      "difficulty": 1,
+      "prompt": "In which country is the city of Lagos?",
+      "code": null,
+      "options": [
+        "Benin",
+        "Cameroon",
+        "Ghana",
+        "Nigeria"
+      ],
+      "answer": 3,
+      "explanation": "Lagos was Nigeria's capital until Abuja replaced it in 1991.",
+      "tags": [
+        "africa"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "africa.044",
+      "topic": "Africa",
+      "difficulty": 1,
+      "prompt": "In which country is the port city of Mombasa?",
+      "code": null,
+      "options": [
+        "Tanzania",
+        "Mozambique",
+        "Somalia",
+        "Kenya"
+      ],
+      "answer": 3,
+      "explanation": "Mombasa is Kenya's main port on the Indian Ocean.",
+      "tags": [
+        "africa"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "africa.045",
+      "topic": "Africa",
+      "difficulty": 1,
+      "prompt": "In which country is the city of Marrakesh?",
+      "code": null,
+      "options": [
+        "Tunisia",
+        "Egypt",
+        "Morocco",
+        "Algeria"
+      ],
+      "answer": 2,
+      "explanation": "Marrakesh is famous for its Jemaa el-Fnaa square.",
+      "tags": [
+        "africa"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "africa.046",
+      "topic": "Africa",
+      "difficulty": 1,
+      "prompt": "In which country are the cities of Johannesburg, Durban and Cape Town?",
+      "code": null,
+      "options": [
+        "Zimbabwe",
+        "Botswana",
+        "Namibia",
+        "South Africa"
+      ],
+      "answer": 3,
+      "explanation": "Johannesburg is South Africa's largest city.",
+      "tags": [
+        "africa"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "africa.047",
+      "topic": "Africa",
+      "difficulty": 1,
+      "prompt": "How many countries are there in Africa?",
+      "code": null,
+      "options": [
+        "44",
+        "48",
+        "54",
+        "60"
+      ],
+      "answer": 2,
+      "explanation": "Africa has 54 countries recognised by the United Nations.",
+      "tags": [
+        "africa"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "africa.048",
+      "topic": "Africa",
+      "difficulty": 1,
+      "prompt": "What is Africa's rank among the continents by area?",
+      "code": null,
+      "options": [
+        "Third largest",
+        "Fourth largest",
+        "Largest",
+        "Second largest"
+      ],
+      "answer": 3,
+      "explanation": "Only Asia is larger than Africa.",
+      "tags": [
+        "africa"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "africa.049",
+      "topic": "Africa",
+      "difficulty": 1,
+      "prompt": "Which ocean lies off Africa's east coast?",
+      "code": null,
+      "options": [
+        "The Atlantic Ocean",
+        "The Indian Ocean",
+        "The Southern Ocean",
+        "The Pacific Ocean"
+      ],
+      "answer": 1,
+      "explanation": "Kenya, Tanzania and Mozambique all face the Indian Ocean.",
+      "tags": [
+        "africa"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "africa.050",
+      "topic": "Africa",
+      "difficulty": 1,
+      "prompt": "Which ocean lies off Africa's west coast?",
+      "code": null,
+      "options": [
+        "The Atlantic Ocean",
+        "The Indian Ocean",
+        "The Pacific Ocean",
+        "The Arctic Ocean"
+      ],
+      "answer": 0,
+      "explanation": "Senegal, Ghana and Angola all face the Atlantic.",
+      "tags": [
+        "africa"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "africa.051",
+      "topic": "Africa",
+      "difficulty": 1,
+      "prompt": "What is the largest island in Africa?",
+      "code": null,
+      "options": [
+        "Zanzibar",
+        "Madagascar",
+        "Mauritius",
+        "Bioko"
+      ],
+      "answer": 1,
+      "explanation": "Madagascar is the fourth-largest island in the world.",
+      "tags": [
+        "africa"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "africa.052",
+      "topic": "Africa",
+      "difficulty": 1,
+      "prompt": "Which animals are found in the wild only on Madagascar?",
+      "code": null,
+      "options": [
+        "Lemurs",
+        "Gorillas",
+        "Chimpanzees",
+        "Baboons"
+      ],
+      "answer": 0,
+      "explanation": "Lemurs evolved in isolation after Madagascar split from the mainland.",
+      "tags": [
+        "africa"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "africa.053",
+      "topic": "Africa",
+      "difficulty": 1,
+      "prompt": "Which large animal migration crosses the Serengeti and the Maasai Mara every year?",
+      "code": null,
+      "options": [
+        "The zebra-only migration",
+        "The flamingo migration",
+        "The elephant migration",
+        "The wildebeest migration"
+      ],
+      "answer": 3,
+      "explanation": "Over a million wildebeest move with zebras and gazelles in search of grazing.",
+      "tags": [
+        "africa"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "africa.054",
+      "topic": "Africa",
+      "difficulty": 1,
+      "prompt": "In which country is the Serengeti National Park?",
+      "code": null,
+      "options": [
+        "Uganda",
+        "Rwanda",
+        "Kenya",
+        "Tanzania"
+      ],
+      "answer": 3,
+      "explanation": "The Serengeti continues into Kenya as the Maasai Mara.",
+      "tags": [
+        "africa"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "africa.055",
+      "topic": "Africa",
+      "difficulty": 1,
+      "prompt": "In which country is the Maasai Mara National Reserve?",
+      "code": null,
+      "options": [
+        "Uganda",
+        "Tanzania",
+        "Botswana",
+        "Kenya"
+      ],
+      "answer": 3,
+      "explanation": "The Mara River crossing is the most famous part of the migration.",
+      "tags": [
+        "africa"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "africa.056",
+      "topic": "Africa",
+      "difficulty": 1,
+      "prompt": "In which country is Kruger National Park?",
+      "code": null,
+      "options": [
+        "Zimbabwe",
+        "Kenya",
+        "South Africa",
+        "Namibia"
+      ],
+      "answer": 2,
+      "explanation": "Kruger is one of Africa's largest game reserves.",
+      "tags": [
+        "africa"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "africa.057",
+      "topic": "Africa",
+      "difficulty": 1,
+      "prompt": "Which of these is NOT one of Africa's \"Big Five\" animals?",
+      "code": null,
+      "options": [
+        "Lion",
+        "Elephant",
+        "Hippopotamus",
+        "Leopard"
+      ],
+      "answer": 2,
+      "explanation": "The Big Five are the lion, leopard, rhino, elephant and buffalo.",
+      "tags": [
+        "africa"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "africa.058",
+      "topic": "Africa",
+      "difficulty": 1,
+      "prompt": "Which African mountain gives Kenya its name?",
+      "code": null,
+      "options": [
+        "Mount Kenya",
+        "Kilimanjaro",
+        "Mount Elgon",
+        "Mount Meru"
+      ],
+      "answer": 0,
+      "explanation": "Mount Kenya is Africa's second-highest mountain.",
+      "tags": [
+        "africa"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "africa.059",
+      "topic": "Africa",
+      "difficulty": 1,
+      "prompt": "What was the system of racial segregation in South Africa from 1948 to the early 1990s called?",
+      "code": null,
+      "options": [
+        "Apartheid",
+        "Ubuntu",
+        "Harambee",
+        "Uhuru"
+      ],
+      "answer": 0,
+      "explanation": "Apartheid means \"separateness\" in Afrikaans.",
+      "tags": [
+        "africa"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "africa.060",
+      "topic": "Africa",
+      "difficulty": 1,
+      "prompt": "Who was the first president of Kenya?",
+      "code": null,
+      "options": [
+        "Tom Mboya",
+        "Mwai Kibaki",
+        "Jomo Kenyatta",
+        "Daniel arap Moi"
+      ],
+      "answer": 2,
+      "explanation": "Kenyatta led Kenya from independence until his death in 1978.",
+      "tags": [
+        "africa"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "africa.061",
+      "topic": "Africa",
+      "difficulty": 1,
+      "prompt": "Which country does footballer Mohamed Salah play for internationally?",
+      "code": null,
+      "options": [
+        "Morocco",
+        "Algeria",
+        "Tunisia",
+        "Egypt"
+      ],
+      "answer": 3,
+      "explanation": "Salah has captained Egypt.",
+      "tags": [
+        "africa"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "africa.062",
+      "topic": "Africa",
+      "difficulty": 1,
+      "prompt": "Which country is famous for producing many of the world's best long-distance runners, including Eliud Kipchoge?",
+      "code": null,
+      "options": [
+        "Egypt",
+        "Nigeria",
+        "South Africa",
+        "Kenya"
+      ],
+      "answer": 3,
+      "explanation": "Kenyan runners from the highlands around Eldoret dominate distance running.",
+      "tags": [
+        "africa"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "africa.063",
+      "topic": "Africa",
+      "difficulty": 1,
+      "prompt": "What is the main language of Egypt?",
+      "code": null,
+      "options": [
+        "Coptic",
+        "Arabic",
+        "French",
+        "Swahili"
+      ],
+      "answer": 1,
+      "explanation": "Egyptian Arabic is the most widely understood dialect of Arabic.",
+      "tags": [
+        "africa"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "africa.064",
+      "topic": "Africa",
+      "difficulty": 1,
+      "prompt": "What is the official language of Senegal?",
+      "code": null,
+      "options": [
+        "Arabic",
+        "Portuguese",
+        "English",
+        "French"
+      ],
+      "answer": 3,
+      "explanation": "Senegal was a French colony; Wolof is the most widely spoken local language.",
+      "tags": [
+        "africa"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "africa.065",
+      "topic": "Africa",
+      "difficulty": 1,
+      "prompt": "What is the official language of Angola?",
+      "code": null,
+      "options": [
+        "Portuguese",
+        "French",
+        "Spanish",
+        "English"
+      ],
+      "answer": 0,
+      "explanation": "Angola was a Portuguese colony until 1975.",
+      "tags": [
+        "africa"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "africa.066",
+      "topic": "Africa",
+      "difficulty": 1,
+      "prompt": "What is the official language of Nigeria?",
+      "code": null,
+      "options": [
+        "English",
+        "Hausa",
+        "French",
+        "Yoruba"
+      ],
+      "answer": 0,
+      "explanation": "English is official; Hausa, Yoruba and Igbo are widely spoken.",
+      "tags": [
+        "africa"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "africa.067",
+      "topic": "Africa",
+      "difficulty": 1,
+      "prompt": "Which European country colonised Mozambique?",
+      "code": null,
+      "options": [
+        "Portugal",
+        "Spain",
+        "France",
+        "Belgium"
+      ],
+      "answer": 0,
+      "explanation": "Mozambique gained independence from Portugal in 1975.",
+      "tags": [
+        "africa"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "africa.068",
+      "topic": "Africa",
+      "difficulty": 1,
+      "prompt": "Which nickname is often used for South Africa because of its diversity?",
+      "code": null,
+      "options": [
+        "The Rainbow Nation",
+        "The Giant of Africa",
+        "The Land of a Thousand Hills",
+        "The Pearl of Africa"
+      ],
+      "answer": 0,
+      "explanation": "Archbishop Desmond Tutu popularised the phrase.",
+      "tags": [
+        "africa"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "africa.069",
+      "topic": "Africa",
+      "difficulty": 1,
+      "prompt": "Which country is nicknamed \"the Giant of Africa\"?",
+      "code": null,
+      "options": [
+        "Egypt",
+        "Nigeria",
+        "South Africa",
+        "DR Congo"
+      ],
+      "answer": 1,
+      "explanation": "The name reflects Nigeria's large population and economy.",
+      "tags": [
+        "africa"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "africa.070",
+      "topic": "Africa",
+      "difficulty": 1,
+      "prompt": "Which country is nicknamed \"the Land of a Thousand Hills\"?",
+      "code": null,
+      "options": [
+        "Lesotho",
+        "Burundi",
+        "Uganda",
+        "Rwanda"
+      ],
+      "answer": 3,
+      "explanation": "Rwanda's landscape is almost entirely hilly.",
+      "tags": [
+        "africa"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "africa.071",
+      "topic": "Africa",
+      "difficulty": 1,
+      "prompt": "Which country did Winston Churchill call \"the Pearl of Africa\"?",
+      "code": null,
+      "options": [
+        "Ghana",
+        "Uganda",
+        "Malawi",
+        "Kenya"
+      ],
+      "answer": 1,
+      "explanation": "He used the phrase in his 1908 book My African Journey.",
+      "tags": [
+        "africa"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "africa.072",
+      "topic": "Africa",
+      "difficulty": 1,
+      "prompt": "Which Nigerian film industry is one of the largest in the world by number of films?",
+      "code": null,
+      "options": [
+        "Kollywood",
+        "Bollywood",
+        "Riverwood",
+        "Nollywood"
+      ],
+      "answer": 3,
+      "explanation": "Nollywood releases well over a thousand films a year.",
+      "tags": [
+        "africa"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "africa.073",
+      "topic": "Africa",
+      "difficulty": 1,
+      "prompt": "Which music genre, popular worldwide, grew out of Nigeria and Ghana in the 2000s?",
+      "code": null,
+      "options": [
+        "Samba",
+        "Calypso",
+        "Reggae",
+        "Afrobeats"
+      ],
+      "answer": 3,
+      "explanation": "Afrobeats blends West African sounds with hip hop and dancehall.",
+      "tags": [
+        "africa"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "africa.074",
+      "topic": "Africa",
+      "difficulty": 1,
+      "prompt": "What is jollof?",
+      "code": null,
+      "options": [
+        "An Ethiopian flatbread",
+        "A South African dried meat",
+        "A Kenyan maize porridge",
+        "A West African rice dish cooked in tomato sauce"
+      ],
+      "answer": 3,
+      "explanation": "Nigerians and Ghanaians argue playfully over whose jollof is best.",
+      "tags": [
+        "africa"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "africa.075",
+      "topic": "Africa",
+      "difficulty": 1,
+      "prompt": "Which country is believed to be where coffee was first discovered?",
+      "code": null,
+      "options": [
+        "Brazil",
+        "Ethiopia",
+        "Kenya",
+        "Yemen"
+      ],
+      "answer": 1,
+      "explanation": "Legend credits a goatherd named Kaldi in the Kaffa region.",
+      "tags": [
+        "africa"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "africa.076",
+      "topic": "Africa",
+      "difficulty": 1,
+      "prompt": "Which great valley runs through East Africa from Ethiopia towards Mozambique?",
+      "code": null,
+      "options": [
+        "The Kerio Valley",
+        "The Great Rift Valley",
+        "The Nile Valley",
+        "The Valley of the Kings"
+      ],
+      "answer": 1,
+      "explanation": "The Rift Valley formed where tectonic plates are pulling apart.",
+      "tags": [
+        "africa"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "africa.077",
+      "topic": "Africa",
+      "difficulty": 1,
+      "prompt": "Which line of latitude passes through Kenya, Uganda and Gabon?",
+      "code": null,
+      "options": [
+        "The Tropic of Cancer",
+        "The Tropic of Capricorn",
+        "The prime meridian",
+        "The equator"
+      ],
+      "answer": 3,
+      "explanation": "The equator crosses seven African countries.",
+      "tags": [
+        "africa"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "africa.078",
+      "topic": "Africa",
+      "difficulty": 1,
+      "prompt": "In which country are the Pyramids of Giza and the Great Sphinx?",
+      "code": null,
+      "options": [
+        "Egypt",
+        "Ethiopia",
+        "Sudan",
+        "Libya"
+      ],
+      "answer": 0,
+      "explanation": "They stand on the Giza plateau on the edge of Cairo.",
+      "tags": [
+        "africa"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "africa.079",
+      "topic": "Africa",
+      "difficulty": 1,
+      "prompt": "Which ancient Egyptian king's nearly intact tomb was found in 1922?",
+      "code": null,
+      "options": [
+        "Ramesses II",
+        "Tutankhamun",
+        "Akhenaten",
+        "Khufu"
+      ],
+      "answer": 1,
+      "explanation": "Howard Carter found the tomb in the Valley of the Kings.",
+      "tags": [
+        "africa"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "africa.080",
+      "topic": "Africa",
+      "difficulty": 1,
+      "prompt": "What was the writing system of ancient Egypt called?",
+      "code": null,
+      "options": [
+        "Hieroglyphs",
+        "Cuneiform",
+        "Sanskrit",
+        "Runes"
+      ],
+      "answer": 0,
+      "explanation": "Hieroglyphs combined picture signs with sound signs.",
+      "tags": [
+        "africa"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "africa.081",
+      "topic": "Africa",
+      "difficulty": 1,
+      "prompt": "Which river is the main source of water for Egypt?",
+      "code": null,
+      "options": [
+        "The Niger",
+        "The Nile",
+        "The Congo",
+        "The Zambezi"
+      ],
+      "answer": 1,
+      "explanation": "Without the Nile most of Egypt would be desert.",
+      "tags": [
+        "africa"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "africa.082",
+      "topic": "Africa",
+      "difficulty": 1,
+      "prompt": "Which big cats live in groups called prides on the African savanna?",
+      "code": null,
+      "options": [
+        "Servals",
+        "Lions",
+        "Cheetahs",
+        "Leopards"
+      ],
+      "answer": 1,
+      "explanation": "Lions are the only truly social big cats.",
+      "tags": [
+        "africa"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "africa.083",
+      "topic": "Africa",
+      "difficulty": 1,
+      "prompt": "Which is the largest land animal, found in African savannas and forests?",
+      "code": null,
+      "options": [
+        "The hippopotamus",
+        "The giraffe",
+        "The white rhinoceros",
+        "The African elephant"
+      ],
+      "answer": 3,
+      "explanation": "An adult male African elephant can weigh over 6 tonnes.",
+      "tags": [
+        "africa"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "africa.084",
+      "topic": "Africa",
+      "difficulty": 1,
+      "prompt": "What is the national currency of Nigeria?",
+      "code": null,
+      "options": [
+        "The naira",
+        "The cedi",
+        "The rand",
+        "The shilling"
+      ],
+      "answer": 0,
+      "explanation": "The naira replaced the Nigerian pound in 1973.",
+      "tags": [
+        "africa"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "africa.085",
+      "topic": "Africa",
+      "difficulty": 1,
+      "prompt": "What is the national currency of Kenya?",
+      "code": null,
+      "options": [
+        "The naira",
+        "The rand",
+        "The Kenyan shilling",
+        "The cedi"
+      ],
+      "answer": 2,
+      "explanation": "The shilling is divided into 100 cents.",
+      "tags": [
+        "africa"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "africa.086",
+      "topic": "Africa",
+      "difficulty": 1,
+      "prompt": "What is the national currency of Egypt?",
+      "code": null,
+      "options": [
+        "The dinar",
+        "The dirham",
+        "The Egyptian pound",
+        "The riyal"
+      ],
+      "answer": 2,
+      "explanation": "Egyptians call it the guinea, or genih.",
+      "tags": [
+        "africa"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "africa.087",
+      "topic": "Africa",
+      "difficulty": 1,
+      "prompt": "What is the capital of South Sudan?",
+      "code": null,
+      "options": [
+        "Wau",
+        "Juba",
+        "Khartoum",
+        "Malakal"
+      ],
+      "answer": 1,
+      "explanation": "Juba lies on the White Nile.",
+      "tags": [
+        "africa"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "africa.088",
+      "topic": "Africa",
+      "difficulty": 1,
+      "prompt": "Swahili is an official working language of which African organisation?",
+      "code": null,
+      "options": [
+        "The Commonwealth",
+        "The African Union",
+        "OPEC",
+        "FIFA"
+      ],
+      "answer": 1,
+      "explanation": "The AU uses Swahili alongside languages such as English, French and Arabic.",
+      "tags": [
+        "africa"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "africa.089",
+      "topic": "Africa",
+      "difficulty": 1,
+      "prompt": "Which people of Kenya and Tanzania are known for their red shukas and jumping dance?",
+      "code": null,
+      "options": [
+        "The Maasai",
+        "The Himba",
+        "The Tuareg",
+        "The Zulu"
+      ],
+      "answer": 0,
+      "explanation": "The adumu jumping dance is part of Maasai ceremonies.",
+      "tags": [
+        "africa"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "africa.090",
+      "topic": "Africa",
+      "difficulty": 1,
+      "prompt": "What is ugali, a staple food in East Africa, usually made from?",
+      "code": null,
+      "options": [
+        "Maize flour",
+        "Teff",
+        "Rice",
+        "Cassava leaves"
+      ],
+      "answer": 0,
+      "explanation": "Ugali is a stiff porridge eaten with stews and greens.",
+      "tags": [
+        "africa"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "africa.091",
+      "topic": "Africa",
+      "difficulty": 1,
+      "prompt": "Which African antelope migrates in huge herds across the Serengeti and Maasai Mara?",
+      "code": null,
+      "options": [
+        "Impala",
+        "Springbok",
+        "Kudu",
+        "Wildebeest"
+      ],
+      "answer": 3,
+      "explanation": "Over a million wildebeest make the circuit each year.",
+      "tags": [
+        "africa"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "africa.092",
+      "topic": "Africa",
+      "difficulty": 1,
+      "prompt": "Which large African animal spends its days in rivers and lakes and comes out to graze at night?",
+      "code": null,
+      "options": [
+        "Hippopotamus",
+        "Rhinoceros",
+        "Elephant",
+        "Crocodile"
+      ],
+      "answer": 0,
+      "explanation": "Its name means \"river horse\" in Greek.",
+      "tags": [
+        "africa"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "africa.093",
+      "topic": "Africa",
+      "difficulty": 1,
+      "prompt": "What is the capital of Tanzania?",
+      "code": null,
+      "options": [
+        "Dodoma",
+        "Zanzibar City",
+        "Dar es Salaam",
+        "Arusha"
+      ],
+      "answer": 0,
+      "explanation": "Dodoma is the official capital; Dar es Salaam is the largest city.",
+      "tags": [
+        "africa"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "africa.094",
+      "topic": "Africa",
+      "difficulty": 1,
+      "prompt": "What is the capital of Malawi?",
+      "code": null,
+      "options": [
+        "Lilongwe",
+        "Blantyre",
+        "Zomba",
+        "Mzuzu"
+      ],
+      "answer": 0,
+      "explanation": "Lilongwe replaced Zomba as the capital in 1975.",
+      "tags": [
+        "africa"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "africa.095",
+      "topic": "Africa",
+      "difficulty": 1,
+      "prompt": "What is the capital of Namibia?",
+      "code": null,
+      "options": [
+        "Windhoek",
+        "Walvis Bay",
+        "Swakopmund",
+        "Lüderitz"
+      ],
+      "answer": 0,
+      "explanation": "Windhoek sits on the central plateau.",
+      "tags": [
+        "africa"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "africa.096",
+      "topic": "Africa",
+      "difficulty": 1,
+      "prompt": "What is the capital of Botswana?",
+      "code": null,
+      "options": [
+        "Francistown",
+        "Gaborone",
+        "Kasane",
+        "Maun"
+      ],
+      "answer": 1,
+      "explanation": "Gaborone was built as the capital shortly before independence in 1966.",
+      "tags": [
+        "africa"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "africa.097",
+      "topic": "Africa",
+      "difficulty": 1,
+      "prompt": "What is the capital of Mozambique?",
+      "code": null,
+      "options": [
+        "Maputo",
+        "Nampula",
+        "Beira",
+        "Pemba"
+      ],
+      "answer": 0,
+      "explanation": "Maputo was called Lourenço Marques under Portuguese rule.",
+      "tags": [
+        "africa"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "africa.098",
+      "topic": "Africa",
+      "difficulty": 1,
+      "prompt": "In which country is the island of Zanzibar?",
+      "code": null,
+      "options": [
+        "Madagascar",
+        "Mozambique",
+        "Kenya",
+        "Tanzania"
+      ],
+      "answer": 3,
+      "explanation": "Zanzibar united with Tanganyika in 1964 to form Tanzania.",
+      "tags": [
+        "africa"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "africa.099",
+      "topic": "Africa",
+      "difficulty": 1,
+      "prompt": "Which archbishop won the Nobel Peace Prize in 1984 for opposing apartheid?",
+      "code": null,
+      "options": [
+        "Walter Sisulu",
+        "Albert Luthuli",
+        "Steve Biko",
+        "Desmond Tutu"
+      ],
+      "answer": 3,
+      "explanation": "Tutu later chaired the Truth and Reconciliation Commission.",
+      "tags": [
+        "africa"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "africa.100",
+      "topic": "Africa",
+      "difficulty": 1,
+      "prompt": "Which island off Cape Town held Nelson Mandela for 18 of his 27 years in prison?",
+      "code": null,
+      "options": [
+        "Lamu Island",
+        "Gorée Island",
+        "Robben Island",
+        "Zanzibar"
+      ],
+      "answer": 2,
+      "explanation": "Robben Island is now a museum and UNESCO World Heritage Site.",
+      "tags": [
+        "africa"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "africa.101",
+      "topic": "Africa",
+      "difficulty": 1,
+      "prompt": "Which mobile money service was launched in Kenya in 2007?",
+      "code": null,
+      "options": [
+        "Alipay",
+        "Venmo",
+        "PayPal",
+        "M-Pesa"
+      ],
+      "answer": 3,
+      "explanation": "M-Pesa lets people send money by text message.",
+      "tags": [
+        "africa"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "africa.102",
+      "topic": "Africa",
+      "difficulty": 1,
+      "prompt": "Which desert covers much of Botswana?",
+      "code": null,
+      "options": [
+        "The Kalahari Desert",
+        "The Danakil Desert",
+        "The Namib Desert",
+        "The Sahara"
+      ],
+      "answer": 0,
+      "explanation": "The Kalahari is a semi-arid sandy savanna.",
+      "tags": [
+        "africa"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "africa.103",
+      "topic": "Africa",
+      "difficulty": 1,
+      "prompt": "Which African country is shaped like a long, thin strip around the Gambia River?",
+      "code": null,
+      "options": [
+        "Eritrea",
+        "Malawi",
+        "The Gambia",
+        "Togo"
+      ],
+      "answer": 2,
+      "explanation": "The Gambia is surrounded by Senegal except for its short coast.",
+      "tags": [
+        "africa"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "africa.104",
+      "topic": "Africa",
+      "difficulty": 1,
+      "prompt": "Which is the smallest country on the African mainland?",
+      "code": null,
+      "options": [
+        "Rwanda",
+        "Burundi",
+        "Djibouti",
+        "The Gambia"
+      ],
+      "answer": 3,
+      "explanation": "The Gambia covers about 11,000 square kilometres.",
+      "tags": [
+        "africa"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "africa.105",
+      "topic": "Africa",
+      "difficulty": 1,
+      "prompt": "Which is the smallest country in Africa by area?",
+      "code": null,
+      "options": [
+        "The Gambia",
+        "Seychelles",
+        "Mauritius",
+        "Cape Verde"
+      ],
+      "answer": 1,
+      "explanation": "Seychelles covers only about 460 square kilometres across 115 islands.",
+      "tags": [
+        "africa"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "africa.106",
+      "topic": "Africa",
+      "difficulty": 1,
+      "prompt": "Which footballer from Liberia won the Ballon d'Or and later became his country's president?",
+      "code": null,
+      "options": [
+        "George Weah",
+        "Didier Drogba",
+        "Samuel Eto'o",
+        "Roger Milla"
+      ],
+      "answer": 0,
+      "explanation": "Weah won the Ballon d'Or in 1995 and was president from 2018 to 2024.",
+      "tags": [
+        "africa"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "africa.107",
+      "topic": "Africa",
+      "difficulty": 1,
+      "prompt": "Which country does footballer Didier Drogba come from?",
+      "code": null,
+      "options": [
+        "Senegal",
+        "Cameroon",
+        "Côte d'Ivoire",
+        "Ghana"
+      ],
+      "answer": 2,
+      "explanation": "Drogba is Côte d'Ivoire's all-time top scorer.",
+      "tags": [
+        "africa"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "africa.108",
+      "topic": "Africa",
+      "difficulty": 1,
+      "prompt": "Which African country won the Africa Cup of Nations a record seven times?",
+      "code": null,
+      "options": [
+        "Egypt",
+        "Cameroon",
+        "Ghana",
+        "Nigeria"
+      ],
+      "answer": 0,
+      "explanation": "Egypt won three of those titles in a row, in 2006, 2008 and 2010.",
+      "tags": [
+        "africa"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "africa.109",
+      "topic": "Africa",
+      "difficulty": 1,
+      "prompt": "Which European country colonised Kenya?",
+      "code": null,
+      "options": [
+        "Germany",
+        "France",
+        "Italy",
+        "Britain"
+      ],
+      "answer": 3,
+      "explanation": "Kenya became independent from Britain in 1963.",
+      "tags": [
+        "africa"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "africa.110",
+      "topic": "Africa",
+      "difficulty": 1,
+      "prompt": "Which European country colonised Algeria?",
+      "code": null,
+      "options": [
+        "Italy",
+        "Britain",
+        "Spain",
+        "France"
+      ],
+      "answer": 3,
+      "explanation": "France ruled Algeria from 1830 until independence.",
+      "tags": [
+        "africa"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "africa.111",
+      "topic": "Africa",
+      "difficulty": 1,
+      "prompt": "Which sea lies off Egypt's east coast?",
+      "code": null,
+      "options": [
+        "The Black Sea",
+        "The Red Sea",
+        "The Arabian Sea",
+        "The Caspian Sea"
+      ],
+      "answer": 1,
+      "explanation": "Egypt's Red Sea coast is popular for diving.",
+      "tags": [
+        "africa"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "africa.112",
+      "topic": "Africa",
+      "difficulty": 1,
+      "prompt": "What is the Sahel?",
+      "code": null,
+      "options": [
+        "A rainforest in Gabon",
+        "A semi-arid belt along the southern edge of the Sahara",
+        "A mountain range in Morocco",
+        "A river in Nigeria"
+      ],
+      "answer": 1,
+      "explanation": "The Sahel stretches from Senegal to Sudan and Eritrea.",
+      "tags": [
+        "africa"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "africa.113",
+      "topic": "Africa",
+      "difficulty": 1,
+      "prompt": "Which African country's flag shows a Maasai shield and two spears?",
+      "code": null,
+      "options": [
+        "Kenya",
+        "Tanzania",
+        "Lesotho",
+        "Uganda"
+      ],
+      "answer": 0,
+      "explanation": "The shield and spears stand for defending freedom.",
+      "tags": [
+        "africa"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "africa.114",
+      "topic": "Africa",
+      "difficulty": 1,
+      "prompt": "Which crocodile, found across Africa, is named after a great river?",
+      "code": null,
+      "options": [
+        "The Congo crocodile",
+        "The Nile crocodile",
+        "The Zambezi crocodile",
+        "The Niger crocodile"
+      ],
+      "answer": 1,
+      "explanation": "Nile crocodiles can grow over 5 metres long.",
+      "tags": [
+        "africa"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "africa.115",
+      "topic": "Africa",
+      "difficulty": 2,
+      "prompt": "What is the capital of Cameroon?",
+      "code": null,
+      "options": [
+        "Garoua",
+        "Douala",
+        "Yaoundé",
+        "Bamenda"
+      ],
+      "answer": 2,
+      "explanation": "Douala is the largest city and main port; Yaoundé is the capital.",
+      "tags": [
+        "africa"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "africa.116",
+      "topic": "Africa",
+      "difficulty": 2,
+      "prompt": "What is the capital of Mali?",
+      "code": null,
+      "options": [
+        "Bamako",
+        "Gao",
+        "Timbuktu",
+        "Mopti"
+      ],
+      "answer": 0,
+      "explanation": "Bamako lies on the Niger River.",
+      "tags": [
+        "africa"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "africa.117",
+      "topic": "Africa",
+      "difficulty": 2,
+      "prompt": "What is the capital of Madagascar?",
+      "code": null,
+      "options": [
+        "Antananarivo",
+        "Toamasina",
+        "Mahajanga",
+        "Fianarantsoa"
+      ],
+      "answer": 0,
+      "explanation": "Antananarivo is often shortened to \"Tana\".",
+      "tags": [
+        "africa"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "africa.118",
+      "topic": "Africa",
+      "difficulty": 2,
+      "prompt": "What is the capital of Liberia?",
+      "code": null,
+      "options": [
+        "Buchanan",
+        "Gbarnga",
+        "Monrovia",
+        "Harper"
+      ],
+      "answer": 2,
+      "explanation": "Monrovia is named after US president James Monroe.",
+      "tags": [
+        "africa"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "africa.119",
+      "topic": "Africa",
+      "difficulty": 2,
+      "prompt": "What is the capital of Sierra Leone?",
+      "code": null,
+      "options": [
+        "Kenema",
+        "Bo",
+        "Freetown",
+        "Makeni"
+      ],
+      "answer": 2,
+      "explanation": "Freetown was founded in 1792 as a home for freed slaves.",
+      "tags": [
+        "africa"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "africa.120",
+      "topic": "Africa",
+      "difficulty": 2,
+      "prompt": "What is the capital of the Republic of the Congo?",
+      "code": null,
+      "options": [
+        "Dolisie",
+        "Pointe-Noire",
+        "Kinshasa",
+        "Brazzaville"
+      ],
+      "answer": 3,
+      "explanation": "Brazzaville faces Kinshasa across the Congo River.",
+      "tags": [
+        "africa"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "africa.121",
+      "topic": "Africa",
+      "difficulty": 2,
+      "prompt": "What is the capital of Djibouti?",
+      "code": null,
+      "options": [
+        "Tadjoura",
+        "Djibouti City",
+        "Ali Sabieh",
+        "Obock"
+      ],
+      "answer": 1,
+      "explanation": "More than half of the country's people live in the capital.",
+      "tags": [
+        "africa"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "africa.122",
+      "topic": "Africa",
+      "difficulty": 2,
+      "prompt": "What is the capital of Côte d'Ivoire?",
+      "code": null,
+      "options": [
+        "Bouaké",
+        "San-Pédro",
+        "Yamoussoukro",
+        "Abidjan"
+      ],
+      "answer": 2,
+      "explanation": "Yamoussoukro is the official capital; Abidjan is the economic centre.",
+      "tags": [
+        "africa"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "africa.123",
+      "topic": "Africa",
+      "difficulty": 2,
+      "prompt": "What is the capital of Burkina Faso?",
+      "code": null,
+      "options": [
+        "Koudougou",
+        "Bobo-Dioulasso",
+        "Banfora",
+        "Ouagadougou"
+      ],
+      "answer": 3,
+      "explanation": "Ouagadougou hosts FESPACO, Africa's largest film festival.",
+      "tags": [
+        "africa"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "africa.124",
+      "topic": "Africa",
+      "difficulty": 2,
+      "prompt": "What is the capital of Niger?",
+      "code": null,
+      "options": [
+        "Zinder",
+        "Niamey",
+        "Maradi",
+        "Agadez"
+      ],
+      "answer": 1,
+      "explanation": "Niamey lies on the Niger River.",
+      "tags": [
+        "africa"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "africa.125",
+      "topic": "Africa",
+      "difficulty": 2,
+      "prompt": "What is the capital of Chad?",
+      "code": null,
+      "options": [
+        "N'Djamena",
+        "Sarh",
+        "Moundou",
+        "Abéché"
+      ],
+      "answer": 0,
+      "explanation": "N'Djamena lies where the Chari and Logone rivers meet.",
+      "tags": [
+        "africa"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "africa.126",
+      "topic": "Africa",
+      "difficulty": 2,
+      "prompt": "What is the capital of Gabon?",
+      "code": null,
+      "options": [
+        "Franceville",
+        "Port-Gentil",
+        "Oyem",
+        "Libreville"
+      ],
+      "answer": 3,
+      "explanation": "Libreville was founded by freed slaves in 1849.",
+      "tags": [
+        "africa"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "africa.127",
+      "topic": "Africa",
+      "difficulty": 2,
+      "prompt": "What is the capital of Eritrea?",
+      "code": null,
+      "options": [
+        "Keren",
+        "Asmara",
+        "Assab",
+        "Massawa"
+      ],
+      "answer": 1,
+      "explanation": "Asmara is known for its Italian modernist architecture.",
+      "tags": [
+        "africa"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "africa.128",
+      "topic": "Africa",
+      "difficulty": 2,
+      "prompt": "What is the capital of Togo?",
+      "code": null,
+      "options": [
+        "Sokodé",
+        "Lomé",
+        "Kpalimé",
+        "Kara"
+      ],
+      "answer": 1,
+      "explanation": "Lomé is right on the border with Ghana.",
+      "tags": [
+        "africa"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "africa.129",
+      "topic": "Africa",
+      "difficulty": 2,
+      "prompt": "What is the capital of Mauritania?",
+      "code": null,
+      "options": [
+        "Nouadhibou",
+        "Atar",
+        "Rosso",
+        "Nouakchott"
+      ],
+      "answer": 3,
+      "explanation": "Nouakchott grew from a small village after independence in 1960.",
+      "tags": [
+        "africa"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "africa.130",
+      "topic": "Africa",
+      "difficulty": 2,
+      "prompt": "What is the national currency of Ghana?",
+      "code": null,
+      "options": [
+        "The cedi",
+        "The shilling",
+        "The naira",
+        "The kwacha"
+      ],
+      "answer": 0,
+      "explanation": "The word cedi comes from the Akan word for cowrie shell.",
+      "tags": [
+        "africa"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "africa.131",
+      "topic": "Africa",
+      "difficulty": 2,
+      "prompt": "What is the national currency of Morocco?",
+      "code": null,
+      "options": [
+        "The riyal",
+        "The dinar",
+        "The pound",
+        "The dirham"
+      ],
+      "answer": 3,
+      "explanation": "The dirham is divided into 100 centimes.",
+      "tags": [
+        "africa"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "africa.132",
+      "topic": "Africa",
+      "difficulty": 2,
+      "prompt": "What is the national currency of Ethiopia?",
+      "code": null,
+      "options": [
+        "The nakfa",
+        "The shilling",
+        "The birr",
+        "The pound"
+      ],
+      "answer": 2,
+      "explanation": "Birr means \"silver\" in Amharic.",
+      "tags": [
+        "africa"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "africa.133",
+      "topic": "Africa",
+      "difficulty": 2,
+      "prompt": "What is the main working language of Ethiopia's federal government?",
+      "code": null,
+      "options": [
+        "Somali",
+        "Tigrinya",
+        "Amharic",
+        "Oromo"
+      ],
+      "answer": 2,
+      "explanation": "Amharic is written in the Ge'ez script.",
+      "tags": [
+        "africa"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "africa.134",
+      "topic": "Africa",
+      "difficulty": 2,
+      "prompt": "Which three ethnic groups are the largest in Nigeria?",
+      "code": null,
+      "options": [
+        "Kikuyu, Luo and Kalenjin",
+        "Akan, Ewe and Ga",
+        "Zulu, Xhosa and Sotho",
+        "Hausa, Yoruba and Igbo"
+      ],
+      "answer": 3,
+      "explanation": "Together they make up about two-thirds of Nigeria's population.",
+      "tags": [
+        "africa"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "africa.135",
+      "topic": "Africa",
+      "difficulty": 2,
+      "prompt": "Which is the largest ethnic group in South Africa?",
+      "code": null,
+      "options": [
+        "The Xhosa",
+        "The Zulu",
+        "The Tswana",
+        "The Sotho"
+      ],
+      "answer": 1,
+      "explanation": "About a quarter of South Africans speak isiZulu as a first language.",
+      "tags": [
+        "africa"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "africa.136",
+      "topic": "Africa",
+      "difficulty": 2,
+      "prompt": "What is injera, the Ethiopian flatbread, made from?",
+      "code": null,
+      "options": [
+        "Teff",
+        "Maize",
+        "Wheat",
+        "Cassava"
+      ],
+      "answer": 0,
+      "explanation": "Teff is a tiny grain native to the Ethiopian highlands.",
+      "tags": [
+        "africa"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "africa.137",
+      "topic": "Africa",
+      "difficulty": 1,
+      "prompt": "What is couscous, the North African staple, made from?",
+      "code": null,
+      "options": [
+        "Semolina wheat",
+        "Rice",
+        "Millet only",
+        "Maize"
+      ],
+      "answer": 0,
+      "explanation": "Couscous is steamed granules of durum wheat semolina.",
+      "tags": [
+        "africa"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "africa.138",
+      "topic": "Africa",
+      "difficulty": 2,
+      "prompt": "What is a tagine?",
+      "code": null,
+      "options": [
+        "A West African drum",
+        "An Ethiopian coffee ceremony",
+        "A North African stew and the clay pot it is cooked in",
+        "A Kenyan grilled meat"
+      ],
+      "answer": 2,
+      "explanation": "The pot's cone-shaped lid returns steam to the food.",
+      "tags": [
+        "africa"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "africa.139",
+      "topic": "Africa",
+      "difficulty": 2,
+      "prompt": "What is biltong?",
+      "code": null,
+      "options": [
+        "A Ghanaian kente pattern",
+        "Dried, cured meat from southern Africa",
+        "A Nigerian pepper soup",
+        "An Ethiopian spice mix"
+      ],
+      "answer": 1,
+      "explanation": "Biltong is usually made from beef or game.",
+      "tags": [
+        "africa"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "africa.140",
+      "topic": "Africa",
+      "difficulty": 2,
+      "prompt": "Which dough made from pounded cassava, yam or plantain is eaten across West and Central Africa?",
+      "code": null,
+      "options": [
+        "Injera",
+        "Couscous",
+        "Fufu",
+        "Ugali"
+      ],
+      "answer": 2,
+      "explanation": "Fufu is usually dipped in soup.",
+      "tags": [
+        "africa"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "africa.141",
+      "topic": "Africa",
+      "difficulty": 2,
+      "prompt": "Which colourful woven cloth comes from the Asante and Ewe peoples of Ghana?",
+      "code": null,
+      "options": [
+        "Shuka",
+        "Shweshwe",
+        "Kente",
+        "Kitenge"
+      ],
+      "answer": 2,
+      "explanation": "Kente was originally worn by royalty.",
+      "tags": [
+        "africa"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "africa.142",
+      "topic": "Africa",
+      "difficulty": 2,
+      "prompt": "Which goblet-shaped hand drum comes from West Africa?",
+      "code": null,
+      "options": [
+        "The conga",
+        "The djembe",
+        "The bodhrán",
+        "The tabla"
+      ],
+      "answer": 1,
+      "explanation": "The djembe is closely linked to the Mandinka people.",
+      "tags": [
+        "africa"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "africa.143",
+      "topic": "Africa",
+      "difficulty": 2,
+      "prompt": "Which Nigerian musician pioneered Afrobeat in the 1970s?",
+      "code": null,
+      "options": [
+        "King Sunny Adé",
+        "Burna Boy",
+        "Wizkid",
+        "Fela Kuti"
+      ],
+      "answer": 3,
+      "explanation": "Fela mixed highlife, jazz and funk with political lyrics.",
+      "tags": [
+        "africa"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "africa.144",
+      "topic": "Africa",
+      "difficulty": 2,
+      "prompt": "Which music genre emerged in South Africa's townships in the 2010s, known for its log drum bass?",
+      "code": null,
+      "options": [
+        "Highlife",
+        "Kwaito",
+        "Amapiano",
+        "Benga"
+      ],
+      "answer": 2,
+      "explanation": "Amapiano means \"the pianos\" in isiZulu.",
+      "tags": [
+        "africa"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "africa.145",
+      "topic": "Africa",
+      "difficulty": 2,
+      "prompt": "Which Nigerian singer won the Grammy for Best Global Music Album in 2021?",
+      "code": null,
+      "options": [
+        "Tems",
+        "Burna Boy",
+        "Davido",
+        "Wizkid"
+      ],
+      "answer": 1,
+      "explanation": "He won for the album Twice as Tall.",
+      "tags": [
+        "africa"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "africa.146",
+      "topic": "Africa",
+      "difficulty": 2,
+      "prompt": "Which Nigerian author wrote Half of a Yellow Sun?",
+      "code": null,
+      "options": [
+        "Chinua Achebe",
+        "Ben Okri",
+        "Chimamanda Ngozi Adichie",
+        "Buchi Emecheta"
+      ],
+      "answer": 2,
+      "explanation": "The novel is set during the Biafran War.",
+      "tags": [
+        "africa"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "africa.147",
+      "topic": "Africa",
+      "difficulty": 2,
+      "prompt": "Which Ghanaian diplomat served as UN Secretary-General from 1997 to 2006?",
+      "code": null,
+      "options": [
+        "Jerry Rawlings",
+        "Boutros Boutros-Ghali",
+        "Kwame Nkrumah",
+        "Kofi Annan"
+      ],
+      "answer": 3,
+      "explanation": "Annan and the UN shared the 2001 Nobel Peace Prize.",
+      "tags": [
+        "africa"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "africa.148",
+      "topic": "Africa",
+      "difficulty": 2,
+      "prompt": "Who became Africa's first elected female head of state in 2006?",
+      "code": null,
+      "options": [
+        "Sahle-Work Zewde",
+        "Joyce Banda",
+        "Samia Suluhu Hassan",
+        "Ellen Johnson Sirleaf"
+      ],
+      "answer": 3,
+      "explanation": "Sirleaf was president of Liberia until 2018.",
+      "tags": [
+        "africa"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "africa.149",
+      "topic": "Africa",
+      "difficulty": 2,
+      "prompt": "Which country was founded in the 1820s as a settlement for freed African Americans?",
+      "code": null,
+      "options": [
+        "Sierra Leone",
+        "Gabon",
+        "Liberia",
+        "Ghana"
+      ],
+      "answer": 2,
+      "explanation": "Liberia declared independence in 1847.",
+      "tags": [
+        "africa"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "africa.150",
+      "topic": "Africa",
+      "difficulty": 2,
+      "prompt": "Across which desert did camel caravans carry gold and salt between West and North Africa?",
+      "code": null,
+      "options": [
+        "The Gobi",
+        "The Namib",
+        "The Kalahari",
+        "The Sahara"
+      ],
+      "answer": 3,
+      "explanation": "Trans-Saharan trade made cities such as Timbuktu and Gao rich.",
+      "tags": [
+        "africa"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "africa.151",
+      "topic": "Africa",
+      "difficulty": 2,
+      "prompt": "Which famous Carthaginian general crossed the Alps with elephants?",
+      "code": null,
+      "options": [
+        "Hamilcar",
+        "Scipio",
+        "Jugurtha",
+        "Hannibal"
+      ],
+      "answer": 3,
+      "explanation": "Hannibal invaded Italy in 218 BC.",
+      "tags": [
+        "africa"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "africa.152",
+      "topic": "Africa",
+      "difficulty": 2,
+      "prompt": "In which modern country was ancient Carthage?",
+      "code": null,
+      "options": [
+        "Egypt",
+        "Tunisia",
+        "Libya",
+        "Algeria"
+      ],
+      "answer": 1,
+      "explanation": "Rome destroyed Carthage in 146 BC.",
+      "tags": [
+        "africa"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "africa.153",
+      "topic": "Africa",
+      "difficulty": 2,
+      "prompt": "Which stone, found in 1799, helped scholars decode Egyptian hieroglyphs?",
+      "code": null,
+      "options": [
+        "The Palermo Stone",
+        "The Narmer Palette",
+        "The Black Stone",
+        "The Rosetta Stone"
+      ],
+      "answer": 3,
+      "explanation": "It carries the same decree in hieroglyphs, Demotic and Greek.",
+      "tags": [
+        "africa"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "africa.154",
+      "topic": "Africa",
+      "difficulty": 2,
+      "prompt": "Which Zulu king built a powerful kingdom in southern Africa in the early 1800s?",
+      "code": null,
+      "options": [
+        "Moshoeshoe",
+        "Shaka",
+        "Cetshwayo",
+        "Mzilikazi"
+      ],
+      "answer": 1,
+      "explanation": "Shaka reorganised the Zulu army and its tactics.",
+      "tags": [
+        "africa"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "africa.155",
+      "topic": "Africa",
+      "difficulty": 2,
+      "prompt": "Which Ethiopian emperor ruled from 1930 to 1974?",
+      "code": null,
+      "options": [
+        "Tewodros II",
+        "Menelik II",
+        "Yohannes IV",
+        "Haile Selassie"
+      ],
+      "answer": 3,
+      "explanation": "Haile Selassie spoke at the League of Nations after Italy invaded.",
+      "tags": [
+        "africa"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "africa.156",
+      "topic": "Africa",
+      "difficulty": 2,
+      "prompt": "At which 1884–85 meeting did European powers set rules for dividing Africa?",
+      "code": null,
+      "options": [
+        "The Congress of Vienna",
+        "The Treaty of Versailles",
+        "The Paris Peace Conference",
+        "The Berlin Conference"
+      ],
+      "answer": 3,
+      "explanation": "No African rulers were invited.",
+      "tags": [
+        "africa"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "africa.157",
+      "topic": "Africa",
+      "difficulty": 2,
+      "prompt": "What is the late-19th-century rush by European powers to colonise Africa often called?",
+      "code": null,
+      "options": [
+        "The Scramble for Africa",
+        "The Age of Exploration",
+        "The Great Game",
+        "The Partition of Asia"
+      ],
+      "answer": 0,
+      "explanation": "By 1914 only Ethiopia and Liberia were independent.",
+      "tags": [
+        "africa"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "africa.158",
+      "topic": "Africa",
+      "difficulty": 2,
+      "prompt": "What does \"uhuru\", the rallying cry of Kenya's independence movement, mean?",
+      "code": null,
+      "options": [
+        "Peace",
+        "Work together",
+        "Freedom",
+        "Unity"
+      ],
+      "answer": 2,
+      "explanation": "Uhuru is the Swahili word for freedom.",
+      "tags": [
+        "africa"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "africa.159",
+      "topic": "Africa",
+      "difficulty": 2,
+      "prompt": "Which Egyptian president nationalised the Suez Canal in 1956?",
+      "code": null,
+      "options": [
+        "Gamal Abdel Nasser",
+        "Hosni Mubarak",
+        "Anwar Sadat",
+        "King Farouk"
+      ],
+      "answer": 0,
+      "explanation": "The move triggered the Suez Crisis with Britain, France and Israel.",
+      "tags": [
+        "africa"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "africa.160",
+      "topic": "Africa",
+      "difficulty": 2,
+      "prompt": "In which year did the Rwandan genocide take place?",
+      "code": null,
+      "options": [
+        "1984",
+        "1990",
+        "1994",
+        "2000"
+      ],
+      "answer": 2,
+      "explanation": "About 800,000 people, mostly Tutsi, were killed in about 100 days.",
+      "tags": [
+        "africa"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "africa.161",
+      "topic": "Africa",
+      "difficulty": 2,
+      "prompt": "Which organisation replaced the Organisation of African Unity in 2002?",
+      "code": null,
+      "options": [
+        "The African Union",
+        "ECOWAS",
+        "SADC",
+        "The Commonwealth"
+      ],
+      "answer": 0,
+      "explanation": "The African Union is headquartered in Addis Ababa.",
+      "tags": [
+        "africa"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "africa.162",
+      "topic": "Africa",
+      "difficulty": 2,
+      "prompt": "In which city is the African Union headquartered?",
+      "code": null,
+      "options": [
+        "Nairobi",
+        "Addis Ababa",
+        "Abuja",
+        "Johannesburg"
+      ],
+      "answer": 1,
+      "explanation": "Ethiopia hosted the OAU from its founding in 1963.",
+      "tags": [
+        "africa"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "africa.163",
+      "topic": "Africa",
+      "difficulty": 2,
+      "prompt": "What did Zimbabwe used to be called before 1980?",
+      "code": null,
+      "options": [
+        "Basutoland",
+        "Nyasaland",
+        "Rhodesia",
+        "Bechuanaland"
+      ],
+      "answer": 2,
+      "explanation": "The name came from the colonialist Cecil Rhodes.",
+      "tags": [
+        "africa"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "africa.164",
+      "topic": "Africa",
+      "difficulty": 2,
+      "prompt": "What was Zambia called before independence in 1964?",
+      "code": null,
+      "options": [
+        "Southern Rhodesia",
+        "Nyasaland",
+        "Tanganyika",
+        "Northern Rhodesia"
+      ],
+      "answer": 3,
+      "explanation": "Southern Rhodesia became Zimbabwe.",
+      "tags": [
+        "africa"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "africa.165",
+      "topic": "Africa",
+      "difficulty": 2,
+      "prompt": "What was Ghana called before independence in 1957?",
+      "code": null,
+      "options": [
+        "The Grain Coast",
+        "The Slave Coast",
+        "The Ivory Coast",
+        "The Gold Coast"
+      ],
+      "answer": 3,
+      "explanation": "The name came from the region's gold trade.",
+      "tags": [
+        "africa"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "africa.166",
+      "topic": "Africa",
+      "difficulty": 2,
+      "prompt": "Which two states united in 1964 to form Tanzania?",
+      "code": null,
+      "options": [
+        "Tanganyika and Kenya",
+        "Zanzibar and Pemba",
+        "Tanganyika and Rwanda",
+        "Tanganyika and Zanzibar"
+      ],
+      "answer": 3,
+      "explanation": "The name combines Tan(ganyika) and Zan(zibar).",
+      "tags": [
+        "africa"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "africa.167",
+      "topic": "Africa",
+      "difficulty": 2,
+      "prompt": "What is an older name for Ethiopia, often used in Europe?",
+      "code": null,
+      "options": [
+        "Nubia",
+        "Abyssinia",
+        "Kush",
+        "Punt"
+      ],
+      "answer": 1,
+      "explanation": "The name comes from the Habesha people of the highlands.",
+      "tags": [
+        "africa"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "africa.168",
+      "topic": "Africa",
+      "difficulty": 2,
+      "prompt": "Which European country controlled the Congo, first as King Leopold II's personal property?",
+      "code": null,
+      "options": [
+        "France",
+        "The Netherlands",
+        "Portugal",
+        "Belgium"
+      ],
+      "answer": 3,
+      "explanation": "The Congo Free State became the Belgian Congo in 1908.",
+      "tags": [
+        "africa"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "africa.169",
+      "topic": "Africa",
+      "difficulty": 2,
+      "prompt": "Which European country colonised what is now Namibia before the First World War?",
+      "code": null,
+      "options": [
+        "Britain",
+        "Portugal",
+        "Italy",
+        "Germany"
+      ],
+      "answer": 3,
+      "explanation": "It was called German South West Africa.",
+      "tags": [
+        "africa"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "africa.170",
+      "topic": "Africa",
+      "difficulty": 2,
+      "prompt": "Which country did Italy invade in 1935, leading to a five-year occupation?",
+      "code": null,
+      "options": [
+        "Somalia",
+        "Libya",
+        "Eritrea",
+        "Ethiopia"
+      ],
+      "answer": 3,
+      "explanation": "Italy already held Libya, Eritrea and Somalia.",
+      "tags": [
+        "africa"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "africa.171",
+      "topic": "Africa",
+      "difficulty": 2,
+      "prompt": "Which river flows over Victoria Falls?",
+      "code": null,
+      "options": [
+        "The Limpopo",
+        "The Zambezi",
+        "The Congo",
+        "The Orange"
+      ],
+      "answer": 1,
+      "explanation": "The Zambezi then flows east into Mozambique.",
+      "tags": [
+        "africa"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "africa.172",
+      "topic": "Africa",
+      "difficulty": 2,
+      "prompt": "Which river flows through Mali, Niger and Nigeria?",
+      "code": null,
+      "options": [
+        "The Senegal",
+        "The Niger",
+        "The Volta",
+        "The Congo"
+      ],
+      "answer": 1,
+      "explanation": "The Niger makes a great bend through the Sahel.",
+      "tags": [
+        "africa"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "africa.173",
+      "topic": "Africa",
+      "difficulty": 2,
+      "prompt": "Which river forms part of the border between South Africa and Zimbabwe?",
+      "code": null,
+      "options": [
+        "The Vaal",
+        "The Zambezi",
+        "The Orange",
+        "The Limpopo"
+      ],
+      "answer": 3,
+      "explanation": "Rudyard Kipling called it the \"great grey-green, greasy Limpopo\".",
+      "tags": [
+        "africa"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "africa.174",
+      "topic": "Africa",
+      "difficulty": 2,
+      "prompt": "In which country is the Okavango Delta?",
+      "code": null,
+      "options": [
+        "Zambia",
+        "Namibia",
+        "Angola",
+        "Botswana"
+      ],
+      "answer": 3,
+      "explanation": "The Okavango River spreads out into the Kalahari and never reaches the sea.",
+      "tags": [
+        "africa"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "africa.175",
+      "topic": "Africa",
+      "difficulty": 2,
+      "prompt": "In which country is the Ngorongoro Crater?",
+      "code": null,
+      "options": [
+        "Tanzania",
+        "Uganda",
+        "Kenya",
+        "Ethiopia"
+      ],
+      "answer": 0,
+      "explanation": "It is a huge collapsed volcanic caldera full of wildlife.",
+      "tags": [
+        "africa"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "africa.176",
+      "topic": "Africa",
+      "difficulty": 2,
+      "prompt": "In which three countries do wild mountain gorillas live?",
+      "code": null,
+      "options": [
+        "Rwanda, Uganda and DR Congo",
+        "Ethiopia, Sudan and Kenya",
+        "Cameroon, Gabon and Nigeria",
+        "Kenya, Tanzania and Uganda"
+      ],
+      "answer": 0,
+      "explanation": "They live in the Virunga volcanoes and Uganda's Bwindi forest.",
+      "tags": [
+        "africa"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "africa.177",
+      "topic": "Africa",
+      "difficulty": 2,
+      "prompt": "Which Kenyan lake is famous for huge flocks of pink flamingos?",
+      "code": null,
+      "options": [
+        "Lake Nakuru",
+        "Lake Naivasha",
+        "Lake Victoria",
+        "Lake Turkana"
+      ],
+      "answer": 0,
+      "explanation": "The flamingos feed on algae in the alkaline water.",
+      "tags": [
+        "africa"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "africa.178",
+      "topic": "Africa",
+      "difficulty": 2,
+      "prompt": "Which tree, common on the African savanna, is known as the \"upside-down tree\"?",
+      "code": null,
+      "options": [
+        "The marula",
+        "The mopane",
+        "The acacia",
+        "The baobab"
+      ],
+      "answer": 3,
+      "explanation": "Its bare branches look like roots, and it can store huge amounts of water.",
+      "tags": [
+        "africa"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "africa.179",
+      "topic": "Africa",
+      "difficulty": 2,
+      "prompt": "Which body of water lies off the coast of Ghana, Nigeria and Cameroon?",
+      "code": null,
+      "options": [
+        "The Gulf of Guinea",
+        "The Mozambique Channel",
+        "The Bight of Benin only",
+        "The Gulf of Aden"
+      ],
+      "answer": 0,
+      "explanation": "The Gulf of Guinea is part of the Atlantic.",
+      "tags": [
+        "africa"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "africa.180",
+      "topic": "Africa",
+      "difficulty": 2,
+      "prompt": "Which channel separates Madagascar from mainland Africa?",
+      "code": null,
+      "options": [
+        "The Bab-el-Mandeb",
+        "The Mozambique Channel",
+        "The Gulf of Aden",
+        "The Strait of Gibraltar"
+      ],
+      "answer": 1,
+      "explanation": "It is about 400 km wide at its narrowest.",
+      "tags": [
+        "africa"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "africa.181",
+      "topic": "Africa",
+      "difficulty": 2,
+      "prompt": "Which Atlantic island nation off Senegal was a Portuguese colony?",
+      "code": null,
+      "options": [
+        "Seychelles",
+        "Cape Verde",
+        "Mauritius",
+        "São Tomé and Príncipe"
+      ],
+      "answer": 1,
+      "explanation": "Cape Verde became independent in 1975.",
+      "tags": [
+        "africa"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "africa.182",
+      "topic": "Africa",
+      "difficulty": 2,
+      "prompt": "Which Indian Ocean island nation was home to the dodo?",
+      "code": null,
+      "options": [
+        "Madagascar",
+        "Mauritius",
+        "Comoros",
+        "Seychelles"
+      ],
+      "answer": 1,
+      "explanation": "The dodo was extinct by the late 1600s.",
+      "tags": [
+        "africa"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "africa.183",
+      "topic": "Africa",
+      "difficulty": 2,
+      "prompt": "Which four countries make up the Horn of Africa?",
+      "code": null,
+      "options": [
+        "Somalia, Ethiopia, Eritrea and Djibouti",
+        "Kenya, Uganda, Tanzania and Rwanda",
+        "Egypt, Sudan, Libya and Chad",
+        "Somalia, Kenya, Sudan and Yemen"
+      ],
+      "answer": 0,
+      "explanation": "The Horn juts into the Arabian Sea.",
+      "tags": [
+        "africa"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "africa.184",
+      "topic": "Africa",
+      "difficulty": 1,
+      "prompt": "Which country lies partly in Asia through the Sinai Peninsula?",
+      "code": null,
+      "options": [
+        "Libya",
+        "Sudan",
+        "Morocco",
+        "Egypt"
+      ],
+      "answer": 3,
+      "explanation": "The Suez Canal marks the usual boundary between Africa and Asia.",
+      "tags": [
+        "africa"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "africa.185",
+      "topic": "Africa",
+      "difficulty": 2,
+      "prompt": "Which two capital cities face each other across the Congo River?",
+      "code": null,
+      "options": [
+        "Kinshasa and Brazzaville",
+        "Lusaka and Harare",
+        "Kampala and Kigali",
+        "Abuja and Lagos"
+      ],
+      "answer": 0,
+      "explanation": "They are the closest pair of capitals in the world, apart from Rome and Vatican City.",
+      "tags": [
+        "africa"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "africa.186",
+      "topic": "Africa",
+      "difficulty": 2,
+      "prompt": "In which country is the Skeleton Coast, known for shipwrecks?",
+      "code": null,
+      "options": [
+        "Namibia",
+        "South Africa",
+        "Mauritania",
+        "Angola"
+      ],
+      "answer": 0,
+      "explanation": "Fog and strong currents wrecked many ships on this desert coast.",
+      "tags": [
+        "africa"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "africa.187",
+      "topic": "Africa",
+      "difficulty": 2,
+      "prompt": "What is the name of the cape at the southern tip of the Cape Peninsula, rounded by Bartolomeu Dias in 1488?",
+      "code": null,
+      "options": [
+        "Cape Agulhas",
+        "Cape Verde",
+        "Cape Guardafui",
+        "The Cape of Good Hope"
+      ],
+      "answer": 3,
+      "explanation": "It is not the southernmost point of Africa; that is Cape Agulhas.",
+      "tags": [
+        "africa"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "africa.188",
+      "topic": "Africa",
+      "difficulty": 2,
+      "prompt": "Which time zone does Kenya use?",
+      "code": null,
+      "options": [
+        "UTC+4",
+        "UTC+2",
+        "UTC+3",
+        "UTC+1"
+      ],
+      "answer": 2,
+      "explanation": "East Africa Time is three hours ahead of UTC all year.",
+      "tags": [
+        "africa"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "africa.189",
+      "topic": "Africa",
+      "difficulty": 2,
+      "prompt": "Which African country is the world's largest producer of cocoa?",
+      "code": null,
+      "options": [
+        "Cameroon",
+        "Côte d'Ivoire",
+        "Nigeria",
+        "Ghana"
+      ],
+      "answer": 1,
+      "explanation": "Côte d'Ivoire grows around 40% of the world's cocoa.",
+      "tags": [
+        "africa"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "africa.190",
+      "topic": "Africa",
+      "difficulty": 2,
+      "prompt": "Which African country is a leading exporter of black tea?",
+      "code": null,
+      "options": [
+        "Morocco",
+        "Egypt",
+        "Nigeria",
+        "Kenya"
+      ],
+      "answer": 3,
+      "explanation": "Kenyan tea grows in the highlands around Kericho.",
+      "tags": [
+        "africa"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "africa.191",
+      "topic": "Africa",
+      "difficulty": 2,
+      "prompt": "Which herbal tea comes from a plant grown only in South Africa's Cederberg region?",
+      "code": null,
+      "options": [
+        "Honeybush",
+        "Moringa",
+        "Rooibos",
+        "Hibiscus"
+      ],
+      "answer": 2,
+      "explanation": "Rooibos means \"red bush\" in Afrikaans.",
+      "tags": [
+        "africa"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "africa.192",
+      "topic": "Africa",
+      "difficulty": 2,
+      "prompt": "Which country produces most of the world's natural vanilla?",
+      "code": null,
+      "options": [
+        "Kenya",
+        "Ethiopia",
+        "Madagascar",
+        "Ghana"
+      ],
+      "answer": 2,
+      "explanation": "Madagascar grows about 80% of the world's vanilla.",
+      "tags": [
+        "africa"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "africa.193",
+      "topic": "Africa",
+      "difficulty": 2,
+      "prompt": "Which nickname is used for Nairobi's tech industry?",
+      "code": null,
+      "options": [
+        "Silicon Savannah",
+        "Silicon Delta",
+        "Silicon Highlands",
+        "Silicon Safari"
+      ],
+      "answer": 0,
+      "explanation": "Many start-ups grew up around M-Pesa and mobile technology.",
+      "tags": [
+        "africa"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "africa.194",
+      "topic": "Africa",
+      "difficulty": 2,
+      "prompt": "Which Kenyan runner became the first to run a marathon distance in under two hours, in 2019?",
+      "code": null,
+      "options": [
+        "Paul Tergat",
+        "Kenenisa Bekele",
+        "Eliud Kipchoge",
+        "Haile Gebrselassie"
+      ],
+      "answer": 2,
+      "explanation": "He ran 1:59:40 in Vienna, in a special event not counted as a record.",
+      "tags": [
+        "africa"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "africa.195",
+      "topic": "Africa",
+      "difficulty": 2,
+      "prompt": "Which Ethiopian runner won the 1960 Olympic marathon running barefoot?",
+      "code": null,
+      "options": [
+        "Abebe Bikila",
+        "Mamo Wolde",
+        "Haile Gebrselassie",
+        "Miruts Yifter"
+      ],
+      "answer": 0,
+      "explanation": "He won again in 1964, wearing shoes.",
+      "tags": [
+        "africa"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "africa.196",
+      "topic": "Africa",
+      "difficulty": 2,
+      "prompt": "Which African team became the first to reach a FIFA World Cup semi-final, in 2022?",
+      "code": null,
+      "options": [
+        "Morocco",
+        "Senegal",
+        "Cameroon",
+        "Ghana"
+      ],
+      "answer": 0,
+      "explanation": "Morocco beat Spain and Portugal on the way.",
+      "tags": [
+        "africa"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "africa.197",
+      "topic": "Africa",
+      "difficulty": 1,
+      "prompt": "Which country's national rugby team is called the Springboks?",
+      "code": null,
+      "options": [
+        "Namibia",
+        "Zimbabwe",
+        "South Africa",
+        "Kenya"
+      ],
+      "answer": 2,
+      "explanation": "The springbok is a gazelle and South Africa's national animal.",
+      "tags": [
+        "africa"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "africa.198",
+      "topic": "Africa",
+      "difficulty": 2,
+      "prompt": "Which country does footballer Samuel Eto'o come from?",
+      "code": null,
+      "options": [
+        "Côte d'Ivoire",
+        "Nigeria",
+        "Ghana",
+        "Cameroon"
+      ],
+      "answer": 3,
+      "explanation": "Eto'o won the African Player of the Year award four times.",
+      "tags": [
+        "africa"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "africa.199",
+      "topic": "Africa",
+      "difficulty": 1,
+      "prompt": "Which country does footballer Sadio Mané play for internationally?",
+      "code": null,
+      "options": [
+        "Guinea",
+        "Mali",
+        "The Gambia",
+        "Senegal"
+      ],
+      "answer": 3,
+      "explanation": "Mané helped Senegal win their first Africa Cup of Nations in 2022.",
+      "tags": [
+        "africa"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "africa.200",
+      "topic": "Africa",
+      "difficulty": 2,
+      "prompt": "What is the official language of the Democratic Republic of the Congo?",
+      "code": null,
+      "options": [
+        "Portuguese",
+        "English",
+        "Swahili",
+        "French"
+      ],
+      "answer": 3,
+      "explanation": "Lingala, Swahili, Kikongo and Tshiluba are national languages.",
+      "tags": [
+        "africa"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "africa.201",
+      "topic": "Africa",
+      "difficulty": 2,
+      "prompt": "Which language family do Swahili, Zulu and Shona belong to?",
+      "code": null,
+      "options": [
+        "Bantu",
+        "Semitic",
+        "Cushitic",
+        "Nilotic"
+      ],
+      "answer": 0,
+      "explanation": "Bantu languages are spoken across central, eastern and southern Africa.",
+      "tags": [
+        "africa"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "africa.202",
+      "topic": "Africa",
+      "difficulty": 1,
+      "prompt": "Which is the main language of North African countries such as Morocco, Algeria and Libya?",
+      "code": null,
+      "options": [
+        "French",
+        "Spanish",
+        "Berber",
+        "Arabic"
+      ],
+      "answer": 3,
+      "explanation": "Berber (Amazigh) languages are also widely spoken and official in Morocco and Algeria.",
+      "tags": [
+        "africa"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "africa.203",
+      "topic": "Africa",
+      "difficulty": 2,
+      "prompt": "Which highlands are often called \"the Roof of Africa\"?",
+      "code": null,
+      "options": [
+        "The Kenyan Highlands",
+        "The Ethiopian Highlands",
+        "The Atlas Mountains",
+        "The Drakensberg"
+      ],
+      "answer": 1,
+      "explanation": "Much of the Ethiopian plateau lies above 1,500 metres.",
+      "tags": [
+        "africa"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "africa.204",
+      "topic": "Africa",
+      "difficulty": 2,
+      "prompt": "Which coastal city in Kenya has an old town that is a UNESCO World Heritage Site?",
+      "code": null,
+      "options": [
+        "Lamu",
+        "Kisumu",
+        "Malindi",
+        "Nakuru"
+      ],
+      "answer": 0,
+      "explanation": "Lamu is the oldest continuously inhabited Swahili town in East Africa.",
+      "tags": [
+        "africa"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "africa.205",
+      "topic": "Africa",
+      "difficulty": 2,
+      "prompt": "What is the dry, dusty wind that blows from the Sahara over West Africa in winter called?",
+      "code": null,
+      "options": [
+        "The Mistral",
+        "The Monsoon",
+        "The Harmattan",
+        "The Sirocco"
+      ],
+      "answer": 2,
+      "explanation": "The Harmattan blows roughly from November to March.",
+      "tags": [
+        "africa"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "africa.206",
+      "topic": "Africa",
+      "difficulty": 2,
+      "prompt": "Which ancient city in Egypt held a famous library founded by the Ptolemies?",
+      "code": null,
+      "options": [
+        "Alexandria",
+        "Aswan",
+        "Luxor",
+        "Memphis"
+      ],
+      "answer": 0,
+      "explanation": "The Library of Alexandria was the greatest of the ancient world.",
+      "tags": [
+        "africa"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "africa.207",
+      "topic": "Africa",
+      "difficulty": 2,
+      "prompt": "Which was the first of the great West African trading empires, older than Mali and Songhai?",
+      "code": null,
+      "options": [
+        "The Oyo Empire",
+        "The Ghana Empire",
+        "The Zulu Kingdom",
+        "The Ashanti Empire"
+      ],
+      "answer": 1,
+      "explanation": "It lay in what is now Mauritania and Mali; modern Ghana took its name.",
+      "tags": [
+        "africa"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "africa.208",
+      "topic": "Africa",
+      "difficulty": 3,
+      "prompt": "What is the capital of Burundi?",
+      "code": null,
+      "options": [
+        "Gitega",
+        "Muyinga",
+        "Bujumbura",
+        "Ngozi"
+      ],
+      "answer": 0,
+      "explanation": "Gitega became the political capital in 2019; Bujumbura is still the economic centre.",
+      "tags": [
+        "africa"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "africa.209",
+      "topic": "Africa",
+      "difficulty": 3,
+      "prompt": "What is the official capital of Benin?",
+      "code": null,
+      "options": [
+        "Abomey",
+        "Porto-Novo",
+        "Parakou",
+        "Cotonou"
+      ],
+      "answer": 1,
+      "explanation": "Porto-Novo is the official capital; the government sits in Cotonou.",
+      "tags": [
+        "africa"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "africa.210",
+      "topic": "Africa",
+      "difficulty": 3,
+      "prompt": "What is the capital of Guinea?",
+      "code": null,
+      "options": [
+        "Conakry",
+        "Nzérékoré",
+        "Kankan",
+        "Labé"
+      ],
+      "answer": 0,
+      "explanation": "Conakry was originally built on Tombo Island.",
+      "tags": [
+        "africa"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "africa.211",
+      "topic": "Africa",
+      "difficulty": 3,
+      "prompt": "What is the capital of the Central African Republic?",
+      "code": null,
+      "options": [
+        "Bimbo",
+        "Berbérati",
+        "Bangui",
+        "Bambari"
+      ],
+      "answer": 2,
+      "explanation": "Bangui lies on the Ubangi River.",
+      "tags": [
+        "africa"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "africa.212",
+      "topic": "Africa",
+      "difficulty": 3,
+      "prompt": "What is the capital of The Gambia?",
+      "code": null,
+      "options": [
+        "Serekunda",
+        "Brikama",
+        "Banjul",
+        "Farafenni"
+      ],
+      "answer": 2,
+      "explanation": "Banjul is on St Mary's Island at the mouth of the Gambia River.",
+      "tags": [
+        "africa"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "africa.213",
+      "topic": "Africa",
+      "difficulty": 3,
+      "prompt": "What is the capital of Cape Verde?",
+      "code": null,
+      "options": [
+        "Praia",
+        "Santa Maria",
+        "Mindelo",
+        "Assomada"
+      ],
+      "answer": 0,
+      "explanation": "Praia is on the island of Santiago.",
+      "tags": [
+        "africa"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "africa.214",
+      "topic": "Africa",
+      "difficulty": 3,
+      "prompt": "What is the capital of Seychelles?",
+      "code": null,
+      "options": [
+        "Moroni",
+        "Port Louis",
+        "Victoria",
+        "Male"
+      ],
+      "answer": 2,
+      "explanation": "Victoria, on Mahé, is one of the smallest capitals in the world.",
+      "tags": [
+        "africa"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "africa.215",
+      "topic": "Africa",
+      "difficulty": 3,
+      "prompt": "What is the capital of Mauritius?",
+      "code": null,
+      "options": [
+        "Port Louis",
+        "Victoria",
+        "Curepipe",
+        "Saint-Denis"
+      ],
+      "answer": 0,
+      "explanation": "Port Louis is the country's main port.",
+      "tags": [
+        "africa"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "africa.216",
+      "topic": "Africa",
+      "difficulty": 3,
+      "prompt": "What is the capital of Lesotho?",
+      "code": null,
+      "options": [
+        "Mafeteng",
+        "Leribe",
+        "Maseru",
+        "Teyateyaneng"
+      ],
+      "answer": 2,
+      "explanation": "Maseru lies on the Caledon River, on the border with South Africa.",
+      "tags": [
+        "africa"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "africa.217",
+      "topic": "Africa",
+      "difficulty": 3,
+      "prompt": "What is the administrative capital of Eswatini?",
+      "code": null,
+      "options": [
+        "Lobamba",
+        "Siteki",
+        "Mbabane",
+        "Manzini"
+      ],
+      "answer": 2,
+      "explanation": "Lobamba is the royal and legislative capital.",
+      "tags": [
+        "africa"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "africa.218",
+      "topic": "Africa",
+      "difficulty": 3,
+      "prompt": "What is the national currency of Botswana?",
+      "code": null,
+      "options": [
+        "The loti",
+        "The pula",
+        "The rand",
+        "The kwacha"
+      ],
+      "answer": 1,
+      "explanation": "Pula means \"rain\" in Setswana, a precious thing in a dry country.",
+      "tags": [
+        "africa"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "africa.219",
+      "topic": "Africa",
+      "difficulty": 3,
+      "prompt": "Which three cities are South Africa's capitals?",
+      "code": null,
+      "options": [
+        "Cape Town, Port Elizabeth and Pretoria",
+        "Johannesburg, Durban and Cape Town",
+        "Pretoria, Johannesburg and Durban",
+        "Pretoria, Cape Town and Bloemfontein"
+      ],
+      "answer": 3,
+      "explanation": "Pretoria is executive, Cape Town legislative and Bloemfontein judicial.",
+      "tags": [
+        "africa"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "africa.220",
+      "topic": "Africa",
+      "difficulty": 3,
+      "prompt": "How many African countries are landlocked?",
+      "code": null,
+      "options": [
+        "8",
+        "12",
+        "16",
+        "20"
+      ],
+      "answer": 2,
+      "explanation": "They include Ethiopia, Uganda, Mali, Chad and Zimbabwe.",
+      "tags": [
+        "africa"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "africa.221",
+      "topic": "Africa",
+      "difficulty": 3,
+      "prompt": "Which country, entirely above 1,000 metres, has the highest lowest point of any country?",
+      "code": null,
+      "options": [
+        "Eswatini",
+        "Ethiopia",
+        "Lesotho",
+        "Rwanda"
+      ],
+      "answer": 2,
+      "explanation": "Lesotho's lowest point is about 1,400 metres above sea level.",
+      "tags": [
+        "africa"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "africa.222",
+      "topic": "Africa",
+      "difficulty": 3,
+      "prompt": "What is the southernmost point of Africa?",
+      "code": null,
+      "options": [
+        "The Cape of Good Hope",
+        "Cape Agulhas",
+        "Cape Town",
+        "Cape Point"
+      ],
+      "answer": 1,
+      "explanation": "At Cape Agulhas the Atlantic and Indian Oceans officially meet.",
+      "tags": [
+        "africa"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "africa.223",
+      "topic": "Africa",
+      "difficulty": 3,
+      "prompt": "Where do 0° latitude and 0° longitude meet?",
+      "code": null,
+      "options": [
+        "In the Gulf of Guinea",
+        "In Ghana's capital",
+        "In Lake Victoria",
+        "In the Sahara"
+      ],
+      "answer": 0,
+      "explanation": "The spot at sea is jokingly called \"Null Island\".",
+      "tags": [
+        "africa"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "africa.224",
+      "topic": "Africa",
+      "difficulty": 3,
+      "prompt": "Which lake is the longest freshwater lake in the world?",
+      "code": null,
+      "options": [
+        "Lake Victoria",
+        "Lake Tanganyika",
+        "Lake Malawi",
+        "Lake Baikal"
+      ],
+      "answer": 1,
+      "explanation": "Lake Tanganyika is about 670 km long and also the second deepest.",
+      "tags": [
+        "africa"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "africa.225",
+      "topic": "Africa",
+      "difficulty": 3,
+      "prompt": "Which lake is the world's largest permanent desert lake?",
+      "code": null,
+      "options": [
+        "Lake Kariba",
+        "Lake Nasser",
+        "Lake Chad",
+        "Lake Turkana"
+      ],
+      "answer": 3,
+      "explanation": "Lake Turkana lies in northern Kenya and is famous for early human fossils.",
+      "tags": [
+        "africa"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "africa.226",
+      "topic": "Africa",
+      "difficulty": 3,
+      "prompt": "Which lake was formed by the Aswan High Dam?",
+      "code": null,
+      "options": [
+        "Lake Tana",
+        "Lake Kariba",
+        "Lake Nasser",
+        "Lake Volta"
+      ],
+      "answer": 2,
+      "explanation": "It is named after president Gamal Abdel Nasser.",
+      "tags": [
+        "africa"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "africa.227",
+      "topic": "Africa",
+      "difficulty": 3,
+      "prompt": "Which artificial lake, formed by the Akosombo Dam, is the largest reservoir by surface area?",
+      "code": null,
+      "options": [
+        "Lake Volta",
+        "Lake Kariba",
+        "Lake Kainji",
+        "Lake Nasser"
+      ],
+      "answer": 0,
+      "explanation": "Lake Volta covers about 8,500 square kilometres of Ghana.",
+      "tags": [
+        "africa"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "africa.228",
+      "topic": "Africa",
+      "difficulty": 3,
+      "prompt": "Which dam on the Zambezi created the largest artificial lake by volume?",
+      "code": null,
+      "options": [
+        "Cahora Bassa Dam",
+        "Aswan High Dam",
+        "Kariba Dam",
+        "Inga Dam"
+      ],
+      "answer": 2,
+      "explanation": "Lake Kariba lies between Zambia and Zimbabwe.",
+      "tags": [
+        "africa"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "africa.229",
+      "topic": "Africa",
+      "difficulty": 3,
+      "prompt": "On which river is the Grand Ethiopian Renaissance Dam?",
+      "code": null,
+      "options": [
+        "The Awash",
+        "The Omo",
+        "The Blue Nile",
+        "The White Nile"
+      ],
+      "answer": 2,
+      "explanation": "It is Africa's largest hydroelectric dam.",
+      "tags": [
+        "africa"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "africa.230",
+      "topic": "Africa",
+      "difficulty": 3,
+      "prompt": "Which mountain range on the Uganda–DR Congo border is called the \"Mountains of the Moon\"?",
+      "code": null,
+      "options": [
+        "The Usambara Mountains",
+        "The Rwenzori Mountains",
+        "The Aberdare Range",
+        "The Virunga Mountains"
+      ],
+      "answer": 1,
+      "explanation": "Their peaks carry glaciers despite lying near the equator.",
+      "tags": [
+        "africa"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "africa.231",
+      "topic": "Africa",
+      "difficulty": 3,
+      "prompt": "What is the highest peak of the Rwenzori Mountains?",
+      "code": null,
+      "options": [
+        "Mount Baker",
+        "Mount Stanley",
+        "Mount Elgon",
+        "Mount Speke"
+      ],
+      "answer": 1,
+      "explanation": "Its summit, Margherita Peak, is the third-highest point in Africa.",
+      "tags": [
+        "africa"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "africa.232",
+      "topic": "Africa",
+      "difficulty": 3,
+      "prompt": "Which is the highest volcanic cone of Kilimanjaro?",
+      "code": null,
+      "options": [
+        "Meru",
+        "Kibo",
+        "Mawenzi",
+        "Shira"
+      ],
+      "answer": 1,
+      "explanation": "Uhuru Peak, the summit of Africa, lies on Kibo's crater rim.",
+      "tags": [
+        "africa"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "africa.233",
+      "topic": "Africa",
+      "difficulty": 3,
+      "prompt": "Which mountain range runs along the border of South Africa and Lesotho?",
+      "code": null,
+      "options": [
+        "The Atlas",
+        "The Cederberg",
+        "The Drakensberg",
+        "The Rwenzori"
+      ],
+      "answer": 2,
+      "explanation": "Its name means \"dragon mountains\" in Afrikaans.",
+      "tags": [
+        "africa"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "africa.234",
+      "topic": "Africa",
+      "difficulty": 3,
+      "prompt": "In which country is Ras Dashen, one of Africa's highest peaks?",
+      "code": null,
+      "options": [
+        "Ethiopia",
+        "Uganda",
+        "Tanzania",
+        "Kenya"
+      ],
+      "answer": 0,
+      "explanation": "Ras Dashen rises about 4,550 metres in the Simien Mountains.",
+      "tags": [
+        "africa"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "africa.235",
+      "topic": "Africa",
+      "difficulty": 3,
+      "prompt": "In which country is the Danakil Depression, one of the hottest places on Earth?",
+      "code": null,
+      "options": [
+        "Ethiopia",
+        "Djibouti",
+        "Sudan",
+        "Eritrea only"
+      ],
+      "answer": 0,
+      "explanation": "It lies over 100 metres below sea level in the Afar region.",
+      "tags": [
+        "africa"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "africa.236",
+      "topic": "Africa",
+      "difficulty": 3,
+      "prompt": "Which DR Congo volcano has one of the world's largest lava lakes?",
+      "code": null,
+      "options": [
+        "Ol Doinyo Lengai",
+        "Mount Nyiragongo",
+        "Mount Nyamuragira",
+        "Mount Cameroon"
+      ],
+      "answer": 1,
+      "explanation": "Nyiragongo overlooks the city of Goma.",
+      "tags": [
+        "africa"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "africa.237",
+      "topic": "Africa",
+      "difficulty": 3,
+      "prompt": "Which Cameroon lake released a deadly cloud of carbon dioxide in 1986?",
+      "code": null,
+      "options": [
+        "Lake Barombi",
+        "Lake Monoun",
+        "Lake Nyos",
+        "Lake Chad"
+      ],
+      "answer": 2,
+      "explanation": "The gas killed about 1,700 people in nearby villages.",
+      "tags": [
+        "africa"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "africa.238",
+      "topic": "Africa",
+      "difficulty": 3,
+      "prompt": "What is the local name of Victoria Falls, meaning \"the smoke that thunders\"?",
+      "code": null,
+      "options": [
+        "Murchison",
+        "Kalambo",
+        "Mosi-oa-Tunya",
+        "Tugela"
+      ],
+      "answer": 2,
+      "explanation": "The spray can be seen from many kilometres away.",
+      "tags": [
+        "africa"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "africa.239",
+      "topic": "Africa",
+      "difficulty": 3,
+      "prompt": "Which canyon in Namibia is the largest in Africa?",
+      "code": null,
+      "options": [
+        "Blyde River Canyon",
+        "Fish River Canyon",
+        "Todra Gorge",
+        "Olduvai Gorge"
+      ],
+      "answer": 1,
+      "explanation": "It is about 160 km long and up to 550 metres deep.",
+      "tags": [
+        "africa"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "africa.240",
+      "topic": "Africa",
+      "difficulty": 3,
+      "prompt": "In which country are the tall red dunes of Sossusvlei?",
+      "code": null,
+      "options": [
+        "Namibia",
+        "Mauritania",
+        "Botswana",
+        "Algeria"
+      ],
+      "answer": 0,
+      "explanation": "Some of the dunes are over 300 metres high.",
+      "tags": [
+        "africa"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "africa.241",
+      "topic": "Africa",
+      "difficulty": 3,
+      "prompt": "Which strange two-leaved plant that can live over a thousand years grows only in the Namib Desert?",
+      "code": null,
+      "options": [
+        "Quiver tree",
+        "Dragon's blood tree",
+        "Welwitschia",
+        "Baobab"
+      ],
+      "answer": 2,
+      "explanation": "A Welwitschia grows only two leaves in its whole life.",
+      "tags": [
+        "africa"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "africa.242",
+      "topic": "Africa",
+      "difficulty": 3,
+      "prompt": "Which national park, founded in 1925 in DR Congo, is Africa's oldest?",
+      "code": null,
+      "options": [
+        "Tsavo National Park",
+        "Kruger National Park",
+        "Virunga National Park",
+        "Serengeti National Park"
+      ],
+      "answer": 2,
+      "explanation": "Virunga is home to mountain gorillas and active volcanoes.",
+      "tags": [
+        "africa"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "africa.243",
+      "topic": "Africa",
+      "difficulty": 3,
+      "prompt": "Which forest relative of the giraffe lives only in DR Congo?",
+      "code": null,
+      "options": [
+        "The sitatunga",
+        "The bongo",
+        "The okapi",
+        "The kudu"
+      ],
+      "answer": 2,
+      "explanation": "The okapi has zebra-like stripes on its legs.",
+      "tags": [
+        "africa"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "africa.244",
+      "topic": "Africa",
+      "difficulty": 3,
+      "prompt": "Which large bird with a huge bill lives in the swamps of East Africa?",
+      "code": null,
+      "options": [
+        "The pelican",
+        "The secretary bird",
+        "The shoebill",
+        "The hornbill"
+      ],
+      "answer": 2,
+      "explanation": "The shoebill can stand still for hours waiting for fish.",
+      "tags": [
+        "africa"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "africa.245",
+      "topic": "Africa",
+      "difficulty": 3,
+      "prompt": "Which insect spreads sleeping sickness in Africa?",
+      "code": null,
+      "options": [
+        "The Anopheles mosquito",
+        "The blackfly",
+        "The sandfly",
+        "The tsetse fly"
+      ],
+      "answer": 3,
+      "explanation": "Sleeping sickness is caused by trypanosome parasites.",
+      "tags": [
+        "africa"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "africa.246",
+      "topic": "Africa",
+      "difficulty": 3,
+      "prompt": "Which ancient kingdom, centred in what is now Sudan, ruled Egypt as its 25th dynasty?",
+      "code": null,
+      "options": [
+        "Carthage",
+        "Punt",
+        "Aksum",
+        "Kush"
+      ],
+      "answer": 3,
+      "explanation": "The Kushite kings built pyramids at Meroë.",
+      "tags": [
+        "africa"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "africa.247",
+      "topic": "Africa",
+      "difficulty": 3,
+      "prompt": "Which ancient kingdom in northern Ethiopia and Eritrea is known for its giant stone stelae?",
+      "code": null,
+      "options": [
+        "Mali",
+        "Songhai",
+        "Kush",
+        "Aksum"
+      ],
+      "answer": 3,
+      "explanation": "Aksum was one of the first states to adopt Christianity, in the 4th century.",
+      "tags": [
+        "africa"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "africa.248",
+      "topic": "Africa",
+      "difficulty": 3,
+      "prompt": "From which West African kingdom did British soldiers loot the Benin Bronzes in 1897?",
+      "code": null,
+      "options": [
+        "The Oyo Empire",
+        "The Kingdom of Benin",
+        "The Ashanti Empire",
+        "The Kingdom of Dahomey"
+      ],
+      "answer": 1,
+      "explanation": "The Kingdom of Benin was in what is now southern Nigeria, not the modern country Benin.",
+      "tags": [
+        "africa"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "africa.249",
+      "topic": "Africa",
+      "difficulty": 3,
+      "prompt": "What is the sacred symbol of the Asante (Ashanti) people of Ghana?",
+      "code": null,
+      "options": [
+        "The Golden Stool",
+        "The Golden Spear",
+        "The Bronze Mask",
+        "The Ivory Throne"
+      ],
+      "answer": 0,
+      "explanation": "Legend says it descended from the sky in the 1700s.",
+      "tags": [
+        "africa"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "africa.250",
+      "topic": "Africa",
+      "difficulty": 3,
+      "prompt": "What was the capital of the Ashanti Empire?",
+      "code": null,
+      "options": [
+        "Accra",
+        "Kumasi",
+        "Tamale",
+        "Cape Coast"
+      ],
+      "answer": 1,
+      "explanation": "Kumasi is still the seat of the Asantehene, the Asante king.",
+      "tags": [
+        "africa"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "africa.251",
+      "topic": "Africa",
+      "difficulty": 3,
+      "prompt": "At which battle in 1896 did Ethiopia defeat an invading Italian army?",
+      "code": null,
+      "options": [
+        "The Battle of Omdurman",
+        "The Battle of Adwa",
+        "The Battle of Isandlwana",
+        "The Battle of El Alamein"
+      ],
+      "answer": 1,
+      "explanation": "Victory at Adwa kept Ethiopia independent.",
+      "tags": [
+        "africa"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "africa.252",
+      "topic": "Africa",
+      "difficulty": 3,
+      "prompt": "At which 1879 battle did the Zulu army defeat British forces?",
+      "code": null,
+      "options": [
+        "The Battle of Adwa",
+        "The Battle of Isandlwana",
+        "The Battle of Majuba Hill",
+        "The Battle of Blood River"
+      ],
+      "answer": 1,
+      "explanation": "It was one of the worst defeats of the British army in colonial wars.",
+      "tags": [
+        "africa"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "africa.253",
+      "topic": "Africa",
+      "difficulty": 3,
+      "prompt": "In which city did the Soweto uprising of 1976 take place?",
+      "code": null,
+      "options": [
+        "Pretoria",
+        "Johannesburg",
+        "Cape Town",
+        "Durban"
+      ],
+      "answer": 1,
+      "explanation": "Soweto is a township of Johannesburg; students protested against Afrikaans in schools.",
+      "tags": [
+        "africa"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "africa.254",
+      "topic": "Africa",
+      "difficulty": 3,
+      "prompt": "Which anti-apartheid activist founded the Black Consciousness Movement and died in police custody in 1977?",
+      "code": null,
+      "options": [
+        "Walter Sisulu",
+        "Chris Hani",
+        "Steve Biko",
+        "Oliver Tambo"
+      ],
+      "answer": 2,
+      "explanation": "Biko's death drew worldwide condemnation.",
+      "tags": [
+        "africa"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "africa.255",
+      "topic": "Africa",
+      "difficulty": 3,
+      "prompt": "Who was the first prime minister of the independent Democratic Republic of the Congo?",
+      "code": null,
+      "options": [
+        "Patrice Lumumba",
+        "Laurent Kabila",
+        "Joseph Kasavubu",
+        "Mobutu Sese Seko"
+      ],
+      "answer": 0,
+      "explanation": "Lumumba was overthrown and killed in 1961.",
+      "tags": [
+        "africa"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "africa.256",
+      "topic": "Africa",
+      "difficulty": 3,
+      "prompt": "Who was the first president of Zambia?",
+      "code": null,
+      "options": [
+        "Hakainde Hichilema",
+        "Frederick Chiluba",
+        "Levy Mwanawasa",
+        "Kenneth Kaunda"
+      ],
+      "answer": 3,
+      "explanation": "Kaunda led Zambia from 1964 to 1991.",
+      "tags": [
+        "africa"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "africa.257",
+      "topic": "Africa",
+      "difficulty": 3,
+      "prompt": "Who was the first president of Botswana?",
+      "code": null,
+      "options": [
+        "Quett Masire",
+        "Festus Mogae",
+        "Seretse Khama",
+        "Ian Khama"
+      ],
+      "answer": 2,
+      "explanation": "His marriage to a white Englishwoman caused a political crisis in the 1950s.",
+      "tags": [
+        "africa"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "africa.258",
+      "topic": "Africa",
+      "difficulty": 3,
+      "prompt": "Who was the first president of Namibia?",
+      "code": null,
+      "options": [
+        "Sam Nujoma",
+        "Netumbo Nandi-Ndaitwah",
+        "Hifikepunye Pohamba",
+        "Hage Geingob"
+      ],
+      "answer": 0,
+      "explanation": "Namibia became independent from South Africa in 1990.",
+      "tags": [
+        "africa"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "africa.259",
+      "topic": "Africa",
+      "difficulty": 3,
+      "prompt": "Which Burkinabé leader renamed his country from Upper Volta in 1984?",
+      "code": null,
+      "options": [
+        "Maurice Yaméogo",
+        "Thomas Sankara",
+        "Sangoulé Lamizana",
+        "Blaise Compaoré"
+      ],
+      "answer": 1,
+      "explanation": "Burkina Faso means \"land of upright people\".",
+      "tags": [
+        "africa"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "africa.260",
+      "topic": "Africa",
+      "difficulty": 3,
+      "prompt": "Which poet became the first president of Senegal?",
+      "code": null,
+      "options": [
+        "Abdou Diouf",
+        "Abdoulaye Wade",
+        "Léopold Sédar Senghor",
+        "Cheikh Anta Diop"
+      ],
+      "answer": 2,
+      "explanation": "Senghor was a founder of the Négritude movement.",
+      "tags": [
+        "africa"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "africa.261",
+      "topic": "Africa",
+      "difficulty": 3,
+      "prompt": "In which year did Eritrea become independent from Ethiopia?",
+      "code": null,
+      "options": [
+        "1975",
+        "1985",
+        "1993",
+        "2001"
+      ],
+      "answer": 2,
+      "explanation": "Independence followed a 30-year war and a referendum.",
+      "tags": [
+        "africa"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "africa.262",
+      "topic": "Africa",
+      "difficulty": 3,
+      "prompt": "In which year did Algeria gain independence from France?",
+      "code": null,
+      "options": [
+        "1945",
+        "1956",
+        "1962",
+        "1975"
+      ],
+      "answer": 2,
+      "explanation": "The war of independence lasted from 1954 to 1962.",
+      "tags": [
+        "africa"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "africa.263",
+      "topic": "Africa",
+      "difficulty": 3,
+      "prompt": "Which civil war in Nigeria lasted from 1967 to 1970?",
+      "code": null,
+      "options": [
+        "The Biafran War",
+        "The Ogoni War",
+        "The Kano War",
+        "The Niger Delta War"
+      ],
+      "answer": 0,
+      "explanation": "The south-east tried to break away as the Republic of Biafra.",
+      "tags": [
+        "africa"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "africa.264",
+      "topic": "Africa",
+      "difficulty": 3,
+      "prompt": "What was Malawi called before independence in 1964?",
+      "code": null,
+      "options": [
+        "Bechuanaland",
+        "Nyasaland",
+        "Tanganyika",
+        "Northern Rhodesia"
+      ],
+      "answer": 1,
+      "explanation": "Lake Malawi was then called Lake Nyasa.",
+      "tags": [
+        "africa"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "africa.265",
+      "topic": "Africa",
+      "difficulty": 3,
+      "prompt": "What was Botswana called before independence in 1966?",
+      "code": null,
+      "options": [
+        "Basutoland",
+        "Nyasaland",
+        "Swaziland",
+        "Bechuanaland"
+      ],
+      "answer": 3,
+      "explanation": "It was a British protectorate.",
+      "tags": [
+        "africa"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "africa.266",
+      "topic": "Africa",
+      "difficulty": 3,
+      "prompt": "What was Lesotho called before independence in 1966?",
+      "code": null,
+      "options": [
+        "Zululand",
+        "Basutoland",
+        "Nyasaland",
+        "Bechuanaland"
+      ],
+      "answer": 1,
+      "explanation": "The Basotho kingdom was founded by Moshoeshoe I.",
+      "tags": [
+        "africa"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "africa.267",
+      "topic": "Africa",
+      "difficulty": 3,
+      "prompt": "Which genocide, carried out by German colonial forces from 1904 to 1908, took place in what is now Namibia?",
+      "code": null,
+      "options": [
+        "The Congo atrocities",
+        "The Maji Maji massacres",
+        "The Mau Mau killings",
+        "The Herero and Nama genocide"
+      ],
+      "answer": 3,
+      "explanation": "Germany formally acknowledged it as genocide in 2021.",
+      "tags": [
+        "africa"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "africa.268",
+      "topic": "Africa",
+      "difficulty": 3,
+      "prompt": "Which island off Senegal is a memorial to the Atlantic slave trade?",
+      "code": null,
+      "options": [
+        "James Island",
+        "Bunce Island",
+        "Gorée Island",
+        "Robben Island"
+      ],
+      "answer": 2,
+      "explanation": "Its House of Slaves is a museum.",
+      "tags": [
+        "africa"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "africa.269",
+      "topic": "Africa",
+      "difficulty": 2,
+      "prompt": "In which country are the rock-hewn churches of Lalibela?",
+      "code": null,
+      "options": [
+        "Eritrea",
+        "Ethiopia",
+        "Sudan",
+        "Egypt"
+      ],
+      "answer": 1,
+      "explanation": "The churches were carved downwards out of solid rock in the 12th and 13th centuries.",
+      "tags": [
+        "africa"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "africa.270",
+      "topic": "Africa",
+      "difficulty": 3,
+      "prompt": "In which country is the Great Mosque of Djenné, the largest mud-brick building in the world?",
+      "code": null,
+      "options": [
+        "Niger",
+        "Mali",
+        "Burkina Faso",
+        "Senegal"
+      ],
+      "answer": 1,
+      "explanation": "The town replasters it with mud every year at a festival.",
+      "tags": [
+        "africa"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "africa.271",
+      "topic": "Africa",
+      "difficulty": 3,
+      "prompt": "Which Egyptian temples were cut out and moved to higher ground in the 1960s to escape the Aswan Dam's lake?",
+      "code": null,
+      "options": [
+        "Luxor",
+        "Abu Simbel",
+        "Karnak",
+        "Edfu"
+      ],
+      "answer": 1,
+      "explanation": "The whole complex was cut into blocks and rebuilt about 65 metres higher.",
+      "tags": [
+        "africa"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "africa.272",
+      "topic": "Africa",
+      "difficulty": 2,
+      "prompt": "Which valley near Luxor holds the tombs of many New Kingdom pharaohs?",
+      "code": null,
+      "options": [
+        "The Fayum Valley",
+        "The Valley of the Kings",
+        "The Valley of the Queens",
+        "The Rift Valley"
+      ],
+      "answer": 1,
+      "explanation": "Over 60 tombs have been found there.",
+      "tags": [
+        "africa"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "africa.273",
+      "topic": "Africa",
+      "difficulty": 3,
+      "prompt": "Which Tanzanian-born novelist won the Nobel Prize in Literature in 2021?",
+      "code": null,
+      "options": [
+        "Shaaban Robert",
+        "Ngũgĩ wa Thiong'o",
+        "Abdulrazak Gurnah",
+        "Nuruddin Farah"
+      ],
+      "answer": 2,
+      "explanation": "Gurnah grew up in Zanzibar and wrote novels such as Paradise.",
+      "tags": [
+        "africa"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "africa.274",
+      "topic": "Africa",
+      "difficulty": 3,
+      "prompt": "Which Ngũgĩ wa Thiong'o novel is set around Kenya's independence day in 1963?",
+      "code": null,
+      "options": [
+        "Purple Hibiscus",
+        "A Grain of Wheat",
+        "Nervous Conditions",
+        "Disgrace"
+      ],
+      "answer": 1,
+      "explanation": "It looks back on the Emergency years through several villagers.",
+      "tags": [
+        "africa"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "africa.275",
+      "topic": "Africa",
+      "difficulty": 3,
+      "prompt": "Which South African singer was known as \"Mama Africa\"?",
+      "code": null,
+      "options": [
+        "Yvonne Chaka Chaka",
+        "Brenda Fassie",
+        "Miriam Makeba",
+        "Lira"
+      ],
+      "answer": 2,
+      "explanation": "Makeba was exiled for decades for opposing apartheid.",
+      "tags": [
+        "africa"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "africa.276",
+      "topic": "Africa",
+      "difficulty": 3,
+      "prompt": "Which Senegalese singer is known as a star of mbalax music?",
+      "code": null,
+      "options": [
+        "Youssou N'Dour",
+        "Baaba Maal",
+        "Salif Keita",
+        "Ali Farka Touré"
+      ],
+      "answer": 0,
+      "explanation": "N'Dour also served as Senegal's minister of tourism and culture.",
+      "tags": [
+        "africa"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "africa.277",
+      "topic": "Africa",
+      "difficulty": 3,
+      "prompt": "Which 21-string harp-lute is played by griots in West Africa?",
+      "code": null,
+      "options": [
+        "The krar",
+        "The ngoni",
+        "The kora",
+        "The mbira"
+      ],
+      "answer": 2,
+      "explanation": "Griots are hereditary musicians and storytellers.",
+      "tags": [
+        "africa"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "africa.278",
+      "topic": "Africa",
+      "difficulty": 3,
+      "prompt": "Which guitar-led music style is most associated with Ghana?",
+      "code": null,
+      "options": [
+        "Mbalax",
+        "Benga",
+        "Chimurenga",
+        "Highlife"
+      ],
+      "answer": 3,
+      "explanation": "Highlife mixes local rhythms with Western instruments.",
+      "tags": [
+        "africa"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "africa.279",
+      "topic": "Africa",
+      "difficulty": 3,
+      "prompt": "Which Congolese music style was added to UNESCO's list of intangible cultural heritage in 2021?",
+      "code": null,
+      "options": [
+        "Soukous only",
+        "Coupé-décalé",
+        "Congolese rumba",
+        "Ndombolo"
+      ],
+      "answer": 2,
+      "explanation": "The listing was shared by DR Congo and the Republic of the Congo.",
+      "tags": [
+        "africa"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "africa.280",
+      "topic": "Africa",
+      "difficulty": 3,
+      "prompt": "Which Saharan people are known as the \"blue people\" because of their indigo-dyed clothes?",
+      "code": null,
+      "options": [
+        "The Berbers of the Rif",
+        "The Beja",
+        "The Tuareg",
+        "The Fulani"
+      ],
+      "answer": 2,
+      "explanation": "Tuareg men traditionally wear a veil called a tagelmust.",
+      "tags": [
+        "africa"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "africa.281",
+      "topic": "Africa",
+      "difficulty": 3,
+      "prompt": "Which Namibian people cover their skin and hair with a red paste of butterfat and ochre?",
+      "code": null,
+      "options": [
+        "The Herero",
+        "The Ovambo",
+        "The San",
+        "The Himba"
+      ],
+      "answer": 3,
+      "explanation": "The paste, called otjize, also protects against sun and insects.",
+      "tags": [
+        "africa"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "africa.282",
+      "topic": "Africa",
+      "difficulty": 3,
+      "prompt": "Which South African language is known for its click sounds and was Nelson Mandela's first language?",
+      "code": null,
+      "options": [
+        "Setswana",
+        "Sesotho",
+        "isiXhosa",
+        "isiZulu"
+      ],
+      "answer": 2,
+      "explanation": "The \"X\" in Xhosa itself is a click.",
+      "tags": [
+        "africa"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "africa.283",
+      "topic": "Africa",
+      "difficulty": 3,
+      "prompt": "How many months are there in the Ethiopian calendar?",
+      "code": null,
+      "options": [
+        "10",
+        "12",
+        "13",
+        "14"
+      ],
+      "answer": 2,
+      "explanation": "There are twelve months of 30 days and one short month of 5 or 6 days.",
+      "tags": [
+        "africa"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "africa.284",
+      "topic": "Africa",
+      "difficulty": 3,
+      "prompt": "Which script is used to write Amharic and Tigrinya?",
+      "code": null,
+      "options": [
+        "Ge'ez",
+        "Latin",
+        "Tifinagh",
+        "Arabic"
+      ],
+      "answer": 0,
+      "explanation": "Ge'ez script developed from the ancient South Arabian script.",
+      "tags": [
+        "africa"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "africa.285",
+      "topic": "Africa",
+      "difficulty": 3,
+      "prompt": "Where was the world's first human-to-human heart transplant performed, in 1967?",
+      "code": null,
+      "options": [
+        "London",
+        "New York",
+        "Cape Town",
+        "Cairo"
+      ],
+      "answer": 2,
+      "explanation": "Christiaan Barnard led the operation at Groote Schuur Hospital.",
+      "tags": [
+        "africa"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "africa.286",
+      "topic": "Africa",
+      "difficulty": 3,
+      "prompt": "Which African country produces most of the world's cobalt?",
+      "code": null,
+      "options": [
+        "DR Congo",
+        "Zambia",
+        "South Africa",
+        "Zimbabwe"
+      ],
+      "answer": 0,
+      "explanation": "Cobalt is essential for rechargeable batteries.",
+      "tags": [
+        "africa"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "africa.287",
+      "topic": "Africa",
+      "difficulty": 3,
+      "prompt": "Which country produces most of the world's platinum?",
+      "code": null,
+      "options": [
+        "Botswana",
+        "South Africa",
+        "Zimbabwe",
+        "Russia"
+      ],
+      "answer": 1,
+      "explanation": "South Africa's Bushveld Complex holds most known reserves.",
+      "tags": [
+        "africa"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "africa.288",
+      "topic": "Africa",
+      "difficulty": 3,
+      "prompt": "In which city is the secretariat of the African Continental Free Trade Area?",
+      "code": null,
+      "options": [
+        "Nairobi",
+        "Addis Ababa",
+        "Accra",
+        "Kigali"
+      ],
+      "answer": 2,
+      "explanation": "The free-trade area began trading in 2021.",
+      "tags": [
+        "africa"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "africa.289",
+      "topic": "Africa",
+      "difficulty": 3,
+      "prompt": "Which country won the first Africa Cup of Nations in 1957?",
+      "code": null,
+      "options": [
+        "Ethiopia",
+        "Egypt",
+        "Sudan",
+        "South Africa"
+      ],
+      "answer": 1,
+      "explanation": "Only three teams took part: Egypt, Ethiopia and Sudan.",
+      "tags": [
+        "africa"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "africa.290",
+      "topic": "Africa",
+      "difficulty": 3,
+      "prompt": "Which African team was the first to reach a FIFA World Cup quarter-final, in 1990?",
+      "code": null,
+      "options": [
+        "Cameroon",
+        "Nigeria",
+        "Senegal",
+        "Morocco"
+      ],
+      "answer": 0,
+      "explanation": "Roger Milla, aged 38, scored four goals in the tournament.",
+      "tags": [
+        "africa"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "africa.291",
+      "topic": "Africa",
+      "difficulty": 3,
+      "prompt": "Which South African holds the men's 400 metres world record, set in 2016?",
+      "code": null,
+      "options": [
+        "Oscar Pistorius",
+        "LJ van Zyl",
+        "Wayde van Niekerk",
+        "Akani Simbine"
+      ],
+      "answer": 2,
+      "explanation": "He ran 43.03 seconds at the Rio Olympics from lane 8.",
+      "tags": [
+        "africa"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "africa.292",
+      "topic": "Africa",
+      "difficulty": 3,
+      "prompt": "Between which two South African cities is the Comrades Marathon run?",
+      "code": null,
+      "options": [
+        "Durban and Pietermaritzburg",
+        "Cape Town and Stellenbosch",
+        "Johannesburg and Pretoria",
+        "Durban and Johannesburg"
+      ],
+      "answer": 0,
+      "explanation": "The ultramarathon is about 90 km and switches direction each year.",
+      "tags": [
+        "africa"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "africa.293",
+      "topic": "Africa",
+      "difficulty": 3,
+      "prompt": "Which Spanish cities lie on the North African coast, bordering Morocco?",
+      "code": null,
+      "options": [
+        "Ceuta and Melilla",
+        "Cádiz and Málaga",
+        "Tangier and Tetouan",
+        "Oran and Algiers"
+      ],
+      "answer": 0,
+      "explanation": "They are the EU's only land borders with Africa.",
+      "tags": [
+        "africa"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "africa.294",
+      "topic": "Africa",
+      "difficulty": 3,
+      "prompt": "Which territory is largely controlled by Morocco but claimed by the Polisario Front?",
+      "code": null,
+      "options": [
+        "Ceuta",
+        "Western Sahara",
+        "The Canary Islands",
+        "Mauritania"
+      ],
+      "answer": 1,
+      "explanation": "Its status remains disputed at the United Nations.",
+      "tags": [
+        "africa"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "africa.295",
+      "topic": "Africa",
+      "difficulty": 3,
+      "prompt": "Which region declared independence from Somalia in 1991 but is not widely recognised?",
+      "code": null,
+      "options": [
+        "Puntland",
+        "Jubaland",
+        "Ogaden",
+        "Somaliland"
+      ],
+      "answer": 3,
+      "explanation": "Its capital is Hargeisa.",
+      "tags": [
+        "africa"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "africa.296",
+      "topic": "Africa",
+      "difficulty": 3,
+      "prompt": "In which Tanzanian gorge did Louis and Mary Leakey find important early human fossils?",
+      "code": null,
+      "options": [
+        "Hell's Gate",
+        "Fish River Canyon",
+        "Kerio Valley",
+        "Olduvai Gorge"
+      ],
+      "answer": 3,
+      "explanation": "Olduvai is sometimes called the \"Cradle of Mankind\".",
+      "tags": [
+        "africa"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "africa.297",
+      "topic": "Africa",
+      "difficulty": 3,
+      "prompt": "Which South African site near Johannesburg is called the Cradle of Humankind?",
+      "code": null,
+      "options": [
+        "Mapungubwe",
+        "Sterkfontein caves area",
+        "The Drakensberg",
+        "Robben Island"
+      ],
+      "answer": 1,
+      "explanation": "Fossils such as \"Mrs Ples\" were found in its caves.",
+      "tags": [
+        "africa"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "africa.298",
+      "topic": "Africa",
+      "difficulty": 3,
+      "prompt": "Which empire, centred on Gao, ruled much of West Africa in the 15th and 16th centuries?",
+      "code": null,
+      "options": [
+        "The Oyo Empire",
+        "The Ghana Empire",
+        "The Songhai Empire",
+        "The Mali Empire"
+      ],
+      "answer": 2,
+      "explanation": "Songhai fell after a Moroccan invasion in 1591.",
+      "tags": [
+        "africa"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "africa.299",
+      "topic": "Africa",
+      "difficulty": 3,
+      "prompt": "Which Liberian peace activist shared the 2011 Nobel Peace Prize with Ellen Johnson Sirleaf?",
+      "code": null,
+      "options": [
+        "Wangari Maathai",
+        "Leymah Gbowee",
+        "Winnie Mandela",
+        "Graça Machel"
+      ],
+      "answer": 1,
+      "explanation": "Gbowee led a women's peace movement that helped end Liberia's civil war.",
+      "tags": [
+        "africa"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "africa.300",
+      "topic": "Africa",
+      "difficulty": 1,
+      "prompt": "Which Swahili word for \"journey\" is now used worldwide for a wildlife-viewing trip?",
+      "code": null,
+      "options": [
+        "Jambo",
+        "Harambee",
+        "Hakuna",
+        "Safari"
+      ],
+      "answer": 3,
+      "explanation": "Safari comes from the Arabic word for travel.",
       "tags": [
         "africa"
       ],

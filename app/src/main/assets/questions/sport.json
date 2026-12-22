@@ -1,7 +1,7 @@
 {
   "formatVersion": 1,
   "deckId": "sport",
-  "deckVersion": 1,
+  "deckVersion": 2,
   "category": {
     "id": "sport",
     "name": "Sport",
@@ -573,6 +573,5136 @@
       ],
       "answer": 1,
       "explanation": "The Ryder Cup is a team contest between Europe and the United States.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.031",
+      "topic": "Sport",
+      "difficulty": 1,
+      "prompt": "How many players does a volleyball team have on court?",
+      "code": null,
+      "options": [
+        "5",
+        "6",
+        "7",
+        "9"
+      ],
+      "answer": 1,
+      "explanation": "Players rotate positions after winning back the serve.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.032",
+      "topic": "Sport",
+      "difficulty": 1,
+      "prompt": "How many players does a netball team have on court?",
+      "code": null,
+      "options": [
+        "5",
+        "6",
+        "7",
+        "9"
+      ],
+      "answer": 2,
+      "explanation": "Each player wears a bib showing their position.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.033",
+      "topic": "Sport",
+      "difficulty": 1,
+      "prompt": "How many players are on the ice for each ice hockey team, including the goalie?",
+      "code": null,
+      "options": [
+        "5",
+        "6",
+        "7",
+        "11"
+      ],
+      "answer": 1,
+      "explanation": "That is three forwards, two defenders and a goalie.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.034",
+      "topic": "Sport",
+      "difficulty": 1,
+      "prompt": "How many players does a baseball team have in the field?",
+      "code": null,
+      "options": [
+        "8",
+        "9",
+        "10",
+        "11"
+      ],
+      "answer": 1,
+      "explanation": "They include the pitcher and catcher.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.035",
+      "topic": "Sport",
+      "difficulty": 1,
+      "prompt": "How many players does a rugby union team have on the field?",
+      "code": null,
+      "options": [
+        "11",
+        "12",
+        "13",
+        "15"
+      ],
+      "answer": 3,
+      "explanation": "Rugby league uses 13 players.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.036",
+      "topic": "Sport",
+      "difficulty": 1,
+      "prompt": "How many players does a cricket team have?",
+      "code": null,
+      "options": [
+        "9",
+        "10",
+        "11",
+        "12"
+      ],
+      "answer": 2,
+      "explanation": "Only two batters from the batting side are on the field at a time.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.037",
+      "topic": "Sport",
+      "difficulty": 1,
+      "prompt": "In which sport do players try to score a try?",
+      "code": null,
+      "options": [
+        "Rugby",
+        "Golf",
+        "Tennis",
+        "Cricket"
+      ],
+      "answer": 0,
+      "explanation": "A try is worth five points in rugby union.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.038",
+      "topic": "Sport",
+      "difficulty": 1,
+      "prompt": "In which sport can a player score a home run?",
+      "code": null,
+      "options": [
+        "Basketball",
+        "Cricket",
+        "Golf",
+        "Baseball"
+      ],
+      "answer": 3,
+      "explanation": "The batter hits the ball and runs round all four bases.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.039",
+      "topic": "Sport",
+      "difficulty": 1,
+      "prompt": "In which sport might you hit a six?",
+      "code": null,
+      "options": [
+        "Cricket",
+        "Tennis",
+        "Hockey",
+        "Golf"
+      ],
+      "answer": 0,
+      "explanation": "A six is scored when the ball clears the boundary without bouncing.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.040",
+      "topic": "Sport",
+      "difficulty": 1,
+      "prompt": "In which sport do you try to knock down ten pins?",
+      "code": null,
+      "options": [
+        "Croquet",
+        "Darts",
+        "Golf",
+        "Bowling"
+      ],
+      "answer": 3,
+      "explanation": "Knocking all ten down with the first ball is a strike.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.041",
+      "topic": "Sport",
+      "difficulty": 1,
+      "prompt": "In which sport is the highest score with three darts 180?",
+      "code": null,
+      "options": [
+        "Snooker",
+        "Bowling",
+        "Darts",
+        "Archery"
+      ],
+      "answer": 2,
+      "explanation": "Three treble 20s make 180.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.042",
+      "topic": "Sport",
+      "difficulty": 1,
+      "prompt": "In which sport do competitors use an épée, foil or sabre?",
+      "code": null,
+      "options": [
+        "Fencing",
+        "Kendo",
+        "Archery",
+        "Judo"
+      ],
+      "answer": 0,
+      "explanation": "Fencing has been in every modern Olympics.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.043",
+      "topic": "Sport",
+      "difficulty": 1,
+      "prompt": "In which sport do players use a puck?",
+      "code": null,
+      "options": [
+        "Ice hockey",
+        "Lacrosse",
+        "Polo",
+        "Curling"
+      ],
+      "answer": 0,
+      "explanation": "A puck is a hard rubber disc.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.044",
+      "topic": "Sport",
+      "difficulty": 1,
+      "prompt": "In which sport do players slide stones across ice towards a target?",
+      "code": null,
+      "options": [
+        "Bobsleigh",
+        "Ice hockey",
+        "Curling",
+        "Luge"
+      ],
+      "answer": 2,
+      "explanation": "Teammates sweep the ice to guide the stone.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.045",
+      "topic": "Sport",
+      "difficulty": 1,
+      "prompt": "In which sport do players ride horses and hit a ball with mallets?",
+      "code": null,
+      "options": [
+        "Hurling",
+        "Polo",
+        "Croquet",
+        "Lacrosse"
+      ],
+      "answer": 1,
+      "explanation": "A polo match is divided into periods called chukkas.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.046",
+      "topic": "Sport",
+      "difficulty": 1,
+      "prompt": "Which sport uses a net, a racket and a ball, and is played on clay, grass or hard courts?",
+      "code": null,
+      "options": [
+        "Squash",
+        "Badminton",
+        "Table tennis",
+        "Tennis"
+      ],
+      "answer": 3,
+      "explanation": "The French Open is played on clay.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.047",
+      "topic": "Sport",
+      "difficulty": 1,
+      "prompt": "What is another name for table tennis?",
+      "code": null,
+      "options": [
+        "Paddle ball",
+        "Racquetball",
+        "Ping-pong",
+        "Squash"
+      ],
+      "answer": 2,
+      "explanation": "The name comes from the sound of the ball.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.048",
+      "topic": "Sport",
+      "difficulty": 1,
+      "prompt": "In which sport do players hit a ball into holes in as few strokes as possible?",
+      "code": null,
+      "options": [
+        "Croquet",
+        "Hockey",
+        "Polo",
+        "Golf"
+      ],
+      "answer": 3,
+      "explanation": "A standard round has 18 holes.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.049",
+      "topic": "Sport",
+      "difficulty": 1,
+      "prompt": "In golf, what is a score of one stroke over par called?",
+      "code": null,
+      "options": [
+        "A birdie",
+        "A bogey",
+        "A par",
+        "An eagle"
+      ],
+      "answer": 1,
+      "explanation": "Two over par is a double bogey.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.050",
+      "topic": "Sport",
+      "difficulty": 1,
+      "prompt": "In golf, what is it called when you get the ball in the hole with one shot?",
+      "code": null,
+      "options": [
+        "A hole in one",
+        "An eagle",
+        "An albatross",
+        "A birdie"
+      ],
+      "answer": 0,
+      "explanation": "It is also called an ace.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.051",
+      "topic": "Sport",
+      "difficulty": 1,
+      "prompt": "What colour flag is waved to show the winner of a motor race?",
+      "code": null,
+      "options": [
+        "Chequered black and white",
+        "Yellow",
+        "Red",
+        "Green"
+      ],
+      "answer": 0,
+      "explanation": "A red flag stops a race.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.052",
+      "topic": "Sport",
+      "difficulty": 1,
+      "prompt": "In football, what colour card does a referee show to send a player off?",
+      "code": null,
+      "options": [
+        "Green",
+        "Yellow",
+        "Blue",
+        "Red"
+      ],
+      "answer": 3,
+      "explanation": "Two yellow cards also make a red.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.053",
+      "topic": "Sport",
+      "difficulty": 1,
+      "prompt": "In football, which player is allowed to handle the ball in their own penalty area?",
+      "code": null,
+      "options": [
+        "The striker",
+        "The sweeper",
+        "The goalkeeper",
+        "The captain"
+      ],
+      "answer": 2,
+      "explanation": "Outside the area, the goalkeeper cannot use their hands.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.054",
+      "topic": "Sport",
+      "difficulty": 1,
+      "prompt": "How long is a standard professional football match, not counting stoppage time?",
+      "code": null,
+      "options": [
+        "100 minutes",
+        "90 minutes",
+        "60 minutes",
+        "80 minutes"
+      ],
+      "answer": 1,
+      "explanation": "It is played in two halves of 45 minutes.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.055",
+      "topic": "Sport",
+      "difficulty": 1,
+      "prompt": "What is it called when a player scores three goals in one football match?",
+      "code": null,
+      "options": [
+        "A triple",
+        "A hat-trick",
+        "A treble",
+        "A brace"
+      ],
+      "answer": 1,
+      "explanation": "Two goals in one match is a brace.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.056",
+      "topic": "Sport",
+      "difficulty": 1,
+      "prompt": "In which sport is the Super Bowl the championship game?",
+      "code": null,
+      "options": [
+        "Baseball",
+        "Basketball",
+        "American football",
+        "Ice hockey"
+      ],
+      "answer": 2,
+      "explanation": "It is one of the most-watched TV events in the US.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.057",
+      "topic": "Sport",
+      "difficulty": 1,
+      "prompt": "In which sport is the World Series the championship?",
+      "code": null,
+      "options": [
+        "Baseball",
+        "Golf",
+        "American football",
+        "Basketball"
+      ],
+      "answer": 0,
+      "explanation": "Major League Baseball's final is the World Series.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.058",
+      "topic": "Sport",
+      "difficulty": 1,
+      "prompt": "Which US league is the top level of professional basketball?",
+      "code": null,
+      "options": [
+        "The NFL",
+        "The NHL",
+        "The MLB",
+        "The NBA"
+      ],
+      "answer": 3,
+      "explanation": "It was founded in 1946.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.059",
+      "topic": "Sport",
+      "difficulty": 1,
+      "prompt": "In which sport do athletes perform on the beam, bars and floor?",
+      "code": null,
+      "options": [
+        "Figure skating",
+        "Gymnastics",
+        "Diving",
+        "Trampolining"
+      ],
+      "answer": 1,
+      "explanation": "Women's artistic gymnastics has four apparatus.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.060",
+      "topic": "Sport",
+      "difficulty": 1,
+      "prompt": "In which sport do competitors do the butterfly, backstroke and breaststroke?",
+      "code": null,
+      "options": [
+        "Rowing",
+        "Water polo",
+        "Swimming",
+        "Diving"
+      ],
+      "answer": 2,
+      "explanation": "Freestyle is the fourth main stroke.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.061",
+      "topic": "Sport",
+      "difficulty": 1,
+      "prompt": "Which swimming stroke is usually the fastest?",
+      "code": null,
+      "options": [
+        "Butterfly",
+        "Breaststroke",
+        "Backstroke",
+        "Front crawl (freestyle)"
+      ],
+      "answer": 3,
+      "explanation": "Most swimmers choose front crawl in freestyle races.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.062",
+      "topic": "Sport",
+      "difficulty": 1,
+      "prompt": "Which country is the home of sumo wrestling?",
+      "code": null,
+      "options": [
+        "Japan",
+        "China",
+        "Korea",
+        "Mongolia"
+      ],
+      "answer": 0,
+      "explanation": "The highest rank is yokozuna.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.063",
+      "topic": "Sport",
+      "difficulty": 1,
+      "prompt": "Which country is the home of taekwondo?",
+      "code": null,
+      "options": [
+        "China",
+        "Thailand",
+        "South Korea",
+        "Japan"
+      ],
+      "answer": 2,
+      "explanation": "It became an Olympic sport in 2000.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.064",
+      "topic": "Sport",
+      "difficulty": 1,
+      "prompt": "Which martial art and combat sport is Thailand known for?",
+      "code": null,
+      "options": [
+        "Capoeira",
+        "Karate",
+        "Kung fu",
+        "Muay Thai"
+      ],
+      "answer": 3,
+      "explanation": "It is called \"the art of eight limbs\".",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.065",
+      "topic": "Sport",
+      "difficulty": 1,
+      "prompt": "Which Brazilian martial art mixes fighting, dance and music?",
+      "code": null,
+      "options": [
+        "Jiu-jitsu",
+        "Capoeira",
+        "Samba",
+        "Muay Thai"
+      ],
+      "answer": 1,
+      "explanation": "It was developed by enslaved Africans in Brazil.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.066",
+      "topic": "Sport",
+      "difficulty": 1,
+      "prompt": "What are the five Olympic ring colours, besides the white background?",
+      "code": null,
+      "options": [
+        "Blue, yellow, black, green and red",
+        "Blue, orange, black, green and red",
+        "Purple, yellow, black, green and red",
+        "Blue, yellow, white, green and red"
+      ],
+      "answer": 0,
+      "explanation": "Every national flag contains at least one of the six colours.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.067",
+      "topic": "Sport",
+      "difficulty": 1,
+      "prompt": "What is lit at the opening ceremony of the Olympic Games?",
+      "code": null,
+      "options": [
+        "A bonfire of laurels",
+        "A lantern for each country",
+        "Fireworks only",
+        "The Olympic flame"
+      ],
+      "answer": 3,
+      "explanation": "The flame is lit in Olympia, Greece, and carried by relay.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.068",
+      "topic": "Sport",
+      "difficulty": 1,
+      "prompt": "How often is the FIFA World Cup held?",
+      "code": null,
+      "options": [
+        "Every 2 years",
+        "Every year",
+        "Every 4 years",
+        "Every 3 years"
+      ],
+      "answer": 2,
+      "explanation": "The first was in 1930.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.069",
+      "topic": "Sport",
+      "difficulty": 1,
+      "prompt": "Which club competition decides the best football club in Europe?",
+      "code": null,
+      "options": [
+        "The UEFA Champions League",
+        "The Copa del Rey",
+        "The Europa League",
+        "The Premier League"
+      ],
+      "answer": 0,
+      "explanation": "Real Madrid has won it more than any other club.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.070",
+      "topic": "Sport",
+      "difficulty": 1,
+      "prompt": "Which footballer is known as \"CR7\"?",
+      "code": null,
+      "options": [
+        "Ronaldinho",
+        "Cristiano Ronaldo",
+        "Neymar",
+        "Ronaldo Nazário"
+      ],
+      "answer": 1,
+      "explanation": "His initials plus his shirt number.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.071",
+      "topic": "Sport",
+      "difficulty": 1,
+      "prompt": "Which Argentine footballer won the World Cup in 2022 as captain?",
+      "code": null,
+      "options": [
+        "Sergio Agüero",
+        "Ángel Di María",
+        "Lionel Messi",
+        "Diego Maradona"
+      ],
+      "answer": 2,
+      "explanation": "Argentina beat France on penalties in the final.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.072",
+      "topic": "Sport",
+      "difficulty": 1,
+      "prompt": "Which Brazilian footballer won three World Cups and was known simply by one name?",
+      "code": null,
+      "options": [
+        "Zico",
+        "Pelé",
+        "Rivaldo",
+        "Kaká"
+      ],
+      "answer": 1,
+      "explanation": "He won in 1958, 1962 and 1970.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.073",
+      "topic": "Sport",
+      "difficulty": 1,
+      "prompt": "Which basketball star is known as \"King James\"?",
+      "code": null,
+      "options": [
+        "Stephen Curry",
+        "Michael Jordan",
+        "Kobe Bryant",
+        "LeBron James"
+      ],
+      "answer": 3,
+      "explanation": "He became the NBA's all-time leading scorer in 2023.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.074",
+      "topic": "Sport",
+      "difficulty": 1,
+      "prompt": "Which basketball player wore the number 23 for the Chicago Bulls and won six NBA titles?",
+      "code": null,
+      "options": [
+        "Michael Jordan",
+        "LeBron James",
+        "Scottie Pippen",
+        "Magic Johnson"
+      ],
+      "answer": 0,
+      "explanation": "He won them in two \"three-peats\" in the 1990s.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.075",
+      "topic": "Sport",
+      "difficulty": 1,
+      "prompt": "Which American swimmer has won the most Olympic gold medals?",
+      "code": null,
+      "options": [
+        "Ryan Lochte",
+        "Michael Phelps",
+        "Mark Spitz",
+        "Katie Ledecky"
+      ],
+      "answer": 1,
+      "explanation": "He won 23 Olympic golds.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.076",
+      "topic": "Sport",
+      "difficulty": 1,
+      "prompt": "Which Jamaican sprinter is nicknamed \"Lightning Bolt\"?",
+      "code": null,
+      "options": [
+        "Asafa Powell",
+        "Yohan Blake",
+        "Shelly-Ann Fraser-Pryce",
+        "Usain Bolt"
+      ],
+      "answer": 3,
+      "explanation": "He won eight Olympic golds.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.077",
+      "topic": "Sport",
+      "difficulty": 1,
+      "prompt": "Which American tennis player has won 23 Grand Slam singles titles?",
+      "code": null,
+      "options": [
+        "Chris Evert",
+        "Martina Navratilova",
+        "Serena Williams",
+        "Venus Williams"
+      ],
+      "answer": 2,
+      "explanation": "She won her last at the 2017 Australian Open while pregnant.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.078",
+      "topic": "Sport",
+      "difficulty": 1,
+      "prompt": "Which Swiss tennis player won 20 Grand Slam singles titles and eight Wimbledons?",
+      "code": null,
+      "options": [
+        "Roger Federer",
+        "Stan Wawrinka",
+        "Novak Djokovic",
+        "Rafael Nadal"
+      ],
+      "answer": 0,
+      "explanation": "He retired in 2022.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.079",
+      "topic": "Sport",
+      "difficulty": 1,
+      "prompt": "Which Spanish tennis player won the French Open a record 14 times?",
+      "code": null,
+      "options": [
+        "David Ferrer",
+        "Juan Carlos Ferrero",
+        "Carlos Alcaraz",
+        "Rafael Nadal"
+      ],
+      "answer": 3,
+      "explanation": "He was nicknamed the \"King of Clay\".",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.080",
+      "topic": "Sport",
+      "difficulty": 1,
+      "prompt": "Which American golfer, known by an animal nickname, has won 15 major championships?",
+      "code": null,
+      "options": [
+        "Tiger Woods",
+        "Arnold Palmer",
+        "Jack Nicklaus",
+        "Phil Mickelson"
+      ],
+      "answer": 0,
+      "explanation": "His real first name is Eldrick.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.081",
+      "topic": "Sport",
+      "difficulty": 1,
+      "prompt": "Which boxer called himself \"The Greatest\" and said he could \"float like a butterfly, sting like a bee\"?",
+      "code": null,
+      "options": [
+        "Joe Frazier",
+        "Muhammad Ali",
+        "Mike Tyson",
+        "George Foreman"
+      ],
+      "answer": 1,
+      "explanation": "He was born Cassius Clay.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.082",
+      "topic": "Sport",
+      "difficulty": 1,
+      "prompt": "What is the shape of a rugby ball?",
+      "code": null,
+      "options": [
+        "A sphere",
+        "A cylinder",
+        "An oval",
+        "A cube"
+      ],
+      "answer": 2,
+      "explanation": "Its shape makes it bounce unpredictably.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.083",
+      "topic": "Sport",
+      "difficulty": 1,
+      "prompt": "In which sport are the terms \"love\", \"ace\" and \"let\" used?",
+      "code": null,
+      "options": [
+        "Football",
+        "Cricket",
+        "Golf",
+        "Tennis"
+      ],
+      "answer": 3,
+      "explanation": "\"Love\" means a score of zero.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.084",
+      "topic": "Sport",
+      "difficulty": 1,
+      "prompt": "In athletics, how many laps of a standard track make 1,500 metres?",
+      "code": null,
+      "options": [
+        "4",
+        "5",
+        "3¾",
+        "3"
+      ],
+      "answer": 2,
+      "explanation": "One lap is 400 metres.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.085",
+      "topic": "Sport",
+      "difficulty": 1,
+      "prompt": "How long is one lap of a standard outdoor athletics track?",
+      "code": null,
+      "options": [
+        "1,000 metres",
+        "400 metres",
+        "200 metres",
+        "500 metres"
+      ],
+      "answer": 1,
+      "explanation": "It is measured in the inside lane.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.086",
+      "topic": "Sport",
+      "difficulty": 1,
+      "prompt": "In which athletics event do athletes throw a heavy metal ball?",
+      "code": null,
+      "options": [
+        "Shot put",
+        "Javelin",
+        "Hammer throw",
+        "Discus"
+      ],
+      "answer": 0,
+      "explanation": "The men's shot weighs 7.26 kg.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.087",
+      "topic": "Sport",
+      "difficulty": 1,
+      "prompt": "Which athletics event involves jumping over a bar with a long flexible pole?",
+      "code": null,
+      "options": [
+        "High jump",
+        "Triple jump",
+        "Pole vault",
+        "Long jump"
+      ],
+      "answer": 2,
+      "explanation": "Poles are usually made of fibreglass or carbon fibre.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.088",
+      "topic": "Sport",
+      "difficulty": 1,
+      "prompt": "Which athletics event is a hop, a step and a jump?",
+      "code": null,
+      "options": [
+        "The triple jump",
+        "The long jump",
+        "The high jump",
+        "The hurdles"
+      ],
+      "answer": 0,
+      "explanation": "It used to be called the hop, step and jump.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.089",
+      "topic": "Sport",
+      "difficulty": 1,
+      "prompt": "What is a relay race?",
+      "code": null,
+      "options": [
+        "A race on a bicycle",
+        "A race over hurdles",
+        "A race in water",
+        "A race where team members take turns, passing a baton"
+      ],
+      "answer": 3,
+      "explanation": "The 4 × 100 m and 4 × 400 m are the main relays.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.090",
+      "topic": "Sport",
+      "difficulty": 1,
+      "prompt": "Which event combines swimming, cycling and running?",
+      "code": null,
+      "options": [
+        "Decathlon",
+        "Triathlon",
+        "Biathlon",
+        "Pentathlon"
+      ],
+      "answer": 1,
+      "explanation": "It became an Olympic sport in 2000.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.091",
+      "topic": "Sport",
+      "difficulty": 1,
+      "prompt": "Which winter sport combines cross-country skiing and rifle shooting?",
+      "code": null,
+      "options": [
+        "Slalom",
+        "Ski jumping",
+        "Nordic combined",
+        "Biathlon"
+      ],
+      "answer": 3,
+      "explanation": "Athletes must slow their breathing before shooting.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.092",
+      "topic": "Sport",
+      "difficulty": 1,
+      "prompt": "Which winter sport involves racing down an icy track in a sled, lying feet first on your back?",
+      "code": null,
+      "options": [
+        "Skeleton",
+        "Bobsleigh",
+        "Luge",
+        "Curling"
+      ],
+      "answer": 2,
+      "explanation": "In skeleton, athletes go head first on their front.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.093",
+      "topic": "Sport",
+      "difficulty": 1,
+      "prompt": "Which winter sport involves zigzagging between gates on skis?",
+      "code": null,
+      "options": [
+        "Slalom",
+        "Snowboard cross",
+        "Biathlon",
+        "Ski jumping"
+      ],
+      "answer": 0,
+      "explanation": "Giant slalom has gates set further apart.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.094",
+      "topic": "Sport",
+      "difficulty": 1,
+      "prompt": "What is the Paralympics?",
+      "code": null,
+      "options": [
+        "A junior Olympics",
+        "A major multi-sport event for athletes with disabilities",
+        "A winter-only Olympics",
+        "An Olympics for retired athletes"
+      ],
+      "answer": 1,
+      "explanation": "It is held shortly after each Olympic Games.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.095",
+      "topic": "Sport",
+      "difficulty": 1,
+      "prompt": "Which country hosted the 2024 Summer Olympics, in Paris?",
+      "code": null,
+      "options": [
+        "Belgium",
+        "France",
+        "Canada",
+        "Switzerland"
+      ],
+      "answer": 1,
+      "explanation": "Paris also hosted in 1900 and 1924.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.096",
+      "topic": "Sport",
+      "difficulty": 1,
+      "prompt": "Which city will host the 2028 Summer Olympics?",
+      "code": null,
+      "options": [
+        "Los Angeles",
+        "Brisbane",
+        "Chicago",
+        "New York"
+      ],
+      "answer": 0,
+      "explanation": "It will be the city's third Olympics.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.097",
+      "topic": "Sport",
+      "difficulty": 1,
+      "prompt": "Which city hosted the 2012 Summer Olympics?",
+      "code": null,
+      "options": [
+        "Paris",
+        "Rio de Janeiro",
+        "Beijing",
+        "London"
+      ],
+      "answer": 3,
+      "explanation": "London is the first city to host three times: 1908, 1948 and 2012.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.098",
+      "topic": "Sport",
+      "difficulty": 1,
+      "prompt": "Which city hosted the 2008 Summer Olympics?",
+      "code": null,
+      "options": [
+        "Seoul",
+        "Shanghai",
+        "Beijing",
+        "Tokyo"
+      ],
+      "answer": 2,
+      "explanation": "It later hosted the 2022 Winter Olympics too.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.099",
+      "topic": "Sport",
+      "difficulty": 1,
+      "prompt": "Which city hosted the 2016 Summer Olympics, the first in South America?",
+      "code": null,
+      "options": [
+        "São Paulo",
+        "Rio de Janeiro",
+        "Buenos Aires",
+        "Santiago"
+      ],
+      "answer": 1,
+      "explanation": "The opening ceremony was held at the Maracanã stadium.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.100",
+      "topic": "Sport",
+      "difficulty": 1,
+      "prompt": "In Formula One, what does the pit crew do?",
+      "code": null,
+      "options": [
+        "Drive the safety car",
+        "Judge the winner",
+        "Wave the flags",
+        "Change tyres and fix the car during a race"
+      ],
+      "answer": 3,
+      "explanation": "A good tyre change takes about two seconds.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.101",
+      "topic": "Sport",
+      "difficulty": 1,
+      "prompt": "Which British driver has won seven Formula One world titles?",
+      "code": null,
+      "options": [
+        "Lewis Hamilton",
+        "Jenson Button",
+        "Nigel Mansell",
+        "Damon Hill"
+      ],
+      "answer": 0,
+      "explanation": "He shares the record with Michael Schumacher.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.102",
+      "topic": "Sport",
+      "difficulty": 1,
+      "prompt": "Which German driver won seven Formula One world titles, five of them with Ferrari?",
+      "code": null,
+      "options": [
+        "Sebastian Vettel",
+        "Nico Rosberg",
+        "Michael Schumacher",
+        "Niki Lauda"
+      ],
+      "answer": 2,
+      "explanation": "He won five in a row from 2000 to 2004.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.103",
+      "topic": "Sport",
+      "difficulty": 1,
+      "prompt": "Which famous US motor race is called \"the Indy 500\"?",
+      "code": null,
+      "options": [
+        "The Indianapolis 500",
+        "Le Mans",
+        "The Daytona 500",
+        "The Monaco Grand Prix"
+      ],
+      "answer": 0,
+      "explanation": "Winners traditionally drink a bottle of milk.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.104",
+      "topic": "Sport",
+      "difficulty": 1,
+      "prompt": "Which 24-hour car race is held in France each June?",
+      "code": null,
+      "options": [
+        "The Indy 500",
+        "The Dakar Rally",
+        "The Monaco Grand Prix",
+        "Le Mans"
+      ],
+      "answer": 3,
+      "explanation": "Drivers take turns to keep the car going day and night.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.105",
+      "topic": "Sport",
+      "difficulty": 1,
+      "prompt": "In which sport is the Grand National a famous race?",
+      "code": null,
+      "options": [
+        "Cycling",
+        "Motor racing",
+        "Horse racing",
+        "Sailing"
+      ],
+      "answer": 2,
+      "explanation": "It is a steeplechase held at Aintree near Liverpool.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.106",
+      "topic": "Sport",
+      "difficulty": 1,
+      "prompt": "What is a steeplechase in horse racing?",
+      "code": null,
+      "options": [
+        "A flat race on grass",
+        "A race with fences and ditches to jump",
+        "A relay race",
+        "A race around a church"
+      ],
+      "answer": 1,
+      "explanation": "Athletics also has a 3,000 m steeplechase with barriers and a water jump.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.107",
+      "topic": "Sport",
+      "difficulty": 1,
+      "prompt": "In basketball, how many points is a shot from beyond the arc worth?",
+      "code": null,
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "answer": 2,
+      "explanation": "The three-point line was added to the NBA in 1979.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.108",
+      "topic": "Sport",
+      "difficulty": 1,
+      "prompt": "In which sport can you score with a spike or a block?",
+      "code": null,
+      "options": [
+        "Volleyball",
+        "Football",
+        "Squash",
+        "Tennis"
+      ],
+      "answer": 0,
+      "explanation": "A spike is a hard downward hit over the net.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.109",
+      "topic": "Sport",
+      "difficulty": 1,
+      "prompt": "In which sport is a \"scrum\" used to restart play?",
+      "code": null,
+      "options": [
+        "Basketball",
+        "Rugby",
+        "Football",
+        "Hockey"
+      ],
+      "answer": 1,
+      "explanation": "The forwards from each team pack down together.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.110",
+      "topic": "Sport",
+      "difficulty": 1,
+      "prompt": "Which team sport is played in water with a ball and goals?",
+      "code": null,
+      "options": [
+        "Diving",
+        "Synchronised swimming",
+        "Canoe polo",
+        "Water polo"
+      ],
+      "answer": 3,
+      "explanation": "Players may not touch the bottom of the pool.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.111",
+      "topic": "Sport",
+      "difficulty": 1,
+      "prompt": "What do you call a score of zero in tennis?",
+      "code": null,
+      "options": [
+        "Duck",
+        "Nil",
+        "Love",
+        "Zip"
+      ],
+      "answer": 2,
+      "explanation": "One theory links it to the French \"l'œuf\", meaning egg.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.112",
+      "topic": "Sport",
+      "difficulty": 1,
+      "prompt": "In cricket, what is a score of zero by a batter called?",
+      "code": null,
+      "options": [
+        "A duck",
+        "Love",
+        "Nil",
+        "A blank"
+      ],
+      "answer": 0,
+      "explanation": "Out first ball for zero is a \"golden duck\".",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.113",
+      "topic": "Sport",
+      "difficulty": 1,
+      "prompt": "What does a referee blow to stop play in football?",
+      "code": null,
+      "options": [
+        "A horn",
+        "A whistle",
+        "A bell",
+        "A siren"
+      ],
+      "answer": 1,
+      "explanation": "Referees began using whistles in the 1870s.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.114",
+      "topic": "Sport",
+      "difficulty": 1,
+      "prompt": "In skateboarding, what is a jump where the board seems to stick to your feet?",
+      "code": null,
+      "options": [
+        "A kickflip",
+        "A manual",
+        "A grind",
+        "An ollie"
+      ],
+      "answer": 3,
+      "explanation": "It was invented by Alan \"Ollie\" Gelfand in the 1970s.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.115",
+      "topic": "Sport",
+      "difficulty": 1,
+      "prompt": "Which board sport first appeared at the Olympics in Tokyo 2020, alongside skateboarding?",
+      "code": null,
+      "options": [
+        "Surfing",
+        "Snowboarding",
+        "Wakeboarding",
+        "Windsurfing"
+      ],
+      "answer": 0,
+      "explanation": "The surfing events were held on a beach in Chiba.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.116",
+      "topic": "Sport",
+      "difficulty": 2,
+      "prompt": "In which sport are the Ashes contested between England and Australia?",
+      "code": null,
+      "options": [
+        "Golf",
+        "Cricket",
+        "Tennis",
+        "Rugby"
+      ],
+      "answer": 1,
+      "explanation": "The tiny urn is said to hold the ashes of a burnt bail.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.117",
+      "topic": "Sport",
+      "difficulty": 2,
+      "prompt": "In cricket, what does LBW stand for?",
+      "code": null,
+      "options": [
+        "Long ball wide",
+        "Late batting warning",
+        "Leg before wicket",
+        "Left behind wicket"
+      ],
+      "answer": 2,
+      "explanation": "A batter is out if their leg blocks a ball that would have hit the stumps.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.118",
+      "topic": "Sport",
+      "difficulty": 2,
+      "prompt": "How many stumps make up a cricket wicket?",
+      "code": null,
+      "options": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "answer": 1,
+      "explanation": "Two bails rest on top of the stumps.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.119",
+      "topic": "Sport",
+      "difficulty": 2,
+      "prompt": "Which shortest format of professional cricket has 20 overs per side?",
+      "code": null,
+      "options": [
+        "Test cricket",
+        "One Day International",
+        "The Hundred",
+        "Twenty20 (T20)"
+      ],
+      "answer": 3,
+      "explanation": "A T20 match lasts about three hours.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.120",
+      "topic": "Sport",
+      "difficulty": 2,
+      "prompt": "How many days can a Test cricket match last?",
+      "code": null,
+      "options": [
+        "3",
+        "4",
+        "5",
+        "7"
+      ],
+      "answer": 2,
+      "explanation": "Many Tests still end in a draw after five days.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.121",
+      "topic": "Sport",
+      "difficulty": 2,
+      "prompt": "Which Indian cricketer became the first to score 100 international centuries?",
+      "code": null,
+      "options": [
+        "Rahul Dravid",
+        "Virat Kohli",
+        "Sunil Gavaskar",
+        "Sachin Tendulkar"
+      ],
+      "answer": 3,
+      "explanation": "He reached the milestone in 2012.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.122",
+      "topic": "Sport",
+      "difficulty": 2,
+      "prompt": "Which Australian batter finished his Test career with an average of 99.94?",
+      "code": null,
+      "options": [
+        "Don Bradman",
+        "Steve Waugh",
+        "Allan Border",
+        "Ricky Ponting"
+      ],
+      "answer": 0,
+      "explanation": "He needed only four runs in his last innings to average 100.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.123",
+      "topic": "Sport",
+      "difficulty": 2,
+      "prompt": "Which West Indian batter scored the first 400 in a Test innings?",
+      "code": null,
+      "options": [
+        "Garfield Sobers",
+        "Viv Richards",
+        "Brian Lara",
+        "Chris Gayle"
+      ],
+      "answer": 2,
+      "explanation": "He scored 400 not out against England in 2004.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.124",
+      "topic": "Sport",
+      "difficulty": 2,
+      "prompt": "How many points is a penalty kick or drop goal worth in rugby union?",
+      "code": null,
+      "options": [
+        "2",
+        "3",
+        "5",
+        "7"
+      ],
+      "answer": 1,
+      "explanation": "A conversion after a try is worth two.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.125",
+      "topic": "Sport",
+      "difficulty": 2,
+      "prompt": "Which country's rugby team performs the haka before matches?",
+      "code": null,
+      "options": [
+        "Australia",
+        "Samoa",
+        "Fiji",
+        "New Zealand"
+      ],
+      "answer": 3,
+      "explanation": "Fiji, Samoa and Tonga also perform war dances.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.126",
+      "topic": "Sport",
+      "difficulty": 2,
+      "prompt": "What is the name of the annual rugby tournament between England, France, Ireland, Italy, Scotland and Wales?",
+      "code": null,
+      "options": [
+        "The Six Nations",
+        "The Home Nations Cup",
+        "The Heineken Cup",
+        "The Rugby Championship"
+      ],
+      "answer": 0,
+      "explanation": "Italy joined in 2000, turning the Five Nations into six.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.127",
+      "topic": "Sport",
+      "difficulty": 2,
+      "prompt": "In American football, how many points is a field goal worth?",
+      "code": null,
+      "options": [
+        "1",
+        "2",
+        "3",
+        "6"
+      ],
+      "answer": 2,
+      "explanation": "A kick after a touchdown is worth one point.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.128",
+      "topic": "Sport",
+      "difficulty": 2,
+      "prompt": "How many players does each side have on the field in American football?",
+      "code": null,
+      "options": [
+        "9",
+        "11",
+        "12",
+        "15"
+      ],
+      "answer": 1,
+      "explanation": "Teams use separate offensive and defensive units.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.129",
+      "topic": "Sport",
+      "difficulty": 2,
+      "prompt": "In baseball, how many strikes make an out?",
+      "code": null,
+      "options": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "answer": 1,
+      "explanation": "Four balls give the batter a walk to first base.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.130",
+      "topic": "Sport",
+      "difficulty": 2,
+      "prompt": "In baseball, how many innings are in a standard game?",
+      "code": null,
+      "options": [
+        "6",
+        "7",
+        "9",
+        "12"
+      ],
+      "answer": 2,
+      "explanation": "Extra innings are played if the score is tied.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.131",
+      "topic": "Sport",
+      "difficulty": 2,
+      "prompt": "Which baseball player broke Major League Baseball's colour line in 1947?",
+      "code": null,
+      "options": [
+        "Babe Ruth",
+        "Willie Mays",
+        "Hank Aaron",
+        "Jackie Robinson"
+      ],
+      "answer": 3,
+      "explanation": "Every MLB player wears his number 42 on Jackie Robinson Day.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.132",
+      "topic": "Sport",
+      "difficulty": 2,
+      "prompt": "How high is a standard basketball hoop?",
+      "code": null,
+      "options": [
+        "10 feet (3.05 m)",
+        "12 feet (3.66 m)",
+        "8 feet (2.44 m)",
+        "9 feet (2.74 m)"
+      ],
+      "answer": 0,
+      "explanation": "The rim is 18 inches across.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.133",
+      "topic": "Sport",
+      "difficulty": 2,
+      "prompt": "Who invented basketball, in 1891?",
+      "code": null,
+      "options": [
+        "James Naismith",
+        "William Morgan",
+        "Abner Doubleday",
+        "Walter Camp"
+      ],
+      "answer": 0,
+      "explanation": "He nailed peach baskets to a gym balcony.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.134",
+      "topic": "Sport",
+      "difficulty": 2,
+      "prompt": "Which sport was invented by William Morgan in 1895 as a gentler game than basketball?",
+      "code": null,
+      "options": [
+        "Handball",
+        "Badminton",
+        "Netball",
+        "Volleyball"
+      ],
+      "answer": 3,
+      "explanation": "He first called it mintonette.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.135",
+      "topic": "Sport",
+      "difficulty": 2,
+      "prompt": "In which sport is the Davis Cup contested?",
+      "code": null,
+      "options": [
+        "Golf",
+        "Tennis",
+        "Cycling",
+        "Sailing"
+      ],
+      "answer": 1,
+      "explanation": "It is a team competition between nations.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.136",
+      "topic": "Sport",
+      "difficulty": 2,
+      "prompt": "In which sport is the America's Cup contested?",
+      "code": null,
+      "options": [
+        "Golf",
+        "Polo",
+        "Sailing",
+        "Rowing"
+      ],
+      "answer": 2,
+      "explanation": "It is the oldest trophy in international sport, first raced in 1851.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.137",
+      "topic": "Sport",
+      "difficulty": 2,
+      "prompt": "Which four tournaments are tennis's Grand Slams?",
+      "code": null,
+      "options": [
+        "Australian Open, French Open, Wimbledon, US Open",
+        "Wimbledon, US Open, Davis Cup, Italian Open",
+        "Australian Open, Wimbledon, Indian Wells, US Open",
+        "French Open, Wimbledon, Miami Open, US Open"
+      ],
+      "answer": 0,
+      "explanation": "The season starts in Melbourne in January.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.138",
+      "topic": "Sport",
+      "difficulty": 2,
+      "prompt": "On which surface is the French Open played?",
+      "code": null,
+      "options": [
+        "Carpet",
+        "Grass",
+        "Hard court",
+        "Clay"
+      ],
+      "answer": 3,
+      "explanation": "Its stadium, Roland Garros, is named after a First World War pilot.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.139",
+      "topic": "Sport",
+      "difficulty": 2,
+      "prompt": "In tennis, what is a tiebreak used for?",
+      "code": null,
+      "options": [
+        "To end a rain delay",
+        "To replay a disputed point",
+        "To decide who serves first",
+        "To decide a set tied at six games all"
+      ],
+      "answer": 3,
+      "explanation": "Wimbledon introduced a final-set tiebreak at 12–12 in 2019, then 6–6 in 2022.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.140",
+      "topic": "Sport",
+      "difficulty": 2,
+      "prompt": "Which tennis player has won the most men's Grand Slam singles titles?",
+      "code": null,
+      "options": [
+        "Novak Djokovic",
+        "Roger Federer",
+        "Pete Sampras",
+        "Rafael Nadal"
+      ],
+      "answer": 0,
+      "explanation": "He passed Nadal's tally of 22 in 2023.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.141",
+      "topic": "Sport",
+      "difficulty": 2,
+      "prompt": "Which golf tournament awards a green jacket to the winner?",
+      "code": null,
+      "options": [
+        "The Open Championship",
+        "The Masters",
+        "The PGA Championship",
+        "The US Open"
+      ],
+      "answer": 1,
+      "explanation": "It is played every April at Augusta, Georgia.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.142",
+      "topic": "Sport",
+      "difficulty": 2,
+      "prompt": "Which golfer won a record 18 major championships?",
+      "code": null,
+      "options": [
+        "Tiger Woods",
+        "Arnold Palmer",
+        "Jack Nicklaus",
+        "Gary Player"
+      ],
+      "answer": 2,
+      "explanation": "He was nicknamed the Golden Bear.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.143",
+      "topic": "Sport",
+      "difficulty": 2,
+      "prompt": "In golf, what is a score of two under par on a hole called?",
+      "code": null,
+      "options": [
+        "A bogey",
+        "A birdie",
+        "An albatross",
+        "An eagle"
+      ],
+      "answer": 3,
+      "explanation": "Three under par is an albatross.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.144",
+      "topic": "Sport",
+      "difficulty": 2,
+      "prompt": "What is the oldest of golf's four men's majors?",
+      "code": null,
+      "options": [
+        "The PGA Championship",
+        "The Open Championship",
+        "The US Open",
+        "The Masters"
+      ],
+      "answer": 1,
+      "explanation": "It was first played in 1860 at Prestwick, Scotland.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.145",
+      "topic": "Sport",
+      "difficulty": 2,
+      "prompt": "In which Scottish town is the famous Old Course, the \"home of golf\"?",
+      "code": null,
+      "options": [
+        "Glasgow",
+        "Carnoustie",
+        "St Andrews",
+        "Edinburgh"
+      ],
+      "answer": 2,
+      "explanation": "Golf has been played there since the 15th century.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.146",
+      "topic": "Sport",
+      "difficulty": 2,
+      "prompt": "In snooker, how many red balls are on the table at the start?",
+      "code": null,
+      "options": [
+        "10",
+        "12",
+        "15",
+        "21"
+      ],
+      "answer": 2,
+      "explanation": "The reds are arranged in a triangle.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.147",
+      "topic": "Sport",
+      "difficulty": 2,
+      "prompt": "In darts, what is the bullseye's inner red circle worth?",
+      "code": null,
+      "options": [
+        "25",
+        "50",
+        "60",
+        "100"
+      ],
+      "answer": 1,
+      "explanation": "The outer green ring is worth 25.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.148",
+      "topic": "Sport",
+      "difficulty": 2,
+      "prompt": "Which boxer was the youngest heavyweight champion in history, at 20?",
+      "code": null,
+      "options": [
+        "Mike Tyson",
+        "Floyd Patterson",
+        "Joe Louis",
+        "Muhammad Ali"
+      ],
+      "answer": 0,
+      "explanation": "He won the WBC title in 1986.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.149",
+      "topic": "Sport",
+      "difficulty": 2,
+      "prompt": "Which 1974 heavyweight fight in Zaire was called \"The Rumble in the Jungle\"?",
+      "code": null,
+      "options": [
+        "Muhammad Ali vs Joe Frazier",
+        "Mike Tyson vs Evander Holyfield",
+        "Joe Louis vs Max Schmeling",
+        "Muhammad Ali vs George Foreman"
+      ],
+      "answer": 3,
+      "explanation": "Ali used a \"rope-a-dope\" tactic to tire Foreman.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.150",
+      "topic": "Sport",
+      "difficulty": 2,
+      "prompt": "Which martial art's name means \"the gentle way\"?",
+      "code": null,
+      "options": [
+        "Judo",
+        "Karate",
+        "Kung fu",
+        "Aikido"
+      ],
+      "answer": 0,
+      "explanation": "Jigoro Kano founded it in 1882.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.151",
+      "topic": "Sport",
+      "difficulty": 2,
+      "prompt": "In judo and karate, what colour belt shows the highest common rank?",
+      "code": null,
+      "options": [
+        "Brown",
+        "Red",
+        "Black",
+        "Purple"
+      ],
+      "answer": 2,
+      "explanation": "Beginners usually wear white.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.152",
+      "topic": "Sport",
+      "difficulty": 2,
+      "prompt": "What is the length of a marathon in miles, approximately?",
+      "code": null,
+      "options": [
+        "26.2 miles",
+        "30 miles",
+        "24 miles",
+        "13.1 miles"
+      ],
+      "answer": 0,
+      "explanation": "A half marathon is 13.1 miles.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.153",
+      "topic": "Sport",
+      "difficulty": 2,
+      "prompt": "What is the name of the race that is half the length of a marathon?",
+      "code": null,
+      "options": [
+        "A fun run",
+        "An ultramarathon",
+        "A 10K",
+        "A half marathon"
+      ],
+      "answer": 3,
+      "explanation": "It is 21.1 km long.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.154",
+      "topic": "Sport",
+      "difficulty": 2,
+      "prompt": "Which British runner was the first to run a mile in under four minutes, in 1954?",
+      "code": null,
+      "options": [
+        "Steve Ovett",
+        "Roger Bannister",
+        "Sebastian Coe",
+        "Mo Farah"
+      ],
+      "answer": 1,
+      "explanation": "He ran 3 minutes 59.4 seconds in Oxford.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.155",
+      "topic": "Sport",
+      "difficulty": 2,
+      "prompt": "Which British runner won both the 5,000 m and 10,000 m at the 2012 and 2016 Olympics?",
+      "code": null,
+      "options": [
+        "Paula Radcliffe",
+        "Sebastian Coe",
+        "Mo Farah",
+        "Jonny Peacock"
+      ],
+      "answer": 2,
+      "explanation": "He was born in Somalia.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.156",
+      "topic": "Sport",
+      "difficulty": 2,
+      "prompt": "Which American athlete won four gold medals at the 1936 Berlin Olympics?",
+      "code": null,
+      "options": [
+        "Carl Lewis",
+        "Jesse Owens",
+        "Jim Thorpe",
+        "Ralph Metcalfe"
+      ],
+      "answer": 1,
+      "explanation": "His wins upset Hitler's propaganda about racial superiority.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.157",
+      "topic": "Sport",
+      "difficulty": 2,
+      "prompt": "Which American athlete won nine Olympic golds in sprinting and the long jump between 1984 and 1996?",
+      "code": null,
+      "options": [
+        "Carl Lewis",
+        "Michael Johnson",
+        "Jesse Owens",
+        "Maurice Greene"
+      ],
+      "answer": 0,
+      "explanation": "He won the long jump at four Olympics in a row.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.158",
+      "topic": "Sport",
+      "difficulty": 2,
+      "prompt": "Which athletics event has ten events over two days for men?",
+      "code": null,
+      "options": [
+        "The pentathlon",
+        "The triathlon",
+        "The heptathlon",
+        "The decathlon"
+      ],
+      "answer": 3,
+      "explanation": "Women usually compete in the seven-event heptathlon.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.159",
+      "topic": "Sport",
+      "difficulty": 2,
+      "prompt": "How many events are in the women's heptathlon?",
+      "code": null,
+      "options": [
+        "5",
+        "6",
+        "7",
+        "10"
+      ],
+      "answer": 2,
+      "explanation": "It includes the 200 m, javelin and high jump.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.160",
+      "topic": "Sport",
+      "difficulty": 2,
+      "prompt": "In which Olympic sport would you see a pommel horse?",
+      "code": null,
+      "options": [
+        "Modern pentathlon",
+        "Gymnastics",
+        "Equestrian",
+        "Weightlifting"
+      ],
+      "answer": 1,
+      "explanation": "It is one of six men's apparatus.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.161",
+      "topic": "Sport",
+      "difficulty": 2,
+      "prompt": "Which Romanian gymnast scored the first perfect 10 at the Olympics, in 1976?",
+      "code": null,
+      "options": [
+        "Nadia Comăneci",
+        "Mary Lou Retton",
+        "Simone Biles",
+        "Olga Korbut"
+      ],
+      "answer": 0,
+      "explanation": "The scoreboard could only show it as 1.00.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.162",
+      "topic": "Sport",
+      "difficulty": 2,
+      "prompt": "Which American gymnast has won the most world championship medals?",
+      "code": null,
+      "options": [
+        "Gabby Douglas",
+        "Aly Raisman",
+        "Shannon Miller",
+        "Simone Biles"
+      ],
+      "answer": 3,
+      "explanation": "Several difficult moves are named after her.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.163",
+      "topic": "Sport",
+      "difficulty": 2,
+      "prompt": "Which American swimmer won seven gold medals at the 1972 Munich Olympics?",
+      "code": null,
+      "options": [
+        "Johnny Weissmuller",
+        "Michael Phelps",
+        "Matt Biondi",
+        "Mark Spitz"
+      ],
+      "answer": 3,
+      "explanation": "His record of seven at one Games stood until 2008.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.164",
+      "topic": "Sport",
+      "difficulty": 2,
+      "prompt": "At which Olympics did Michael Phelps win a record eight gold medals?",
+      "code": null,
+      "options": [
+        "Beijing 2008",
+        "Rio 2016",
+        "Athens 2004",
+        "London 2012"
+      ],
+      "answer": 0,
+      "explanation": "He broke Mark Spitz's 1972 record of seven.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.165",
+      "topic": "Sport",
+      "difficulty": 2,
+      "prompt": "In which sport did Jamaica's team famously compete at the 1988 Winter Olympics?",
+      "code": null,
+      "options": [
+        "Ice hockey",
+        "Luge",
+        "Bobsleigh",
+        "Ski jumping"
+      ],
+      "answer": 2,
+      "explanation": "Their story inspired the film Cool Runnings.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.166",
+      "topic": "Sport",
+      "difficulty": 2,
+      "prompt": "Which country has won the most Winter Olympic medals?",
+      "code": null,
+      "options": [
+        "The United States",
+        "Norway",
+        "Canada",
+        "Germany"
+      ],
+      "answer": 1,
+      "explanation": "Cross-country skiing has brought many of them.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.167",
+      "topic": "Sport",
+      "difficulty": 2,
+      "prompt": "Which country has won the most Summer Olympic medals?",
+      "code": null,
+      "options": [
+        "China",
+        "The United States",
+        "The Soviet Union",
+        "Great Britain"
+      ],
+      "answer": 1,
+      "explanation": "It has won over 2,500 medals.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.168",
+      "topic": "Sport",
+      "difficulty": 2,
+      "prompt": "Who founded the modern Olympic Games?",
+      "code": null,
+      "options": [
+        "Avery Brundage",
+        "Juan Antonio Samaranch",
+        "Pierre de Coubertin",
+        "Jacques Rogge"
+      ],
+      "answer": 2,
+      "explanation": "He founded the International Olympic Committee in 1894.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.169",
+      "topic": "Sport",
+      "difficulty": 2,
+      "prompt": "What is the Olympic motto, updated in 2021?",
+      "code": null,
+      "options": [
+        "Citius, Gloria, Pax",
+        "Peace, Unity, Glory",
+        "One World, One Dream",
+        "Faster, Higher, Stronger – Together"
+      ],
+      "answer": 3,
+      "explanation": "The Latin original is \"Citius, Altius, Fortius\".",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.170",
+      "topic": "Sport",
+      "difficulty": 2,
+      "prompt": "Which city was the first in Asia to host the Summer Olympics, in 1964?",
+      "code": null,
+      "options": [
+        "Tokyo",
+        "Seoul",
+        "Beijing",
+        "Bangkok"
+      ],
+      "answer": 0,
+      "explanation": "Tokyo hosted again in 2021.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.171",
+      "topic": "Sport",
+      "difficulty": 2,
+      "prompt": "Why were the Tokyo 2020 Olympics held in 2021?",
+      "code": null,
+      "options": [
+        "The COVID-19 pandemic",
+        "A stadium fire",
+        "A boycott",
+        "An earthquake"
+      ],
+      "answer": 0,
+      "explanation": "It was the first Olympics postponed rather than cancelled.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.172",
+      "topic": "Sport",
+      "difficulty": 2,
+      "prompt": "Which country hosted the 2014 FIFA World Cup?",
+      "code": null,
+      "options": [
+        "Russia",
+        "Brazil",
+        "Argentina",
+        "Germany"
+      ],
+      "answer": 1,
+      "explanation": "Germany beat Argentina 1–0 in the final.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.173",
+      "topic": "Sport",
+      "difficulty": 2,
+      "prompt": "Which country won the 2014 FIFA World Cup, beating Brazil 7–1 in the semi-final?",
+      "code": null,
+      "options": [
+        "Argentina",
+        "Spain",
+        "Netherlands",
+        "Germany"
+      ],
+      "answer": 3,
+      "explanation": "Mario Götze scored the winner in the final.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.174",
+      "topic": "Sport",
+      "difficulty": 2,
+      "prompt": "Which country won the 2018 FIFA World Cup in Russia?",
+      "code": null,
+      "options": [
+        "Croatia",
+        "England",
+        "France",
+        "Belgium"
+      ],
+      "answer": 2,
+      "explanation": "Kylian Mbappé scored in the final at age 19.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.175",
+      "topic": "Sport",
+      "difficulty": 2,
+      "prompt": "Which country won the 2010 FIFA World Cup?",
+      "code": null,
+      "options": [
+        "Germany",
+        "Netherlands",
+        "Spain",
+        "Brazil"
+      ],
+      "answer": 2,
+      "explanation": "Andrés Iniesta scored the winner in extra time.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.176",
+      "topic": "Sport",
+      "difficulty": 2,
+      "prompt": "Which country hosted the 2022 FIFA World Cup, the first in the Middle East?",
+      "code": null,
+      "options": [
+        "Qatar",
+        "Bahrain",
+        "Saudi Arabia",
+        "The United Arab Emirates"
+      ],
+      "answer": 0,
+      "explanation": "It was held in November and December to avoid summer heat.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.177",
+      "topic": "Sport",
+      "difficulty": 2,
+      "prompt": "Which country won the first Women's World Cup, in 1991?",
+      "code": null,
+      "options": [
+        "Norway",
+        "Germany",
+        "China",
+        "The United States"
+      ],
+      "answer": 3,
+      "explanation": "The US has won the tournament four times.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.178",
+      "topic": "Sport",
+      "difficulty": 2,
+      "prompt": "Which country won the 2023 FIFA Women's World Cup?",
+      "code": null,
+      "options": [
+        "The United States",
+        "Spain",
+        "England",
+        "Sweden"
+      ],
+      "answer": 1,
+      "explanation": "It was co-hosted by Australia and New Zealand.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.179",
+      "topic": "Sport",
+      "difficulty": 2,
+      "prompt": "Which Spanish club plays at the Santiago Bernabéu stadium?",
+      "code": null,
+      "options": [
+        "Barcelona",
+        "Real Madrid",
+        "Atlético Madrid",
+        "Sevilla"
+      ],
+      "answer": 1,
+      "explanation": "It is named after a former club president.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.180",
+      "topic": "Sport",
+      "difficulty": 2,
+      "prompt": "Which Spanish club plays at Camp Nou?",
+      "code": null,
+      "options": [
+        "Espanyol",
+        "Real Madrid",
+        "Valencia",
+        "FC Barcelona"
+      ],
+      "answer": 3,
+      "explanation": "It is the largest stadium in Europe.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.181",
+      "topic": "Sport",
+      "difficulty": 2,
+      "prompt": "Which Italian club is known as the Old Lady (La Vecchia Signora)?",
+      "code": null,
+      "options": [
+        "Inter Milan",
+        "Roma",
+        "Juventus",
+        "AC Milan"
+      ],
+      "answer": 2,
+      "explanation": "It is based in Turin.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.182",
+      "topic": "Sport",
+      "difficulty": 2,
+      "prompt": "Which German club has won the most Bundesliga titles?",
+      "code": null,
+      "options": [
+        "Bayern Munich",
+        "Hamburg",
+        "Schalke",
+        "Borussia Dortmund"
+      ],
+      "answer": 0,
+      "explanation": "It won 11 in a row from 2013 to 2023.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.183",
+      "topic": "Sport",
+      "difficulty": 2,
+      "prompt": "Which famous Brazilian football stadium hosted World Cup finals in 1950 and 2014?",
+      "code": null,
+      "options": [
+        "The Mineirão",
+        "The Morumbi",
+        "The Pacaembu",
+        "The Maracanã"
+      ],
+      "answer": 3,
+      "explanation": "It is in Rio de Janeiro.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.184",
+      "topic": "Sport",
+      "difficulty": 2,
+      "prompt": "In football, what is the offside rule meant to stop?",
+      "code": null,
+      "options": [
+        "Time-wasting",
+        "Attackers waiting behind the defence for the ball",
+        "Rough tackles",
+        "Players kicking the ball out"
+      ],
+      "answer": 1,
+      "explanation": "A player is offside if nearer the goal line than the second-last defender when the ball is played.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.185",
+      "topic": "Sport",
+      "difficulty": 2,
+      "prompt": "What does VAR stand for in football?",
+      "code": null,
+      "options": [
+        "Video angle recorder",
+        "Virtual action replay",
+        "Video assistant referee",
+        "Verified attack review"
+      ],
+      "answer": 2,
+      "explanation": "It was first used at a World Cup in 2018.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.186",
+      "topic": "Sport",
+      "difficulty": 2,
+      "prompt": "Who scored the \"Hand of God\" goal at the 1986 World Cup?",
+      "code": null,
+      "options": [
+        "Diego Maradona",
+        "Pelé",
+        "Lionel Messi",
+        "Mario Kempes"
+      ],
+      "answer": 0,
+      "explanation": "He scored a brilliant solo goal minutes later in the same game.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.187",
+      "topic": "Sport",
+      "difficulty": 2,
+      "prompt": "Which famous cycling race finishes on the Champs-Élysées in Paris?",
+      "code": null,
+      "options": [
+        "The Giro d'Italia",
+        "The Vuelta a España",
+        "The Tour de France",
+        "Paris–Roubaix"
+      ],
+      "answer": 2,
+      "explanation": "It was first held in 1903.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.188",
+      "topic": "Sport",
+      "difficulty": 2,
+      "prompt": "What colour is the leader's jersey in the Giro d'Italia?",
+      "code": null,
+      "options": [
+        "Yellow",
+        "Pink",
+        "Green",
+        "Red"
+      ],
+      "answer": 1,
+      "explanation": "The maglia rosa matches the pink pages of the sponsoring newspaper.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.189",
+      "topic": "Sport",
+      "difficulty": 2,
+      "prompt": "Which Belgian cyclist won the Tour de France five times and was called \"The Cannibal\"?",
+      "code": null,
+      "options": [
+        "Bernard Hinault",
+        "Jacques Anquetil",
+        "Miguel Induráin",
+        "Eddy Merckx"
+      ],
+      "answer": 3,
+      "explanation": "He won 525 professional races.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.190",
+      "topic": "Sport",
+      "difficulty": 2,
+      "prompt": "In which sport is the Stanley Cup the championship trophy?",
+      "code": null,
+      "options": [
+        "Ice hockey",
+        "Lacrosse",
+        "Baseball",
+        "American football"
+      ],
+      "answer": 0,
+      "explanation": "Each winning player gets a day with the trophy.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.191",
+      "topic": "Sport",
+      "difficulty": 2,
+      "prompt": "Which Canadian ice hockey player was nicknamed \"The Great One\"?",
+      "code": null,
+      "options": [
+        "Wayne Gretzky",
+        "Sidney Crosby",
+        "Gordie Howe",
+        "Mario Lemieux"
+      ],
+      "answer": 0,
+      "explanation": "The NHL retired his number 99 for every team.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.192",
+      "topic": "Sport",
+      "difficulty": 2,
+      "prompt": "What is Canada's official national summer sport?",
+      "code": null,
+      "options": [
+        "Ice hockey",
+        "Baseball",
+        "Lacrosse",
+        "Curling"
+      ],
+      "answer": 2,
+      "explanation": "Ice hockey is the national winter sport.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.193",
+      "topic": "Sport",
+      "difficulty": 2,
+      "prompt": "Which Irish sport is played with a stick called a hurley?",
+      "code": null,
+      "options": [
+        "Shinty",
+        "Hurling",
+        "Gaelic football",
+        "Camogie"
+      ],
+      "answer": 1,
+      "explanation": "Women play a version called camogie.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.194",
+      "topic": "Sport",
+      "difficulty": 2,
+      "prompt": "Which ball sport, popular in Australia, is played on an oval field with tall posts?",
+      "code": null,
+      "options": [
+        "Gaelic football",
+        "Rugby league",
+        "Cricket",
+        "Australian rules football"
+      ],
+      "answer": 3,
+      "explanation": "Its grand final is held at the Melbourne Cricket Ground.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.195",
+      "topic": "Sport",
+      "difficulty": 2,
+      "prompt": "Which horse race is known as \"the race that stops a nation\"?",
+      "code": null,
+      "options": [
+        "The Grand National",
+        "The Kentucky Derby",
+        "The Epsom Derby",
+        "The Melbourne Cup"
+      ],
+      "answer": 3,
+      "explanation": "It is run on the first Tuesday in November.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.196",
+      "topic": "Sport",
+      "difficulty": 2,
+      "prompt": "Which race is the first leg of horse racing's US Triple Crown?",
+      "code": null,
+      "options": [
+        "The Kentucky Derby",
+        "The Breeders' Cup",
+        "The Belmont Stakes",
+        "The Preakness Stakes"
+      ],
+      "answer": 0,
+      "explanation": "It is run at Churchill Downs in Louisville.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.197",
+      "topic": "Sport",
+      "difficulty": 2,
+      "prompt": "Which annual boat race on the Thames is between two universities?",
+      "code": null,
+      "options": [
+        "Harvard and Yale",
+        "Oxford and Cambridge",
+        "Durham and York",
+        "Edinburgh and St Andrews"
+      ],
+      "answer": 1,
+      "explanation": "It was first held in 1829.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.198",
+      "topic": "Sport",
+      "difficulty": 2,
+      "prompt": "In rowing, what is the person who steers the boat and directs the crew called?",
+      "code": null,
+      "options": [
+        "The stroke",
+        "The bowman",
+        "The coxswain",
+        "The skipper"
+      ],
+      "answer": 2,
+      "explanation": "The cox faces forward while the rowers face backwards.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.199",
+      "topic": "Sport",
+      "difficulty": 2,
+      "prompt": "In sailing, what is the left side of a boat called when facing forward?",
+      "code": null,
+      "options": [
+        "Starboard",
+        "Bow",
+        "Stern",
+        "Port"
+      ],
+      "answer": 3,
+      "explanation": "The right side is starboard.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.200",
+      "topic": "Sport",
+      "difficulty": 2,
+      "prompt": "Which sport uses the terms \"wicket keeper\", \"silly mid-on\" and \"gully\"?",
+      "code": null,
+      "options": [
+        "Baseball",
+        "Cricket",
+        "Croquet",
+        "Rounders"
+      ],
+      "answer": 1,
+      "explanation": "They are fielding positions.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.201",
+      "topic": "Sport",
+      "difficulty": 2,
+      "prompt": "What is the governing body of world football?",
+      "code": null,
+      "options": [
+        "UEFA",
+        "IOC",
+        "FIFA",
+        "CONCACAF"
+      ],
+      "answer": 2,
+      "explanation": "It was founded in Paris in 1904.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.202",
+      "topic": "Sport",
+      "difficulty": 2,
+      "prompt": "What does the IOC stand for?",
+      "code": null,
+      "options": [
+        "International Olympic Committee",
+        "International Organisation of Coaches",
+        "Inter-Olympic Council",
+        "International Officials Committee"
+      ],
+      "answer": 0,
+      "explanation": "It is based in Lausanne, Switzerland.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.203",
+      "topic": "Sport",
+      "difficulty": 2,
+      "prompt": "In which sport is the Ballon d'Or awarded?",
+      "code": null,
+      "options": [
+        "Rugby",
+        "Basketball",
+        "Cycling",
+        "Football"
+      ],
+      "answer": 3,
+      "explanation": "It was first awarded in 1956.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.204",
+      "topic": "Sport",
+      "difficulty": 2,
+      "prompt": "Which footballer has won the most Ballon d'Or awards?",
+      "code": null,
+      "options": [
+        "Lionel Messi",
+        "Cristiano Ronaldo",
+        "Michel Platini",
+        "Johan Cruyff"
+      ],
+      "answer": 0,
+      "explanation": "He has won eight.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.205",
+      "topic": "Sport",
+      "difficulty": 2,
+      "prompt": "Which major international cricket tournament did India win in 1983 and 2011?",
+      "code": null,
+      "options": [
+        "The Asia Cup",
+        "The Ashes",
+        "The Cricket World Cup",
+        "The Champions Trophy"
+      ],
+      "answer": 2,
+      "explanation": "Kapil Dev captained the 1983 side.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.206",
+      "topic": "Sport",
+      "difficulty": 3,
+      "prompt": "Which country has won the most men's Cricket World Cups?",
+      "code": null,
+      "options": [
+        "England",
+        "Australia",
+        "India",
+        "West Indies"
+      ],
+      "answer": 1,
+      "explanation": "Australia have won six.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.207",
+      "topic": "Sport",
+      "difficulty": 3,
+      "prompt": "Which bowler took the most wickets in Test cricket?",
+      "code": null,
+      "options": [
+        "Shane Warne",
+        "Anil Kumble",
+        "James Anderson",
+        "Muttiah Muralitharan"
+      ],
+      "answer": 3,
+      "explanation": "The Sri Lankan spinner took 800.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.208",
+      "topic": "Sport",
+      "difficulty": 3,
+      "prompt": "In cricket, what is a ball that pitches on or near the batter's feet called?",
+      "code": null,
+      "options": [
+        "A yorker",
+        "A bouncer",
+        "A full toss",
+        "A googly"
+      ],
+      "answer": 0,
+      "explanation": "A full toss reaches the batter without bouncing.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.209",
+      "topic": "Sport",
+      "difficulty": 3,
+      "prompt": "In cricket, what is a \"maiden over\"?",
+      "code": null,
+      "options": [
+        "The first over of a match",
+        "An over in which no runs are scored off the bat or as wides or no-balls",
+        "An over bowled by a debutant",
+        "An over with six wickets"
+      ],
+      "answer": 1,
+      "explanation": "Byes and leg byes do not spoil a maiden.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.210",
+      "topic": "Sport",
+      "difficulty": 3,
+      "prompt": "Which cricket ground in London is known as the \"home of cricket\"?",
+      "code": null,
+      "options": [
+        "Old Trafford",
+        "The Oval",
+        "Lord's",
+        "Edgbaston"
+      ],
+      "answer": 2,
+      "explanation": "It is home to the Marylebone Cricket Club, which writes the Laws of Cricket.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.211",
+      "topic": "Sport",
+      "difficulty": 3,
+      "prompt": "Which club writes the Laws of Cricket?",
+      "code": null,
+      "options": [
+        "Cricket Australia",
+        "The ICC",
+        "The England and Wales Cricket Board",
+        "The Marylebone Cricket Club (MCC)"
+      ],
+      "answer": 3,
+      "explanation": "The MCC was founded in 1787.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.212",
+      "topic": "Sport",
+      "difficulty": 3,
+      "prompt": "In rugby union, what is the name for the set piece used to restart play after the ball goes into touch?",
+      "code": null,
+      "options": [
+        "A maul",
+        "A lineout",
+        "A ruck",
+        "A scrum"
+      ],
+      "answer": 1,
+      "explanation": "Players lift a teammate to catch the throw.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.213",
+      "topic": "Sport",
+      "difficulty": 3,
+      "prompt": "Which country has won the most Rugby World Cups?",
+      "code": null,
+      "options": [
+        "South Africa",
+        "New Zealand",
+        "Australia",
+        "England"
+      ],
+      "answer": 0,
+      "explanation": "South Africa won its fourth title in 2023.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.214",
+      "topic": "Sport",
+      "difficulty": 3,
+      "prompt": "Which English player kicked the winning drop goal in the 2003 Rugby World Cup final?",
+      "code": null,
+      "options": [
+        "Martin Johnson",
+        "Jason Robinson",
+        "Jonny Wilkinson",
+        "Will Greenwood"
+      ],
+      "answer": 2,
+      "explanation": "England beat Australia in Sydney.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.215",
+      "topic": "Sport",
+      "difficulty": 3,
+      "prompt": "Which rugby trophy do England and Scotland play for?",
+      "code": null,
+      "options": [
+        "The Webb Ellis Cup",
+        "The Bledisloe Cup",
+        "The Calcutta Cup",
+        "The Triple Crown"
+      ],
+      "answer": 2,
+      "explanation": "It was made from melted-down silver rupees.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.216",
+      "topic": "Sport",
+      "difficulty": 3,
+      "prompt": "What is the name of the Rugby World Cup trophy?",
+      "code": null,
+      "options": [
+        "The Melrose Cup",
+        "The Bledisloe Cup",
+        "The Calcutta Cup",
+        "The Webb Ellis Cup"
+      ],
+      "answer": 3,
+      "explanation": "It is named after the boy said to have invented rugby.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.217",
+      "topic": "Sport",
+      "difficulty": 3,
+      "prompt": "Which English school gave its name to rugby?",
+      "code": null,
+      "options": [
+        "Rugby School",
+        "Harrow School",
+        "Eton College",
+        "Winchester College"
+      ],
+      "answer": 0,
+      "explanation": "Legend says William Webb Ellis picked up the ball there in 1823.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.218",
+      "topic": "Sport",
+      "difficulty": 3,
+      "prompt": "In American football, what is a safety worth?",
+      "code": null,
+      "options": [
+        "3 points",
+        "2 points",
+        "1 point",
+        "6 points"
+      ],
+      "answer": 1,
+      "explanation": "The defence scores it by tackling a ball carrier in their own end zone.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.219",
+      "topic": "Sport",
+      "difficulty": 3,
+      "prompt": "Which quarterback has won the most Super Bowls?",
+      "code": null,
+      "options": [
+        "Peyton Manning",
+        "Patrick Mahomes",
+        "Tom Brady",
+        "Joe Montana"
+      ],
+      "answer": 2,
+      "explanation": "He won seven, six with New England.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.220",
+      "topic": "Sport",
+      "difficulty": 3,
+      "prompt": "Which baseball player hit 714 career home runs, a record that stood until 1974?",
+      "code": null,
+      "options": [
+        "Lou Gehrig",
+        "Ty Cobb",
+        "Hank Aaron",
+        "Babe Ruth"
+      ],
+      "answer": 3,
+      "explanation": "Hank Aaron passed his total in 1974.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.221",
+      "topic": "Sport",
+      "difficulty": 3,
+      "prompt": "Which baseball player holds the record for career home runs, with 762?",
+      "code": null,
+      "options": [
+        "Alex Rodriguez",
+        "Barry Bonds",
+        "Babe Ruth",
+        "Hank Aaron"
+      ],
+      "answer": 1,
+      "explanation": "His records remain controversial because of doping allegations.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.222",
+      "topic": "Sport",
+      "difficulty": 3,
+      "prompt": "What is a perfect game in baseball?",
+      "code": null,
+      "options": [
+        "No opposing batter reaches base in a full game",
+        "A win by ten runs",
+        "A game with no errors",
+        "A game won without any hits"
+      ],
+      "answer": 0,
+      "explanation": "Only about two dozen have been pitched in MLB history.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.223",
+      "topic": "Sport",
+      "difficulty": 3,
+      "prompt": "Which NBA player scored 100 points in a single game, in 1962?",
+      "code": null,
+      "options": [
+        "Michael Jordan",
+        "Wilt Chamberlain",
+        "Kareem Abdul-Jabbar",
+        "Kobe Bryant"
+      ],
+      "answer": 1,
+      "explanation": "Kobe Bryant's 81 in 2006 is the next highest.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.224",
+      "topic": "Sport",
+      "difficulty": 3,
+      "prompt": "Which NBA team has won the most championships?",
+      "code": null,
+      "options": [
+        "The Chicago Bulls",
+        "The Los Angeles Lakers",
+        "The Boston Celtics",
+        "The Golden State Warriors"
+      ],
+      "answer": 2,
+      "explanation": "The Celtics won their 18th title in 2024.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.225",
+      "topic": "Sport",
+      "difficulty": 3,
+      "prompt": "Which basketball team was known as the \"Dream Team\" at the 1992 Olympics?",
+      "code": null,
+      "options": [
+        "The Lithuanian team",
+        "The Yugoslav team",
+        "The Soviet team",
+        "The US men's team"
+      ],
+      "answer": 3,
+      "explanation": "It included Michael Jordan, Magic Johnson and Larry Bird.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.226",
+      "topic": "Sport",
+      "difficulty": 3,
+      "prompt": "Which tennis player won a calendar Grand Slam and Olympic gold in 1988, the \"Golden Slam\"?",
+      "code": null,
+      "options": [
+        "Steffi Graf",
+        "Gabriela Sabatini",
+        "Monica Seles",
+        "Martina Navratilova"
+      ],
+      "answer": 0,
+      "explanation": "She is the only player to do it in singles.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.227",
+      "topic": "Sport",
+      "difficulty": 3,
+      "prompt": "Which Australian was the last man to win a calendar-year Grand Slam, in 1969?",
+      "code": null,
+      "options": [
+        "Ken Rosewall",
+        "Roy Emerson",
+        "Rod Laver",
+        "John Newcombe"
+      ],
+      "answer": 2,
+      "explanation": "He also won it in 1962.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.228",
+      "topic": "Sport",
+      "difficulty": 3,
+      "prompt": "Which player won the most Wimbledon women's singles titles, with nine?",
+      "code": null,
+      "options": [
+        "Steffi Graf",
+        "Serena Williams",
+        "Billie Jean King",
+        "Martina Navratilova"
+      ],
+      "answer": 3,
+      "explanation": "She won six in a row from 1982 to 1987.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.229",
+      "topic": "Sport",
+      "difficulty": 3,
+      "prompt": "Who beat Bobby Riggs in the 1973 \"Battle of the Sexes\" tennis match?",
+      "code": null,
+      "options": [
+        "Margaret Court",
+        "Billie Jean King",
+        "Martina Navratilova",
+        "Chris Evert"
+      ],
+      "answer": 1,
+      "explanation": "About 90 million people watched on TV.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.230",
+      "topic": "Sport",
+      "difficulty": 3,
+      "prompt": "Which woman has won the most Grand Slam singles titles?",
+      "code": null,
+      "options": [
+        "Margaret Court",
+        "Martina Navratilova",
+        "Serena Williams",
+        "Steffi Graf"
+      ],
+      "answer": 0,
+      "explanation": "The Australian won 24, many before the Open Era.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.231",
+      "topic": "Sport",
+      "difficulty": 3,
+      "prompt": "How long was the longest tennis match ever, between John Isner and Nicolas Mahut at Wimbledon in 2010?",
+      "code": null,
+      "options": [
+        "15 hours 2 minutes",
+        "6 hours 33 minutes",
+        "8 hours 11 minutes",
+        "11 hours 5 minutes"
+      ],
+      "answer": 3,
+      "explanation": "The final set ended 70–68.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.232",
+      "topic": "Sport",
+      "difficulty": 3,
+      "prompt": "In golf, what is a score of three under par on a hole called?",
+      "code": null,
+      "options": [
+        "A condor",
+        "An albatross (double eagle)",
+        "A birdie",
+        "An eagle"
+      ],
+      "answer": 1,
+      "explanation": "Four under par is a condor.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.233",
+      "topic": "Sport",
+      "difficulty": 3,
+      "prompt": "Which golfer completed the \"Tiger Slam\" by holding all four majors at once in 2000–2001?",
+      "code": null,
+      "options": [
+        "Tiger Woods",
+        "Rory McIlroy",
+        "Phil Mickelson",
+        "Jack Nicklaus"
+      ],
+      "answer": 0,
+      "explanation": "He did not win them in one calendar year.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.234",
+      "topic": "Sport",
+      "difficulty": 3,
+      "prompt": "Who was the first golfer to win all four modern majors, completing the career Grand Slam in 1935?",
+      "code": null,
+      "options": [
+        "Bobby Jones",
+        "Ben Hogan",
+        "Gene Sarazen",
+        "Walter Hagen"
+      ],
+      "answer": 2,
+      "explanation": "His albatross at the 1935 Masters helped him win.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.235",
+      "topic": "Sport",
+      "difficulty": 3,
+      "prompt": "Which golf trophy is contested between Europe and the US women's teams?",
+      "code": null,
+      "options": [
+        "The Solheim Cup",
+        "The Presidents Cup",
+        "The Walker Cup",
+        "The Curtis Cup"
+      ],
+      "answer": 0,
+      "explanation": "It is the women's equivalent of the Ryder Cup.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.236",
+      "topic": "Sport",
+      "difficulty": 3,
+      "prompt": "Which snooker player made the fastest competitive 147, in 5 minutes 8 seconds?",
+      "code": null,
+      "options": [
+        "John Higgins",
+        "Stephen Hendry",
+        "Ronnie O'Sullivan",
+        "Judd Trump"
+      ],
+      "answer": 2,
+      "explanation": "He did it at the 1997 World Championship.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.237",
+      "topic": "Sport",
+      "difficulty": 3,
+      "prompt": "In which city is snooker's World Championship held at the Crucible Theatre?",
+      "code": null,
+      "options": [
+        "Manchester",
+        "Sheffield",
+        "Birmingham",
+        "London"
+      ],
+      "answer": 1,
+      "explanation": "It has been held there since 1977.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.238",
+      "topic": "Sport",
+      "difficulty": 3,
+      "prompt": "Which boxer retired with a perfect record of 49 wins and no losses as a heavyweight champion?",
+      "code": null,
+      "options": [
+        "Joe Louis",
+        "Floyd Mayweather Jr.",
+        "Larry Holmes",
+        "Rocky Marciano"
+      ],
+      "answer": 3,
+      "explanation": "Floyd Mayweather Jr. later went 50–0 in lower weight classes.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.239",
+      "topic": "Sport",
+      "difficulty": 3,
+      "prompt": "Which boxer finished his career undefeated at 50–0, in 2017?",
+      "code": null,
+      "options": [
+        "Rocky Marciano",
+        "Floyd Mayweather Jr.",
+        "Manny Pacquiao",
+        "Andre Ward"
+      ],
+      "answer": 1,
+      "explanation": "His 50th win was against Conor McGregor.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.240",
+      "topic": "Sport",
+      "difficulty": 3,
+      "prompt": "Which Filipino boxer is the only one to win world titles in eight weight divisions?",
+      "code": null,
+      "options": [
+        "Manny Pacquiao",
+        "Nonito Donaire",
+        "Floyd Mayweather Jr.",
+        "Oscar De La Hoya"
+      ],
+      "answer": 0,
+      "explanation": "He later became a senator in the Philippines.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.241",
+      "topic": "Sport",
+      "difficulty": 3,
+      "prompt": "Which 1975 fight between Muhammad Ali and Joe Frazier was held in the Philippines?",
+      "code": null,
+      "options": [
+        "The Fight of the Century",
+        "The Brawl in Montreal",
+        "The Rumble in the Jungle",
+        "The Thrilla in Manila"
+      ],
+      "answer": 3,
+      "explanation": "Ali won when Frazier's corner stopped the fight.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.242",
+      "topic": "Sport",
+      "difficulty": 3,
+      "prompt": "Which country has won the most Olympic gold medals in judo?",
+      "code": null,
+      "options": [
+        "France",
+        "South Korea",
+        "Japan",
+        "Russia"
+      ],
+      "answer": 2,
+      "explanation": "Judo was introduced at the 1964 Tokyo Games.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.243",
+      "topic": "Sport",
+      "difficulty": 3,
+      "prompt": "Which Olympic event combines fencing, swimming, show jumping, running and shooting?",
+      "code": null,
+      "options": [
+        "Modern pentathlon",
+        "Heptathlon",
+        "Triathlon",
+        "Decathlon"
+      ],
+      "answer": 0,
+      "explanation": "Pierre de Coubertin added it to the Olympics in 1912.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.244",
+      "topic": "Sport",
+      "difficulty": 3,
+      "prompt": "Which event replaced show jumping in the modern pentathlon after Paris 2024?",
+      "code": null,
+      "options": [
+        "Cycling",
+        "Rowing",
+        "Obstacle course racing",
+        "Archery"
+      ],
+      "answer": 2,
+      "explanation": "The change followed controversy over horse welfare in Tokyo.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.245",
+      "topic": "Sport",
+      "difficulty": 3,
+      "prompt": "At which Olympics did the US boycott in protest at the Soviet invasion of Afghanistan?",
+      "code": null,
+      "options": [
+        "Montreal 1976",
+        "Seoul 1988",
+        "Los Angeles 1984",
+        "Moscow 1980"
+      ],
+      "answer": 3,
+      "explanation": "The Soviet Union and its allies boycotted Los Angeles in 1984.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.246",
+      "topic": "Sport",
+      "difficulty": 3,
+      "prompt": "At which Olympics were Israeli athletes taken hostage and killed?",
+      "code": null,
+      "options": [
+        "Montreal 1976",
+        "Munich 1972",
+        "Mexico City 1968",
+        "Rome 1960"
+      ],
+      "answer": 1,
+      "explanation": "Eleven members of the Israeli team were killed.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.247",
+      "topic": "Sport",
+      "difficulty": 3,
+      "prompt": "At which Olympics did Tommie Smith and John Carlos raise gloved fists on the podium?",
+      "code": null,
+      "options": [
+        "Munich 1972",
+        "Mexico City 1968",
+        "Tokyo 1964",
+        "Rome 1960"
+      ],
+      "answer": 1,
+      "explanation": "They were protesting racial injustice in the United States.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.248",
+      "topic": "Sport",
+      "difficulty": 3,
+      "prompt": "Which American athlete won the decathlon and pentathlon in 1912 but was stripped of his medals for having played semi-pro baseball?",
+      "code": null,
+      "options": [
+        "Bob Mathias",
+        "Jesse Owens",
+        "Jim Thorpe",
+        "Rafer Johnson"
+      ],
+      "answer": 2,
+      "explanation": "The IOC fully restored him as sole champion in 2022.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.249",
+      "topic": "Sport",
+      "difficulty": 3,
+      "prompt": "Which British runner set world records in the 800 m, 1,500 m and mile within 41 days in 1979?",
+      "code": null,
+      "options": [
+        "Sebastian Coe",
+        "Steve Cram",
+        "Steve Ovett",
+        "Roger Bannister"
+      ],
+      "answer": 0,
+      "explanation": "He later led the organisation of the London 2012 Olympics.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.250",
+      "topic": "Sport",
+      "difficulty": 3,
+      "prompt": "Which American sprinter held the women's 100 m and 200 m world records set in 1988?",
+      "code": null,
+      "options": [
+        "Jackie Joyner-Kersee",
+        "Marion Jones",
+        "Gail Devers",
+        "Florence Griffith Joyner"
+      ],
+      "answer": 3,
+      "explanation": "She was nicknamed \"Flo-Jo\".",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.251",
+      "topic": "Sport",
+      "difficulty": 3,
+      "prompt": "Who was the first man to win both the 200 m and 400 m at the same Olympics?",
+      "code": null,
+      "options": [
+        "Carl Lewis",
+        "Wayde van Niekerk",
+        "Michael Johnson",
+        "Usain Bolt"
+      ],
+      "answer": 2,
+      "explanation": "He did it at Atlanta 1996 in golden shoes.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.252",
+      "topic": "Sport",
+      "difficulty": 3,
+      "prompt": "Which Swedish-American pole vaulter has repeatedly broken the world record since 2020?",
+      "code": null,
+      "options": [
+        "Renaud Lavillenie",
+        "Armand Duplantis",
+        "Sam Kendricks",
+        "Sergey Bubka"
+      ],
+      "answer": 1,
+      "explanation": "He is known as \"Mondo\".",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.253",
+      "topic": "Sport",
+      "difficulty": 3,
+      "prompt": "Which Ukrainian pole vaulter broke the world record 35 times?",
+      "code": null,
+      "options": [
+        "Armand Duplantis",
+        "Renaud Lavillenie",
+        "Yelena Isinbayeva",
+        "Sergey Bubka"
+      ],
+      "answer": 3,
+      "explanation": "He was the first to clear 6 metres.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.254",
+      "topic": "Sport",
+      "difficulty": 3,
+      "prompt": "Which Czech runner won the 5,000 m, 10,000 m and marathon at the 1952 Olympics?",
+      "code": null,
+      "options": [
+        "Emil Zátopek",
+        "Lasse Virén",
+        "Haile Gebrselassie",
+        "Paavo Nurmi"
+      ],
+      "answer": 0,
+      "explanation": "He had never run a marathon before.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.255",
+      "topic": "Sport",
+      "difficulty": 3,
+      "prompt": "Which Finnish runner won nine Olympic golds in the 1920s and was called the \"Flying Finn\"?",
+      "code": null,
+      "options": [
+        "Emil Zátopek",
+        "Hannes Kolehmainen",
+        "Paavo Nurmi",
+        "Lasse Virén"
+      ],
+      "answer": 2,
+      "explanation": "He ran with a stopwatch in his hand.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.256",
+      "topic": "Sport",
+      "difficulty": 3,
+      "prompt": "In which year did the women's marathon first appear at the Olympics?",
+      "code": null,
+      "options": [
+        "1960",
+        "1972",
+        "1984",
+        "1996"
+      ],
+      "answer": 2,
+      "explanation": "American Joan Benoit won it in Los Angeles.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.257",
+      "topic": "Sport",
+      "difficulty": 3,
+      "prompt": "What is the \"Fosbury Flop\"?",
+      "code": null,
+      "options": [
+        "A diving error",
+        "A backwards high-jump technique",
+        "A failed pole vault",
+        "A swimming turn"
+      ],
+      "answer": 1,
+      "explanation": "Dick Fosbury won gold with it at the 1968 Olympics.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.258",
+      "topic": "Sport",
+      "difficulty": 3,
+      "prompt": "Which American long jumper's 1968 leap of 8.90 m stood as the world record for 23 years?",
+      "code": null,
+      "options": [
+        "Bob Beamon",
+        "Mike Powell",
+        "Carl Lewis",
+        "Jesse Owens"
+      ],
+      "answer": 0,
+      "explanation": "Mike Powell broke it in 1991.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.259",
+      "topic": "Sport",
+      "difficulty": 3,
+      "prompt": "In swimming, which stroke is swum first in an individual medley?",
+      "code": null,
+      "options": [
+        "Freestyle",
+        "Backstroke",
+        "Breaststroke",
+        "Butterfly"
+      ],
+      "answer": 3,
+      "explanation": "The order is butterfly, backstroke, breaststroke, freestyle.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.260",
+      "topic": "Sport",
+      "difficulty": 3,
+      "prompt": "How many lanes does an Olympic swimming pool have in competition?",
+      "code": null,
+      "options": [
+        "6",
+        "8",
+        "10",
+        "12"
+      ],
+      "answer": 1,
+      "explanation": "Pools often have ten lanes, leaving the outer two empty.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.261",
+      "topic": "Sport",
+      "difficulty": 3,
+      "prompt": "Which Australian swimmer was nicknamed the \"Thorpedo\"?",
+      "code": null,
+      "options": [
+        "Michael Klim",
+        "Kieren Perkins",
+        "Grant Hackett",
+        "Ian Thorpe"
+      ],
+      "answer": 3,
+      "explanation": "He won five Olympic golds.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.262",
+      "topic": "Sport",
+      "difficulty": 3,
+      "prompt": "Which American swimmer has won the women's 800 m freestyle at four Olympics in a row?",
+      "code": null,
+      "options": [
+        "Katie Ledecky",
+        "Dara Torres",
+        "Janet Evans",
+        "Missy Franklin"
+      ],
+      "answer": 0,
+      "explanation": "She won it in 2012, 2016, 2021 and 2024.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.263",
+      "topic": "Sport",
+      "difficulty": 3,
+      "prompt": "Which Norwegian skier has won the most Winter Olympic gold medals by a woman?",
+      "code": null,
+      "options": [
+        "Therese Johaug",
+        "Marit Bjørgen",
+        "Kjetil Jansrud",
+        "Ole Einar Bjørndalen"
+      ],
+      "answer": 1,
+      "explanation": "She won eight golds in cross-country skiing.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.264",
+      "topic": "Sport",
+      "difficulty": 3,
+      "prompt": "Which figure skating jump is the only one that takes off facing forwards?",
+      "code": null,
+      "options": [
+        "The Salchow",
+        "The Lutz",
+        "The Axel",
+        "The toe loop"
+      ],
+      "answer": 2,
+      "explanation": "A triple Axel needs three and a half turns.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.265",
+      "topic": "Sport",
+      "difficulty": 3,
+      "prompt": "In which year were the first Winter Olympics held, in Chamonix?",
+      "code": null,
+      "options": [
+        "1908",
+        "1924",
+        "1932",
+        "1948"
+      ],
+      "answer": 1,
+      "explanation": "Chamonix is in the French Alps.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.266",
+      "topic": "Sport",
+      "difficulty": 3,
+      "prompt": "Which US ice hockey victory over the Soviet Union in 1980 is called the \"Miracle on Ice\"?",
+      "code": null,
+      "options": [
+        "A Stanley Cup final",
+        "A 1980 Summer Olympic match",
+        "A world championship final in Moscow",
+        "A Winter Olympic match in Lake Placid"
+      ],
+      "answer": 3,
+      "explanation": "A team of college players beat the four-time champions.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.267",
+      "topic": "Sport",
+      "difficulty": 3,
+      "prompt": "Which cyclist was stripped of seven Tour de France titles for doping?",
+      "code": null,
+      "options": [
+        "Lance Armstrong",
+        "Floyd Landis",
+        "Alberto Contador",
+        "Jan Ullrich"
+      ],
+      "answer": 0,
+      "explanation": "The titles from 1999 to 2005 were left vacant.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.268",
+      "topic": "Sport",
+      "difficulty": 3,
+      "prompt": "What colour is the jersey for the best climber, the \"King of the Mountains\", in the Tour de France?",
+      "code": null,
+      "options": [
+        "White with red polka dots",
+        "Green",
+        "Yellow with black stripes",
+        "White"
+      ],
+      "answer": 0,
+      "explanation": "The green jersey goes to the best sprinter.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.269",
+      "topic": "Sport",
+      "difficulty": 3,
+      "prompt": "Which famous cobbled one-day cycling race is called the \"Hell of the North\"?",
+      "code": null,
+      "options": [
+        "Milan–San Remo",
+        "Liège–Bastogne–Liège",
+        "Tour of Flanders",
+        "Paris–Roubaix"
+      ],
+      "answer": 3,
+      "explanation": "The winner's trophy is a cobblestone.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.270",
+      "topic": "Sport",
+      "difficulty": 3,
+      "prompt": "Which British cyclist became the first Briton to win the Tour de France, in 2012?",
+      "code": null,
+      "options": [
+        "Chris Froome",
+        "Geraint Thomas",
+        "Bradley Wiggins",
+        "Mark Cavendish"
+      ],
+      "answer": 2,
+      "explanation": "Chris Froome won it four times after that.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.271",
+      "topic": "Sport",
+      "difficulty": 3,
+      "prompt": "Which Formula One driver died at the 1994 San Marino Grand Prix?",
+      "code": null,
+      "options": [
+        "Ayrton Senna",
+        "Jochen Rindt",
+        "Alain Prost",
+        "Gilles Villeneuve"
+      ],
+      "answer": 0,
+      "explanation": "Austrian Roland Ratzenberger also died that weekend.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.272",
+      "topic": "Sport",
+      "difficulty": 3,
+      "prompt": "Which Formula One team has won the most constructors' championships?",
+      "code": null,
+      "options": [
+        "McLaren",
+        "Williams",
+        "Ferrari",
+        "Mercedes"
+      ],
+      "answer": 2,
+      "explanation": "It is also the oldest team still racing.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.273",
+      "topic": "Sport",
+      "difficulty": 3,
+      "prompt": "Which street circuit hosts a famous Grand Prix where overtaking is very hard?",
+      "code": null,
+      "options": [
+        "Silverstone",
+        "Spa-Francorchamps",
+        "Monza",
+        "Monaco"
+      ],
+      "answer": 3,
+      "explanation": "It has been held since 1929.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.274",
+      "topic": "Sport",
+      "difficulty": 3,
+      "prompt": "Which Italian circuit is known as the \"Temple of Speed\"?",
+      "code": null,
+      "options": [
+        "Misano",
+        "Monza",
+        "Imola",
+        "Mugello"
+      ],
+      "answer": 1,
+      "explanation": "Its long straights make it the fastest track in F1.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.275",
+      "topic": "Sport",
+      "difficulty": 3,
+      "prompt": "Which Dutch driver won four Formula One world titles in a row from 2021 to 2024?",
+      "code": null,
+      "options": [
+        "Lando Norris",
+        "Sergio Pérez",
+        "Max Verstappen",
+        "Charles Leclerc"
+      ],
+      "answer": 2,
+      "explanation": "His father, Jos, also raced in F1.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.276",
+      "topic": "Sport",
+      "difficulty": 3,
+      "prompt": "Which off-road rally, now held in Saudi Arabia, used to run from Paris to Senegal?",
+      "code": null,
+      "options": [
+        "The Monte Carlo Rally",
+        "The Dakar Rally",
+        "The Baja 1000",
+        "The Safari Rally"
+      ],
+      "answer": 1,
+      "explanation": "It moved to South America in 2009 and to Saudi Arabia in 2020.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.277",
+      "topic": "Sport",
+      "difficulty": 3,
+      "prompt": "Which horse won the Grand National three times, in 1973, 1974 and 1977?",
+      "code": null,
+      "options": [
+        "Red Rum",
+        "Arkle",
+        "Tiger Roll",
+        "Desert Orchid"
+      ],
+      "answer": 0,
+      "explanation": "He is buried by the winning post at Aintree.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.278",
+      "topic": "Sport",
+      "difficulty": 3,
+      "prompt": "Which horse won the US Triple Crown in 1973, winning the Belmont by 31 lengths?",
+      "code": null,
+      "options": [
+        "Seabiscuit",
+        "Citation",
+        "American Pharoah",
+        "Secretariat"
+      ],
+      "answer": 3,
+      "explanation": "His Belmont time is still a record.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.279",
+      "topic": "Sport",
+      "difficulty": 3,
+      "prompt": "Which horse race in England is called \"the Derby\"?",
+      "code": null,
+      "options": [
+        "The Epsom Derby",
+        "The Cheltenham Gold Cup",
+        "The St Leger",
+        "The Grand National"
+      ],
+      "answer": 0,
+      "explanation": "It was first run in 1780.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.280",
+      "topic": "Sport",
+      "difficulty": 3,
+      "prompt": "Which national team has won the most Olympic gold medals in field hockey (men's)?",
+      "code": null,
+      "options": [
+        "Pakistan",
+        "India",
+        "Australia",
+        "The Netherlands"
+      ],
+      "answer": 1,
+      "explanation": "India won eight golds, six of them in a row from 1928 to 1956.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.281",
+      "topic": "Sport",
+      "difficulty": 3,
+      "prompt": "In which sport do teams compete for the Thomas Cup and the Uber Cup?",
+      "code": null,
+      "options": [
+        "Table tennis",
+        "Volleyball",
+        "Badminton",
+        "Squash"
+      ],
+      "answer": 2,
+      "explanation": "The Thomas Cup is for men's teams and the Uber Cup for women's.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.282",
+      "topic": "Sport",
+      "difficulty": 3,
+      "prompt": "Which country dominates Olympic table tennis, winning most of the gold medals since 1988?",
+      "code": null,
+      "options": [
+        "Japan",
+        "Sweden",
+        "South Korea",
+        "China"
+      ],
+      "answer": 3,
+      "explanation": "It became an Olympic sport at Seoul 1988.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.283",
+      "topic": "Sport",
+      "difficulty": 3,
+      "prompt": "Which Indian chess player was the first from Asia to become world champion?",
+      "code": null,
+      "options": [
+        "Garry Kasparov",
+        "Viswanathan Anand",
+        "Magnus Carlsen",
+        "Gukesh Dommaraju"
+      ],
+      "answer": 1,
+      "explanation": "He won the title in 2000.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.284",
+      "topic": "Sport",
+      "difficulty": 3,
+      "prompt": "Which Norwegian chess player was world champion from 2013 to 2023?",
+      "code": null,
+      "options": [
+        "Magnus Carlsen",
+        "Ding Liren",
+        "Fabiano Caruana",
+        "Viswanathan Anand"
+      ],
+      "answer": 0,
+      "explanation": "He chose not to defend his title in 2023.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.285",
+      "topic": "Sport",
+      "difficulty": 3,
+      "prompt": "Which American chess player won the 1972 world championship against Boris Spassky?",
+      "code": null,
+      "options": [
+        "Paul Morphy",
+        "Hikaru Nakamura",
+        "Bobby Fischer",
+        "Garry Kasparov"
+      ],
+      "answer": 2,
+      "explanation": "The match in Reykjavík was a Cold War sensation.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.286",
+      "topic": "Sport",
+      "difficulty": 3,
+      "prompt": "Which sport's world championship is held at Alexandra Palace in London each winter?",
+      "code": null,
+      "options": [
+        "Snooker",
+        "Table tennis",
+        "Squash",
+        "Darts"
+      ],
+      "answer": 3,
+      "explanation": "Players walk on to music in front of costumed crowds.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.287",
+      "topic": "Sport",
+      "difficulty": 3,
+      "prompt": "In which sport might you see a \"googly\", \"doosra\" or \"flipper\"?",
+      "code": null,
+      "options": [
+        "Cricket",
+        "Tennis",
+        "Baseball",
+        "Table tennis"
+      ],
+      "answer": 0,
+      "explanation": "They are tricky deliveries from spin bowlers.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.288",
+      "topic": "Sport",
+      "difficulty": 3,
+      "prompt": "In baseball, what is a hit that lets the batter reach third base called?",
+      "code": null,
+      "options": [
+        "A home run",
+        "A grand slam",
+        "A triple",
+        "A double"
+      ],
+      "answer": 2,
+      "explanation": "A home run with all bases loaded is a grand slam.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.289",
+      "topic": "Sport",
+      "difficulty": 3,
+      "prompt": "In tennis, what is a \"golden set\"?",
+      "code": null,
+      "options": [
+        "A set won with only aces",
+        "A set won without losing a single point",
+        "A set won 6–0",
+        "A deciding set"
+      ],
+      "answer": 1,
+      "explanation": "It has happened only a handful of times in professional tennis.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.290",
+      "topic": "Sport",
+      "difficulty": 1,
+      "prompt": "Which Italian city co-hosted the 2026 Winter Olympics with Cortina d'Ampezzo?",
+      "code": null,
+      "options": [
+        "Venice",
+        "Turin",
+        "Rome",
+        "Milan"
+      ],
+      "answer": 3,
+      "explanation": "Turin hosted the Winter Games in 2006.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.291",
+      "topic": "Sport",
+      "difficulty": 1,
+      "prompt": "In which sport do players score a basket?",
+      "code": null,
+      "options": [
+        "Basketball",
+        "Water polo",
+        "Handball",
+        "Volleyball"
+      ],
+      "answer": 0,
+      "explanation": "A basket scored from open play inside the arc is worth two points.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.292",
+      "topic": "Sport",
+      "difficulty": 1,
+      "prompt": "In which sport do players race canoes or kayaks?",
+      "code": null,
+      "options": [
+        "Sailing",
+        "Surfing",
+        "Canoeing",
+        "Rowing"
+      ],
+      "answer": 2,
+      "explanation": "Canoe slalom takes place on white-water courses.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.293",
+      "topic": "Sport",
+      "difficulty": 1,
+      "prompt": "In which sport do players hit a small rubber ball against the walls of an enclosed court?",
+      "code": null,
+      "options": [
+        "Table tennis",
+        "Tennis",
+        "Badminton",
+        "Squash"
+      ],
+      "answer": 3,
+      "explanation": "It was invented at Harrow School in England.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.294",
+      "topic": "Sport",
+      "difficulty": 1,
+      "prompt": "What do you call the area at each end of an American football field where touchdowns are scored?",
+      "code": null,
+      "options": [
+        "The crease",
+        "The end zone",
+        "The penalty box",
+        "The try line"
+      ],
+      "answer": 1,
+      "explanation": "It is 10 yards deep.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.295",
+      "topic": "Sport",
+      "difficulty": 3,
+      "prompt": "Which tennis player won Wimbledon in 2013, the first British man to do so in 77 years?",
+      "code": null,
+      "options": [
+        "Andy Murray",
+        "Greg Rusedski",
+        "Tim Henman",
+        "Cameron Norrie"
+      ],
+      "answer": 0,
+      "explanation": "Fred Perry had won in 1936.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.296",
+      "topic": "Sport",
+      "difficulty": 3,
+      "prompt": "How many players are on a water polo team in the pool, including the goalkeeper?",
+      "code": null,
+      "options": [
+        "5",
+        "6",
+        "7",
+        "11"
+      ],
+      "answer": 2,
+      "explanation": "Matches have four quarters of eight minutes of play.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.297",
+      "topic": "Sport",
+      "difficulty": 3,
+      "prompt": "In ice hockey, what is a \"power play\"?",
+      "code": null,
+      "options": [
+        "Overtime play",
+        "When one team has more players on the ice because of a penalty",
+        "A shot from the blue line",
+        "A fight between players"
+      ],
+      "answer": 1,
+      "explanation": "The penalised player sits in the penalty box.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.298",
+      "topic": "Sport",
+      "difficulty": 3,
+      "prompt": "Which Russian pole vaulter was the first woman to clear 5 metres?",
+      "code": null,
+      "options": [
+        "Stacy Dragila",
+        "Jennifer Suhr",
+        "Svetlana Feofanova",
+        "Yelena Isinbayeva"
+      ],
+      "answer": 3,
+      "explanation": "She did it in London in 2005.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.299",
+      "topic": "Sport",
+      "difficulty": 3,
+      "prompt": "Which sport's rules were written by the Marquess of Queensberry in 1867?",
+      "code": null,
+      "options": [
+        "Rugby",
+        "Boxing",
+        "Wrestling",
+        "Fencing"
+      ],
+      "answer": 1,
+      "explanation": "They introduced gloves and three-minute rounds.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.300",
+      "topic": "Sport",
+      "difficulty": 3,
+      "prompt": "Which Ethiopian runner won Olympic 10,000 m golds in 1996 and 2000?",
+      "code": null,
+      "options": [
+        "Abebe Bikila",
+        "Kenenisa Bekele",
+        "Miruts Yifter",
+        "Haile Gebrselassie"
+      ],
+      "answer": 3,
+      "explanation": "He set 27 world records during his career.",
       "tags": [
         "sport"
       ],

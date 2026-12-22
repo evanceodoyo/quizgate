@@ -56,7 +56,7 @@ class FeedSyncTest {
     }
 
     private fun withExtraQuestion(deck: DeckFile, version: Int): DeckFile {
-        val extra = deck.questions.first().copy(id = "${deck.deckId}.99", prompt = "A brand new question?")
+        val extra = deck.questions.first().copy(id = "${deck.deckId}.extra", prompt = "A brand new question?")
         return deck.copy(deckVersion = version, questions = deck.questions + extra)
     }
 
@@ -64,7 +64,8 @@ class FeedSyncTest {
     fun newerVersionOfShippedDeckIsInstalledAndKeepsHistory() = runBlocking {
         val first = history().questions.first().id
         db.stats().upsert(QuestionStatsEntity(first, 3, 2, true, 5))
-        val v2 = withExtraQuestion(history(), version = 2)
+        val shipped = history().deckVersion
+        val v2 = withExtraQuestion(history(), version = shipped + 1)
         publish(v2 to encode(v2))
 
         val r = feed.sync()
@@ -72,15 +73,15 @@ class FeedSyncTest {
         assertEquals(1, r.newQuestions)
         assertTrue(r.errors.isEmpty())
         val stored = db.decks().get("history")!!
-        assertEquals(2, stored.version)
+        assertEquals(shipped + 1, stored.version)
         assertEquals(DeckEntity.BUNDLED, stored.origin)
         assertEquals(3, db.stats().get(first)!!.timesSeen)
-        assertEquals(1, db.questions().byIds(listOf("history.99")).size)
+        assertEquals(1, db.questions().byIds(listOf("history.extra")).size)
 
         // The APK's older copy doesn't undo it at the next start.
         TestSupport.loader(db).loadBundled()
-        assertEquals(2, db.decks().get("history")!!.version)
-        assertEquals(1, db.questions().byIds(listOf("history.99")).size)
+        assertEquals(shipped + 1, db.decks().get("history")!!.version)
+        assertEquals(1, db.questions().byIds(listOf("history.extra")).size)
     }
 
     @Test
@@ -94,12 +95,13 @@ class FeedSyncTest {
 
     @Test
     fun checksumMismatchIsRejectedAndRetriedLater() = runBlocking {
-        val v2 = withExtraQuestion(history(), version = 2)
+        val shipped = history().deckVersion
+        val v2 = withExtraQuestion(history(), version = shipped + 1)
         publish(v2 to encode(v2), badHash = true)
         val r = feed.sync()
         assertEquals(0, r.decksUpdated)
         assertEquals(1, r.errors.size)
-        assertEquals(1, db.decks().get("history")!!.version)
+        assertEquals(shipped, db.decks().get("history")!!.version)
     }
 
     @Test

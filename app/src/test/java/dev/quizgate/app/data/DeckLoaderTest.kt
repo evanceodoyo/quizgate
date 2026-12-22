@@ -22,21 +22,21 @@ class DeckLoaderTest {
     @Test
     fun loadsEightGeneralCategoriesOnAndProgrammingOff() = runBlocking {
         assertEquals(11, TestSupport.loader(db).loadBundled())
-        assertEquals(390, db.questions().count())
+        assertEquals(3300, db.questions().count())
         val counts = db.questions().countsByCategory(listOf(1, 2, 3)).associate { it.categoryId to it.count }
         val general = listOf("geography", "africa", "history", "science", "space", "nature-and-human-body", "arts-and-literature", "sport")
         val programming = listOf("c", "dsa", "system-design")
-        assertEquals(general.associateWith { 30 } + programming.associateWith { 50 }, counts)
+        assertEquals(general.associateWith { 300 } + programming.associateWith { 300 }, counts)
         val categories = db.categories().all()
         assertEquals(general + programming, categories.map { it.id })
         assertEquals(general, categories.filter { it.enabled }.map { it.id })
     }
 
     @Test
-    fun everyGeneralCategoryHasTenQuestionsPerDifficulty() = runBlocking {
+    fun everyGeneralCategoryHasAHundredQuestionsPerDifficulty() = runBlocking {
         TestSupport.loader(db).loadBundled()
         TestSupport.bundledDecks().map(DeckJson::parse).filter { it.category.enabledByDefault }.forEach { deck ->
-            assertEquals(deck.deckId, listOf(10, 10, 10), (1..3).map { d -> deck.questions.count { it.difficulty == d } })
+            assertEquals(deck.deckId, listOf(100, 100, 100), (1..3).map { d -> deck.questions.count { it.difficulty == d } })
             assertEquals(deck.deckId, deck.questions.size, deck.questions.map { it.prompt }.toSet().size)
         }
     }
@@ -52,7 +52,7 @@ class DeckLoaderTest {
         assertNull(db.decks().get("general-knowledge"))
         assertNull(db.categories().get("general-knowledge"))
         assertNull(db.stats().get("gk.1"))
-        assertEquals(390, db.questions().count())
+        assertEquals(3300, db.questions().count())
     }
 
     @Test
@@ -95,7 +95,7 @@ class DeckLoaderTest {
         assertEquals("Updated explanation.", db.questions().byIds(listOf("c.pointers.01")).single().explanation)
         val gone = db.questions().byIds(listOf(dropped)).single()
         assertFalse(gone.active)
-        assertEquals(389, db.questions().activeCount())
+        assertEquals(3299, db.questions().activeCount())
         assertEquals(v2.deckVersion, db.decks().get("c")!!.version)
         // An older version is ignored.
         assertFalse(loader.loadDeck(v1, DeckEntity.BUNDLED))

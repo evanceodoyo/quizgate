@@ -1,7 +1,7 @@
 {
   "formatVersion": 1,
   "deckId": "arts-and-literature",
-  "deckVersion": 1,
+  "deckVersion": 2,
   "category": {
     "id": "arts-and-literature",
     "name": "Arts and literature",
@@ -573,6 +573,5136 @@
       ],
       "answer": 0,
       "explanation": "Mahfouz is best known for The Cairo Trilogy.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.031",
+      "topic": "Arts and literature",
+      "difficulty": 1,
+      "prompt": "Who wrote Hamlet?",
+      "code": null,
+      "options": [
+        "Christopher Marlowe",
+        "Ben Jonson",
+        "John Milton",
+        "William Shakespeare"
+      ],
+      "answer": 3,
+      "explanation": "Hamlet is Shakespeare's longest play.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.032",
+      "topic": "Arts and literature",
+      "difficulty": 1,
+      "prompt": "In which English town was Shakespeare born?",
+      "code": null,
+      "options": [
+        "Canterbury",
+        "Stratford-upon-Avon",
+        "Oxford",
+        "London"
+      ],
+      "answer": 1,
+      "explanation": "He was born there in 1564.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.033",
+      "topic": "Arts and literature",
+      "difficulty": 1,
+      "prompt": "What was the name of Shakespeare's theatre in London?",
+      "code": null,
+      "options": [
+        "The Palladium",
+        "The Lyceum",
+        "The Globe",
+        "The Old Vic"
+      ],
+      "answer": 2,
+      "explanation": "A reconstruction opened near the original site in 1997.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.034",
+      "topic": "Arts and literature",
+      "difficulty": 1,
+      "prompt": "Who wrote Oliver Twist?",
+      "code": null,
+      "options": [
+        "Charles Dickens",
+        "Mark Twain",
+        "Jane Austen",
+        "Thomas Hardy"
+      ],
+      "answer": 0,
+      "explanation": "Oliver famously asks, \"Please, sir, I want some more.\"",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.035",
+      "topic": "Arts and literature",
+      "difficulty": 1,
+      "prompt": "Who wrote The Adventures of Tom Sawyer?",
+      "code": null,
+      "options": [
+        "Mark Twain",
+        "Charles Dickens",
+        "Jack London",
+        "Herman Melville"
+      ],
+      "answer": 0,
+      "explanation": "Mark Twain was the pen name of Samuel Clemens.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.036",
+      "topic": "Arts and literature",
+      "difficulty": 1,
+      "prompt": "Who wrote Alice's Adventures in Wonderland?",
+      "code": null,
+      "options": [
+        "Roald Dahl",
+        "Lewis Carroll",
+        "Beatrix Potter",
+        "C. S. Lewis"
+      ],
+      "answer": 1,
+      "explanation": "Lewis Carroll was the pen name of Charles Dodgson.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.037",
+      "topic": "Arts and literature",
+      "difficulty": 1,
+      "prompt": "Who wrote Charlie and the Chocolate Factory?",
+      "code": null,
+      "options": [
+        "Lewis Carroll",
+        "Dr. Seuss",
+        "Roald Dahl",
+        "Enid Blyton"
+      ],
+      "answer": 2,
+      "explanation": "Willy Wonka runs the factory.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.038",
+      "topic": "Arts and literature",
+      "difficulty": 1,
+      "prompt": "Who wrote The Chronicles of Narnia?",
+      "code": null,
+      "options": [
+        "Roald Dahl",
+        "Philip Pullman",
+        "J. R. R. Tolkien",
+        "C. S. Lewis"
+      ],
+      "answer": 3,
+      "explanation": "The first published book was The Lion, the Witch and the Wardrobe.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.039",
+      "topic": "Arts and literature",
+      "difficulty": 1,
+      "prompt": "Who wrote The Cat in the Hat?",
+      "code": null,
+      "options": [
+        "Maurice Sendak",
+        "Dr. Seuss",
+        "Roald Dahl",
+        "Eric Carle"
+      ],
+      "answer": 1,
+      "explanation": "Dr. Seuss was the pen name of Theodor Geisel.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.040",
+      "topic": "Arts and literature",
+      "difficulty": 1,
+      "prompt": "Who created the detective Sherlock Holmes?",
+      "code": null,
+      "options": [
+        "Arthur Conan Doyle",
+        "Raymond Chandler",
+        "Edgar Allan Poe",
+        "Agatha Christie"
+      ],
+      "answer": 0,
+      "explanation": "Holmes first appeared in A Study in Scarlet in 1887.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.041",
+      "topic": "Arts and literature",
+      "difficulty": 1,
+      "prompt": "Who created the Belgian detective Hercule Poirot?",
+      "code": null,
+      "options": [
+        "Dorothy L. Sayers",
+        "Arthur Conan Doyle",
+        "Agatha Christie",
+        "Georges Simenon"
+      ],
+      "answer": 2,
+      "explanation": "Agatha Christie is the best-selling novelist of all time.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.042",
+      "topic": "Arts and literature",
+      "difficulty": 1,
+      "prompt": "In which book does a boy named Mowgli live with wolves in India?",
+      "code": null,
+      "options": [
+        "Treasure Island",
+        "Peter Pan",
+        "Robinson Crusoe",
+        "The Jungle Book"
+      ],
+      "answer": 3,
+      "explanation": "Rudyard Kipling wrote it in 1894.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.043",
+      "topic": "Arts and literature",
+      "difficulty": 1,
+      "prompt": "Which boy in a children's story never grows up?",
+      "code": null,
+      "options": [
+        "Pinocchio",
+        "Peter Pan",
+        "Oliver Twist",
+        "Christopher Robin"
+      ],
+      "answer": 1,
+      "explanation": "J. M. Barrie created him in 1902.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.044",
+      "topic": "Arts and literature",
+      "difficulty": 1,
+      "prompt": "Which wooden puppet's nose grows when he lies?",
+      "code": null,
+      "options": [
+        "Pinocchio",
+        "Gulliver",
+        "Peter Pan",
+        "Tintin"
+      ],
+      "answer": 0,
+      "explanation": "Carlo Collodi wrote the story in Italy in 1883.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.045",
+      "topic": "Arts and literature",
+      "difficulty": 1,
+      "prompt": "Which bear loves honey and lives in the Hundred Acre Wood?",
+      "code": null,
+      "options": [
+        "Paddington",
+        "Baloo",
+        "Rupert",
+        "Winnie-the-Pooh"
+      ],
+      "answer": 3,
+      "explanation": "A. A. Milne created him in 1926.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.046",
+      "topic": "Arts and literature",
+      "difficulty": 1,
+      "prompt": "Which bear from \"darkest Peru\" loves marmalade sandwiches?",
+      "code": null,
+      "options": [
+        "Winnie-the-Pooh",
+        "Rupert",
+        "Paddington",
+        "Fozzie"
+      ],
+      "answer": 2,
+      "explanation": "Michael Bond's first Paddington book came out in 1958.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.047",
+      "topic": "Arts and literature",
+      "difficulty": 1,
+      "prompt": "Which pirate novel features Long John Silver?",
+      "code": null,
+      "options": [
+        "Peter Pan",
+        "Robinson Crusoe",
+        "Treasure Island",
+        "Moby-Dick"
+      ],
+      "answer": 2,
+      "explanation": "Robert Louis Stevenson wrote it in 1883.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.048",
+      "topic": "Arts and literature",
+      "difficulty": 1,
+      "prompt": "In which novel does Captain Ahab hunt a white whale?",
+      "code": null,
+      "options": [
+        "Treasure Island",
+        "Moby-Dick",
+        "The Old Man and the Sea",
+        "Twenty Thousand Leagues Under the Sea"
+      ],
+      "answer": 1,
+      "explanation": "Herman Melville published it in 1851.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.049",
+      "topic": "Arts and literature",
+      "difficulty": 1,
+      "prompt": "Which young wizard attends Hogwarts School?",
+      "code": null,
+      "options": [
+        "Frodo",
+        "Gandalf",
+        "Merlin",
+        "Harry Potter"
+      ],
+      "answer": 3,
+      "explanation": "The first book came out in 1997.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.050",
+      "topic": "Arts and literature",
+      "difficulty": 1,
+      "prompt": "Which hobbit carries the One Ring to Mount Doom?",
+      "code": null,
+      "options": [
+        "Frodo Baggins",
+        "Gollum",
+        "Samwise Gamgee",
+        "Bilbo Baggins"
+      ],
+      "answer": 0,
+      "explanation": "His uncle Bilbo found the Ring in The Hobbit.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.051",
+      "topic": "Arts and literature",
+      "difficulty": 1,
+      "prompt": "Who wrote the fairy tales The Little Mermaid and The Ugly Duckling?",
+      "code": null,
+      "options": [
+        "Aesop",
+        "Hans Christian Andersen",
+        "Charles Perrault",
+        "The Brothers Grimm"
+      ],
+      "answer": 1,
+      "explanation": "He was Danish.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.052",
+      "topic": "Arts and literature",
+      "difficulty": 1,
+      "prompt": "Which German brothers collected fairy tales such as Hansel and Gretel?",
+      "code": null,
+      "options": [
+        "The Brothers Grimm",
+        "The Wright brothers",
+        "The Brothers Karamazov",
+        "The Lumière brothers"
+      ],
+      "answer": 0,
+      "explanation": "Their first collection appeared in 1812.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.053",
+      "topic": "Arts and literature",
+      "difficulty": 1,
+      "prompt": "Which ancient Greek storyteller is known for fables like The Tortoise and the Hare?",
+      "code": null,
+      "options": [
+        "Homer",
+        "Sophocles",
+        "Aesop",
+        "Plato"
+      ],
+      "answer": 2,
+      "explanation": "Each fable ends with a moral.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.054",
+      "topic": "Arts and literature",
+      "difficulty": 1,
+      "prompt": "What is a book's main character usually called?",
+      "code": null,
+      "options": [
+        "The author",
+        "The antagonist",
+        "The narrator",
+        "The protagonist"
+      ],
+      "answer": 3,
+      "explanation": "The antagonist opposes the protagonist.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.055",
+      "topic": "Arts and literature",
+      "difficulty": 1,
+      "prompt": "What do we call a word that sounds like the noise it describes, such as \"buzz\"?",
+      "code": null,
+      "options": [
+        "Metaphor",
+        "Onomatopoeia",
+        "Simile",
+        "Alliteration"
+      ],
+      "answer": 1,
+      "explanation": "\"Bang\", \"sizzle\" and \"hiss\" are other examples.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.056",
+      "topic": "Arts and literature",
+      "difficulty": 1,
+      "prompt": "What is a comparison using \"like\" or \"as\", such as \"brave as a lion\", called?",
+      "code": null,
+      "options": [
+        "A simile",
+        "A pun",
+        "An idiom",
+        "A metaphor"
+      ],
+      "answer": 0,
+      "explanation": "A metaphor says something is something else.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.057",
+      "topic": "Arts and literature",
+      "difficulty": 1,
+      "prompt": "What is a poem of 14 lines called?",
+      "code": null,
+      "options": [
+        "A haiku",
+        "A limerick",
+        "A sonnet",
+        "An ode"
+      ],
+      "answer": 2,
+      "explanation": "Shakespeare wrote 154 sonnets.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.058",
+      "topic": "Arts and literature",
+      "difficulty": 1,
+      "prompt": "What is a funny five-line poem with an AABBA rhyme scheme called?",
+      "code": null,
+      "options": [
+        "A haiku",
+        "A sonnet",
+        "A ballad",
+        "A limerick"
+      ],
+      "answer": 3,
+      "explanation": "Edward Lear made limericks popular.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.059",
+      "topic": "Arts and literature",
+      "difficulty": 1,
+      "prompt": "What is a play with a sad ending, usually the downfall of the hero, called?",
+      "code": null,
+      "options": [
+        "A farce",
+        "A pantomime",
+        "A tragedy",
+        "A comedy"
+      ],
+      "answer": 2,
+      "explanation": "Hamlet and Macbeth are tragedies.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.060",
+      "topic": "Arts and literature",
+      "difficulty": 1,
+      "prompt": "Which famous painter cut off part of his own ear?",
+      "code": null,
+      "options": [
+        "Pablo Picasso",
+        "Claude Monet",
+        "Paul Cézanne",
+        "Vincent van Gogh"
+      ],
+      "answer": 3,
+      "explanation": "It happened in Arles, France, in 1888.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.061",
+      "topic": "Arts and literature",
+      "difficulty": 1,
+      "prompt": "Who painted Water Lilies, a series of about 250 paintings of his garden pond?",
+      "code": null,
+      "options": [
+        "Auguste Renoir",
+        "Claude Monet",
+        "Edgar Degas",
+        "Vincent van Gogh"
+      ],
+      "answer": 1,
+      "explanation": "His garden was at Giverny, France.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.062",
+      "topic": "Arts and literature",
+      "difficulty": 1,
+      "prompt": "Who painted The Scream?",
+      "code": null,
+      "options": [
+        "Edvard Munch",
+        "Salvador Dalí",
+        "Vincent van Gogh",
+        "Gustav Klimt"
+      ],
+      "answer": 0,
+      "explanation": "Munch was Norwegian.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.063",
+      "topic": "Arts and literature",
+      "difficulty": 1,
+      "prompt": "Who painted The Last Supper?",
+      "code": null,
+      "options": [
+        "Botticelli",
+        "Michelangelo",
+        "Leonardo da Vinci",
+        "Raphael"
+      ],
+      "answer": 2,
+      "explanation": "It is painted on a wall in Milan.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.064",
+      "topic": "Arts and literature",
+      "difficulty": 1,
+      "prompt": "Who sculpted the famous marble statue of David in Florence?",
+      "code": null,
+      "options": [
+        "Donatello",
+        "Michelangelo",
+        "Leonardo da Vinci",
+        "Bernini"
+      ],
+      "answer": 1,
+      "explanation": "He finished it in 1504, aged 29.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.065",
+      "topic": "Arts and literature",
+      "difficulty": 1,
+      "prompt": "In which museum does the Mona Lisa hang?",
+      "code": null,
+      "options": [
+        "The Louvre",
+        "The Uffizi",
+        "The British Museum",
+        "The Prado"
+      ],
+      "answer": 0,
+      "explanation": "It is protected behind bulletproof glass.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.066",
+      "topic": "Arts and literature",
+      "difficulty": 1,
+      "prompt": "What do you get by mixing blue and yellow paint?",
+      "code": null,
+      "options": [
+        "Brown",
+        "Purple",
+        "Orange",
+        "Green"
+      ],
+      "answer": 3,
+      "explanation": "Green is a secondary colour.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.067",
+      "topic": "Arts and literature",
+      "difficulty": 1,
+      "prompt": "What do you get by mixing red and white paint?",
+      "code": null,
+      "options": [
+        "Brown",
+        "Purple",
+        "Orange",
+        "Pink"
+      ],
+      "answer": 3,
+      "explanation": "Adding white to a colour makes a tint.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.068",
+      "topic": "Arts and literature",
+      "difficulty": 1,
+      "prompt": "What is a painting of a person called?",
+      "code": null,
+      "options": [
+        "A still life",
+        "A portrait",
+        "A mural",
+        "A landscape"
+      ],
+      "answer": 1,
+      "explanation": "A self-portrait shows the artist.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.069",
+      "topic": "Arts and literature",
+      "difficulty": 1,
+      "prompt": "What is a painting of fruit, flowers or objects arranged on a table called?",
+      "code": null,
+      "options": [
+        "A fresco",
+        "A landscape",
+        "A still life",
+        "A portrait"
+      ],
+      "answer": 2,
+      "explanation": "Still lifes were popular in the Dutch Golden Age.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.070",
+      "topic": "Arts and literature",
+      "difficulty": 1,
+      "prompt": "What is a large painting made directly on a wall called?",
+      "code": null,
+      "options": [
+        "A mural",
+        "A sketch",
+        "A collage",
+        "A canvas"
+      ],
+      "answer": 0,
+      "explanation": "Diego Rivera was a famous muralist.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.071",
+      "topic": "Arts and literature",
+      "difficulty": 1,
+      "prompt": "What do artists rest their canvas on while painting?",
+      "code": null,
+      "options": [
+        "A lectern",
+        "An easel",
+        "A palette",
+        "A trestle"
+      ],
+      "answer": 1,
+      "explanation": "The palette holds the paint.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.072",
+      "topic": "Arts and literature",
+      "difficulty": 1,
+      "prompt": "Which Spanish artist co-founded Cubism?",
+      "code": null,
+      "options": [
+        "Salvador Dalí",
+        "Francisco Goya",
+        "Pablo Picasso",
+        "Joan Miró"
+      ],
+      "answer": 2,
+      "explanation": "He worked with Georges Braque.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.073",
+      "topic": "Arts and literature",
+      "difficulty": 1,
+      "prompt": "Which Mexican artist is famous for her self-portraits?",
+      "code": null,
+      "options": [
+        "Georgia O'Keeffe",
+        "Mary Cassatt",
+        "Tamara de Lempicka",
+        "Frida Kahlo"
+      ],
+      "answer": 3,
+      "explanation": "She painted about 55 self-portraits.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.074",
+      "topic": "Arts and literature",
+      "difficulty": 1,
+      "prompt": "How many musicians play in a quartet?",
+      "code": null,
+      "options": [
+        "3",
+        "4",
+        "5",
+        "8"
+      ],
+      "answer": 1,
+      "explanation": "A string quartet has two violins, a viola and a cello.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.075",
+      "topic": "Arts and literature",
+      "difficulty": 1,
+      "prompt": "What do we call the person who leads an orchestra?",
+      "code": null,
+      "options": [
+        "The conductor",
+        "The composer",
+        "The concertmaster",
+        "The soloist"
+      ],
+      "answer": 0,
+      "explanation": "The conductor often uses a baton.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.076",
+      "topic": "Arts and literature",
+      "difficulty": 1,
+      "prompt": "Which is the largest instrument in the violin family?",
+      "code": null,
+      "options": [
+        "The viola",
+        "The violin",
+        "The cello",
+        "The double bass"
+      ],
+      "answer": 3,
+      "explanation": "It is played standing or on a tall stool.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.077",
+      "topic": "Arts and literature",
+      "difficulty": 1,
+      "prompt": "Which family of instruments do the trumpet and trombone belong to?",
+      "code": null,
+      "options": [
+        "Woodwind",
+        "Percussion",
+        "Brass",
+        "Strings"
+      ],
+      "answer": 2,
+      "explanation": "Brass players buzz their lips into a mouthpiece.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.078",
+      "topic": "Arts and literature",
+      "difficulty": 1,
+      "prompt": "Which family of instruments does the flute belong to?",
+      "code": null,
+      "options": [
+        "Woodwind",
+        "Strings",
+        "Percussion",
+        "Brass"
+      ],
+      "answer": 0,
+      "explanation": "Modern flutes are usually metal but still count as woodwind.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.079",
+      "topic": "Arts and literature",
+      "difficulty": 1,
+      "prompt": "Which family of instruments includes drums and the xylophone?",
+      "code": null,
+      "options": [
+        "Strings",
+        "Brass",
+        "Percussion",
+        "Woodwind"
+      ],
+      "answer": 2,
+      "explanation": "Percussion instruments are struck, shaken or scraped.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.080",
+      "topic": "Arts and literature",
+      "difficulty": 1,
+      "prompt": "How many lines are there in a musical staff?",
+      "code": null,
+      "options": [
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "answer": 1,
+      "explanation": "Notes are written on the lines and in the spaces between them.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.081",
+      "topic": "Arts and literature",
+      "difficulty": 1,
+      "prompt": "Which British band were known as the Fab Four?",
+      "code": null,
+      "options": [
+        "The Beatles",
+        "The Rolling Stones",
+        "Queen",
+        "The Who"
+      ],
+      "answer": 0,
+      "explanation": "They were John, Paul, George and Ringo.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.082",
+      "topic": "Arts and literature",
+      "difficulty": 1,
+      "prompt": "Who was known as the \"King of Rock and Roll\"?",
+      "code": null,
+      "options": [
+        "Little Richard",
+        "Johnny Cash",
+        "Chuck Berry",
+        "Elvis Presley"
+      ],
+      "answer": 3,
+      "explanation": "His home, Graceland, is in Memphis.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.083",
+      "topic": "Arts and literature",
+      "difficulty": 1,
+      "prompt": "Who was known as the \"King of Pop\"?",
+      "code": null,
+      "options": [
+        "Michael Jackson",
+        "Prince",
+        "Justin Timberlake",
+        "Elvis Presley"
+      ],
+      "answer": 0,
+      "explanation": "Thriller is the best-selling album of all time.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.084",
+      "topic": "Arts and literature",
+      "difficulty": 1,
+      "prompt": "Which band's lead singer was Freddie Mercury?",
+      "code": null,
+      "options": [
+        "Led Zeppelin",
+        "Queen",
+        "The Beatles",
+        "Pink Floyd"
+      ],
+      "answer": 1,
+      "explanation": "Their hits include Bohemian Rhapsody.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.085",
+      "topic": "Arts and literature",
+      "difficulty": 1,
+      "prompt": "Which Jamaican singer made reggae famous around the world?",
+      "code": null,
+      "options": [
+        "Shaggy",
+        "Peter Tosh",
+        "Bob Marley",
+        "Jimmy Cliff"
+      ],
+      "answer": 2,
+      "explanation": "His band was called the Wailers.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.086",
+      "topic": "Arts and literature",
+      "difficulty": 1,
+      "prompt": "Which singer released the albums 1989 and Midnights?",
+      "code": null,
+      "options": [
+        "Adele",
+        "Katy Perry",
+        "Beyoncé",
+        "Taylor Swift"
+      ],
+      "answer": 3,
+      "explanation": "Her Eras Tour became the highest-grossing tour ever.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.087",
+      "topic": "Arts and literature",
+      "difficulty": 1,
+      "prompt": "Which British singer released the albums 21 and 25?",
+      "code": null,
+      "options": [
+        "Adele",
+        "Dua Lipa",
+        "Ed Sheeran",
+        "Amy Winehouse"
+      ],
+      "answer": 0,
+      "explanation": "The albums are named after her age when she wrote them.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.088",
+      "topic": "Arts and literature",
+      "difficulty": 1,
+      "prompt": "Which type of dance is performed on the tips of the toes, in pointe shoes?",
+      "code": null,
+      "options": [
+        "Flamenco",
+        "Tap",
+        "Ballet",
+        "Salsa"
+      ],
+      "answer": 2,
+      "explanation": "Ballet began in Italian and French royal courts.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.089",
+      "topic": "Arts and literature",
+      "difficulty": 1,
+      "prompt": "Which ballet by Tchaikovsky is about a princess turned into a bird?",
+      "code": null,
+      "options": [
+        "Giselle",
+        "Swan Lake",
+        "The Nutcracker",
+        "The Firebird"
+      ],
+      "answer": 1,
+      "explanation": "Odette is cursed to be a swan by day.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.090",
+      "topic": "Arts and literature",
+      "difficulty": 1,
+      "prompt": "Which Christmas ballet features the Sugar Plum Fairy?",
+      "code": null,
+      "options": [
+        "Swan Lake",
+        "Coppélia",
+        "Sleeping Beauty",
+        "The Nutcracker"
+      ],
+      "answer": 3,
+      "explanation": "Tchaikovsky wrote the music in 1892.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.091",
+      "topic": "Arts and literature",
+      "difficulty": 1,
+      "prompt": "Which dance comes from Argentina and Uruguay?",
+      "code": null,
+      "options": [
+        "The samba",
+        "The waltz",
+        "The polka",
+        "The tango"
+      ],
+      "answer": 3,
+      "explanation": "It began in the dance halls of Buenos Aires and Montevideo.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.092",
+      "topic": "Arts and literature",
+      "difficulty": 1,
+      "prompt": "Which dance is most associated with Brazil's carnival?",
+      "code": null,
+      "options": [
+        "The tango",
+        "The samba",
+        "The flamenco",
+        "The rumba"
+      ],
+      "answer": 1,
+      "explanation": "Rio de Janeiro holds huge samba parades.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.093",
+      "topic": "Arts and literature",
+      "difficulty": 1,
+      "prompt": "Which Spanish dance style uses guitar, clapping and stamping?",
+      "code": null,
+      "options": [
+        "Flamenco",
+        "Tango",
+        "Polka",
+        "Salsa"
+      ],
+      "answer": 0,
+      "explanation": "It comes from Andalusia in southern Spain.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.094",
+      "topic": "Arts and literature",
+      "difficulty": 1,
+      "prompt": "What is a play in which most of the words are sung, with an orchestra?",
+      "code": null,
+      "options": [
+        "A ballet",
+        "A sitcom",
+        "An opera",
+        "A sonnet"
+      ],
+      "answer": 2,
+      "explanation": "Opera began in Italy around 1600.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.095",
+      "topic": "Arts and literature",
+      "difficulty": 1,
+      "prompt": "Which London street is famous for its theatres?",
+      "code": null,
+      "options": [
+        "Oxford Street",
+        "Abbey Road",
+        "Baker Street",
+        "The West End"
+      ],
+      "answer": 3,
+      "explanation": "New York's equivalent is Broadway.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.096",
+      "topic": "Arts and literature",
+      "difficulty": 1,
+      "prompt": "Which New York area is famous for its theatres and musicals?",
+      "code": null,
+      "options": [
+        "Broadway",
+        "Fifth Avenue",
+        "Harlem",
+        "Wall Street"
+      ],
+      "answer": 0,
+      "explanation": "The Tony Awards honour Broadway shows.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.097",
+      "topic": "Arts and literature",
+      "difficulty": 1,
+      "prompt": "Which musical follows a phantom who haunts the Paris Opera?",
+      "code": null,
+      "options": [
+        "Les Misérables",
+        "Chicago",
+        "The Phantom of the Opera",
+        "Cats"
+      ],
+      "answer": 2,
+      "explanation": "It is the longest-running show in Broadway history.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.098",
+      "topic": "Arts and literature",
+      "difficulty": 1,
+      "prompt": "Which musical by Lin-Manuel Miranda tells the story of a US Founding Father?",
+      "code": null,
+      "options": [
+        "Wicked",
+        "Hamilton",
+        "Rent",
+        "In the Heights"
+      ],
+      "answer": 1,
+      "explanation": "It mixes hip hop, R&B and show tunes.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.099",
+      "topic": "Arts and literature",
+      "difficulty": 1,
+      "prompt": "What is the name of the gold statue given at the Academy Awards?",
+      "code": null,
+      "options": [
+        "Emmy",
+        "Grammy",
+        "Tony",
+        "Oscar"
+      ],
+      "answer": 3,
+      "explanation": "The first Oscars were given in 1929.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.100",
+      "topic": "Arts and literature",
+      "difficulty": 1,
+      "prompt": "Which awards honour achievements in music recording?",
+      "code": null,
+      "options": [
+        "The Tonys",
+        "The Grammys",
+        "The Emmys",
+        "The Oscars"
+      ],
+      "answer": 1,
+      "explanation": "A Grammy statue is shaped like a gramophone.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.101",
+      "topic": "Arts and literature",
+      "difficulty": 1,
+      "prompt": "Which Disney film features a lion cub called Simba?",
+      "code": null,
+      "options": [
+        "Madagascar",
+        "Tarzan",
+        "The Lion King",
+        "Jungle Book"
+      ],
+      "answer": 2,
+      "explanation": "It was released in 1994.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.102",
+      "topic": "Arts and literature",
+      "difficulty": 1,
+      "prompt": "Which Disney film features the song Let It Go?",
+      "code": null,
+      "options": [
+        "Frozen",
+        "Tangled",
+        "Encanto",
+        "Moana"
+      ],
+      "answer": 0,
+      "explanation": "Elsa sings it as she builds her ice palace.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.103",
+      "topic": "Arts and literature",
+      "difficulty": 1,
+      "prompt": "Which studio made Toy Story, the first fully computer-animated feature film?",
+      "code": null,
+      "options": [
+        "DreamWorks",
+        "Pixar",
+        "Aardman",
+        "Studio Ghibli"
+      ],
+      "answer": 1,
+      "explanation": "It was released in 1995.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.104",
+      "topic": "Arts and literature",
+      "difficulty": 1,
+      "prompt": "Which Japanese studio made Spirited Away and My Neighbour Totoro?",
+      "code": null,
+      "options": [
+        "Pixar",
+        "Sunrise",
+        "Studio Ghibli",
+        "Toei Animation"
+      ],
+      "answer": 2,
+      "explanation": "Hayao Miyazaki co-founded it.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.105",
+      "topic": "Arts and literature",
+      "difficulty": 1,
+      "prompt": "Which mouse is Walt Disney's most famous character?",
+      "code": null,
+      "options": [
+        "Mickey Mouse",
+        "Mighty Mouse",
+        "Jerry Mouse",
+        "Speedy Gonzales"
+      ],
+      "answer": 0,
+      "explanation": "He first appeared in Steamboat Willie in 1928.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.106",
+      "topic": "Arts and literature",
+      "difficulty": 1,
+      "prompt": "Which film series features the Jedi and the Sith?",
+      "code": null,
+      "options": [
+        "The Matrix",
+        "Star Trek",
+        "Dune",
+        "Star Wars"
+      ],
+      "answer": 3,
+      "explanation": "The first film came out in 1977.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.107",
+      "topic": "Arts and literature",
+      "difficulty": 1,
+      "prompt": "Who directed Jaws and E.T. the Extra-Terrestrial?",
+      "code": null,
+      "options": [
+        "Steven Spielberg",
+        "James Cameron",
+        "Martin Scorsese",
+        "George Lucas"
+      ],
+      "answer": 0,
+      "explanation": "Jaws, released in 1975, is often called the first summer blockbuster.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.108",
+      "topic": "Arts and literature",
+      "difficulty": 1,
+      "prompt": "Which film directed by James Cameron is about a famous ship that sank in 1912?",
+      "code": null,
+      "options": [
+        "The Abyss",
+        "Poseidon",
+        "Avatar",
+        "Titanic"
+      ],
+      "answer": 3,
+      "explanation": "It won 11 Oscars.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.109",
+      "topic": "Arts and literature",
+      "difficulty": 1,
+      "prompt": "Which British spy is also known as 007?",
+      "code": null,
+      "options": [
+        "Jason Bourne",
+        "James Bond",
+        "Ethan Hunt",
+        "George Smiley"
+      ],
+      "answer": 1,
+      "explanation": "Ian Fleming created him in 1953.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.110",
+      "topic": "Arts and literature",
+      "difficulty": 1,
+      "prompt": "Which superhero is secretly Bruce Wayne?",
+      "code": null,
+      "options": [
+        "Iron Man",
+        "Spider-Man",
+        "Batman",
+        "Superman"
+      ],
+      "answer": 2,
+      "explanation": "He first appeared in a comic in 1939.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.111",
+      "topic": "Arts and literature",
+      "difficulty": 1,
+      "prompt": "Which superhero is secretly Peter Parker?",
+      "code": null,
+      "options": [
+        "Spider-Man",
+        "Superman",
+        "The Flash",
+        "Batman"
+      ],
+      "answer": 0,
+      "explanation": "He gained his powers from a spider bite.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.112",
+      "topic": "Arts and literature",
+      "difficulty": 1,
+      "prompt": "Which Belgian comic hero travels the world with his dog Snowy?",
+      "code": null,
+      "options": [
+        "Asterix",
+        "Spirou",
+        "Lucky Luke",
+        "Tintin"
+      ],
+      "answer": 3,
+      "explanation": "Hergé created him in 1929.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.113",
+      "topic": "Arts and literature",
+      "difficulty": 1,
+      "prompt": "Which comic hero is a small Gaul who drinks a magic potion?",
+      "code": null,
+      "options": [
+        "Tintin",
+        "Asterix",
+        "Getafix",
+        "Obelix"
+      ],
+      "answer": 1,
+      "explanation": "His best friend is Obelix, who fell into the potion as a baby.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.114",
+      "topic": "Arts and literature",
+      "difficulty": 1,
+      "prompt": "What do we call Japanese comic books?",
+      "code": null,
+      "options": [
+        "Origami",
+        "Haiku",
+        "Manga",
+        "Anime"
+      ],
+      "answer": 2,
+      "explanation": "Anime is the word for Japanese animation.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.115",
+      "topic": "Arts and literature",
+      "difficulty": 1,
+      "prompt": "What is the Japanese art of folding paper called?",
+      "code": null,
+      "options": [
+        "Bonsai",
+        "Ikebana",
+        "Calligraphy",
+        "Origami"
+      ],
+      "answer": 3,
+      "explanation": "Ikebana is flower arranging.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.116",
+      "topic": "Arts and literature",
+      "difficulty": 1,
+      "prompt": "What is the art of beautiful handwriting called?",
+      "code": null,
+      "options": [
+        "Calligraphy",
+        "Graffiti",
+        "Typography",
+        "Lithography"
+      ],
+      "answer": 0,
+      "explanation": "It is highly valued in Chinese, Japanese and Arabic art.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.117",
+      "topic": "Arts and literature",
+      "difficulty": 1,
+      "prompt": "What is a picture made from small pieces of coloured glass, stone or tile called?",
+      "code": null,
+      "options": [
+        "A tapestry",
+        "A collage",
+        "A mosaic",
+        "A fresco"
+      ],
+      "answer": 2,
+      "explanation": "The Romans decorated floors with mosaics.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.118",
+      "topic": "Arts and literature",
+      "difficulty": 1,
+      "prompt": "What is the art of shaping clay into pots and baking them called?",
+      "code": null,
+      "options": [
+        "Sculpture",
+        "Pottery",
+        "Carpentry",
+        "Weaving"
+      ],
+      "answer": 1,
+      "explanation": "Clay is fired in a hot oven called a kiln.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.119",
+      "topic": "Arts and literature",
+      "difficulty": 1,
+      "prompt": "Which famous embroidered cloth shows the Norman conquest of England in 1066?",
+      "code": null,
+      "options": [
+        "The Bayeux Tapestry",
+        "The Lady and the Unicorn",
+        "The Unicorn Tapestry",
+        "The Apocalypse Tapestry"
+      ],
+      "answer": 0,
+      "explanation": "It is nearly 70 metres long.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.120",
+      "topic": "Arts and literature",
+      "difficulty": 2,
+      "prompt": "Who wrote Jane Eyre?",
+      "code": null,
+      "options": [
+        "Jane Austen",
+        "Emily Brontë",
+        "Anne Brontë",
+        "Charlotte Brontë"
+      ],
+      "answer": 3,
+      "explanation": "She first published it under the name Currer Bell.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.121",
+      "topic": "Arts and literature",
+      "difficulty": 2,
+      "prompt": "Who wrote Wuthering Heights?",
+      "code": null,
+      "options": [
+        "Anne Brontë",
+        "Charlotte Brontë",
+        "Emily Brontë",
+        "George Eliot"
+      ],
+      "answer": 2,
+      "explanation": "It was her only novel.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.122",
+      "topic": "Arts and literature",
+      "difficulty": 2,
+      "prompt": "Who wrote Frankenstein?",
+      "code": null,
+      "options": [
+        "Edgar Allan Poe",
+        "Mary Shelley",
+        "Percy Shelley",
+        "Bram Stoker"
+      ],
+      "answer": 1,
+      "explanation": "She began it at 18, during a ghost-story contest.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.123",
+      "topic": "Arts and literature",
+      "difficulty": 2,
+      "prompt": "Who wrote Dracula?",
+      "code": null,
+      "options": [
+        "Oscar Wilde",
+        "Bram Stoker",
+        "Edgar Allan Poe",
+        "Mary Shelley"
+      ],
+      "answer": 1,
+      "explanation": "Stoker was Irish.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.124",
+      "topic": "Arts and literature",
+      "difficulty": 2,
+      "prompt": "Who wrote The Picture of Dorian Gray?",
+      "code": null,
+      "options": [
+        "Oscar Wilde",
+        "H. G. Wells",
+        "Bram Stoker",
+        "Robert Louis Stevenson"
+      ],
+      "answer": 0,
+      "explanation": "Dorian stays young while his portrait ages.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.125",
+      "topic": "Arts and literature",
+      "difficulty": 2,
+      "prompt": "Who wrote The War of the Worlds?",
+      "code": null,
+      "options": [
+        "Arthur C. Clarke",
+        "Isaac Asimov",
+        "Jules Verne",
+        "H. G. Wells"
+      ],
+      "answer": 3,
+      "explanation": "A 1938 radio version by Orson Welles alarmed some listeners.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.126",
+      "topic": "Arts and literature",
+      "difficulty": 2,
+      "prompt": "Who wrote Around the World in Eighty Days?",
+      "code": null,
+      "options": [
+        "Victor Hugo",
+        "H. G. Wells",
+        "Jules Verne",
+        "Alexandre Dumas"
+      ],
+      "answer": 2,
+      "explanation": "Phileas Fogg makes the trip to win a bet.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.127",
+      "topic": "Arts and literature",
+      "difficulty": 2,
+      "prompt": "Who wrote The Three Musketeers?",
+      "code": null,
+      "options": [
+        "Jules Verne",
+        "Victor Hugo",
+        "Gustave Flaubert",
+        "Alexandre Dumas"
+      ],
+      "answer": 3,
+      "explanation": "Their motto is \"All for one, one for all\".",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.128",
+      "topic": "Arts and literature",
+      "difficulty": 2,
+      "prompt": "Who wrote Les Misérables?",
+      "code": null,
+      "options": [
+        "Honoré de Balzac",
+        "Victor Hugo",
+        "Émile Zola",
+        "Alexandre Dumas"
+      ],
+      "answer": 1,
+      "explanation": "He also wrote The Hunchback of Notre-Dame.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.129",
+      "topic": "Arts and literature",
+      "difficulty": 2,
+      "prompt": "Who wrote Crime and Punishment?",
+      "code": null,
+      "options": [
+        "Ivan Turgenev",
+        "Anton Chekhov",
+        "Fyodor Dostoevsky",
+        "Leo Tolstoy"
+      ],
+      "answer": 2,
+      "explanation": "Its hero, Raskolnikov, commits a murder in St Petersburg.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.130",
+      "topic": "Arts and literature",
+      "difficulty": 2,
+      "prompt": "Who wrote Anna Karenina?",
+      "code": null,
+      "options": [
+        "Leo Tolstoy",
+        "Fyodor Dostoevsky",
+        "Nikolai Gogol",
+        "Boris Pasternak"
+      ],
+      "answer": 0,
+      "explanation": "It opens: \"All happy families are alike.\"",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.131",
+      "topic": "Arts and literature",
+      "difficulty": 2,
+      "prompt": "Who wrote The Great Gatsby?",
+      "code": null,
+      "options": [
+        "F. Scott Fitzgerald",
+        "John Steinbeck",
+        "William Faulkner",
+        "Ernest Hemingway"
+      ],
+      "answer": 0,
+      "explanation": "It is set on Long Island in the 1920s.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.132",
+      "topic": "Arts and literature",
+      "difficulty": 2,
+      "prompt": "Who wrote The Old Man and the Sea?",
+      "code": null,
+      "options": [
+        "Jack London",
+        "Ernest Hemingway",
+        "John Steinbeck",
+        "Herman Melville"
+      ],
+      "answer": 1,
+      "explanation": "It helped him win the 1954 Nobel Prize in Literature.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.133",
+      "topic": "Arts and literature",
+      "difficulty": 2,
+      "prompt": "Who wrote Of Mice and Men and The Grapes of Wrath?",
+      "code": null,
+      "options": [
+        "William Faulkner",
+        "Mark Twain",
+        "Ernest Hemingway",
+        "John Steinbeck"
+      ],
+      "answer": 3,
+      "explanation": "Both are set during the Great Depression.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.134",
+      "topic": "Arts and literature",
+      "difficulty": 2,
+      "prompt": "Who wrote To Kill a Mockingbird?",
+      "code": null,
+      "options": [
+        "Maya Angelou",
+        "Truman Capote",
+        "Harper Lee",
+        "Toni Morrison"
+      ],
+      "answer": 2,
+      "explanation": "It is told by a girl called Scout Finch.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.135",
+      "topic": "Arts and literature",
+      "difficulty": 2,
+      "prompt": "Who wrote Brave New World?",
+      "code": null,
+      "options": [
+        "George Orwell",
+        "H. G. Wells",
+        "Aldous Huxley",
+        "Ray Bradbury"
+      ],
+      "answer": 2,
+      "explanation": "It imagines a future where people are made in hatcheries.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.136",
+      "topic": "Arts and literature",
+      "difficulty": 2,
+      "prompt": "Who wrote Lord of the Flies?",
+      "code": null,
+      "options": [
+        "George Orwell",
+        "William Golding",
+        "Anthony Burgess",
+        "Aldous Huxley"
+      ],
+      "answer": 1,
+      "explanation": "Schoolboys are stranded on an island.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.137",
+      "topic": "Arts and literature",
+      "difficulty": 2,
+      "prompt": "Who wrote Fahrenheit 451?",
+      "code": null,
+      "options": [
+        "Ray Bradbury",
+        "Isaac Asimov",
+        "Aldous Huxley",
+        "Philip K. Dick"
+      ],
+      "answer": 0,
+      "explanation": "The title is said to be the temperature at which paper burns.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.138",
+      "topic": "Arts and literature",
+      "difficulty": 2,
+      "prompt": "Who wrote The Hitchhiker's Guide to the Galaxy?",
+      "code": null,
+      "options": [
+        "Arthur C. Clarke",
+        "Neil Gaiman",
+        "Terry Pratchett",
+        "Douglas Adams"
+      ],
+      "answer": 3,
+      "explanation": "In it, the answer to life, the universe and everything is 42.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.139",
+      "topic": "Arts and literature",
+      "difficulty": 2,
+      "prompt": "Who wrote A Game of Thrones, the first book of A Song of Ice and Fire?",
+      "code": null,
+      "options": [
+        "George R. R. Martin",
+        "J. R. R. Tolkien",
+        "Robert Jordan",
+        "Patrick Rothfuss"
+      ],
+      "answer": 0,
+      "explanation": "It became the TV series Game of Thrones.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.140",
+      "topic": "Arts and literature",
+      "difficulty": 2,
+      "prompt": "Who wrote The Hunger Games?",
+      "code": null,
+      "options": [
+        "Stephenie Meyer",
+        "Suzanne Collins",
+        "Lois Lowry",
+        "Veronica Roth"
+      ],
+      "answer": 1,
+      "explanation": "Katniss Everdeen volunteers in place of her sister.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.141",
+      "topic": "Arts and literature",
+      "difficulty": 2,
+      "prompt": "Who wrote the epic poem Paradise Lost?",
+      "code": null,
+      "options": [
+        "Edmund Spenser",
+        "William Blake",
+        "John Donne",
+        "John Milton"
+      ],
+      "answer": 3,
+      "explanation": "He dictated it after going blind.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.142",
+      "topic": "Arts and literature",
+      "difficulty": 2,
+      "prompt": "Who wrote The Canterbury Tales?",
+      "code": null,
+      "options": [
+        "Thomas Malory",
+        "John Gower",
+        "Geoffrey Chaucer",
+        "William Langland"
+      ],
+      "answer": 2,
+      "explanation": "Pilgrims tell stories on their way to Canterbury.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.143",
+      "topic": "Arts and literature",
+      "difficulty": 2,
+      "prompt": "Which Scottish poet wrote Auld Lang Syne?",
+      "code": null,
+      "options": [
+        "Robert Louis Stevenson",
+        "Walter Scott",
+        "Robert Burns",
+        "Lord Byron"
+      ],
+      "answer": 2,
+      "explanation": "Burns Night is celebrated on 25 January.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.144",
+      "topic": "Arts and literature",
+      "difficulty": 2,
+      "prompt": "Which American poet wrote The Raven?",
+      "code": null,
+      "options": [
+        "Emily Dickinson",
+        "Edgar Allan Poe",
+        "Robert Frost",
+        "Walt Whitman"
+      ],
+      "answer": 1,
+      "explanation": "The raven repeats \"Nevermore\".",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.145",
+      "topic": "Arts and literature",
+      "difficulty": 2,
+      "prompt": "Which American poet wrote The Road Not Taken?",
+      "code": null,
+      "options": [
+        "Emily Dickinson",
+        "Langston Hughes",
+        "Walt Whitman",
+        "Robert Frost"
+      ],
+      "answer": 3,
+      "explanation": "\"Two roads diverged in a wood, and I—\"",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.146",
+      "topic": "Arts and literature",
+      "difficulty": 2,
+      "prompt": "Which American writer wrote the memoir I Know Why the Caged Bird Sings?",
+      "code": null,
+      "options": [
+        "Maya Angelou",
+        "Zora Neale Hurston",
+        "Toni Morrison",
+        "Alice Walker"
+      ],
+      "answer": 0,
+      "explanation": "Its title comes from a poem by Paul Laurence Dunbar.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.147",
+      "topic": "Arts and literature",
+      "difficulty": 2,
+      "prompt": "In Romeo and Juliet, in which Italian city is the play set?",
+      "code": null,
+      "options": [
+        "Rome",
+        "Verona",
+        "Venice",
+        "Florence"
+      ],
+      "answer": 1,
+      "explanation": "Juliet's balcony in Verona attracts many tourists.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.148",
+      "topic": "Arts and literature",
+      "difficulty": 2,
+      "prompt": "Which Shakespeare play features the line \"To be, or not to be\"?",
+      "code": null,
+      "options": [
+        "Hamlet",
+        "Macbeth",
+        "King Lear",
+        "Othello"
+      ],
+      "answer": 0,
+      "explanation": "Hamlet speaks it while thinking about life and death.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.149",
+      "topic": "Arts and literature",
+      "difficulty": 2,
+      "prompt": "In which Shakespeare play do three witches predict a man will be king?",
+      "code": null,
+      "options": [
+        "Hamlet",
+        "King Lear",
+        "The Tempest",
+        "Macbeth"
+      ],
+      "answer": 3,
+      "explanation": "\"Double, double toil and trouble\" comes from it.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.150",
+      "topic": "Arts and literature",
+      "difficulty": 2,
+      "prompt": "Which Shakespeare play is about a Moorish general deceived by Iago?",
+      "code": null,
+      "options": [
+        "The Merchant of Venice",
+        "Julius Caesar",
+        "Othello",
+        "Macbeth"
+      ],
+      "answer": 2,
+      "explanation": "Iago convinces Othello that his wife is unfaithful.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.151",
+      "topic": "Arts and literature",
+      "difficulty": 2,
+      "prompt": "Which Irish playwright wrote Waiting for Godot?",
+      "code": null,
+      "options": [
+        "Oscar Wilde",
+        "W. B. Yeats",
+        "Samuel Beckett",
+        "George Bernard Shaw"
+      ],
+      "answer": 2,
+      "explanation": "Godot never arrives.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.152",
+      "topic": "Arts and literature",
+      "difficulty": 2,
+      "prompt": "Which playwright wrote Pygmalion, which became the musical My Fair Lady?",
+      "code": null,
+      "options": [
+        "J. M. Barrie",
+        "George Bernard Shaw",
+        "Noël Coward",
+        "Oscar Wilde"
+      ],
+      "answer": 1,
+      "explanation": "Professor Higgins teaches Eliza Doolittle to speak \"properly\".",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.153",
+      "topic": "Arts and literature",
+      "difficulty": 2,
+      "prompt": "Which American playwright wrote Death of a Salesman?",
+      "code": null,
+      "options": [
+        "Edward Albee",
+        "Tennessee Williams",
+        "Eugene O'Neill",
+        "Arthur Miller"
+      ],
+      "answer": 3,
+      "explanation": "Its hero is Willy Loman.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.154",
+      "topic": "Arts and literature",
+      "difficulty": 2,
+      "prompt": "What is a story in which characters and events stand for deeper ideas called?",
+      "code": null,
+      "options": [
+        "An allegory",
+        "An anthology",
+        "An epigram",
+        "An elegy"
+      ],
+      "answer": 0,
+      "explanation": "Animal Farm is a famous allegory.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.155",
+      "topic": "Arts and literature",
+      "difficulty": 2,
+      "prompt": "What is the repetition of the same starting sound in nearby words called?",
+      "code": null,
+      "options": [
+        "Onomatopoeia",
+        "Assonance",
+        "Rhyme",
+        "Alliteration"
+      ],
+      "answer": 3,
+      "explanation": "\"Peter Piper picked a peck\" is an example.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.156",
+      "topic": "Arts and literature",
+      "difficulty": 2,
+      "prompt": "What is an exaggeration for effect, such as \"I've told you a million times\", called?",
+      "code": null,
+      "options": [
+        "Hyperbole",
+        "Irony",
+        "Metaphor",
+        "Understatement"
+      ],
+      "answer": 0,
+      "explanation": "It comes from the Greek for \"throwing beyond\".",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.157",
+      "topic": "Arts and literature",
+      "difficulty": 2,
+      "prompt": "Which art movement, led by Claude Monet, is named after one of his paintings?",
+      "code": null,
+      "options": [
+        "Expressionism",
+        "Surrealism",
+        "Impressionism",
+        "Cubism"
+      ],
+      "answer": 2,
+      "explanation": "The painting was Impression, Sunrise (1872).",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.158",
+      "topic": "Arts and literature",
+      "difficulty": 2,
+      "prompt": "Which Dutch artist painted The Night Watch?",
+      "code": null,
+      "options": [
+        "Frans Hals",
+        "Rembrandt",
+        "Vincent van Gogh",
+        "Johannes Vermeer"
+      ],
+      "answer": 1,
+      "explanation": "It hangs in the Rijksmuseum in Amsterdam.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.159",
+      "topic": "Arts and literature",
+      "difficulty": 2,
+      "prompt": "Who painted The Birth of Venus?",
+      "code": null,
+      "options": [
+        "Sandro Botticelli",
+        "Titian",
+        "Leonardo da Vinci",
+        "Raphael"
+      ],
+      "answer": 0,
+      "explanation": "Venus rises from the sea on a shell.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.160",
+      "topic": "Arts and literature",
+      "difficulty": 2,
+      "prompt": "Who painted The Persistence of Memory, with its melting clocks?",
+      "code": null,
+      "options": [
+        "Max Ernst",
+        "René Magritte",
+        "Salvador Dalí",
+        "Joan Miró"
+      ],
+      "answer": 2,
+      "explanation": "It was painted in 1931.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.161",
+      "topic": "Arts and literature",
+      "difficulty": 2,
+      "prompt": "Which Austrian painter created The Kiss, covered in gold leaf?",
+      "code": null,
+      "options": [
+        "Alphonse Mucha",
+        "Edvard Munch",
+        "Egon Schiele",
+        "Gustav Klimt"
+      ],
+      "answer": 3,
+      "explanation": "It was painted in 1907–1908.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.162",
+      "topic": "Arts and literature",
+      "difficulty": 2,
+      "prompt": "Which Japanese artist made the woodblock print The Great Wave off Kanagawa?",
+      "code": null,
+      "options": [
+        "Yayoi Kusama",
+        "Hokusai",
+        "Hiroshige",
+        "Utamaro"
+      ],
+      "answer": 1,
+      "explanation": "Mount Fuji appears small in the background.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.163",
+      "topic": "Arts and literature",
+      "difficulty": 2,
+      "prompt": "Which American artist is famous for drip paintings?",
+      "code": null,
+      "options": [
+        "Andy Warhol",
+        "Jackson Pollock",
+        "Roy Lichtenstein",
+        "Mark Rothko"
+      ],
+      "answer": 1,
+      "explanation": "He dripped and poured paint onto canvases on the floor.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.164",
+      "topic": "Arts and literature",
+      "difficulty": 2,
+      "prompt": "Which American artist painted large comic-strip images with dots?",
+      "code": null,
+      "options": [
+        "Roy Lichtenstein",
+        "Jasper Johns",
+        "Andy Warhol",
+        "Keith Haring"
+      ],
+      "answer": 0,
+      "explanation": "He copied the dots used in cheap printing.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.165",
+      "topic": "Arts and literature",
+      "difficulty": 2,
+      "prompt": "Which anonymous British street artist shredded one of his own paintings after it sold at auction?",
+      "code": null,
+      "options": [
+        "Shepard Fairey",
+        "Damien Hirst",
+        "Invader",
+        "Banksy"
+      ],
+      "answer": 3,
+      "explanation": "Girl with Balloon partly shredded itself in 2018.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.166",
+      "topic": "Arts and literature",
+      "difficulty": 2,
+      "prompt": "Which French sculptor made The Thinker?",
+      "code": null,
+      "options": [
+        "Edgar Degas",
+        "Henri Matisse",
+        "Auguste Rodin",
+        "Camille Claudel"
+      ],
+      "answer": 2,
+      "explanation": "It was first meant to represent the poet Dante.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.167",
+      "topic": "Arts and literature",
+      "difficulty": 2,
+      "prompt": "Which French artist painted ballet dancers again and again?",
+      "code": null,
+      "options": [
+        "Paul Gauguin",
+        "Edgar Degas",
+        "Henri Matisse",
+        "Claude Monet"
+      ],
+      "answer": 1,
+      "explanation": "He also made a famous sculpture of a young dancer.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.168",
+      "topic": "Arts and literature",
+      "difficulty": 2,
+      "prompt": "Which painting technique uses many small dots of pure colour?",
+      "code": null,
+      "options": [
+        "Fresco",
+        "Sfumato",
+        "Pointillism",
+        "Impasto"
+      ],
+      "answer": 2,
+      "explanation": "Georges Seurat developed it.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.169",
+      "topic": "Arts and literature",
+      "difficulty": 2,
+      "prompt": "What is the technique of painting on wet plaster called?",
+      "code": null,
+      "options": [
+        "Tempera",
+        "Gouache",
+        "Encaustic",
+        "Fresco"
+      ],
+      "answer": 3,
+      "explanation": "Michelangelo painted the Sistine Chapel ceiling in fresco.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.170",
+      "topic": "Arts and literature",
+      "difficulty": 2,
+      "prompt": "In which city is the Prado Museum?",
+      "code": null,
+      "options": [
+        "Madrid",
+        "Lisbon",
+        "Barcelona",
+        "Seville"
+      ],
+      "answer": 0,
+      "explanation": "It holds major works by Velázquez and Goya.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.171",
+      "topic": "Arts and literature",
+      "difficulty": 2,
+      "prompt": "Which German composer wrote the Brandenburg Concertos?",
+      "code": null,
+      "options": [
+        "Johann Sebastian Bach",
+        "Joseph Haydn",
+        "Georg Philipp Telemann",
+        "George Frideric Handel"
+      ],
+      "answer": 0,
+      "explanation": "He wrote them around 1721.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.172",
+      "topic": "Arts and literature",
+      "difficulty": 2,
+      "prompt": "Which composer wrote the oratorio Messiah, with its Hallelujah chorus?",
+      "code": null,
+      "options": [
+        "Henry Purcell",
+        "Joseph Haydn",
+        "Johann Sebastian Bach",
+        "George Frideric Handel"
+      ],
+      "answer": 3,
+      "explanation": "It was first performed in Dublin in 1742.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.173",
+      "topic": "Arts and literature",
+      "difficulty": 2,
+      "prompt": "Whose Symphony No. 9 includes the Ode to Joy?",
+      "code": null,
+      "options": [
+        "Wolfgang Amadeus Mozart",
+        "Ludwig van Beethoven",
+        "Franz Schubert",
+        "Johannes Brahms"
+      ],
+      "answer": 1,
+      "explanation": "It is now the anthem of the European Union.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.174",
+      "topic": "Arts and literature",
+      "difficulty": 2,
+      "prompt": "Which Polish composer is famous for his piano works, such as nocturnes and mazurkas?",
+      "code": null,
+      "options": [
+        "Antonín Dvořák",
+        "Robert Schumann",
+        "Frédéric Chopin",
+        "Franz Liszt"
+      ],
+      "answer": 2,
+      "explanation": "He spent most of his adult life in Paris.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.175",
+      "topic": "Arts and literature",
+      "difficulty": 2,
+      "prompt": "Which Italian composer wrote the operas La Traviata and Aida?",
+      "code": null,
+      "options": [
+        "Giuseppe Verdi",
+        "Gioachino Rossini",
+        "Vincenzo Bellini",
+        "Giacomo Puccini"
+      ],
+      "answer": 0,
+      "explanation": "Aida was set in ancient Egypt.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.176",
+      "topic": "Arts and literature",
+      "difficulty": 2,
+      "prompt": "Which Italian composer wrote the operas La Bohème and Madama Butterfly?",
+      "code": null,
+      "options": [
+        "Gioachino Rossini",
+        "Giuseppe Verdi",
+        "Giacomo Puccini",
+        "Gaetano Donizetti"
+      ],
+      "answer": 2,
+      "explanation": "Nessun dorma comes from his opera Turandot.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.177",
+      "topic": "Arts and literature",
+      "difficulty": 2,
+      "prompt": "What do we call a piece of music for a solo instrument and orchestra?",
+      "code": null,
+      "options": [
+        "An overture",
+        "A concerto",
+        "A symphony",
+        "A sonata"
+      ],
+      "answer": 1,
+      "explanation": "The soloist often plays a showy cadenza.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.178",
+      "topic": "Arts and literature",
+      "difficulty": 2,
+      "prompt": "In music, what does \"forte\" tell a player to do?",
+      "code": null,
+      "options": [
+        "Play slowly",
+        "Play softly",
+        "Play quickly",
+        "Play loudly"
+      ],
+      "answer": 3,
+      "explanation": "\"Piano\" means softly.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.179",
+      "topic": "Arts and literature",
+      "difficulty": 2,
+      "prompt": "Which famous opera house has sail-shaped roofs?",
+      "code": null,
+      "options": [
+        "Royal Opera House",
+        "Sydney Opera House",
+        "La Scala",
+        "Metropolitan Opera"
+      ],
+      "answer": 1,
+      "explanation": "It opened in 1973.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.180",
+      "topic": "Arts and literature",
+      "difficulty": 2,
+      "prompt": "Which jazz trumpeter sang What a Wonderful World?",
+      "code": null,
+      "options": [
+        "Miles Davis",
+        "Duke Ellington",
+        "Dizzy Gillespie",
+        "Louis Armstrong"
+      ],
+      "answer": 3,
+      "explanation": "He was nicknamed \"Satchmo\".",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.181",
+      "topic": "Arts and literature",
+      "difficulty": 2,
+      "prompt": "In which US city did jazz begin, in the early 1900s?",
+      "code": null,
+      "options": [
+        "Chicago",
+        "Memphis",
+        "New Orleans",
+        "New York"
+      ],
+      "answer": 2,
+      "explanation": "It blended blues, ragtime and brass band music.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.182",
+      "topic": "Arts and literature",
+      "difficulty": 2,
+      "prompt": "Which singer was known as the \"Queen of Soul\"?",
+      "code": null,
+      "options": [
+        "Aretha Franklin",
+        "Tina Turner",
+        "Diana Ross",
+        "Whitney Houston"
+      ],
+      "answer": 0,
+      "explanation": "Her hits include Respect.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.183",
+      "topic": "Arts and literature",
+      "difficulty": 2,
+      "prompt": "Which Beatles album has a famous cover of the band crossing a zebra crossing?",
+      "code": null,
+      "options": [
+        "Sgt. Pepper's Lonely Hearts Club Band",
+        "Revolver",
+        "Abbey Road",
+        "Let It Be"
+      ],
+      "answer": 2,
+      "explanation": "The crossing is outside Abbey Road Studios in London.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.184",
+      "topic": "Arts and literature",
+      "difficulty": 2,
+      "prompt": "Which Swedish band won Eurovision in 1974 with Waterloo?",
+      "code": null,
+      "options": [
+        "ABBA",
+        "Ace of Base",
+        "Roxette",
+        "Europe"
+      ],
+      "answer": 0,
+      "explanation": "Their songs became the musical Mamma Mia!",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.185",
+      "topic": "Arts and literature",
+      "difficulty": 2,
+      "prompt": "Which American folk singer won the 2016 Nobel Prize in Literature?",
+      "code": null,
+      "options": [
+        "Joni Mitchell",
+        "Bob Dylan",
+        "Leonard Cohen",
+        "Bruce Springsteen"
+      ],
+      "answer": 1,
+      "explanation": "He was honoured for his song lyrics.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.186",
+      "topic": "Arts and literature",
+      "difficulty": 2,
+      "prompt": "Which musical is based on Victor Hugo's novel about Jean Valjean?",
+      "code": null,
+      "options": [
+        "The Phantom of the Opera",
+        "Miss Saigon",
+        "Cats",
+        "Les Misérables"
+      ],
+      "answer": 3,
+      "explanation": "It opened in London in 1985.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.187",
+      "topic": "Arts and literature",
+      "difficulty": 2,
+      "prompt": "Which musical tells the story of the witches of Oz before Dorothy arrives?",
+      "code": null,
+      "options": [
+        "Wicked",
+        "Matilda",
+        "Into the Woods",
+        "The Wiz"
+      ],
+      "answer": 0,
+      "explanation": "Elphaba becomes the Wicked Witch of the West.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.188",
+      "topic": "Arts and literature",
+      "difficulty": 2,
+      "prompt": "Which musical, set in New York, retells Romeo and Juliet with rival gangs?",
+      "code": null,
+      "options": [
+        "Grease",
+        "Chicago",
+        "Rent",
+        "West Side Story"
+      ],
+      "answer": 3,
+      "explanation": "Leonard Bernstein wrote the music.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.189",
+      "topic": "Arts and literature",
+      "difficulty": 2,
+      "prompt": "Which film won the first Academy Award for Best Picture?",
+      "code": null,
+      "options": [
+        "Sunrise",
+        "Wings",
+        "The Jazz Singer",
+        "Metropolis"
+      ],
+      "answer": 1,
+      "explanation": "It was a silent film about First World War pilots.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.190",
+      "topic": "Arts and literature",
+      "difficulty": 2,
+      "prompt": "Which silent film star played \"the Tramp\"?",
+      "code": null,
+      "options": [
+        "Harold Lloyd",
+        "Stan Laurel",
+        "Charlie Chaplin",
+        "Buster Keaton"
+      ],
+      "answer": 2,
+      "explanation": "He wore a bowler hat and carried a cane.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.191",
+      "topic": "Arts and literature",
+      "difficulty": 2,
+      "prompt": "Who directed Psycho and The Birds?",
+      "code": null,
+      "options": [
+        "Stanley Kubrick",
+        "Orson Welles",
+        "Alfred Hitchcock",
+        "Billy Wilder"
+      ],
+      "answer": 2,
+      "explanation": "He was known as the \"Master of Suspense\".",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.192",
+      "topic": "Arts and literature",
+      "difficulty": 2,
+      "prompt": "Which film directed by Orson Welles is often called the greatest ever made?",
+      "code": null,
+      "options": [
+        "Casablanca",
+        "Citizen Kane",
+        "The Godfather",
+        "Vertigo"
+      ],
+      "answer": 1,
+      "explanation": "Its mysterious last word is \"Rosebud\".",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.193",
+      "topic": "Arts and literature",
+      "difficulty": 2,
+      "prompt": "Who directed The Godfather?",
+      "code": null,
+      "options": [
+        "Steven Spielberg",
+        "Brian De Palma",
+        "Martin Scorsese",
+        "Francis Ford Coppola"
+      ],
+      "answer": 3,
+      "explanation": "It was released in 1972.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.194",
+      "topic": "Arts and literature",
+      "difficulty": 2,
+      "prompt": "Who directed Inception and Oppenheimer?",
+      "code": null,
+      "options": [
+        "Christopher Nolan",
+        "Denis Villeneuve",
+        "David Fincher",
+        "Ridley Scott"
+      ],
+      "answer": 0,
+      "explanation": "Oppenheimer won Best Picture in 2024.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.195",
+      "topic": "Arts and literature",
+      "difficulty": 2,
+      "prompt": "Which South Korean film was the first non-English-language film to win Best Picture?",
+      "code": null,
+      "options": [
+        "Parasite",
+        "Oldboy",
+        "Minari",
+        "Train to Busan"
+      ],
+      "answer": 0,
+      "explanation": "It won in 2020; Bong Joon-ho directed it.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.196",
+      "topic": "Arts and literature",
+      "difficulty": 2,
+      "prompt": "Which Indian film industry is based in Mumbai?",
+      "code": null,
+      "options": [
+        "Kollywood",
+        "Bollywood",
+        "Tollywood",
+        "Nollywood"
+      ],
+      "answer": 1,
+      "explanation": "The name blends Bombay and Hollywood.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.197",
+      "topic": "Arts and literature",
+      "difficulty": 2,
+      "prompt": "At which French film festival is the Palme d'Or awarded?",
+      "code": null,
+      "options": [
+        "Berlin",
+        "Venice",
+        "Cannes",
+        "Toronto"
+      ],
+      "answer": 2,
+      "explanation": "The festival is held each May.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.198",
+      "topic": "Arts and literature",
+      "difficulty": 2,
+      "prompt": "Which famous play by Sophocles tells the story of a king who unknowingly marries his mother?",
+      "code": null,
+      "options": [
+        "The Oresteia",
+        "Antigone",
+        "Medea",
+        "Oedipus Rex"
+      ],
+      "answer": 3,
+      "explanation": "Freud named a psychological theory after him.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.199",
+      "topic": "Arts and literature",
+      "difficulty": 2,
+      "prompt": "What is a book-length story told in drawings and speech bubbles for adults called?",
+      "code": null,
+      "options": [
+        "A graphic novel",
+        "An anthology",
+        "A novella",
+        "A storyboard"
+      ],
+      "answer": 0,
+      "explanation": "Maus was the first graphic novel to win a Pulitzer Prize.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.200",
+      "topic": "Arts and literature",
+      "difficulty": 3,
+      "prompt": "Who wrote Middlemarch?",
+      "code": null,
+      "options": [
+        "Charlotte Brontë",
+        "George Eliot",
+        "Virginia Woolf",
+        "Elizabeth Gaskell"
+      ],
+      "answer": 1,
+      "explanation": "George Eliot was the pen name of Mary Ann Evans.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.201",
+      "topic": "Arts and literature",
+      "difficulty": 3,
+      "prompt": "Who wrote Mrs Dalloway?",
+      "code": null,
+      "options": [
+        "D. H. Lawrence",
+        "Katherine Mansfield",
+        "E. M. Forster",
+        "Virginia Woolf"
+      ],
+      "answer": 3,
+      "explanation": "The whole novel takes place on one day in June 1923.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.202",
+      "topic": "Arts and literature",
+      "difficulty": 3,
+      "prompt": "Who wrote Ulysses, set in Dublin on 16 June 1904?",
+      "code": null,
+      "options": [
+        "Samuel Beckett",
+        "Oscar Wilde",
+        "James Joyce",
+        "W. B. Yeats"
+      ],
+      "answer": 2,
+      "explanation": "Fans celebrate the date as Bloomsday.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.203",
+      "topic": "Arts and literature",
+      "difficulty": 3,
+      "prompt": "Who wrote the poem The Waste Land?",
+      "code": null,
+      "options": [
+        "Ezra Pound",
+        "T. S. Eliot",
+        "W. B. Yeats",
+        "W. H. Auden"
+      ],
+      "answer": 1,
+      "explanation": "It was published in 1922.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.204",
+      "topic": "Arts and literature",
+      "difficulty": 3,
+      "prompt": "Who wrote Tess of the d'Urbervilles?",
+      "code": null,
+      "options": [
+        "Thomas Hardy",
+        "George Eliot",
+        "Anthony Trollope",
+        "Henry James"
+      ],
+      "answer": 0,
+      "explanation": "It is set in Hardy's imaginary county of Wessex.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.205",
+      "topic": "Arts and literature",
+      "difficulty": 3,
+      "prompt": "Who wrote Heart of Darkness?",
+      "code": null,
+      "options": [
+        "E. M. Forster",
+        "Graham Greene",
+        "Joseph Conrad",
+        "Rudyard Kipling"
+      ],
+      "answer": 2,
+      "explanation": "Conrad wrote in English, his third language.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.206",
+      "topic": "Arts and literature",
+      "difficulty": 3,
+      "prompt": "Who wrote Gulliver's Travels?",
+      "code": null,
+      "options": [
+        "Daniel Defoe",
+        "Laurence Sterne",
+        "Henry Fielding",
+        "Jonathan Swift"
+      ],
+      "answer": 3,
+      "explanation": "Gulliver visits the tiny people of Lilliput.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.207",
+      "topic": "Arts and literature",
+      "difficulty": 3,
+      "prompt": "Who wrote Beloved, which won the 1988 Pulitzer Prize?",
+      "code": null,
+      "options": [
+        "Toni Morrison",
+        "Alice Walker",
+        "Zora Neale Hurston",
+        "Maya Angelou"
+      ],
+      "answer": 0,
+      "explanation": "She won the Nobel Prize in Literature in 1993.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.208",
+      "topic": "Arts and literature",
+      "difficulty": 3,
+      "prompt": "Who wrote The Color Purple?",
+      "code": null,
+      "options": [
+        "Zadie Smith",
+        "Alice Walker",
+        "Toni Morrison",
+        "Maya Angelou"
+      ],
+      "answer": 1,
+      "explanation": "It won the Pulitzer Prize for Fiction in 1983.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.209",
+      "topic": "Arts and literature",
+      "difficulty": 3,
+      "prompt": "Which American poet wrote Leaves of Grass?",
+      "code": null,
+      "options": [
+        "Emily Dickinson",
+        "Henry Wadsworth Longfellow",
+        "Ralph Waldo Emerson",
+        "Walt Whitman"
+      ],
+      "answer": 3,
+      "explanation": "He revised it for most of his life.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.210",
+      "topic": "Arts and literature",
+      "difficulty": 3,
+      "prompt": "Which reclusive American poet wrote nearly 1,800 poems, mostly published after her death?",
+      "code": null,
+      "options": [
+        "Edna St. Vincent Millay",
+        "Sylvia Plath",
+        "Emily Dickinson",
+        "Elizabeth Bishop"
+      ],
+      "answer": 2,
+      "explanation": "She lived in Amherst, Massachusetts.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.211",
+      "topic": "Arts and literature",
+      "difficulty": 3,
+      "prompt": "Who wrote The Metamorphosis, in which a man wakes up as a giant insect?",
+      "code": null,
+      "options": [
+        "Albert Camus",
+        "Franz Kafka",
+        "Hermann Hesse",
+        "Thomas Mann"
+      ],
+      "answer": 1,
+      "explanation": "The hero is Gregor Samsa.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.212",
+      "topic": "Arts and literature",
+      "difficulty": 3,
+      "prompt": "Who wrote The Stranger (L'Étranger)?",
+      "code": null,
+      "options": [
+        "Jean-Paul Sartre",
+        "Marcel Proust",
+        "André Gide",
+        "Albert Camus"
+      ],
+      "answer": 3,
+      "explanation": "It is set in French Algeria.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.213",
+      "topic": "Arts and literature",
+      "difficulty": 3,
+      "prompt": "Who wrote In Search of Lost Time?",
+      "code": null,
+      "options": [
+        "Gustave Flaubert",
+        "Stendhal",
+        "Marcel Proust",
+        "Émile Zola"
+      ],
+      "answer": 2,
+      "explanation": "A madeleine dipped in tea famously brings back memories.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.214",
+      "topic": "Arts and literature",
+      "difficulty": 3,
+      "prompt": "Who wrote Faust, a play about a man who makes a deal with the Devil?",
+      "code": null,
+      "options": [
+        "Johann Wolfgang von Goethe",
+        "Friedrich Schiller",
+        "Thomas Mann",
+        "Heinrich Heine"
+      ],
+      "answer": 0,
+      "explanation": "Christopher Marlowe wrote an earlier version, Doctor Faustus.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.215",
+      "topic": "Arts and literature",
+      "difficulty": 3,
+      "prompt": "Who wrote The Master and Margarita?",
+      "code": null,
+      "options": [
+        "Vladimir Nabokov",
+        "Mikhail Bulgakov",
+        "Boris Pasternak",
+        "Aleksandr Solzhenitsyn"
+      ],
+      "answer": 1,
+      "explanation": "It was published decades after his death.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.216",
+      "topic": "Arts and literature",
+      "difficulty": 3,
+      "prompt": "Which Russian playwright wrote The Cherry Orchard and The Seagull?",
+      "code": null,
+      "options": [
+        "Maxim Gorky",
+        "Nikolai Gogol",
+        "Anton Chekhov",
+        "Henrik Ibsen"
+      ],
+      "answer": 2,
+      "explanation": "\"Chekhov's gun\" is named after his advice on plot.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.217",
+      "topic": "Arts and literature",
+      "difficulty": 3,
+      "prompt": "Which Norwegian playwright wrote A Doll's House?",
+      "code": null,
+      "options": [
+        "Henrik Ibsen",
+        "Knut Hamsun",
+        "August Strindberg",
+        "Bjørnstjerne Bjørnson"
+      ],
+      "answer": 0,
+      "explanation": "It ends with Nora walking out on her husband.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.218",
+      "topic": "Arts and literature",
+      "difficulty": 3,
+      "prompt": "Which Chilean poet wrote Twenty Love Poems and a Song of Despair?",
+      "code": null,
+      "options": [
+        "Vicente Huidobro",
+        "Gabriela Mistral",
+        "Octavio Paz",
+        "Pablo Neruda"
+      ],
+      "answer": 3,
+      "explanation": "He won the Nobel Prize in Literature in 1971.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.219",
+      "topic": "Arts and literature",
+      "difficulty": 3,
+      "prompt": "Who was the first Latin American writer to win the Nobel Prize in Literature?",
+      "code": null,
+      "options": [
+        "Pablo Neruda",
+        "Gabriela Mistral",
+        "Octavio Paz",
+        "Gabriel García Márquez"
+      ],
+      "answer": 1,
+      "explanation": "The Chilean poet won in 1945.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.220",
+      "topic": "Arts and literature",
+      "difficulty": 3,
+      "prompt": "Which Brazilian author wrote The Alchemist?",
+      "code": null,
+      "options": [
+        "Machado de Assis",
+        "Clarice Lispector",
+        "Paulo Coelho",
+        "Jorge Amado"
+      ],
+      "answer": 2,
+      "explanation": "It has been translated into more than 80 languages.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.221",
+      "topic": "Arts and literature",
+      "difficulty": 3,
+      "prompt": "Which Japanese author wrote Norwegian Wood and Kafka on the Shore?",
+      "code": null,
+      "options": [
+        "Haruki Murakami",
+        "Kazuo Ishiguro",
+        "Yukio Mishima",
+        "Kenzaburō Ōe"
+      ],
+      "answer": 0,
+      "explanation": "Norwegian Wood is named after a Beatles song.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.222",
+      "topic": "Arts and literature",
+      "difficulty": 3,
+      "prompt": "Which Indian poet was the first non-European to win the Nobel Prize in Literature, in 1913?",
+      "code": null,
+      "options": [
+        "R. K. Narayan",
+        "Mulk Raj Anand",
+        "Sarojini Naidu",
+        "Rabindranath Tagore"
+      ],
+      "answer": 3,
+      "explanation": "He also wrote India's national anthem.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.223",
+      "topic": "Arts and literature",
+      "difficulty": 3,
+      "prompt": "Who wrote Midnight's Children, winner of the 1981 Booker Prize?",
+      "code": null,
+      "options": [
+        "Arundhati Roy",
+        "V. S. Naipaul",
+        "Salman Rushdie",
+        "Vikram Seth"
+      ],
+      "answer": 2,
+      "explanation": "Its hero is born at the exact moment of India's independence.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.224",
+      "topic": "Arts and literature",
+      "difficulty": 3,
+      "prompt": "Who wrote The God of Small Things?",
+      "code": null,
+      "options": [
+        "Anita Desai",
+        "Arundhati Roy",
+        "Jhumpa Lahiri",
+        "Kiran Desai"
+      ],
+      "answer": 1,
+      "explanation": "It won the Booker Prize in 1997.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.225",
+      "topic": "Arts and literature",
+      "difficulty": 3,
+      "prompt": "Which British-Japanese author wrote The Remains of the Day?",
+      "code": null,
+      "options": [
+        "Kazuo Ishiguro",
+        "Ian McEwan",
+        "Julian Barnes",
+        "Haruki Murakami"
+      ],
+      "answer": 0,
+      "explanation": "He won the Nobel Prize in Literature in 2017.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.226",
+      "topic": "Arts and literature",
+      "difficulty": 3,
+      "prompt": "Which Persian poet wrote the Rubáiyát, famous in Edward FitzGerald's translation?",
+      "code": null,
+      "options": [
+        "Hafez",
+        "Ferdowsi",
+        "Rumi",
+        "Omar Khayyam"
+      ],
+      "answer": 3,
+      "explanation": "He was also a noted mathematician and astronomer.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.227",
+      "topic": "Arts and literature",
+      "difficulty": 3,
+      "prompt": "Which ancient Mesopotamian poem is one of the oldest surviving works of literature?",
+      "code": null,
+      "options": [
+        "The Epic of Gilgamesh",
+        "The Iliad",
+        "The Mahabharata",
+        "Beowulf"
+      ],
+      "answer": 0,
+      "explanation": "Its oldest versions date from around 2100 BC.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.228",
+      "topic": "Arts and literature",
+      "difficulty": 3,
+      "prompt": "In which language was Beowulf written?",
+      "code": null,
+      "options": [
+        "Middle English",
+        "Old Norse",
+        "Old English",
+        "Latin"
+      ],
+      "answer": 2,
+      "explanation": "It is set in Scandinavia.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.229",
+      "topic": "Arts and literature",
+      "difficulty": 3,
+      "prompt": "Which Indian epic is the longest poem ever written?",
+      "code": null,
+      "options": [
+        "The Bhagavad Gita",
+        "The Ramayana",
+        "The Rigveda",
+        "The Mahabharata"
+      ],
+      "answer": 3,
+      "explanation": "The Bhagavad Gita is a part of it.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.230",
+      "topic": "Arts and literature",
+      "difficulty": 3,
+      "prompt": "Which Shakespeare play is believed to be the last he wrote alone?",
+      "code": null,
+      "options": [
+        "The Winter's Tale",
+        "The Tempest",
+        "Henry VIII",
+        "King Lear"
+      ],
+      "answer": 1,
+      "explanation": "Its magician, Prospero, is often read as Shakespeare saying farewell.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.231",
+      "topic": "Arts and literature",
+      "difficulty": 3,
+      "prompt": "In Dante's Divine Comedy, which Roman poet guides Dante through Hell?",
+      "code": null,
+      "options": [
+        "Ovid",
+        "Horace",
+        "Virgil",
+        "Homer"
+      ],
+      "answer": 2,
+      "explanation": "Beatrice guides him through Paradise.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.232",
+      "topic": "Arts and literature",
+      "difficulty": 3,
+      "prompt": "Which French poet wrote Les Fleurs du mal (The Flowers of Evil)?",
+      "code": null,
+      "options": [
+        "Charles Baudelaire",
+        "Stéphane Mallarmé",
+        "Arthur Rimbaud",
+        "Paul Verlaine"
+      ],
+      "answer": 0,
+      "explanation": "It was published in 1857 and led to an obscenity trial.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.233",
+      "topic": "Arts and literature",
+      "difficulty": 3,
+      "prompt": "What is the name for a poem that mourns someone who has died?",
+      "code": null,
+      "options": [
+        "An ode",
+        "An epic",
+        "A ballad",
+        "An elegy"
+      ],
+      "answer": 3,
+      "explanation": "Thomas Gray's Elegy Written in a Country Churchyard is famous.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.234",
+      "topic": "Arts and literature",
+      "difficulty": 3,
+      "prompt": "What is a line of verse with five pairs of unstressed and stressed syllables called?",
+      "code": null,
+      "options": [
+        "Dactylic hexameter",
+        "Iambic pentameter",
+        "Trochaic tetrameter",
+        "Free verse"
+      ],
+      "answer": 1,
+      "explanation": "Shakespeare used it for most of his plays.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.235",
+      "topic": "Arts and literature",
+      "difficulty": 3,
+      "prompt": "What is a speech in which a character alone on stage speaks their thoughts called?",
+      "code": null,
+      "options": [
+        "A soliloquy",
+        "An aside",
+        "A prologue",
+        "A monologue to the audience"
+      ],
+      "answer": 0,
+      "explanation": "\"To be, or not to be\" is the best-known example.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.236",
+      "topic": "Arts and literature",
+      "difficulty": 3,
+      "prompt": "Which Spanish painter made Las Meninas?",
+      "code": null,
+      "options": [
+        "Francisco Goya",
+        "Bartolomé Murillo",
+        "El Greco",
+        "Diego Velázquez"
+      ],
+      "answer": 3,
+      "explanation": "He painted himself at work in the picture.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.237",
+      "topic": "Arts and literature",
+      "difficulty": 3,
+      "prompt": "Which Spanish painter made The Third of May 1808, showing an execution?",
+      "code": null,
+      "options": [
+        "El Greco",
+        "Diego Velázquez",
+        "Francisco Goya",
+        "Pablo Picasso"
+      ],
+      "answer": 2,
+      "explanation": "It shows Napoleon's troops shooting Spanish civilians.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.238",
+      "topic": "Arts and literature",
+      "difficulty": 3,
+      "prompt": "Which Italian painter is famous for dramatic light and shadow, called chiaroscuro, around 1600?",
+      "code": null,
+      "options": [
+        "Raphael",
+        "Caravaggio",
+        "Titian",
+        "Tintoretto"
+      ],
+      "answer": 1,
+      "explanation": "He lived a violent life and killed a man in 1606.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.239",
+      "topic": "Arts and literature",
+      "difficulty": 3,
+      "prompt": "Which Renaissance painter made The School of Athens in the Vatican?",
+      "code": null,
+      "options": [
+        "Botticelli",
+        "Michelangelo",
+        "Raphael",
+        "Leonardo da Vinci"
+      ],
+      "answer": 2,
+      "explanation": "It shows Plato and Aristotle at its centre.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.240",
+      "topic": "Arts and literature",
+      "difficulty": 3,
+      "prompt": "Which Flemish painter made The Garden of Earthly Delights?",
+      "code": null,
+      "options": [
+        "Pieter Bruegel the Elder",
+        "Peter Paul Rubens",
+        "Jan van Eyck",
+        "Hieronymus Bosch"
+      ],
+      "answer": 3,
+      "explanation": "It is full of strange, dreamlike creatures.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.241",
+      "topic": "Arts and literature",
+      "difficulty": 3,
+      "prompt": "Which Flemish painter made The Arnolfini Portrait in 1434?",
+      "code": null,
+      "options": [
+        "Rogier van der Weyden",
+        "Jan van Eyck",
+        "Hans Memling",
+        "Hieronymus Bosch"
+      ],
+      "answer": 1,
+      "explanation": "A convex mirror in the background reflects two more figures.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.242",
+      "topic": "Arts and literature",
+      "difficulty": 3,
+      "prompt": "Which English painter is famous for stormy seascapes and was called \"the painter of light\"?",
+      "code": null,
+      "options": [
+        "J. M. W. Turner",
+        "John Constable",
+        "William Blake",
+        "Thomas Gainsborough"
+      ],
+      "answer": 0,
+      "explanation": "He appears on the Bank of England's £20 note.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.243",
+      "topic": "Arts and literature",
+      "difficulty": 3,
+      "prompt": "Which English painter made The Hay Wain?",
+      "code": null,
+      "options": [
+        "Thomas Gainsborough",
+        "J. M. W. Turner",
+        "John Constable",
+        "Joshua Reynolds"
+      ],
+      "answer": 2,
+      "explanation": "It shows a cart in a river in Suffolk.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.244",
+      "topic": "Arts and literature",
+      "difficulty": 3,
+      "prompt": "Which Russian painter is often credited with the first purely abstract paintings?",
+      "code": null,
+      "options": [
+        "Ilya Repin",
+        "Kazimir Malevich",
+        "Marc Chagall",
+        "Wassily Kandinsky"
+      ],
+      "answer": 3,
+      "explanation": "He linked colours with musical sounds.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.245",
+      "topic": "Arts and literature",
+      "difficulty": 3,
+      "prompt": "Which Dutch painter is known for grids of black lines and primary colours?",
+      "code": null,
+      "options": [
+        "Piet Mondrian",
+        "M. C. Escher",
+        "Karel Appel",
+        "Theo van Doesburg"
+      ],
+      "answer": 0,
+      "explanation": "He belonged to the De Stijl movement.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.246",
+      "topic": "Arts and literature",
+      "difficulty": 3,
+      "prompt": "Which Belgian Surrealist painted a pipe with the words \"This is not a pipe\"?",
+      "code": null,
+      "options": [
+        "Salvador Dalí",
+        "René Magritte",
+        "Max Ernst",
+        "Paul Delvaux"
+      ],
+      "answer": 1,
+      "explanation": "The painting is called The Treachery of Images.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.247",
+      "topic": "Arts and literature",
+      "difficulty": 3,
+      "prompt": "Which French artist exhibited a urinal called Fountain as art in 1917?",
+      "code": null,
+      "options": [
+        "Francis Picabia",
+        "Jean Arp",
+        "Marcel Duchamp",
+        "Man Ray"
+      ],
+      "answer": 2,
+      "explanation": "He called such everyday objects \"readymades\".",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.248",
+      "topic": "Arts and literature",
+      "difficulty": 3,
+      "prompt": "Which French painter led the Fauves, known for wild, bright colours?",
+      "code": null,
+      "options": [
+        "André Derain",
+        "Henri Matisse",
+        "Georges Braque",
+        "Raoul Dufy"
+      ],
+      "answer": 1,
+      "explanation": "In later life he made bold paper cut-outs.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.249",
+      "topic": "Arts and literature",
+      "difficulty": 3,
+      "prompt": "Which American painter is famous for close-up paintings of flowers and the New Mexico desert?",
+      "code": null,
+      "options": [
+        "Georgia O'Keeffe",
+        "Agnes Martin",
+        "Mary Cassatt",
+        "Frida Kahlo"
+      ],
+      "answer": 0,
+      "explanation": "She settled in New Mexico in 1949.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.250",
+      "topic": "Arts and literature",
+      "difficulty": 3,
+      "prompt": "Which American painter made Nighthawks, showing a late-night diner?",
+      "code": null,
+      "options": [
+        "Grant Wood",
+        "Andrew Wyeth",
+        "Norman Rockwell",
+        "Edward Hopper"
+      ],
+      "answer": 3,
+      "explanation": "It was painted in 1942.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.251",
+      "topic": "Arts and literature",
+      "difficulty": 3,
+      "prompt": "Which Japanese artist is famous for polka dots and \"infinity rooms\"?",
+      "code": null,
+      "options": [
+        "Yayoi Kusama",
+        "Yoko Ono",
+        "Hokusai",
+        "Takashi Murakami"
+      ],
+      "answer": 0,
+      "explanation": "She has been making art for over 70 years.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.252",
+      "topic": "Arts and literature",
+      "difficulty": 3,
+      "prompt": "Which architect designed the Guggenheim Museum in Bilbao?",
+      "code": null,
+      "options": [
+        "Renzo Piano",
+        "Frank Gehry",
+        "Frank Lloyd Wright",
+        "Zaha Hadid"
+      ],
+      "answer": 1,
+      "explanation": "It is clad in titanium.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.253",
+      "topic": "Arts and literature",
+      "difficulty": 3,
+      "prompt": "Which architect designed Fallingwater, a house built over a waterfall?",
+      "code": null,
+      "options": [
+        "Frank Gehry",
+        "Ludwig Mies van der Rohe",
+        "Frank Lloyd Wright",
+        "Le Corbusier"
+      ],
+      "answer": 2,
+      "explanation": "It is in Pennsylvania.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.254",
+      "topic": "Arts and literature",
+      "difficulty": 3,
+      "prompt": "Which Catalan architect designed the Sagrada Família in Barcelona?",
+      "code": null,
+      "options": [
+        "Lluís Domènech i Montaner",
+        "Santiago Calatrava",
+        "Ricardo Bofill",
+        "Antoni Gaudí"
+      ],
+      "answer": 3,
+      "explanation": "Building began in 1882 and is still not finished.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.255",
+      "topic": "Arts and literature",
+      "difficulty": 3,
+      "prompt": "Which Italian painting technique creates soft, smoky edges, as in the Mona Lisa?",
+      "code": null,
+      "options": [
+        "Impasto",
+        "Tenebrism",
+        "Chiaroscuro",
+        "Sfumato"
+      ],
+      "answer": 3,
+      "explanation": "The word comes from the Italian for \"smoke\".",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.256",
+      "topic": "Arts and literature",
+      "difficulty": 3,
+      "prompt": "Which Austrian composer wrote over 600 songs and the \"Unfinished\" Symphony?",
+      "code": null,
+      "options": [
+        "Joseph Haydn",
+        "Gustav Mahler",
+        "Franz Schubert",
+        "Anton Bruckner"
+      ],
+      "answer": 2,
+      "explanation": "He died at just 31.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.257",
+      "topic": "Arts and literature",
+      "difficulty": 3,
+      "prompt": "Which German composer wrote the four-opera cycle The Ring of the Nibelung?",
+      "code": null,
+      "options": [
+        "Richard Wagner",
+        "Carl Maria von Weber",
+        "Engelbert Humperdinck",
+        "Richard Strauss"
+      ],
+      "answer": 0,
+      "explanation": "It takes about 15 hours to perform.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.258",
+      "topic": "Arts and literature",
+      "difficulty": 3,
+      "prompt": "Whose ballet The Rite of Spring caused a riot at its 1913 Paris premiere?",
+      "code": null,
+      "options": [
+        "Sergei Prokofiev",
+        "Igor Stravinsky",
+        "Claude Debussy",
+        "Maurice Ravel"
+      ],
+      "answer": 1,
+      "explanation": "Its harsh rhythms shocked the audience.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.259",
+      "topic": "Arts and literature",
+      "difficulty": 3,
+      "prompt": "Which French composer wrote Boléro?",
+      "code": null,
+      "options": [
+        "Camille Saint-Saëns",
+        "Maurice Ravel",
+        "Erik Satie",
+        "Claude Debussy"
+      ],
+      "answer": 1,
+      "explanation": "One melody repeats as the music grows louder.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.260",
+      "topic": "Arts and literature",
+      "difficulty": 3,
+      "prompt": "Which French composer wrote Clair de lune?",
+      "code": null,
+      "options": [
+        "Maurice Ravel",
+        "Gabriel Fauré",
+        "Claude Debussy",
+        "Erik Satie"
+      ],
+      "answer": 2,
+      "explanation": "It is part of his Suite bergamasque.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.261",
+      "topic": "Arts and literature",
+      "difficulty": 3,
+      "prompt": "Which Norwegian composer wrote In the Hall of the Mountain King?",
+      "code": null,
+      "options": [
+        "Edvard Grieg",
+        "Carl Nielsen",
+        "Jean Sibelius",
+        "Edvard Munch"
+      ],
+      "answer": 0,
+      "explanation": "It is from music for Ibsen's play Peer Gynt.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.262",
+      "topic": "Arts and literature",
+      "difficulty": 3,
+      "prompt": "Which Czech composer wrote the New World Symphony?",
+      "code": null,
+      "options": [
+        "Leoš Janáček",
+        "Bedřich Smetana",
+        "Gustav Mahler",
+        "Antonín Dvořák"
+      ],
+      "answer": 3,
+      "explanation": "He wrote it while living in the United States in 1893.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.263",
+      "topic": "Arts and literature",
+      "difficulty": 3,
+      "prompt": "Which American composer wrote Rhapsody in Blue?",
+      "code": null,
+      "options": [
+        "Irving Berlin",
+        "Leonard Bernstein",
+        "George Gershwin",
+        "Aaron Copland"
+      ],
+      "answer": 2,
+      "explanation": "It opens with a famous clarinet slide.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.264",
+      "topic": "Arts and literature",
+      "difficulty": 3,
+      "prompt": "Which jazz trumpeter recorded Kind of Blue, the best-selling jazz album of all time?",
+      "code": null,
+      "options": [
+        "Chet Baker",
+        "Dizzy Gillespie",
+        "Louis Armstrong",
+        "Miles Davis"
+      ],
+      "answer": 3,
+      "explanation": "It was recorded in 1959.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.265",
+      "topic": "Arts and literature",
+      "difficulty": 3,
+      "prompt": "Which jazz singer was known as \"Lady Day\"?",
+      "code": null,
+      "options": [
+        "Ella Fitzgerald",
+        "Billie Holiday",
+        "Sarah Vaughan",
+        "Nina Simone"
+      ],
+      "answer": 1,
+      "explanation": "Her songs include Strange Fruit.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.266",
+      "topic": "Arts and literature",
+      "difficulty": 3,
+      "prompt": "Which Italian violin maker's instruments are the most prized in the world?",
+      "code": null,
+      "options": [
+        "Antonio Stradivari",
+        "Giuseppe Guarneri",
+        "Andrea Amati",
+        "Niccolò Paganini"
+      ],
+      "answer": 0,
+      "explanation": "He worked in Cremona and died in 1737.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.267",
+      "topic": "Arts and literature",
+      "difficulty": 3,
+      "prompt": "What is the Italian term for gradually getting louder in music?",
+      "code": null,
+      "options": [
+        "Legato",
+        "Diminuendo",
+        "Staccato",
+        "Crescendo"
+      ],
+      "answer": 3,
+      "explanation": "Diminuendo means gradually getting softer.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.268",
+      "topic": "Arts and literature",
+      "difficulty": 3,
+      "prompt": "Which Japanese theatre form uses masks and slow, stylised movement?",
+      "code": null,
+      "options": [
+        "Bunraku",
+        "Noh",
+        "Kabuki",
+        "Kyōgen"
+      ],
+      "answer": 1,
+      "explanation": "It dates from the 14th century.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.269",
+      "topic": "Arts and literature",
+      "difficulty": 3,
+      "prompt": "Which style of Italian improvised comedy uses stock characters like Harlequin?",
+      "code": null,
+      "options": [
+        "Opera buffa",
+        "Grand Guignol",
+        "Commedia dell'arte",
+        "Vaudeville"
+      ],
+      "answer": 2,
+      "explanation": "It was popular from the 16th to 18th centuries.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.270",
+      "topic": "Arts and literature",
+      "difficulty": 3,
+      "prompt": "Which Indian classical dance from Tamil Nadu is one of the oldest dance forms?",
+      "code": null,
+      "options": [
+        "Bharatanatyam",
+        "Odissi",
+        "Kuchipudi",
+        "Kathak"
+      ],
+      "answer": 0,
+      "explanation": "It uses expressive hand gestures called mudras.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.271",
+      "topic": "Arts and literature",
+      "difficulty": 3,
+      "prompt": "Which Swedish director made The Seventh Seal, with a knight playing chess with Death?",
+      "code": null,
+      "options": [
+        "Ingmar Bergman",
+        "Carl Theodor Dreyer",
+        "Andrei Tarkovsky",
+        "Lars von Trier"
+      ],
+      "answer": 0,
+      "explanation": "It came out in 1957.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.272",
+      "topic": "Arts and literature",
+      "difficulty": 3,
+      "prompt": "Which Japanese director made Seven Samurai?",
+      "code": null,
+      "options": [
+        "Kenji Mizoguchi",
+        "Hayao Miyazaki",
+        "Yasujirō Ozu",
+        "Akira Kurosawa"
+      ],
+      "answer": 3,
+      "explanation": "It inspired the western The Magnificent Seven.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.273",
+      "topic": "Arts and literature",
+      "difficulty": 3,
+      "prompt": "Which Indian director made the Apu Trilogy, starting with Pather Panchali?",
+      "code": null,
+      "options": [
+        "Mrinal Sen",
+        "Satyajit Ray",
+        "Guru Dutt",
+        "Raj Kapoor"
+      ],
+      "answer": 1,
+      "explanation": "He received an honorary Oscar in 1992.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.274",
+      "topic": "Arts and literature",
+      "difficulty": 3,
+      "prompt": "Which film movement of the late 1950s included François Truffaut and Jean-Luc Godard?",
+      "code": null,
+      "options": [
+        "Dogme 95",
+        "German Expressionism",
+        "The French New Wave",
+        "Italian Neorealism"
+      ],
+      "answer": 2,
+      "explanation": "In French it is called la Nouvelle Vague.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.275",
+      "topic": "Arts and literature",
+      "difficulty": 3,
+      "prompt": "Which actor has won the most Academy Awards for Best Actor, with three?",
+      "code": null,
+      "options": [
+        "Marlon Brando",
+        "Daniel Day-Lewis",
+        "Jack Nicholson",
+        "Tom Hanks"
+      ],
+      "answer": 1,
+      "explanation": "He won for My Left Foot, There Will Be Blood and Lincoln.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.276",
+      "topic": "Arts and literature",
+      "difficulty": 3,
+      "prompt": "Which actress has won the most Academy Awards for acting, with four?",
+      "code": null,
+      "options": [
+        "Meryl Streep",
+        "Ingrid Bergman",
+        "Katharine Hepburn",
+        "Frances McDormand"
+      ],
+      "answer": 2,
+      "explanation": "All four were for Best Actress.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.277",
+      "topic": "Arts and literature",
+      "difficulty": 3,
+      "prompt": "Which 1959 film won 11 Academy Awards, a record later matched by Titanic?",
+      "code": null,
+      "options": [
+        "The Ten Commandments",
+        "Lawrence of Arabia",
+        "Spartacus",
+        "Ben-Hur"
+      ],
+      "answer": 3,
+      "explanation": "The Return of the King also won 11.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.278",
+      "topic": "Arts and literature",
+      "difficulty": 3,
+      "prompt": "What is a \"MacGuffin\" in film?",
+      "code": null,
+      "options": [
+        "An object that drives the plot but matters little in itself",
+        "A long tracking shot",
+        "A surprise ending",
+        "A comic side character"
+      ],
+      "answer": 0,
+      "explanation": "Alfred Hitchcock made the term popular.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.279",
+      "topic": "Arts and literature",
+      "difficulty": 3,
+      "prompt": "Which prize is awarded each year for the best novel written in English and published in the UK or Ireland?",
+      "code": null,
+      "options": [
+        "The Hugo Award",
+        "The Prix Goncourt",
+        "The Pulitzer Prize",
+        "The Booker Prize"
+      ],
+      "answer": 3,
+      "explanation": "It was first awarded in 1969.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.280",
+      "topic": "Arts and literature",
+      "difficulty": 1,
+      "prompt": "Which author wrote the Gruffalo picture books?",
+      "code": null,
+      "options": [
+        "Eric Carle",
+        "Beatrix Potter",
+        "Julia Donaldson",
+        "Roald Dahl"
+      ],
+      "answer": 2,
+      "explanation": "Axel Scheffler drew the pictures.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.281",
+      "topic": "Arts and literature",
+      "difficulty": 2,
+      "prompt": "Who wrote The Catcher in the Rye?",
+      "code": null,
+      "options": [
+        "Ken Kesey",
+        "J. D. Salinger",
+        "Kurt Vonnegut",
+        "Jack Kerouac"
+      ],
+      "answer": 1,
+      "explanation": "Its narrator is Holden Caulfield.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.282",
+      "topic": "Arts and literature",
+      "difficulty": 2,
+      "prompt": "Who wrote the Discworld series of fantasy novels?",
+      "code": null,
+      "options": [
+        "Terry Pratchett",
+        "Douglas Adams",
+        "Neil Gaiman",
+        "Ursula K. Le Guin"
+      ],
+      "answer": 0,
+      "explanation": "There are 41 Discworld novels.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.283",
+      "topic": "Arts and literature",
+      "difficulty": 2,
+      "prompt": "Which Roman poet wrote the Aeneid?",
+      "code": null,
+      "options": [
+        "Ovid",
+        "Homer",
+        "Horace",
+        "Virgil"
+      ],
+      "answer": 3,
+      "explanation": "It follows Aeneas from Troy to Italy.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.284",
+      "topic": "Arts and literature",
+      "difficulty": 2,
+      "prompt": "Which Shakespeare play includes the moneylender Shylock?",
+      "code": null,
+      "options": [
+        "Much Ado About Nothing",
+        "The Merchant of Venice",
+        "Othello",
+        "Twelfth Night"
+      ],
+      "answer": 1,
+      "explanation": "He demands a \"pound of flesh\".",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.285",
+      "topic": "Arts and literature",
+      "difficulty": 2,
+      "prompt": "Which American playwright wrote A Streetcar Named Desire?",
+      "code": null,
+      "options": [
+        "Eugene O'Neill",
+        "Sam Shepard",
+        "Tennessee Williams",
+        "Arthur Miller"
+      ],
+      "answer": 2,
+      "explanation": "It is set in New Orleans.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.286",
+      "topic": "Arts and literature",
+      "difficulty": 2,
+      "prompt": "Which artist painted a series of Tahitian scenes after leaving France?",
+      "code": null,
+      "options": [
+        "Paul Gauguin",
+        "Georges Seurat",
+        "Henri Rousseau",
+        "Paul Cézanne"
+      ],
+      "answer": 0,
+      "explanation": "He moved to Tahiti in 1891.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.287",
+      "topic": "Arts and literature",
+      "difficulty": 2,
+      "prompt": "In which city is the Hermitage Museum?",
+      "code": null,
+      "options": [
+        "Berlin",
+        "St Petersburg",
+        "Moscow",
+        "Vienna"
+      ],
+      "answer": 1,
+      "explanation": "Part of it is in the Winter Palace of the tsars.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.288",
+      "topic": "Arts and literature",
+      "difficulty": 2,
+      "prompt": "Which Russian composer wrote The 1812 Overture, with its cannon fire?",
+      "code": null,
+      "options": [
+        "Pyotr Ilyich Tchaikovsky",
+        "Sergei Rachmaninoff",
+        "Igor Stravinsky",
+        "Nikolai Rimsky-Korsakov"
+      ],
+      "answer": 0,
+      "explanation": "It celebrates Russia's defence against Napoleon.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.289",
+      "topic": "Arts and literature",
+      "difficulty": 2,
+      "prompt": "Which Austrian composer was known as the \"Waltz King\"?",
+      "code": null,
+      "options": [
+        "Gustav Mahler",
+        "Franz Schubert",
+        "Joseph Haydn",
+        "Johann Strauss II"
+      ],
+      "answer": 3,
+      "explanation": "He wrote The Blue Danube.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.290",
+      "topic": "Arts and literature",
+      "difficulty": 2,
+      "prompt": "In which city is the opera house La Scala?",
+      "code": null,
+      "options": [
+        "Venice",
+        "Rome",
+        "Milan",
+        "Naples"
+      ],
+      "answer": 2,
+      "explanation": "It opened in 1778.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.291",
+      "topic": "Arts and literature",
+      "difficulty": 3,
+      "prompt": "Who wrote Robinson Crusoe?",
+      "code": null,
+      "options": [
+        "Daniel Defoe",
+        "Samuel Richardson",
+        "Henry Fielding",
+        "Jonathan Swift"
+      ],
+      "answer": 0,
+      "explanation": "It was published in 1719.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.292",
+      "topic": "Arts and literature",
+      "difficulty": 3,
+      "prompt": "Who wrote Invisible Man, published in 1952?",
+      "code": null,
+      "options": [
+        "Langston Hughes",
+        "James Baldwin",
+        "Ralph Ellison",
+        "Richard Wright"
+      ],
+      "answer": 2,
+      "explanation": "H. G. Wells wrote the different novel The Invisible Man.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.293",
+      "topic": "Arts and literature",
+      "difficulty": 3,
+      "prompt": "Who wrote Madame Bovary?",
+      "code": null,
+      "options": [
+        "Guy de Maupassant",
+        "Gustave Flaubert",
+        "Honoré de Balzac",
+        "Stendhal"
+      ],
+      "answer": 1,
+      "explanation": "Flaubert was tried for obscenity over it and acquitted.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.294",
+      "topic": "Arts and literature",
+      "difficulty": 3,
+      "prompt": "Who wrote Doctor Zhivago?",
+      "code": null,
+      "options": [
+        "Mikhail Bulgakov",
+        "Leo Tolstoy",
+        "Maxim Gorky",
+        "Boris Pasternak"
+      ],
+      "answer": 3,
+      "explanation": "The Soviet authorities forced him to turn down the 1958 Nobel Prize.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.295",
+      "topic": "Arts and literature",
+      "difficulty": 3,
+      "prompt": "Who wrote the Argentine short-story collection Ficciones?",
+      "code": null,
+      "options": [
+        "Julio Cortázar",
+        "Ernesto Sabato",
+        "Jorge Luis Borges",
+        "Adolfo Bioy Casares"
+      ],
+      "answer": 2,
+      "explanation": "His stories feature labyrinths and infinite libraries.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.296",
+      "topic": "Arts and literature",
+      "difficulty": 3,
+      "prompt": "Which Japanese court lady wrote The Tale of Genji, often called the first novel?",
+      "code": null,
+      "options": [
+        "Izumi Shikibu",
+        "Sei Shōnagon",
+        "Ono no Komachi",
+        "Murasaki Shikibu"
+      ],
+      "answer": 3,
+      "explanation": "It was written in the early 11th century.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.297",
+      "topic": "Arts and literature",
+      "difficulty": 3,
+      "prompt": "Which 13th-century Persian poet inspired the order of whirling dervishes?",
+      "code": null,
+      "options": [
+        "Rumi",
+        "Hafez",
+        "Saadi",
+        "Omar Khayyam"
+      ],
+      "answer": 0,
+      "explanation": "His followers founded the Mevlevi order after his death.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.298",
+      "topic": "Arts and literature",
+      "difficulty": 3,
+      "prompt": "Which Russian artist painted Black Square in 1915?",
+      "code": null,
+      "options": [
+        "El Lissitzky",
+        "Kazimir Malevich",
+        "Alexander Rodchenko",
+        "Wassily Kandinsky"
+      ],
+      "answer": 1,
+      "explanation": "It launched the movement called Suprematism.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.299",
+      "topic": "Arts and literature",
+      "difficulty": 3,
+      "prompt": "Which Dutch artist made impossible staircases and endless loops in his prints?",
+      "code": null,
+      "options": [
+        "Victor Vasarely",
+        "M. C. Escher",
+        "René Magritte",
+        "Piet Mondrian"
+      ],
+      "answer": 1,
+      "explanation": "His works are popular with mathematicians.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.300",
+      "topic": "Arts and literature",
+      "difficulty": 3,
+      "prompt": "Which American painter made American Gothic, showing a farmer with a pitchfork?",
+      "code": null,
+      "options": [
+        "Grant Wood",
+        "Edward Hopper",
+        "Thomas Hart Benton",
+        "Norman Rockwell"
+      ],
+      "answer": 0,
+      "explanation": "His sister and his dentist posed for it.",
       "tags": [
         "arts-and-literature"
       ],

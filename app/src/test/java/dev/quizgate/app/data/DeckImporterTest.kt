@@ -40,7 +40,7 @@ class DeckImporterTest {
     @Test
     fun validDeckImportsAndCreatesCategory() = runBlocking {
         assertTrue(importer.import(deck()) is DeckImporter.Result.Ok)
-        assertEquals(402, db.questions().count())
+        assertEquals(3312, db.questions().count())
         assertEquals("Rust", db.categories().get("rust")!!.name)
         assertEquals(DeckEntity.IMPORTED, db.decks().get("rust")!!.origin)
     }
@@ -49,7 +49,7 @@ class DeckImporterTest {
     fun smallDeckMayAddToExistingCategory() = runBlocking {
         val bytes = deck(questions = (1..3).map { question(it, "cextra") }, id = "cextra", category = DeckCategory("c", "C language"))
         assertTrue(importer.import(bytes) is DeckImporter.Result.Ok)
-        assertEquals(53, db.questions().countsByCategory(listOf(1, 2, 3)).first { it.categoryId == "c" }.count)
+        assertEquals(303, db.questions().countsByCategory(listOf(1, 2, 3)).first { it.categoryId == "c" }.count)
     }
 
     @Test
@@ -94,7 +94,7 @@ class DeckImporterTest {
     fun rejectsWholeFileWithoutWriting() = runBlocking {
         val bad = (1..11).map { question(it) } + question(12).copy(answer = 9)
         importer.import(deck(questions = bad))
-        assertEquals(390, db.questions().count())
+        assertEquals(3300, db.questions().count())
         assertNull(db.decks().get("rust"))
     }
 
@@ -110,7 +110,7 @@ class DeckImporterTest {
 
         importer.delete("rust")
 
-        assertEquals(390, db.questions().count())
+        assertEquals(3300, db.questions().count())
         assertNull(db.stats().get("rust.q1"))
         assertNull(db.categories().get("rust"))
         assertNull(db.sessions().open())
