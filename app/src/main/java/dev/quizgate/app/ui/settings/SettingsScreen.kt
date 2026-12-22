@@ -342,7 +342,8 @@ private fun updateStatus(s: Settings, busy: Boolean, last: SyncResult?): String 
     s.lastUpdateCheck == null -> "Not checked yet"
     else -> buildString {
         append("Checked ")
-        append(DateUtils.getRelativeTimeSpanString(s.lastUpdateCheck, System.currentTimeMillis(), DateUtils.MINUTE_IN_MILLIS))
+        val age = System.currentTimeMillis() - s.lastUpdateCheck
+        if (age < DateUtils.MINUTE_IN_MILLIS) append("just now") else append(DateUtils.getRelativeTimeSpanString(s.lastUpdateCheck, System.currentTimeMillis(), DateUtils.MINUTE_IN_MILLIS))
         if (last != null && last.newQuestions > 0) append(" · ${last.newQuestions} new")
     }
 }

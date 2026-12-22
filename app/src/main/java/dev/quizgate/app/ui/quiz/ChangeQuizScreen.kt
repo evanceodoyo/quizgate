@@ -30,6 +30,7 @@ import kotlinx.coroutines.delay
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.asStateFlow
+import kotlinx.coroutines.flow.first
 import kotlinx.coroutines.isActive
 import kotlinx.coroutines.launch
 
@@ -52,10 +53,14 @@ class ChangeQuizViewModel(private val c: AppContainer) : ViewModel() {
 
     /** Starts another practice quiz like the one just finished. */
     fun practiseAgain(p: QuizPurpose.Practice) {
-        c.quizRequest.value = p
         quiz.clear()
         _ui.value = ChangeQuizUi.Loading
-        start()
+        viewModelScope.launch {
+            // Once every mistake is fixed, carry on with ordinary practice instead of a dead end.
+            val noMistakesLeft = p.mistakesOnly && c.db.stats().observeMistakeCount().first() == 0
+            c.quizRequest.value = if (noMistakesLeft) p.copy(mistakesOnly = false) else p
+            start()
+        }
     }
 
     private fun start() {
