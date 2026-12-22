@@ -1,0 +1,963 @@
+{
+  "formatVersion": 1,
+  "deckId": "dsa",
+  "deckVersion": 2,
+  "category": {
+    "id": "dsa",
+    "name": "Data structures and algorithms",
+    "sortOrder": 9,
+    "enabledByDefault": false
+  },
+  "questions": [
+    {
+      "id": "dsa.complexity.01",
+      "topic": "Complexity",
+      "difficulty": 1,
+      "prompt": "What is the time complexity of reading an array element by index?",
+      "code": null,
+      "options": [
+        "O(1)",
+        "O(log n)",
+        "O(n)",
+        "O(n log n)"
+      ],
+      "answer": 0,
+      "explanation": "The address is computed directly from the index, regardless of array size.",
+      "tags": [
+        "complexity"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "dsa.complexity.02",
+      "topic": "Complexity",
+      "difficulty": 1,
+      "prompt": "Which of these grows fastest as n increases?",
+      "code": null,
+      "options": [
+        "O(n^3)",
+        "O(2^n)",
+        "O(n log n)",
+        "O(n^2)"
+      ],
+      "answer": 1,
+      "explanation": "Exponential growth eventually overtakes any polynomial.",
+      "tags": [
+        "complexity"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "dsa.complexity.03",
+      "topic": "Complexity",
+      "difficulty": 2,
+      "prompt": "What is the time complexity of this loop?",
+      "code": "for (int i = 1; i < n; i *= 2)\n    work();",
+      "options": [
+        "O(n)",
+        "O(n^2)",
+        "O(log n)",
+        "O(sqrt(n))"
+      ],
+      "answer": 2,
+      "explanation": "i doubles each time, so it reaches n after about log2(n) steps. work() is assumed to be constant time.",
+      "tags": [
+        "complexity"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "dsa.complexity.04",
+      "topic": "Complexity",
+      "difficulty": 2,
+      "prompt": "What is the amortised cost of appending to a dynamic array that doubles when full?",
+      "code": null,
+      "options": [
+        "O(n)",
+        "O(log n)",
+        "O(n log n)",
+        "O(1)"
+      ],
+      "answer": 3,
+      "explanation": "An occasional resize costs O(n), but spread over all the appends the average per append is constant.",
+      "tags": [
+        "complexity"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "dsa.complexity.05",
+      "topic": "Complexity",
+      "difficulty": 3,
+      "prompt": "What does T(n) = 2T(n/2) + O(n) solve to?",
+      "code": null,
+      "options": [
+        "O(n log n)",
+        "O(n)",
+        "O(n^2)",
+        "O(log n)"
+      ],
+      "answer": 0,
+      "explanation": "There are log n levels with O(n) work on each. Merge sort has this recurrence.",
+      "tags": [
+        "complexity"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "dsa.arrays-and-strings.01",
+      "topic": "Arrays and strings",
+      "difficulty": 1,
+      "prompt": "In the worst case, what does inserting at the front of an array of n elements cost?",
+      "code": null,
+      "options": [
+        "O(1)",
+        "O(n)",
+        "O(log n)",
+        "O(n^2)"
+      ],
+      "answer": 1,
+      "explanation": "Every existing element has to shift one place.",
+      "tags": [
+        "arrays-and-strings"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "dsa.arrays-and-strings.02",
+      "topic": "Arrays and strings",
+      "difficulty": 2,
+      "prompt": "Which technique finds a pair with a given sum in a sorted array in O(n) time and O(1) space?",
+      "code": null,
+      "options": [
+        "Depth-first search",
+        "Backtracking",
+        "Two pointers",
+        "Merge sort"
+      ],
+      "answer": 2,
+      "explanation": "Start at both ends. Move the left pointer up if the sum is too small, or the right pointer down if it is too large.",
+      "tags": [
+        "arrays-and-strings"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "dsa.arrays-and-strings.03",
+      "topic": "Arrays and strings",
+      "difficulty": 2,
+      "prompt": "Which technique best suits \"longest substring without repeating characters\"?",
+      "code": null,
+      "options": [
+        "Binary search",
+        "Topological sort",
+        "Divide and conquer",
+        "Sliding window"
+      ],
+      "answer": 3,
+      "explanation": "Grow the window to the right and shrink it from the left on a repeat. Each character enters and leaves at most once.",
+      "tags": [
+        "arrays-and-strings"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "dsa.arrays-and-strings.04",
+      "topic": "Arrays and strings",
+      "difficulty": 2,
+      "prompt": "After O(n) preprocessing, how fast can prefix sums answer a range-sum query?",
+      "code": null,
+      "options": [
+        "O(1)",
+        "O(log n)",
+        "O(n)",
+        "O(sqrt(n))"
+      ],
+      "answer": 0,
+      "explanation": "The sum of l to r is prefix[r + 1] - prefix[l], a single subtraction.",
+      "tags": [
+        "arrays-and-strings"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "dsa.arrays-and-strings.05",
+      "topic": "Arrays and strings",
+      "difficulty": 3,
+      "prompt": "What does Kadane's algorithm find?",
+      "code": null,
+      "options": [
+        "The longest increasing subsequence",
+        "The maximum-sum contiguous subarray",
+        "The median of an unsorted array",
+        "The shortest path in a grid"
+      ],
+      "answer": 1,
+      "explanation": "It tracks the best sum ending at each index and runs in O(n) time.",
+      "tags": [
+        "arrays-and-strings"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "dsa.linked-lists.01",
+      "topic": "Linked lists",
+      "difficulty": 1,
+      "prompt": "What is the main advantage of a linked list over an array?",
+      "code": null,
+      "options": [
+        "O(1) access by index",
+        "Lower memory use per element",
+        "O(1) insertion at a known position",
+        "Better cache locality"
+      ],
+      "answer": 2,
+      "explanation": "Only a few pointers change when you already hold the node. Access by index is O(n).",
+      "tags": [
+        "linked-lists"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "dsa.linked-lists.02",
+      "topic": "Linked lists",
+      "difficulty": 1,
+      "prompt": "What does the last node of a singly linked list point to?",
+      "code": null,
+      "options": [
+        "The first node",
+        "Itself",
+        "The previous node",
+        "Null"
+      ],
+      "answer": 3,
+      "explanation": "A null next pointer marks the end of the list.",
+      "tags": [
+        "linked-lists"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "dsa.linked-lists.03",
+      "topic": "Linked lists",
+      "difficulty": 2,
+      "prompt": "How does Floyd's algorithm detect a cycle in a linked list?",
+      "code": null,
+      "options": [
+        "A fast and a slow pointer eventually meet",
+        "It sorts the nodes by address",
+        "It counts the nodes twice",
+        "It reverses the list and compares"
+      ],
+      "answer": 0,
+      "explanation": "If there is a cycle, the fast pointer closes the gap by one node per step. It needs O(1) extra space.",
+      "tags": [
+        "linked-lists"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "dsa.linked-lists.04",
+      "topic": "Linked lists",
+      "difficulty": 2,
+      "prompt": "What extra space does iteratively reversing a singly linked list need?",
+      "code": null,
+      "options": [
+        "O(n)",
+        "O(1)",
+        "O(log n)",
+        "O(n^2)"
+      ],
+      "answer": 1,
+      "explanation": "Three pointers are enough: previous, current and next.",
+      "tags": [
+        "linked-lists"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "dsa.linked-lists.05",
+      "topic": "Linked lists",
+      "difficulty": 3,
+      "prompt": "Which pair of structures gives an LRU cache O(1) get and put?",
+      "code": null,
+      "options": [
+        "Binary heap and array",
+        "Two stacks",
+        "Hash map and doubly linked list",
+        "Trie and queue"
+      ],
+      "answer": 2,
+      "explanation": "The map finds the node, and the list keeps usage order with O(1) removal and insertion.",
+      "tags": [
+        "linked-lists"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "dsa.stacks-and-queues.01",
+      "topic": "Stacks and queues",
+      "difficulty": 1,
+      "prompt": "In what order does a stack remove items?",
+      "code": null,
+      "options": [
+        "First in, first out",
+        "Smallest first",
+        "Random order",
+        "Last in, first out"
+      ],
+      "answer": 3,
+      "explanation": "The most recently pushed item is popped first.",
+      "tags": [
+        "stacks-and-queues"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "dsa.stacks-and-queues.02",
+      "topic": "Stacks and queues",
+      "difficulty": 1,
+      "prompt": "Which structure suits checking for balanced brackets?",
+      "code": null,
+      "options": [
+        "Stack",
+        "Queue",
+        "Heap",
+        "Graph"
+      ],
+      "answer": 0,
+      "explanation": "Push each opening bracket and pop when its closing bracket arrives. The stack must be empty at the end.",
+      "tags": [
+        "stacks-and-queues"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "dsa.stacks-and-queues.03",
+      "topic": "Stacks and queues",
+      "difficulty": 2,
+      "prompt": "Which data structure does breadth-first search use?",
+      "code": null,
+      "options": [
+        "Stack",
+        "Queue",
+        "Min-heap",
+        "Hash table only"
+      ],
+      "answer": 1,
+      "explanation": "A queue visits nodes in the order they were discovered, level by level.",
+      "tags": [
+        "stacks-and-queues"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "dsa.stacks-and-queues.04",
+      "topic": "Stacks and queues",
+      "difficulty": 2,
+      "prompt": "With a queue built from two stacks, what is the amortised cost of dequeue?",
+      "code": null,
+      "options": [
+        "O(n)",
+        "O(log n)",
+        "O(1)",
+        "O(n^2)"
+      ],
+      "answer": 2,
+      "explanation": "Each item moves between the stacks at most once.",
+      "tags": [
+        "stacks-and-queues"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "dsa.stacks-and-queues.05",
+      "topic": "Stacks and queues",
+      "difficulty": 3,
+      "prompt": "What typically solves \"next greater element\" for every item in O(n)?",
+      "code": null,
+      "options": [
+        "A binary search tree",
+        "A circular queue",
+        "A disjoint set",
+        "A monotonic stack"
+      ],
+      "answer": 3,
+      "explanation": "The stack holds items still waiting for a greater value. Each is pushed and popped at most once.",
+      "tags": [
+        "stacks-and-queues"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "dsa.hashing.01",
+      "topic": "Hashing",
+      "difficulty": 1,
+      "prompt": "What is the average lookup time in a well-sized hash table?",
+      "code": null,
+      "options": [
+        "O(1)",
+        "O(log n)",
+        "O(n)",
+        "O(n log n)"
+      ],
+      "answer": 0,
+      "explanation": "A good hash function spreads keys evenly, so each bucket holds few items.",
+      "tags": [
+        "hashing"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "dsa.hashing.02",
+      "topic": "Hashing",
+      "difficulty": 1,
+      "prompt": "What is a hash collision?",
+      "code": null,
+      "options": [
+        "A key that is stored twice",
+        "Two different keys mapping to the same bucket",
+        "A table that has run out of memory",
+        "A lookup for a missing key"
+      ],
+      "answer": 1,
+      "explanation": "Collisions are unavoidable when there are more possible keys than buckets, so tables need a way to handle them.",
+      "tags": [
+        "hashing"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "dsa.hashing.03",
+      "topic": "Hashing",
+      "difficulty": 2,
+      "prompt": "What does separate chaining do about collisions?",
+      "code": null,
+      "options": [
+        "Probes for the next free slot",
+        "Rejects the second key",
+        "Keeps colliding entries in a list per bucket",
+        "Replaces the older entry"
+      ],
+      "answer": 2,
+      "explanation": "Open addressing is the alternative that probes for another slot in the table itself.",
+      "tags": [
+        "hashing"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "dsa.hashing.04",
+      "topic": "Hashing",
+      "difficulty": 2,
+      "prompt": "What is the load factor of a hash table?",
+      "code": null,
+      "options": [
+        "Collisions divided by lookups",
+        "Buckets divided by memory",
+        "Lookups per second",
+        "Entries divided by buckets"
+      ],
+      "answer": 3,
+      "explanation": "Tables usually resize when the load factor passes a threshold, to keep operations fast.",
+      "tags": [
+        "hashing"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "dsa.hashing.05",
+      "topic": "Hashing",
+      "difficulty": 3,
+      "prompt": "Why is deleting from an open-addressing table tricky?",
+      "code": null,
+      "options": [
+        "Emptying a slot can break the probe sequence for other keys",
+        "Keys cannot be compared for equality",
+        "The table always has to be rehashed",
+        "The hash function changes after a delete"
+      ],
+      "answer": 0,
+      "explanation": "Lookups stop at an empty slot, so deleted slots are often marked with a tombstone.",
+      "tags": [
+        "hashing"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "dsa.trees.01",
+      "topic": "Trees",
+      "difficulty": 1,
+      "prompt": "What is the maximum number of children per node in a binary tree?",
+      "code": null,
+      "options": [
+        "1",
+        "2",
+        "3",
+        "Unlimited"
+      ],
+      "answer": 1,
+      "explanation": "The children are called the left child and the right child.",
+      "tags": [
+        "trees"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "dsa.trees.02",
+      "topic": "Trees",
+      "difficulty": 1,
+      "prompt": "Which traversal of a binary search tree visits keys in sorted order?",
+      "code": null,
+      "options": [
+        "Pre-order",
+        "Post-order",
+        "In-order",
+        "Level-order"
+      ],
+      "answer": 2,
+      "explanation": "In-order visits the left subtree, then the node, then the right subtree.",
+      "tags": [
+        "trees"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "dsa.trees.03",
+      "topic": "Trees",
+      "difficulty": 2,
+      "prompt": "What is the worst-case search time in an unbalanced binary search tree?",
+      "code": null,
+      "options": [
+        "O(log n)",
+        "O(1)",
+        "O(n log n)",
+        "O(n)"
+      ],
+      "answer": 3,
+      "explanation": "Inserting keys in sorted order can produce a tree shaped like a linked list.",
+      "tags": [
+        "trees"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "dsa.trees.04",
+      "topic": "Trees",
+      "difficulty": 2,
+      "prompt": "What do AVL and red-black trees guarantee?",
+      "code": null,
+      "options": [
+        "Height of O(log n)",
+        "O(1) search",
+        "That every leaf is at the same depth",
+        "No rotations on insert"
+      ],
+      "answer": 0,
+      "explanation": "They rebalance with rotations, so search, insert and delete stay O(log n).",
+      "tags": [
+        "trees"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "dsa.trees.05",
+      "topic": "Trees",
+      "difficulty": 3,
+      "prompt": "Which structure is designed for finding all words with a given prefix?",
+      "code": null,
+      "options": [
+        "Max-heap",
+        "Trie",
+        "Hash set",
+        "Segment tree"
+      ],
+      "answer": 1,
+      "explanation": "A trie shares common prefixes, so reaching the prefix node takes time proportional to its length.",
+      "tags": [
+        "trees"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "dsa.heaps.01",
+      "topic": "Heaps",
+      "difficulty": 1,
+      "prompt": "In a min-heap, where is the smallest element?",
+      "code": null,
+      "options": [
+        "In the last leaf",
+        "In the leftmost leaf",
+        "At the root",
+        "Anywhere in the heap"
+      ],
+      "answer": 2,
+      "explanation": "Every parent is no larger than its children, so the minimum is at the top.",
+      "tags": [
+        "heaps"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "dsa.heaps.02",
+      "topic": "Heaps",
+      "difficulty": 2,
+      "prompt": "What does removing the minimum from a binary min-heap cost?",
+      "code": null,
+      "options": [
+        "O(1)",
+        "O(n)",
+        "O(n log n)",
+        "O(log n)"
+      ],
+      "answer": 3,
+      "explanation": "The last item moves to the root and sifts down through at most log n levels.",
+      "tags": [
+        "heaps"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "dsa.heaps.03",
+      "topic": "Heaps",
+      "difficulty": 2,
+      "prompt": "In a 0-indexed array heap, where are the children of index i?",
+      "code": null,
+      "options": [
+        "2i + 1 and 2i + 2",
+        "2i and 2i + 1",
+        "i + 1 and i + 2",
+        "i / 2 and i / 2 + 1"
+      ],
+      "answer": 0,
+      "explanation": "The parent of index i is at (i - 1) / 2, using integer division.",
+      "tags": [
+        "heaps"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "dsa.heaps.04",
+      "topic": "Heaps",
+      "difficulty": 2,
+      "prompt": "How do you find the k largest of n items in O(n log k)?",
+      "code": null,
+      "options": [
+        "Keep a max-heap of size n - k",
+        "Keep a min-heap of size k",
+        "Sort the whole array",
+        "Run binary search k times"
+      ],
+      "answer": 1,
+      "explanation": "The heap's root is the smallest of the current top k. Replace it whenever a larger item arrives.",
+      "tags": [
+        "heaps"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "dsa.heaps.05",
+      "topic": "Heaps",
+      "difficulty": 3,
+      "prompt": "What is the time complexity of building a binary heap bottom-up from n items?",
+      "code": null,
+      "options": [
+        "O(n log n)",
+        "O(log n)",
+        "O(n)",
+        "O(n^2)"
+      ],
+      "answer": 2,
+      "explanation": "Most nodes sit near the bottom and sift down only a little, so the total work is linear.",
+      "tags": [
+        "heaps"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "dsa.graphs.01",
+      "topic": "Graphs",
+      "difficulty": 1,
+      "prompt": "Which algorithm finds shortest paths in an unweighted graph?",
+      "code": null,
+      "options": [
+        "Depth-first search",
+        "Kruskal's algorithm",
+        "Topological sort",
+        "Breadth-first search"
+      ],
+      "answer": 3,
+      "explanation": "BFS reaches nodes in order of their distance in edges from the start.",
+      "tags": [
+        "graphs"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "dsa.graphs.02",
+      "topic": "Graphs",
+      "difficulty": 2,
+      "prompt": "What is the time complexity of BFS or DFS with an adjacency list?",
+      "code": null,
+      "options": [
+        "O(V + E)",
+        "O(V * E)",
+        "O(V^2) always",
+        "O(E log V)"
+      ],
+      "answer": 0,
+      "explanation": "Each vertex and each edge is processed a constant number of times.",
+      "tags": [
+        "graphs"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "dsa.graphs.03",
+      "topic": "Graphs",
+      "difficulty": 2,
+      "prompt": "When can Dijkstra's algorithm give wrong answers?",
+      "code": null,
+      "options": [
+        "When the graph is directed",
+        "When some edges have negative weights",
+        "When the graph has cycles",
+        "When all the weights are equal"
+      ],
+      "answer": 1,
+      "explanation": "It treats a settled node's distance as final, and a negative edge can break that. Bellman-Ford handles negative weights.",
+      "tags": [
+        "graphs"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "dsa.graphs.04",
+      "topic": "Graphs",
+      "difficulty": 2,
+      "prompt": "Topological ordering exists only for which graphs?",
+      "code": null,
+      "options": [
+        "Undirected connected graphs",
+        "Complete graphs",
+        "Directed graphs with no cycles",
+        "Graphs with positive weights"
+      ],
+      "answer": 2,
+      "explanation": "A cycle would require each of its nodes to come before itself.",
+      "tags": [
+        "graphs"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "dsa.graphs.05",
+      "topic": "Graphs",
+      "difficulty": 3,
+      "prompt": "Which structure does Kruskal's algorithm commonly use to avoid cycles?",
+      "code": null,
+      "options": [
+        "Priority queue of vertices",
+        "Adjacency matrix",
+        "Monotonic stack",
+        "Disjoint set (union-find)"
+      ],
+      "answer": 3,
+      "explanation": "An edge is added only if its endpoints are in different sets, which are then merged.",
+      "tags": [
+        "graphs"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "dsa.sorting-and-searching.01",
+      "topic": "Sorting and searching",
+      "difficulty": 1,
+      "prompt": "What must be true of an array before you use binary search?",
+      "code": null,
+      "options": [
+        "It must be sorted",
+        "It must have no duplicates",
+        "Its length must be a power of 2",
+        "It must contain only integers"
+      ],
+      "answer": 0,
+      "explanation": "Binary search discards half the range at each step, which relies on order.",
+      "tags": [
+        "sorting-and-searching"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "dsa.sorting-and-searching.02",
+      "topic": "Sorting and searching",
+      "difficulty": 1,
+      "prompt": "What is the worst-case time complexity of merge sort?",
+      "code": null,
+      "options": [
+        "O(n^2)",
+        "O(n log n)",
+        "O(n)",
+        "O(log n)"
+      ],
+      "answer": 1,
+      "explanation": "It always splits in half and merges in linear time, whatever the input order.",
+      "tags": [
+        "sorting-and-searching"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "dsa.sorting-and-searching.03",
+      "topic": "Sorting and searching",
+      "difficulty": 2,
+      "prompt": "What is the worst case for quicksort?",
+      "code": null,
+      "options": [
+        "O(n log n)",
+        "O(n)",
+        "O(n^2)",
+        "O(2^n)"
+      ],
+      "answer": 2,
+      "explanation": "It happens when pivots split the data very unevenly. Random pivots make this unlikely.",
+      "tags": [
+        "sorting-and-searching"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "dsa.sorting-and-searching.04",
+      "topic": "Sorting and searching",
+      "difficulty": 2,
+      "prompt": "What does it mean for a sort to be stable?",
+      "code": null,
+      "options": [
+        "It never uses extra memory",
+        "It always takes the same time",
+        "It cannot crash on large inputs",
+        "Equal elements keep their original relative order"
+      ],
+      "answer": 3,
+      "explanation": "Stability matters when sorting by one field after another. Merge sort is stable; typical quicksort is not.",
+      "tags": [
+        "sorting-and-searching"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "dsa.sorting-and-searching.05",
+      "topic": "Sorting and searching",
+      "difficulty": 3,
+      "prompt": "What is the lower bound on worst-case comparisons for a comparison-based sort?",
+      "code": null,
+      "options": [
+        "On the order of n log n",
+        "On the order of n",
+        "On the order of n^2",
+        "On the order of log n"
+      ],
+      "answer": 0,
+      "explanation": "A decision tree needs at least n! leaves, so its height is at least log2(n!), which grows as n log n.",
+      "tags": [
+        "sorting-and-searching"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "dsa.dynamic-programming-and-greedy.01",
+      "topic": "Dynamic programming and greedy",
+      "difficulty": 1,
+      "prompt": "What is memoisation?",
+      "code": null,
+      "options": [
+        "Splitting work across threads",
+        "Caching the results of subproblems",
+        "Compressing data in memory",
+        "Sorting the input before use"
+      ],
+      "answer": 1,
+      "explanation": "Each subproblem is solved once and its stored result is reused.",
+      "tags": [
+        "dynamic-programming-and-greedy"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "dsa.dynamic-programming-and-greedy.02",
+      "topic": "Dynamic programming and greedy",
+      "difficulty": 2,
+      "prompt": "Which two properties make a problem suit dynamic programming?",
+      "code": null,
+      "options": [
+        "Sorted input and unique values",
+        "Randomness and independence",
+        "Optimal substructure and overlapping subproblems",
+        "Constant space and linear time"
+      ],
+      "answer": 2,
+      "explanation": "The best answer is built from best sub-answers, and the same sub-answers are needed repeatedly.",
+      "tags": [
+        "dynamic-programming-and-greedy"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "dsa.dynamic-programming-and-greedy.03",
+      "topic": "Dynamic programming and greedy",
+      "difficulty": 2,
+      "prompt": "Naive recursive Fibonacci is exponential. What is its time with memoisation?",
+      "code": null,
+      "options": [
+        "O(n^2)",
+        "O(log n)",
+        "O(2^n)",
+        "O(n)"
+      ],
+      "answer": 3,
+      "explanation": "There are only n distinct subproblems, each with constant extra work.",
+      "tags": [
+        "dynamic-programming-and-greedy"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "dsa.dynamic-programming-and-greedy.04",
+      "topic": "Dynamic programming and greedy",
+      "difficulty": 2,
+      "prompt": "What is the time complexity of the classic 0/1 knapsack DP with n items and capacity W?",
+      "code": null,
+      "options": [
+        "O(n * W)",
+        "O(n log W)",
+        "O(n + W)",
+        "O(W^2)"
+      ],
+      "answer": 0,
+      "explanation": "The table has a cell per item and capacity. It is pseudo-polynomial because W is a value, not an input length.",
+      "tags": [
+        "dynamic-programming-and-greedy"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "dsa.dynamic-programming-and-greedy.05",
+      "topic": "Dynamic programming and greedy",
+      "difficulty": 3,
+      "prompt": "For which coins does the greedy method fail to make 6 with the fewest coins?",
+      "code": null,
+      "options": [
+        "1, 2, 5",
+        "1, 3, 4",
+        "1, 5, 10",
+        "1, 2, 3"
+      ],
+      "answer": 1,
+      "explanation": "Greedy picks 4 + 1 + 1, which is three coins. The best answer is 3 + 3, which is two.",
+      "tags": [
+        "dynamic-programming-and-greedy"
+      ],
+      "source": "original"
+    }
+  ]
+}

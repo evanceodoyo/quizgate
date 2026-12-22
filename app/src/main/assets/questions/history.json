@@ -1,0 +1,582 @@
+{
+  "formatVersion": 1,
+  "deckId": "history",
+  "deckVersion": 1,
+  "category": {
+    "id": "history",
+    "name": "History",
+    "sortOrder": 2
+  },
+  "questions": [
+    {
+      "id": "history.01",
+      "topic": "History",
+      "difficulty": 1,
+      "prompt": "In what year did the Second World War end?",
+      "code": null,
+      "options": [
+        "1918",
+        "1939",
+        "1945",
+        "1950"
+      ],
+      "answer": 2,
+      "explanation": "Germany surrendered in May 1945 and Japan in September 1945.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.02",
+      "topic": "History",
+      "difficulty": 1,
+      "prompt": "Which ancient civilisation built the pyramids at Giza?",
+      "code": null,
+      "options": [
+        "The Romans",
+        "The Maya",
+        "The Persians",
+        "The Egyptians"
+      ],
+      "answer": 3,
+      "explanation": "The Great Pyramid was built for the pharaoh Khufu around 2600 BC.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.03",
+      "topic": "History",
+      "difficulty": 1,
+      "prompt": "What is inflation?",
+      "code": null,
+      "options": [
+        "A fall in the number of jobs",
+        "A general rise in prices over time",
+        "A tax on imported goods",
+        "A rise in a country's population"
+      ],
+      "answer": 1,
+      "explanation": "As prices rise, each unit of currency buys less.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.04",
+      "topic": "History",
+      "difficulty": 1,
+      "prompt": "What does GDP measure?",
+      "code": null,
+      "options": [
+        "The total debt of a government",
+        "The number of people in work",
+        "The value of goods and services a country produces",
+        "The amount of gold a country holds"
+      ],
+      "answer": 2,
+      "explanation": "GDP stands for gross domestic product. It is usually given per year or per quarter.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.05",
+      "topic": "History",
+      "difficulty": 1,
+      "prompt": "Who was the first president of the United States?",
+      "code": null,
+      "options": [
+        "Abraham Lincoln",
+        "George Washington",
+        "Thomas Jefferson",
+        "John Adams"
+      ],
+      "answer": 1,
+      "explanation": "Washington served two terms, from 1789 to 1797.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.06",
+      "topic": "History",
+      "difficulty": 1,
+      "prompt": "In what year did the First World War begin?",
+      "code": null,
+      "options": [
+        "1914",
+        "1912",
+        "1918",
+        "1939"
+      ],
+      "answer": 0,
+      "explanation": "The war began in 1914 and ended with the armistice of November 1918.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.07",
+      "topic": "History",
+      "difficulty": 1,
+      "prompt": "Which ship sank on its maiden voyage in 1912 after hitting an iceberg?",
+      "code": null,
+      "options": [
+        "The Lusitania",
+        "The Britannic",
+        "The Mayflower",
+        "The Titanic"
+      ],
+      "answer": 3,
+      "explanation": "More than 1,500 people died when the Titanic sank in the North Atlantic.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.08",
+      "topic": "History",
+      "difficulty": 1,
+      "prompt": "In which country did the Industrial Revolution begin?",
+      "code": null,
+      "options": [
+        "France",
+        "Germany",
+        "Great Britain",
+        "The United States"
+      ],
+      "answer": 2,
+      "explanation": "It began in Britain in the late 18th century, driven by coal, steam power and textile mills.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.09",
+      "topic": "History",
+      "difficulty": 1,
+      "prompt": "Who was the British prime minister for most of the Second World War?",
+      "code": null,
+      "options": [
+        "Neville Chamberlain",
+        "Winston Churchill",
+        "Clement Attlee",
+        "Margaret Thatcher"
+      ],
+      "answer": 1,
+      "explanation": "Churchill took office in May 1940 and led the government until July 1945.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.10",
+      "topic": "History",
+      "difficulty": 1,
+      "prompt": "Who gave the 'I Have a Dream' speech in 1963?",
+      "code": null,
+      "options": [
+        "Martin Luther King Jr.",
+        "Malcolm X",
+        "Rosa Parks",
+        "Frederick Douglass"
+      ],
+      "answer": 0,
+      "explanation": "King gave the speech at the March on Washington for Jobs and Freedom.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.11",
+      "topic": "History",
+      "difficulty": 2,
+      "prompt": "Who developed the movable-type printing press in Europe around 1440?",
+      "code": null,
+      "options": [
+        "Johannes Gutenberg",
+        "Leonardo da Vinci",
+        "Galileo Galilei",
+        "Martin Luther"
+      ],
+      "answer": 0,
+      "explanation": "Movable type already existed in East Asia. Gutenberg's press made books far cheaper in Europe.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.12",
+      "topic": "History",
+      "difficulty": 2,
+      "prompt": "In what year did the Berlin Wall fall?",
+      "code": null,
+      "options": [
+        "1961",
+        "1989",
+        "1991",
+        "1975"
+      ],
+      "answer": 1,
+      "explanation": "It fell on 9 November 1989. Germany was reunified in October 1990.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.13",
+      "topic": "History",
+      "difficulty": 2,
+      "prompt": "Who was the first emperor of Rome?",
+      "code": null,
+      "options": [
+        "Julius Caesar",
+        "Augustus",
+        "Nero",
+        "Caligula"
+      ],
+      "answer": 1,
+      "explanation": "Augustus, Julius Caesar's adopted heir, became emperor in 27 BC. Caesar himself was never emperor.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.14",
+      "topic": "History",
+      "difficulty": 2,
+      "prompt": "In what year did the French Revolution begin?",
+      "code": null,
+      "options": [
+        "1789",
+        "1776",
+        "1815",
+        "1848"
+      ],
+      "answer": 0,
+      "explanation": "The storming of the Bastille on 14 July 1789 is its best-known early event.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.15",
+      "topic": "History",
+      "difficulty": 2,
+      "prompt": "Which empire did Genghis Khan found?",
+      "code": null,
+      "options": [
+        "The Ottoman Empire",
+        "The Persian Empire",
+        "The Mughal Empire",
+        "The Mongol Empire"
+      ],
+      "answer": 3,
+      "explanation": "The Mongol Empire became the largest contiguous land empire in history.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.16",
+      "topic": "History",
+      "difficulty": 2,
+      "prompt": "Which Roman city was buried by the eruption of Mount Vesuvius in AD 79?",
+      "code": null,
+      "options": [
+        "Ostia",
+        "Carthage",
+        "Pompeii",
+        "Ravenna"
+      ],
+      "answer": 2,
+      "explanation": "Ash preserved Pompeii so well that it shows daily Roman life in great detail.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.17",
+      "topic": "History",
+      "difficulty": 2,
+      "prompt": "Which two countries were the main rivals in the Cold War?",
+      "code": null,
+      "options": [
+        "The United Kingdom and Germany",
+        "The United States and the Soviet Union",
+        "China and Japan",
+        "France and the Soviet Union"
+      ],
+      "answer": 1,
+      "explanation": "The Cold War lasted from the late 1940s until the Soviet Union broke up in 1991.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.18",
+      "topic": "History",
+      "difficulty": 2,
+      "prompt": "Who was the first woman to be prime minister of the United Kingdom?",
+      "code": null,
+      "options": [
+        "Margaret Thatcher",
+        "Theresa May",
+        "Liz Truss",
+        "Barbara Castle"
+      ],
+      "answer": 0,
+      "explanation": "Thatcher was prime minister from 1979 to 1990.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.19",
+      "topic": "History",
+      "difficulty": 2,
+      "prompt": "In what year did the Soviet Union break up?",
+      "code": null,
+      "options": [
+        "1989",
+        "1985",
+        "1993",
+        "1991"
+      ],
+      "answer": 3,
+      "explanation": "The Soviet Union was formally dissolved in December 1991.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.20",
+      "topic": "History",
+      "difficulty": 2,
+      "prompt": "Which charter, sealed in 1215, limited the power of the English king?",
+      "code": null,
+      "options": [
+        "The Bill of Rights",
+        "The Domesday Book",
+        "Magna Carta",
+        "The Petition of Right"
+      ],
+      "answer": 2,
+      "explanation": "King John agreed to Magna Carta at Runnymede in 1215.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.21",
+      "topic": "History",
+      "difficulty": 3,
+      "prompt": "Which empire's capital was Tenochtitlan?",
+      "code": null,
+      "options": [
+        "The Inca Empire",
+        "The Ottoman Empire",
+        "The Aztec Empire",
+        "The Mali Empire"
+      ],
+      "answer": 2,
+      "explanation": "Mexico City now stands on the site.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.22",
+      "topic": "History",
+      "difficulty": 3,
+      "prompt": "What does the law of demand say when a price rises, other things being equal?",
+      "code": null,
+      "options": [
+        "The quantity demanded rises",
+        "The quantity demanded falls",
+        "Supply disappears",
+        "The price returns to its old level"
+      ],
+      "answer": 1,
+      "explanation": "Buyers purchase less or switch to alternatives. Rare exceptions exist.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.23",
+      "topic": "History",
+      "difficulty": 3,
+      "prompt": "Who became the world's first female prime minister, in Sri Lanka in 1960?",
+      "code": null,
+      "options": [
+        "Indira Gandhi",
+        "Golda Meir",
+        "Benazir Bhutto",
+        "Sirimavo Bandaranaike"
+      ],
+      "answer": 3,
+      "explanation": "Bandaranaike led what was then Ceylon, six years before Indira Gandhi became India's prime minister.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.24",
+      "topic": "History",
+      "difficulty": 3,
+      "prompt": "The Hundred Years' War was fought mainly between England and which country?",
+      "code": null,
+      "options": [
+        "Spain",
+        "Scotland",
+        "France",
+        "The Netherlands"
+      ],
+      "answer": 2,
+      "explanation": "The war ran, with pauses, from 1337 to 1453.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.25",
+      "topic": "History",
+      "difficulty": 3,
+      "prompt": "In what year did the Ottoman Turks capture Constantinople?",
+      "code": null,
+      "options": [
+        "1204",
+        "1453",
+        "1492",
+        "1571"
+      ],
+      "answer": 1,
+      "explanation": "Sultan Mehmed II took the city in 1453, ending the Byzantine Empire.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.26",
+      "topic": "History",
+      "difficulty": 3,
+      "prompt": "Which treaty formally ended the First World War between the Allies and Germany?",
+      "code": null,
+      "options": [
+        "The Treaty of Versailles",
+        "The Treaty of Paris",
+        "The Treaty of Ghent",
+        "The Peace of Westphalia"
+      ],
+      "answer": 0,
+      "explanation": "The Treaty of Versailles was signed on 28 June 1919.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.27",
+      "topic": "History",
+      "difficulty": 3,
+      "prompt": "Which wonder of the ancient world stood at Alexandria?",
+      "code": null,
+      "options": [
+        "The Colossus",
+        "The Hanging Gardens",
+        "The Temple of Artemis",
+        "The Lighthouse (Pharos)"
+      ],
+      "answer": 3,
+      "explanation": "The Pharos of Alexandria was built in the 3rd century BC and stood for well over a thousand years.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.28",
+      "topic": "History",
+      "difficulty": 3,
+      "prompt": "Who was the last active ruler of Ptolemaic Egypt?",
+      "code": null,
+      "options": [
+        "Nefertiti",
+        "Hatshepsut",
+        "Cleopatra VII",
+        "Ramesses II"
+      ],
+      "answer": 2,
+      "explanation": "After Cleopatra's death in 30 BC, Egypt became a Roman province.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.29",
+      "topic": "History",
+      "difficulty": 3,
+      "prompt": "The Mau Mau uprising of the 1950s took place in which British colony?",
+      "code": null,
+      "options": [
+        "Uganda",
+        "Kenya",
+        "Rhodesia",
+        "The Gold Coast"
+      ],
+      "answer": 1,
+      "explanation": "The uprising against British rule began in 1952 and helped lead to Kenya's independence in 1963.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "history.30",
+      "topic": "History",
+      "difficulty": 3,
+      "prompt": "Which ruler of the Mali Empire made a famous pilgrimage to Mecca in 1324?",
+      "code": null,
+      "options": [
+        "Mansa Musa",
+        "Sundiata Keita",
+        "Sonni Ali",
+        "Askia Muhammad"
+      ],
+      "answer": 0,
+      "explanation": "Mansa Musa gave away so much gold in Cairo that its value there fell for years.",
+      "tags": [
+        "history"
+      ],
+      "source": "original"
+    }
+  ]
+}

@@ -1,0 +1,582 @@
+{
+  "formatVersion": 1,
+  "deckId": "geography",
+  "deckVersion": 1,
+  "category": {
+    "id": "geography",
+    "name": "Geography",
+    "sortOrder": 0
+  },
+  "questions": [
+    {
+      "id": "geography.01",
+      "topic": "Geography",
+      "difficulty": 1,
+      "prompt": "What is the largest ocean on Earth?",
+      "code": null,
+      "options": [
+        "Pacific Ocean",
+        "Atlantic Ocean",
+        "Indian Ocean",
+        "Arctic Ocean"
+      ],
+      "answer": 0,
+      "explanation": "The Pacific covers about a third of the Earth's surface.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.02",
+      "topic": "Geography",
+      "difficulty": 1,
+      "prompt": "What is the capital of Australia?",
+      "code": null,
+      "options": [
+        "Sydney",
+        "Canberra",
+        "Melbourne",
+        "Perth"
+      ],
+      "answer": 1,
+      "explanation": "Canberra was purpose-built as a compromise between Sydney and Melbourne.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.03",
+      "topic": "Geography",
+      "difficulty": 1,
+      "prompt": "What is the longest river in South America?",
+      "code": null,
+      "options": [
+        "The Paraná",
+        "The Amazon",
+        "The Orinoco",
+        "The Magdalena"
+      ],
+      "answer": 1,
+      "explanation": "The Amazon runs about 6,400 km from the Andes to the Atlantic.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.04",
+      "topic": "Geography",
+      "difficulty": 1,
+      "prompt": "What is the capital of Canada?",
+      "code": null,
+      "options": [
+        "Ottawa",
+        "Toronto",
+        "Montreal",
+        "Vancouver"
+      ],
+      "answer": 0,
+      "explanation": "Ottawa, in Ontario, has been the capital since 1857, chosen partly as a compromise between Toronto and Montreal.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.05",
+      "topic": "Geography",
+      "difficulty": 1,
+      "prompt": "How many continents are there in the most commonly taught model?",
+      "code": null,
+      "options": [
+        "5",
+        "6",
+        "8",
+        "7"
+      ],
+      "answer": 3,
+      "explanation": "Africa, Antarctica, Asia, Australia (Oceania), Europe, North America and South America.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.06",
+      "topic": "Geography",
+      "difficulty": 1,
+      "prompt": "What is the largest hot desert in the world?",
+      "code": null,
+      "options": [
+        "The Gobi",
+        "The Kalahari",
+        "The Sahara",
+        "The Arabian Desert"
+      ],
+      "answer": 2,
+      "explanation": "The Sahara covers about 9 million km². Counting cold deserts, Antarctica is larger.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.07",
+      "topic": "Geography",
+      "difficulty": 1,
+      "prompt": "What is the capital of Japan?",
+      "code": null,
+      "options": [
+        "Kyoto",
+        "Tokyo",
+        "Osaka",
+        "Hiroshima"
+      ],
+      "answer": 1,
+      "explanation": "Tokyo has been the capital since 1868; Kyoto was the imperial capital before that.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.08",
+      "topic": "Geography",
+      "difficulty": 1,
+      "prompt": "In which country is the city of Rio de Janeiro?",
+      "code": null,
+      "options": [
+        "Brazil",
+        "Argentina",
+        "Portugal",
+        "Mexico"
+      ],
+      "answer": 0,
+      "explanation": "Rio was Brazil's capital until Brasília replaced it in 1960.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.09",
+      "topic": "Geography",
+      "difficulty": 1,
+      "prompt": "Which ocean lies between Africa and Australia?",
+      "code": null,
+      "options": [
+        "The Atlantic Ocean",
+        "The Arctic Ocean",
+        "The Pacific Ocean",
+        "The Indian Ocean"
+      ],
+      "answer": 3,
+      "explanation": "The Indian Ocean is the third largest ocean, bounded by Africa, Asia and Australia.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.10",
+      "topic": "Geography",
+      "difficulty": 1,
+      "prompt": "Since 2023, which country has had the largest population?",
+      "code": null,
+      "options": [
+        "China",
+        "The United States",
+        "India",
+        "Indonesia"
+      ],
+      "answer": 2,
+      "explanation": "UN estimates show India passing China in 2023, both with over 1.4 billion people.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.11",
+      "topic": "Geography",
+      "difficulty": 2,
+      "prompt": "Which country has the largest land area?",
+      "code": null,
+      "options": [
+        "Canada",
+        "China",
+        "Russia",
+        "United States"
+      ],
+      "answer": 2,
+      "explanation": "Russia covers about 17 million square kilometres, nearly twice the area of Canada.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.12",
+      "topic": "Geography",
+      "difficulty": 2,
+      "prompt": "Which mountain range separates most of Spain from France?",
+      "code": null,
+      "options": [
+        "The Alps",
+        "The Andes",
+        "The Carpathians",
+        "The Pyrenees"
+      ],
+      "answer": 3,
+      "explanation": "The Pyrenees run from the Bay of Biscay to the Mediterranean.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.13",
+      "topic": "Geography",
+      "difficulty": 2,
+      "prompt": "In which city is the main headquarters of the United Nations?",
+      "code": null,
+      "options": [
+        "Geneva",
+        "Paris",
+        "London",
+        "New York"
+      ],
+      "answer": 3,
+      "explanation": "The UN also has major offices in Geneva, Vienna and Nairobi.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.14",
+      "topic": "Geography",
+      "difficulty": 2,
+      "prompt": "What is the currency of Japan?",
+      "code": null,
+      "options": [
+        "Yen",
+        "Won",
+        "Yuan",
+        "Baht"
+      ],
+      "answer": 0,
+      "explanation": "The won is used in Korea, the yuan in China and the baht in Thailand.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.15",
+      "topic": "Geography",
+      "difficulty": 2,
+      "prompt": "What is the capital of Turkey?",
+      "code": null,
+      "options": [
+        "Istanbul",
+        "Ankara",
+        "Izmir",
+        "Antalya"
+      ],
+      "answer": 1,
+      "explanation": "Atatürk made Ankara the capital in 1923, although Istanbul is the largest city.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.16",
+      "topic": "Geography",
+      "difficulty": 2,
+      "prompt": "Which strait separates Europe from Africa at its narrowest point?",
+      "code": null,
+      "options": [
+        "The Strait of Gibraltar",
+        "The Bosporus",
+        "The Strait of Hormuz",
+        "The Strait of Messina"
+      ],
+      "answer": 0,
+      "explanation": "At its narrowest the Strait of Gibraltar is about 14 km wide, between Spain and Morocco.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.17",
+      "topic": "Geography",
+      "difficulty": 2,
+      "prompt": "Which is the longest continental mountain range in the world?",
+      "code": null,
+      "options": [
+        "The Rocky Mountains",
+        "The Himalayas",
+        "The Ural Mountains",
+        "The Andes"
+      ],
+      "answer": 3,
+      "explanation": "The Andes run about 7,000 km along the west of South America.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.18",
+      "topic": "Geography",
+      "difficulty": 2,
+      "prompt": "Which river flows through Baghdad?",
+      "code": null,
+      "options": [
+        "The Euphrates",
+        "The Jordan",
+        "The Tigris",
+        "The Nile"
+      ],
+      "answer": 2,
+      "explanation": "The Tigris and the Euphrates both cross Iraq, but Baghdad stands on the Tigris.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.19",
+      "topic": "Geography",
+      "difficulty": 2,
+      "prompt": "What is the capital of New Zealand?",
+      "code": null,
+      "options": [
+        "Auckland",
+        "Wellington",
+        "Christchurch",
+        "Dunedin"
+      ],
+      "answer": 1,
+      "explanation": "Wellington became the capital in 1865. Auckland is the largest city.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.20",
+      "topic": "Geography",
+      "difficulty": 2,
+      "prompt": "What is the smallest country in the world by area?",
+      "code": null,
+      "options": [
+        "Vatican City",
+        "Monaco",
+        "San Marino",
+        "Liechtenstein"
+      ],
+      "answer": 0,
+      "explanation": "Vatican City covers about 0.44 km², inside the city of Rome.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.21",
+      "topic": "Geography",
+      "difficulty": 3,
+      "prompt": "Which of these countries is landlocked by only one other country?",
+      "code": null,
+      "options": [
+        "Lesotho",
+        "Mongolia",
+        "Bolivia",
+        "Nepal"
+      ],
+      "answer": 0,
+      "explanation": "Lesotho is entirely surrounded by South Africa.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.22",
+      "topic": "Geography",
+      "difficulty": 3,
+      "prompt": "Which country has the longest coastline in the world?",
+      "code": null,
+      "options": [
+        "Russia",
+        "Indonesia",
+        "Canada",
+        "Australia"
+      ],
+      "answer": 2,
+      "explanation": "Canada's many Arctic islands give it over 200,000 km of coastline.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.23",
+      "topic": "Geography",
+      "difficulty": 3,
+      "prompt": "What is the deepest lake in the world?",
+      "code": null,
+      "options": [
+        "Lake Tanganyika",
+        "Lake Baikal",
+        "Lake Superior",
+        "The Caspian Sea"
+      ],
+      "answer": 1,
+      "explanation": "Lake Baikal in Siberia is about 1,640 m deep and holds about a fifth of the world's unfrozen fresh surface water.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.24",
+      "topic": "Geography",
+      "difficulty": 3,
+      "prompt": "What is the capital of Kazakhstan?",
+      "code": null,
+      "options": [
+        "Astana",
+        "Almaty",
+        "Tashkent",
+        "Bishkek"
+      ],
+      "answer": 0,
+      "explanation": "Astana replaced Almaty as capital in 1997. It was called Nur-Sultan from 2019 to 2022.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.25",
+      "topic": "Geography",
+      "difficulty": 3,
+      "prompt": "Which two countries share the longest international land border?",
+      "code": null,
+      "options": [
+        "Russia and Kazakhstan",
+        "Argentina and Chile",
+        "China and Mongolia",
+        "Canada and the United States"
+      ],
+      "answer": 3,
+      "explanation": "The Canada–US border is about 8,900 km long, including the Alaska section.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.26",
+      "topic": "Geography",
+      "difficulty": 3,
+      "prompt": "Where is the lowest point on dry land on Earth?",
+      "code": null,
+      "options": [
+        "Death Valley",
+        "Lake Assal",
+        "The shore of the Dead Sea",
+        "The Caspian Depression"
+      ],
+      "answer": 2,
+      "explanation": "The Dead Sea shore lies about 430 m below sea level, and keeps falling as the sea shrinks.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.27",
+      "topic": "Geography",
+      "difficulty": 3,
+      "prompt": "Which city lies on two continents, divided by the Bosporus?",
+      "code": null,
+      "options": [
+        "Cairo",
+        "Istanbul",
+        "Athens",
+        "Moscow"
+      ],
+      "answer": 1,
+      "explanation": "Istanbul spans Europe and Asia on either side of the Bosporus strait.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.28",
+      "topic": "Geography",
+      "difficulty": 3,
+      "prompt": "Which country has the most natural lakes?",
+      "code": null,
+      "options": [
+        "Canada",
+        "Finland",
+        "Russia",
+        "Sweden"
+      ],
+      "answer": 0,
+      "explanation": "Canada holds more than half of the world's natural lakes, much of it carved out by glaciers.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.29",
+      "topic": "Geography",
+      "difficulty": 3,
+      "prompt": "Which is the highest seat of government in the world?",
+      "code": null,
+      "options": [
+        "Quito, Ecuador",
+        "Bogotá, Colombia",
+        "Addis Ababa, Ethiopia",
+        "La Paz, Bolivia"
+      ],
+      "answer": 3,
+      "explanation": "La Paz sits at about 3,600 m. Bolivia's constitutional capital is Sucre.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "geography.30",
+      "topic": "Geography",
+      "difficulty": 3,
+      "prompt": "Mount Everest lies on the border between Nepal and which other country?",
+      "code": null,
+      "options": [
+        "India",
+        "Bhutan",
+        "China",
+        "Pakistan"
+      ],
+      "answer": 2,
+      "explanation": "The northern side of Everest is in the Tibet Autonomous Region of China.",
+      "tags": [
+        "geography"
+      ],
+      "source": "original"
+    }
+  ]
+}

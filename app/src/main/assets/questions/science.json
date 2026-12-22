@@ -1,0 +1,582 @@
+{
+  "formatVersion": 1,
+  "deckId": "science",
+  "deckVersion": 1,
+  "category": {
+    "id": "science",
+    "name": "Science and technology",
+    "sortOrder": 3
+  },
+  "questions": [
+    {
+      "id": "science.01",
+      "topic": "Science and technology",
+      "difficulty": 1,
+      "prompt": "What is the chemical symbol for gold?",
+      "code": null,
+      "options": [
+        "Ag",
+        "Go",
+        "Gd",
+        "Au"
+      ],
+      "answer": 3,
+      "explanation": "Au comes from aurum, the Latin word for gold. Ag is silver.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.02",
+      "topic": "Science and technology",
+      "difficulty": 1,
+      "prompt": "Which gas do plants absorb for photosynthesis?",
+      "code": null,
+      "options": [
+        "Carbon dioxide",
+        "Oxygen",
+        "Nitrogen",
+        "Hydrogen"
+      ],
+      "answer": 0,
+      "explanation": "Plants use light to turn carbon dioxide and water into sugar, releasing oxygen.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.03",
+      "topic": "Science and technology",
+      "difficulty": 1,
+      "prompt": "What does CPU stand for?",
+      "code": null,
+      "options": [
+        "Computer Power Unit",
+        "Central Processing Unit",
+        "Central Program Utility",
+        "Core Processing Utility"
+      ],
+      "answer": 1,
+      "explanation": "The CPU carries out a program's instructions.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.04",
+      "topic": "Science and technology",
+      "difficulty": 1,
+      "prompt": "How many bits are in a byte on modern computers?",
+      "code": null,
+      "options": [
+        "4",
+        "10",
+        "8",
+        "16"
+      ],
+      "answer": 2,
+      "explanation": "One byte can represent 256 different values.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.05",
+      "topic": "Science and technology",
+      "difficulty": 1,
+      "prompt": "What is the chemical formula for water?",
+      "code": null,
+      "options": [
+        "CO2",
+        "O2",
+        "H2O",
+        "H2O2"
+      ],
+      "answer": 2,
+      "explanation": "Each water molecule has two hydrogen atoms and one oxygen atom.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.06",
+      "topic": "Science and technology",
+      "difficulty": 1,
+      "prompt": "At sea level, at what temperature does water boil?",
+      "code": null,
+      "options": [
+        "90 °C",
+        "100 °C",
+        "120 °C",
+        "80 °C"
+      ],
+      "answer": 1,
+      "explanation": "Water boils at 100 °C (212 °F) at standard sea-level pressure. It boils lower at altitude.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.07",
+      "topic": "Science and technology",
+      "difficulty": 1,
+      "prompt": "What is the hardest natural substance?",
+      "code": null,
+      "options": [
+        "Diamond",
+        "Gold",
+        "Iron",
+        "Quartz"
+      ],
+      "answer": 0,
+      "explanation": "Diamond is pure carbon in a tightly bonded crystal lattice.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.08",
+      "topic": "Science and technology",
+      "difficulty": 1,
+      "prompt": "Which force keeps us on the ground?",
+      "code": null,
+      "options": [
+        "Magnetism",
+        "Friction",
+        "Inertia",
+        "Gravity"
+      ],
+      "answer": 3,
+      "explanation": "Gravity pulls masses towards each other; Earth's mass pulls us towards its centre.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.09",
+      "topic": "Science and technology",
+      "difficulty": 1,
+      "prompt": "In web addresses, what does 'www' stand for?",
+      "code": null,
+      "options": [
+        "World Wide Wireless",
+        "Web Wide World",
+        "World Wide Web",
+        "Wide World Web"
+      ],
+      "answer": 2,
+      "explanation": "The World Wide Web is a system of linked pages that runs on the internet.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.10",
+      "topic": "Science and technology",
+      "difficulty": 1,
+      "prompt": "Which state of matter has a fixed volume but takes the shape of its container?",
+      "code": null,
+      "options": [
+        "Solid",
+        "Liquid",
+        "Gas",
+        "Plasma"
+      ],
+      "answer": 1,
+      "explanation": "A solid keeps its shape, a gas fills its container, and a liquid keeps its volume but flows.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.11",
+      "topic": "Science and technology",
+      "difficulty": 2,
+      "prompt": "What is the SI unit of electrical resistance?",
+      "code": null,
+      "options": [
+        "Volt",
+        "Ohm",
+        "Ampere",
+        "Watt"
+      ],
+      "answer": 1,
+      "explanation": "One ohm is one volt per ampere.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.12",
+      "topic": "Science and technology",
+      "difficulty": 2,
+      "prompt": "Which subatomic particle has a negative charge?",
+      "code": null,
+      "options": [
+        "Proton",
+        "Neutron",
+        "Electron",
+        "Photon"
+      ],
+      "answer": 2,
+      "explanation": "Protons are positive. Neutrons and photons have no charge.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.13",
+      "topic": "Science and technology",
+      "difficulty": 2,
+      "prompt": "Who proposed the World Wide Web in 1989?",
+      "code": null,
+      "options": [
+        "Bill Gates",
+        "Vint Cerf",
+        "Steve Jobs",
+        "Tim Berners-Lee"
+      ],
+      "answer": 3,
+      "explanation": "He was working at CERN. The internet that the web runs on is older.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.14",
+      "topic": "Science and technology",
+      "difficulty": 2,
+      "prompt": "Who created the first version of the Linux kernel?",
+      "code": null,
+      "options": [
+        "Linus Torvalds",
+        "Dennis Ritchie",
+        "Richard Stallman",
+        "Ken Thompson"
+      ],
+      "answer": 0,
+      "explanation": "Torvalds announced it in 1991 while a student in Helsinki. Ritchie created C.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.15",
+      "topic": "Science and technology",
+      "difficulty": 2,
+      "prompt": "What is the most abundant gas in Earth's atmosphere?",
+      "code": null,
+      "options": [
+        "Nitrogen",
+        "Oxygen",
+        "Argon",
+        "Carbon dioxide"
+      ],
+      "answer": 0,
+      "explanation": "Nitrogen makes up about 78% of dry air, and oxygen about 21%.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.16",
+      "topic": "Science and technology",
+      "difficulty": 2,
+      "prompt": "Which element has atomic number 1?",
+      "code": null,
+      "options": [
+        "Helium",
+        "Oxygen",
+        "Carbon",
+        "Hydrogen"
+      ],
+      "answer": 3,
+      "explanation": "Hydrogen has one proton and is the most abundant element in the universe.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.17",
+      "topic": "Science and technology",
+      "difficulty": 2,
+      "prompt": "About how fast does light travel in a vacuum?",
+      "code": null,
+      "options": [
+        "30,000 km per second",
+        "3,000 km per second",
+        "300,000 km per second",
+        "3,000,000 km per second"
+      ],
+      "answer": 2,
+      "explanation": "The exact value is 299,792,458 metres per second.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.18",
+      "topic": "Science and technology",
+      "difficulty": 2,
+      "prompt": "Who developed the theory of general relativity?",
+      "code": null,
+      "options": [
+        "Isaac Newton",
+        "Albert Einstein",
+        "Niels Bohr",
+        "Stephen Hawking"
+      ],
+      "answer": 1,
+      "explanation": "Einstein published general relativity in 1915; it describes gravity as the curving of spacetime.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.19",
+      "topic": "Science and technology",
+      "difficulty": 2,
+      "prompt": "What does RAM stand for?",
+      "code": null,
+      "options": [
+        "Random Access Memory",
+        "Read Access Memory",
+        "Rapid Action Memory",
+        "Runtime Allocation Memory"
+      ],
+      "answer": 0,
+      "explanation": "RAM is a computer's fast working memory; its contents are lost when the power goes off.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.20",
+      "topic": "Science and technology",
+      "difficulty": 2,
+      "prompt": "What is the pH of pure water at 25 °C?",
+      "code": null,
+      "options": [
+        "0",
+        "5",
+        "14",
+        "7"
+      ],
+      "answer": 3,
+      "explanation": "A pH of 7 is neutral; lower values are acidic and higher values are alkaline.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.21",
+      "topic": "Science and technology",
+      "difficulty": 3,
+      "prompt": "Which law says that a gas's volume falls as its pressure rises at constant temperature?",
+      "code": null,
+      "options": [
+        "Charles's law",
+        "Ohm's law",
+        "Hooke's law",
+        "Boyle's law"
+      ],
+      "answer": 3,
+      "explanation": "For a fixed amount of gas at constant temperature, pressure times volume is constant.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.22",
+      "topic": "Science and technology",
+      "difficulty": 3,
+      "prompt": "Who is often credited with publishing the first computer algorithm, in 1843?",
+      "code": null,
+      "options": [
+        "Alan Turing",
+        "Ada Lovelace",
+        "Grace Hopper",
+        "John von Neumann"
+      ],
+      "answer": 1,
+      "explanation": "Her notes on Babbage's Analytical Engine described how it could calculate Bernoulli numbers.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.23",
+      "topic": "Science and technology",
+      "difficulty": 3,
+      "prompt": "About what is Avogadro's number?",
+      "code": null,
+      "options": [
+        "6.022 × 10²³",
+        "3.0 × 10⁸",
+        "6.674 × 10⁻¹¹",
+        "1.602 × 10⁻¹⁹"
+      ],
+      "answer": 0,
+      "explanation": "It is the number of particles in one mole. The other values are the speed of light, the gravitational constant and the electron's charge.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.24",
+      "topic": "Science and technology",
+      "difficulty": 3,
+      "prompt": "Who discovered penicillin in 1928?",
+      "code": null,
+      "options": [
+        "Louis Pasteur",
+        "Edward Jenner",
+        "Robert Koch",
+        "Alexander Fleming"
+      ],
+      "answer": 3,
+      "explanation": "Fleming noticed that a mould had killed the bacteria around it on a culture plate.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.25",
+      "topic": "Science and technology",
+      "difficulty": 3,
+      "prompt": "What is the most abundant element in Earth's crust by mass?",
+      "code": null,
+      "options": [
+        "Silicon",
+        "Iron",
+        "Oxygen",
+        "Aluminium"
+      ],
+      "answer": 2,
+      "explanation": "Oxygen makes up about 46% of the crust, mostly bound in silicate minerals.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.26",
+      "topic": "Science and technology",
+      "difficulty": 3,
+      "prompt": "Which particle carries the electromagnetic force?",
+      "code": null,
+      "options": [
+        "The gluon",
+        "The photon",
+        "The W boson",
+        "The graviton"
+      ],
+      "answer": 1,
+      "explanation": "Gluons carry the strong force and W bosons the weak force; the graviton is still hypothetical.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.27",
+      "topic": "Science and technology",
+      "difficulty": 3,
+      "prompt": "What is absolute zero in degrees Celsius?",
+      "code": null,
+      "options": [
+        "−273.15 °C",
+        "−100 °C",
+        "−459.67 °C",
+        "−173.15 °C"
+      ],
+      "answer": 0,
+      "explanation": "Absolute zero is 0 kelvin. −459.67 is the same temperature in Fahrenheit.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.28",
+      "topic": "Science and technology",
+      "difficulty": 3,
+      "prompt": "Which programming language did Dennis Ritchie create at Bell Labs in the early 1970s?",
+      "code": null,
+      "options": [
+        "B",
+        "Pascal",
+        "Fortran",
+        "C"
+      ],
+      "answer": 3,
+      "explanation": "C grew out of B and was used to rewrite the Unix operating system.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.29",
+      "topic": "Science and technology",
+      "difficulty": 3,
+      "prompt": "Which machine, unveiled in 1946, was the first programmable general-purpose electronic digital computer?",
+      "code": null,
+      "options": [
+        "UNIVAC I",
+        "Colossus",
+        "ENIAC",
+        "EDSAC"
+      ],
+      "answer": 2,
+      "explanation": "ENIAC was built at the University of Pennsylvania. Colossus came earlier but was built only for code-breaking.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "science.30",
+      "topic": "Science and technology",
+      "difficulty": 3,
+      "prompt": "Who published the first widely recognised periodic table of the elements, in 1869?",
+      "code": null,
+      "options": [
+        "John Dalton",
+        "Dmitri Mendeleev",
+        "Antoine Lavoisier",
+        "Ernest Rutherford"
+      ],
+      "answer": 1,
+      "explanation": "Mendeleev left gaps for elements not yet discovered and correctly predicted their properties.",
+      "tags": [
+        "science"
+      ],
+      "source": "original"
+    }
+  ]
+}

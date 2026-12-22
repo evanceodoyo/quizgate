@@ -1,0 +1,582 @@
+{
+  "formatVersion": 1,
+  "deckId": "nature-and-human-body",
+  "deckVersion": 1,
+  "category": {
+    "id": "nature-and-human-body",
+    "name": "Nature and the human body",
+    "sortOrder": 5
+  },
+  "questions": [
+    {
+      "id": "nature-and-human-body.01",
+      "topic": "Nature and the human body",
+      "difficulty": 1,
+      "prompt": "What is the largest animal ever known to have lived?",
+      "code": null,
+      "options": [
+        "Blue whale",
+        "African elephant",
+        "Tyrannosaurus rex",
+        "Whale shark"
+      ],
+      "answer": 0,
+      "explanation": "By mass, the blue whale is generally accepted as the largest. It can exceed 100 tonnes.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.02",
+      "topic": "Nature and the human body",
+      "difficulty": 1,
+      "prompt": "How many chambers does the human heart have?",
+      "code": null,
+      "options": [
+        "2",
+        "4",
+        "3",
+        "6"
+      ],
+      "answer": 1,
+      "explanation": "There are two atria and two ventricles.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.03",
+      "topic": "Nature and the human body",
+      "difficulty": 1,
+      "prompt": "What is the largest organ of the human body?",
+      "code": null,
+      "options": [
+        "The liver",
+        "The brain",
+        "The skin",
+        "The lungs"
+      ],
+      "answer": 2,
+      "explanation": "An adult's skin covers about 2 m² and weighs several kilograms.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.04",
+      "topic": "Nature and the human body",
+      "difficulty": 1,
+      "prompt": "Which organ pumps blood around the body?",
+      "code": null,
+      "options": [
+        "The lungs",
+        "The heart",
+        "The liver",
+        "The kidneys"
+      ],
+      "answer": 1,
+      "explanation": "An adult heart beats about 60 to 100 times a minute at rest.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.05",
+      "topic": "Nature and the human body",
+      "difficulty": 1,
+      "prompt": "What is the fastest land animal?",
+      "code": null,
+      "options": [
+        "The cheetah",
+        "The lion",
+        "The pronghorn",
+        "The greyhound"
+      ],
+      "answer": 0,
+      "explanation": "A cheetah can sprint at around 100 km/h for short distances.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.06",
+      "topic": "Nature and the human body",
+      "difficulty": 1,
+      "prompt": "How many legs does a spider have?",
+      "code": null,
+      "options": [
+        "6",
+        "10",
+        "12",
+        "8"
+      ],
+      "answer": 3,
+      "explanation": "Spiders are arachnids, which have eight legs; insects have six.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.07",
+      "topic": "Nature and the human body",
+      "difficulty": 1,
+      "prompt": "What do bees collect from flowers to make honey?",
+      "code": null,
+      "options": [
+        "Pollen",
+        "Sap",
+        "Nectar",
+        "Dew"
+      ],
+      "answer": 2,
+      "explanation": "Bees also collect pollen, but it is food for the colony; honey is made from nectar.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.08",
+      "topic": "Nature and the human body",
+      "difficulty": 1,
+      "prompt": "What is the tallest animal?",
+      "code": null,
+      "options": [
+        "The elephant",
+        "The giraffe",
+        "The ostrich",
+        "The moose"
+      ],
+      "answer": 1,
+      "explanation": "A male giraffe can grow to around 5.5 m tall.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.09",
+      "topic": "Nature and the human body",
+      "difficulty": 1,
+      "prompt": "Which part of a plant takes in water from the soil?",
+      "code": null,
+      "options": [
+        "The roots",
+        "The leaves",
+        "The flowers",
+        "The seeds"
+      ],
+      "answer": 0,
+      "explanation": "Roots absorb water and minerals, which travel up the stem to the leaves.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.10",
+      "topic": "Nature and the human body",
+      "difficulty": 1,
+      "prompt": "What is a baby kangaroo called?",
+      "code": null,
+      "options": [
+        "A kid",
+        "A cub",
+        "A calf",
+        "A joey"
+      ],
+      "answer": 3,
+      "explanation": "A newborn joey is tiny and grows in its mother's pouch for months.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.11",
+      "topic": "Nature and the human body",
+      "difficulty": 2,
+      "prompt": "How many bones does a typical adult human have?",
+      "code": null,
+      "options": [
+        "186",
+        "226",
+        "206",
+        "306"
+      ],
+      "answer": 2,
+      "explanation": "Babies are born with more, and some of them fuse during growth.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.12",
+      "topic": "Nature and the human body",
+      "difficulty": 2,
+      "prompt": "Which blood cells carry oxygen?",
+      "code": null,
+      "options": [
+        "White blood cells",
+        "Platelets",
+        "Plasma cells",
+        "Red blood cells"
+      ],
+      "answer": 3,
+      "explanation": "They contain haemoglobin, which binds oxygen.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.13",
+      "topic": "Nature and the human body",
+      "difficulty": 2,
+      "prompt": "Which organ makes insulin?",
+      "code": null,
+      "options": [
+        "The pancreas",
+        "The liver",
+        "The kidneys",
+        "The spleen"
+      ],
+      "answer": 0,
+      "explanation": "Cells in the pancreas release insulin to control blood sugar.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.14",
+      "topic": "Nature and the human body",
+      "difficulty": 2,
+      "prompt": "What is the longest bone in the human body?",
+      "code": null,
+      "options": [
+        "The tibia",
+        "The humerus",
+        "The fibula",
+        "The femur"
+      ],
+      "answer": 3,
+      "explanation": "The femur, or thigh bone, is also the strongest bone in the body.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.15",
+      "topic": "Nature and the human body",
+      "difficulty": 2,
+      "prompt": "Which vitamin does skin make when exposed to sunlight?",
+      "code": null,
+      "options": [
+        "Vitamin C",
+        "Vitamin A",
+        "Vitamin D",
+        "Vitamin B12"
+      ],
+      "answer": 2,
+      "explanation": "Ultraviolet B light lets skin make vitamin D, which helps the body absorb calcium.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.16",
+      "topic": "Nature and the human body",
+      "difficulty": 2,
+      "prompt": "What is the largest living bird?",
+      "code": null,
+      "options": [
+        "The emu",
+        "The ostrich",
+        "The albatross",
+        "The Andean condor"
+      ],
+      "answer": 1,
+      "explanation": "Ostriches can be over 2.5 m tall and weigh more than 100 kg.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.17",
+      "topic": "Nature and the human body",
+      "difficulty": 2,
+      "prompt": "What is the change from caterpillar to butterfly called?",
+      "code": null,
+      "options": [
+        "Metamorphosis",
+        "Photosynthesis",
+        "Hibernation",
+        "Migration"
+      ],
+      "answer": 0,
+      "explanation": "The caterpillar forms a chrysalis, inside which its body is rebuilt.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.18",
+      "topic": "Nature and the human body",
+      "difficulty": 2,
+      "prompt": "Which blood type is known as the universal donor for red cells?",
+      "code": null,
+      "options": [
+        "AB positive",
+        "A negative",
+        "B positive",
+        "O negative"
+      ],
+      "answer": 3,
+      "explanation": "O negative red cells lack A, B and RhD antigens, so most people can receive them.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.19",
+      "topic": "Nature and the human body",
+      "difficulty": 2,
+      "prompt": "Which animal group do frogs belong to?",
+      "code": null,
+      "options": [
+        "Reptiles",
+        "Mammals",
+        "Amphibians",
+        "Fish"
+      ],
+      "answer": 2,
+      "explanation": "Most amphibians start life in water and later live partly on land.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.20",
+      "topic": "Nature and the human body",
+      "difficulty": 2,
+      "prompt": "Where in the body is the smallest bone, the stapes?",
+      "code": null,
+      "options": [
+        "In the nose",
+        "In the ear",
+        "In a finger",
+        "In a toe"
+      ],
+      "answer": 1,
+      "explanation": "The stapes, about 3 mm long, passes sound vibrations to the inner ear.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.21",
+      "topic": "Nature and the human body",
+      "difficulty": 3,
+      "prompt": "Which is the only group of mammals capable of true flight?",
+      "code": null,
+      "options": [
+        "Bats",
+        "Flying squirrels",
+        "Colugos",
+        "Sugar gliders"
+      ],
+      "answer": 0,
+      "explanation": "The others glide. Bats flap their wings to fly.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.22",
+      "topic": "Nature and the human body",
+      "difficulty": 3,
+      "prompt": "Which vertebrate is thought to live the longest?",
+      "code": null,
+      "options": [
+        "The bowhead whale",
+        "The Galápagos tortoise",
+        "The koi carp",
+        "The Greenland shark"
+      ],
+      "answer": 3,
+      "explanation": "Studies estimate Greenland sharks can live for at least 270 years.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.23",
+      "topic": "Nature and the human body",
+      "difficulty": 3,
+      "prompt": "Which part of the brain mainly coordinates balance and movement?",
+      "code": null,
+      "options": [
+        "The cerebrum",
+        "The medulla",
+        "The cerebellum",
+        "The hypothalamus"
+      ],
+      "answer": 2,
+      "explanation": "The cerebellum sits at the back of the brain, below the cerebrum.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.24",
+      "topic": "Nature and the human body",
+      "difficulty": 3,
+      "prompt": "What is the protein in red blood cells that carries oxygen?",
+      "code": null,
+      "options": [
+        "Myoglobin",
+        "Haemoglobin",
+        "Keratin",
+        "Collagen"
+      ],
+      "answer": 1,
+      "explanation": "Haemoglobin contains iron, which binds oxygen and gives blood its red colour.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.25",
+      "topic": "Nature and the human body",
+      "difficulty": 3,
+      "prompt": "How many pairs of chromosomes do humans usually have?",
+      "code": null,
+      "options": [
+        "23",
+        "22",
+        "46",
+        "24"
+      ],
+      "answer": 0,
+      "explanation": "That is 46 chromosomes in total: 22 pairs of autosomes and one pair of sex chromosomes.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.26",
+      "topic": "Nature and the human body",
+      "difficulty": 3,
+      "prompt": "Which of these mammals lays eggs?",
+      "code": null,
+      "options": [
+        "The koala",
+        "The wombat",
+        "The kangaroo",
+        "The platypus"
+      ],
+      "answer": 3,
+      "explanation": "The platypus and the echidnas are the only living egg-laying mammals, called monotremes.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.27",
+      "topic": "Nature and the human body",
+      "difficulty": 3,
+      "prompt": "What is the tube that carries food from the mouth to the stomach called?",
+      "code": null,
+      "options": [
+        "The trachea",
+        "The larynx",
+        "The oesophagus",
+        "The duodenum"
+      ],
+      "answer": 2,
+      "explanation": "The trachea is the windpipe; the duodenum is the first part of the small intestine.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.28",
+      "topic": "Nature and the human body",
+      "difficulty": 3,
+      "prompt": "Which tree species includes the tallest living trees?",
+      "code": null,
+      "options": [
+        "The giant sequoia",
+        "The coast redwood",
+        "The Douglas fir",
+        "The mountain ash"
+      ],
+      "answer": 1,
+      "explanation": "Coast redwoods in California pass 115 m. Giant sequoias are the largest by volume.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.29",
+      "topic": "Nature and the human body",
+      "difficulty": 3,
+      "prompt": "What is a group of crows called?",
+      "code": null,
+      "options": [
+        "A murder",
+        "A pride",
+        "A parliament",
+        "A gaggle"
+      ],
+      "answer": 0,
+      "explanation": "A pride is a group of lions, a parliament a group of owls, and a gaggle a group of geese.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "nature-and-human-body.30",
+      "topic": "Nature and the human body",
+      "difficulty": 3,
+      "prompt": "Which gland is often called the 'master gland'?",
+      "code": null,
+      "options": [
+        "The thyroid gland",
+        "The adrenal gland",
+        "The pineal gland",
+        "The pituitary gland"
+      ],
+      "answer": 3,
+      "explanation": "The pituitary releases hormones that control many other glands.",
+      "tags": [
+        "nature-and-human-body"
+      ],
+      "source": "original"
+    }
+  ]
+}

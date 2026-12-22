@@ -1,0 +1,582 @@
+{
+  "formatVersion": 1,
+  "deckId": "sport",
+  "deckVersion": 1,
+  "category": {
+    "id": "sport",
+    "name": "Sport",
+    "sortOrder": 7
+  },
+  "questions": [
+    {
+      "id": "sport.01",
+      "topic": "Sport",
+      "difficulty": 1,
+      "prompt": "How many players does a football (soccer) team have on the pitch at the start of a match?",
+      "code": null,
+      "options": [
+        "10",
+        "9",
+        "12",
+        "11"
+      ],
+      "answer": 3,
+      "explanation": "That is ten outfield players and a goalkeeper.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.02",
+      "topic": "Sport",
+      "difficulty": 1,
+      "prompt": "How often are the Summer Olympic Games normally held?",
+      "code": null,
+      "options": [
+        "Every 4 years",
+        "Every 2 years",
+        "Every 3 years",
+        "Every 5 years"
+      ],
+      "answer": 0,
+      "explanation": "The Winter Games also run every four years, two years apart from the Summer Games.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.03",
+      "topic": "Sport",
+      "difficulty": 1,
+      "prompt": "In which sport would you see a slam dunk?",
+      "code": null,
+      "options": [
+        "Basketball",
+        "Volleyball",
+        "Tennis",
+        "Netball"
+      ],
+      "answer": 0,
+      "explanation": "A slam dunk is when a player jumps and forces the ball down through the hoop.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.04",
+      "topic": "Sport",
+      "difficulty": 1,
+      "prompt": "How many players does each basketball team have on court?",
+      "code": null,
+      "options": [
+        "6",
+        "7",
+        "11",
+        "5"
+      ],
+      "answer": 3,
+      "explanation": "Each team plays five at a time and can make substitutions.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.05",
+      "topic": "Sport",
+      "difficulty": 1,
+      "prompt": "In which country is the Wimbledon tennis tournament held?",
+      "code": null,
+      "options": [
+        "The United States",
+        "France",
+        "The United Kingdom",
+        "Australia"
+      ],
+      "answer": 2,
+      "explanation": "Wimbledon, in London, is the oldest tennis tournament in the world and is played on grass.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.06",
+      "topic": "Sport",
+      "difficulty": 1,
+      "prompt": "In golf, what is a score of one stroke under par called?",
+      "code": null,
+      "options": [
+        "An eagle",
+        "A birdie",
+        "A bogey",
+        "An albatross"
+      ],
+      "answer": 1,
+      "explanation": "An eagle is two under par and a bogey is one over.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.07",
+      "topic": "Sport",
+      "difficulty": 1,
+      "prompt": "How many rings are on the Olympic flag?",
+      "code": null,
+      "options": [
+        "5",
+        "4",
+        "6",
+        "7"
+      ],
+      "answer": 0,
+      "explanation": "The five interlocking rings stand for the continents taking part in the Games.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.08",
+      "topic": "Sport",
+      "difficulty": 1,
+      "prompt": "What kind of race is the Tour de France?",
+      "code": null,
+      "options": [
+        "A running race",
+        "A car race",
+        "A horse race",
+        "A cycling race"
+      ],
+      "answer": 3,
+      "explanation": "The Tour de France takes about three weeks and covers roughly 3,500 km.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.09",
+      "topic": "Sport",
+      "difficulty": 1,
+      "prompt": "Which sport is played with a shuttlecock?",
+      "code": null,
+      "options": [
+        "Squash",
+        "Table tennis",
+        "Badminton",
+        "Tennis"
+      ],
+      "answer": 2,
+      "explanation": "A shuttlecock is traditionally made of feathers fixed in a cork base.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.10",
+      "topic": "Sport",
+      "difficulty": 1,
+      "prompt": "What medal does the winner of an Olympic event receive?",
+      "code": null,
+      "options": [
+        "Silver",
+        "Gold",
+        "Bronze",
+        "Platinum"
+      ],
+      "answer": 1,
+      "explanation": "Second place gets silver and third place bronze.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.11",
+      "topic": "Sport",
+      "difficulty": 2,
+      "prompt": "How long is a marathon, to the nearest tenth of a kilometre?",
+      "code": null,
+      "options": [
+        "40.0 km",
+        "42.2 km",
+        "26.2 km",
+        "50.0 km"
+      ],
+      "answer": 1,
+      "explanation": "The official distance is 42.195 km, which is about 26.2 miles.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.12",
+      "topic": "Sport",
+      "difficulty": 2,
+      "prompt": "Which country won the first FIFA World Cup, in 1930?",
+      "code": null,
+      "options": [
+        "Brazil",
+        "Argentina",
+        "Uruguay",
+        "Italy"
+      ],
+      "answer": 2,
+      "explanation": "Uruguay hosted the tournament and beat Argentina 4-2 in the final.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.13",
+      "topic": "Sport",
+      "difficulty": 2,
+      "prompt": "As of the 2022 tournament, which country had won the most FIFA World Cups?",
+      "code": null,
+      "options": [
+        "Germany",
+        "Italy",
+        "Brazil",
+        "Argentina"
+      ],
+      "answer": 2,
+      "explanation": "Brazil had won five titles; Germany and Italy had four, and Argentina three.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.14",
+      "topic": "Sport",
+      "difficulty": 2,
+      "prompt": "Kenyan athlete Eliud Kipchoge is best known for which event?",
+      "code": null,
+      "options": [
+        "The 800 m",
+        "The marathon",
+        "The 3,000 m steeplechase",
+        "The 10,000 m walk"
+      ],
+      "answer": 1,
+      "explanation": "Kipchoge won Olympic marathon gold in 2016 and 2021 and ran the first sub-two-hour marathon, in 2019.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.15",
+      "topic": "Sport",
+      "difficulty": 2,
+      "prompt": "In American football, how many points is a touchdown worth?",
+      "code": null,
+      "options": [
+        "6",
+        "3",
+        "7",
+        "2"
+      ],
+      "answer": 0,
+      "explanation": "A team can add one or two more points with a conversion after the touchdown.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.16",
+      "topic": "Sport",
+      "difficulty": 2,
+      "prompt": "In cricket, how many balls are in a standard over?",
+      "code": null,
+      "options": [
+        "5",
+        "8",
+        "10",
+        "6"
+      ],
+      "answer": 3,
+      "explanation": "Eight-ball overs were used in some countries in the past, but six is now standard.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.17",
+      "topic": "Sport",
+      "difficulty": 2,
+      "prompt": "In which country was judo created?",
+      "code": null,
+      "options": [
+        "China",
+        "South Korea",
+        "Japan",
+        "Brazil"
+      ],
+      "answer": 2,
+      "explanation": "Kanō Jigorō founded judo in 1882.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.18",
+      "topic": "Sport",
+      "difficulty": 2,
+      "prompt": "In which sport do teams compete for the Stanley Cup?",
+      "code": null,
+      "options": [
+        "Baseball",
+        "Ice hockey",
+        "Basketball",
+        "American football"
+      ],
+      "answer": 1,
+      "explanation": "The Stanley Cup is awarded to the champions of the NHL.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.19",
+      "topic": "Sport",
+      "difficulty": 2,
+      "prompt": "How long is an Olympic swimming pool?",
+      "code": null,
+      "options": [
+        "50 metres",
+        "25 metres",
+        "100 metres",
+        "33 metres"
+      ],
+      "answer": 0,
+      "explanation": "Olympic pools are 50 m long with ten lanes.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.20",
+      "topic": "Sport",
+      "difficulty": 2,
+      "prompt": "In snooker, how many points is the black ball worth?",
+      "code": null,
+      "options": [
+        "5",
+        "6",
+        "10",
+        "7"
+      ],
+      "answer": 3,
+      "explanation": "The colours range from yellow (2) to black (7).",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.21",
+      "topic": "Sport",
+      "difficulty": 3,
+      "prompt": "In tennis, what is a score of 40-40 called?",
+      "code": null,
+      "options": [
+        "Love",
+        "Advantage",
+        "Tie-break",
+        "Deuce"
+      ],
+      "answer": 3,
+      "explanation": "A player then has to win two points in a row to take the game.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.22",
+      "topic": "Sport",
+      "difficulty": 3,
+      "prompt": "Who set the men's 100 m world record of 9.58 seconds?",
+      "code": null,
+      "options": [
+        "Tyson Gay",
+        "Usain Bolt",
+        "Yohan Blake",
+        "Carl Lewis"
+      ],
+      "answer": 1,
+      "explanation": "Bolt set the record at the 2009 World Championships in Berlin.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.23",
+      "topic": "Sport",
+      "difficulty": 3,
+      "prompt": "In which city were the first modern Olympic Games held, in 1896?",
+      "code": null,
+      "options": [
+        "Athens",
+        "Paris",
+        "London",
+        "Rome"
+      ],
+      "answer": 0,
+      "explanation": "Greece hosted the first modern Games in honour of the ancient Olympics.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.24",
+      "topic": "Sport",
+      "difficulty": 3,
+      "prompt": "What is the maximum break in standard snooker?",
+      "code": null,
+      "options": [
+        "155",
+        "140",
+        "167",
+        "147"
+      ],
+      "answer": 3,
+      "explanation": "It means potting all 15 reds, each with the black, then all six colours.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.25",
+      "topic": "Sport",
+      "difficulty": 3,
+      "prompt": "Which country won the first Rugby World Cup, in 1987?",
+      "code": null,
+      "options": [
+        "Australia",
+        "South Africa",
+        "New Zealand",
+        "England"
+      ],
+      "answer": 2,
+      "explanation": "New Zealand beat France in the final in Auckland.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.26",
+      "topic": "Sport",
+      "difficulty": 3,
+      "prompt": "Which Kenyan runner set the 800 m world record at the 2012 London Olympics?",
+      "code": null,
+      "options": [
+        "Eliud Kipchoge",
+        "David Rudisha",
+        "Stephen Kiprotich",
+        "Wilson Kipsang"
+      ],
+      "answer": 1,
+      "explanation": "Rudisha ran 1:40.91 to win gold, leading from start to finish.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.27",
+      "topic": "Sport",
+      "difficulty": 3,
+      "prompt": "In tennis, what is winning all four major titles in one calendar year called?",
+      "code": null,
+      "options": [
+        "A Grand Slam",
+        "A Golden Slam",
+        "A Career Slam",
+        "A Triple Crown"
+      ],
+      "answer": 0,
+      "explanation": "Adding Olympic gold in the same year makes a Golden Slam; winning all four over a career is a Career Slam.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.28",
+      "topic": "Sport",
+      "difficulty": 3,
+      "prompt": "How many hurdles are there in a 110 m hurdles race?",
+      "code": null,
+      "options": [
+        "8",
+        "12",
+        "11",
+        "10"
+      ],
+      "answer": 3,
+      "explanation": "Each runner clears ten hurdles, 9.14 m apart.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.29",
+      "topic": "Sport",
+      "difficulty": 3,
+      "prompt": "Which country hosted the 2010 FIFA World Cup, the first held in Africa?",
+      "code": null,
+      "options": [
+        "Egypt",
+        "Nigeria",
+        "South Africa",
+        "Morocco"
+      ],
+      "answer": 2,
+      "explanation": "Spain won that tournament, beating the Netherlands in the final.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "sport.30",
+      "topic": "Sport",
+      "difficulty": 3,
+      "prompt": "In which sport is the Ryder Cup played?",
+      "code": null,
+      "options": [
+        "Tennis",
+        "Golf",
+        "Sailing",
+        "Cricket"
+      ],
+      "answer": 1,
+      "explanation": "The Ryder Cup is a team contest between Europe and the United States.",
+      "tags": [
+        "sport"
+      ],
+      "source": "original"
+    }
+  ]
+}

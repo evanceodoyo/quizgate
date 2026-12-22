@@ -1,0 +1,963 @@
+{
+  "formatVersion": 1,
+  "deckId": "system-design",
+  "deckVersion": 2,
+  "category": {
+    "id": "system-design",
+    "name": "System design",
+    "sortOrder": 10,
+    "enabledByDefault": false
+  },
+  "questions": [
+    {
+      "id": "system-design.scaling-basics.01",
+      "topic": "Scaling basics",
+      "difficulty": 1,
+      "prompt": "What is horizontal scaling?",
+      "code": null,
+      "options": [
+        "Adding more machines",
+        "Adding more RAM to one machine",
+        "Moving to a faster programming language",
+        "Making each request do less work by trimming features"
+      ],
+      "answer": 0,
+      "explanation": "Vertical scaling makes one machine bigger. Horizontal scaling spreads the load over many.",
+      "tags": [
+        "scaling-basics"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "system-design.scaling-basics.02",
+      "topic": "Scaling basics",
+      "difficulty": 1,
+      "prompt": "What does it mean for a web server to be stateless?",
+      "code": null,
+      "options": [
+        "It never writes any logs to disk or the network",
+        "It keeps no session data between requests",
+        "It has no database behind it",
+        "It cannot return errors"
+      ],
+      "answer": 1,
+      "explanation": "Any server can handle any request, so servers are easy to add or replace. State lives in a shared store.",
+      "tags": [
+        "scaling-basics"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "system-design.scaling-basics.03",
+      "topic": "Scaling basics",
+      "difficulty": 2,
+      "prompt": "A service handles 86.4 million requests a day. About how many is that per second on average?",
+      "code": null,
+      "options": [
+        "100",
+        "10,000",
+        "1,000",
+        "86,400"
+      ],
+      "answer": 2,
+      "explanation": "A day has 86,400 seconds, and 86.4 million divided by 86,400 is 1,000. Peak traffic will be higher.",
+      "tags": [
+        "scaling-basics"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "system-design.scaling-basics.04",
+      "topic": "Scaling basics",
+      "difficulty": 2,
+      "prompt": "Why is p99 latency often tracked alongside the average?",
+      "code": null,
+      "options": [
+        "It is always lower than the average",
+        "It measures throughput",
+        "It leaves out every request that failed or timed out",
+        "It shows the slow experience that an average hides"
+      ],
+      "answer": 3,
+      "explanation": "p99 is the time that 99% of requests beat, so it exposes the slowest 1%.",
+      "tags": [
+        "scaling-basics"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "system-design.scaling-basics.05",
+      "topic": "Scaling basics",
+      "difficulty": 3,
+      "prompt": "A request calls 100 servers in parallel and waits for all of them. Each is slow 1% of the time, independently. About how often is the request slow?",
+      "code": null,
+      "options": [
+        "63%",
+        "1%",
+        "10%",
+        "100%"
+      ],
+      "answer": 0,
+      "explanation": "The chance that all are fast is 0.99^100, about 37%. So about 63% of requests hit at least one slow server.",
+      "tags": [
+        "scaling-basics"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "system-design.caching.01",
+      "topic": "Caching",
+      "difficulty": 1,
+      "prompt": "What is the main reason to add a cache?",
+      "code": null,
+      "options": [
+        "To store data permanently",
+        "To serve repeated reads faster and reduce load",
+        "To encrypt data at rest",
+        "To guarantee that every read sees the newest write"
+      ],
+      "answer": 1,
+      "explanation": "A cache keeps copies of frequently used data in faster storage.",
+      "tags": [
+        "caching"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "system-design.caching.02",
+      "topic": "Caching",
+      "difficulty": 1,
+      "prompt": "What does TTL set on a cache entry?",
+      "code": null,
+      "options": [
+        "How many users can read it",
+        "How large it may grow",
+        "How long it stays valid",
+        "How it is encrypted"
+      ],
+      "answer": 2,
+      "explanation": "TTL means time to live. When it runs out, the entry expires and is fetched again.",
+      "tags": [
+        "caching"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "system-design.caching.03",
+      "topic": "Caching",
+      "difficulty": 2,
+      "prompt": "In the cache-aside pattern, what happens on a cache miss?",
+      "code": null,
+      "options": [
+        "The cache returns an error to the user",
+        "The database notices the miss and pushes data to every cache",
+        "The write is queued for later",
+        "The application reads the database, then fills the cache"
+      ],
+      "answer": 3,
+      "explanation": "The application manages the cache itself, so only requested data is cached.",
+      "tags": [
+        "caching"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "system-design.caching.04",
+      "topic": "Caching",
+      "difficulty": 2,
+      "prompt": "What does write-through caching do?",
+      "code": null,
+      "options": [
+        "Writes to the cache and the database together",
+        "Writes only to the cache and discards the data at expiry",
+        "Writes to the database once a day",
+        "Skips the cache for all writes"
+      ],
+      "answer": 0,
+      "explanation": "The cache stays in step with the database, at the cost of slower writes.",
+      "tags": [
+        "caching"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "system-design.caching.05",
+      "topic": "Caching",
+      "difficulty": 3,
+      "prompt": "A popular key expires and thousands of requests hit the database at once. Which fix targets this directly?",
+      "code": null,
+      "options": [
+        "Give every key the same TTL",
+        "Let one request rebuild the value while the others wait or get stale data",
+        "Move the database to a bigger machine and remove the cache in front of it",
+        "Shorten the TTL of popular keys"
+      ],
+      "answer": 1,
+      "explanation": "This is a cache stampede. Request coalescing, or a lock around the rebuild, limits the load to one query.",
+      "tags": [
+        "caching"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "system-design.databases.01",
+      "topic": "Databases",
+      "difficulty": 1,
+      "prompt": "What does a database index mainly improve?",
+      "code": null,
+      "options": [
+        "Write speed on all columns",
+        "Backup size",
+        "Read speed on the indexed columns",
+        "Network security"
+      ],
+      "answer": 2,
+      "explanation": "An index avoids scanning the full table. It costs storage and makes writes slower.",
+      "tags": [
+        "databases"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "system-design.databases.02",
+      "topic": "Databases",
+      "difficulty": 1,
+      "prompt": "What does the A in ACID stand for?",
+      "code": null,
+      "options": [
+        "Availability",
+        "Authorisation",
+        "Accuracy",
+        "Atomicity"
+      ],
+      "answer": 3,
+      "explanation": "A transaction is all or nothing: either every change applies or none does.",
+      "tags": [
+        "databases"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "system-design.databases.03",
+      "topic": "Databases",
+      "difficulty": 2,
+      "prompt": "Which need most clearly favours a relational database?",
+      "code": null,
+      "options": [
+        "Multi-table transactions with strict constraints",
+        "Storing very large video files for streaming online",
+        "Caching short-lived sessions",
+        "Keeping data only in memory"
+      ],
+      "answer": 0,
+      "explanation": "Relational databases are built around joins, constraints and ACID transactions.",
+      "tags": [
+        "databases"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "system-design.databases.04",
+      "topic": "Databases",
+      "difficulty": 2,
+      "prompt": "What is denormalisation?",
+      "code": null,
+      "options": [
+        "Removing every duplicate from the tables",
+        "Storing redundant data to make reads faster",
+        "Encrypting sensitive columns",
+        "Splitting one large table across several servers"
+      ],
+      "answer": 1,
+      "explanation": "It avoids joins at read time, but every copy has to be kept in step on writes.",
+      "tags": [
+        "databases"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "system-design.databases.05",
+      "topic": "Databases",
+      "difficulty": 3,
+      "prompt": "Which storage structure is best known for favouring heavy writes?",
+      "code": null,
+      "options": [
+        "B-tree",
+        "Linked list",
+        "LSM tree",
+        "Bitmap index"
+      ],
+      "answer": 2,
+      "explanation": "Log-structured merge trees buffer writes in memory and flush them sequentially. Cassandra and RocksDB use them.",
+      "tags": [
+        "databases"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "system-design.replication-and-sharding.01",
+      "topic": "Replication and sharding",
+      "difficulty": 1,
+      "prompt": "What is a read replica for?",
+      "code": null,
+      "options": [
+        "Accepting all of the writes",
+        "Storing only old backups in another region",
+        "Hosting the web front end",
+        "Serving reads from a copy of the primary"
+      ],
+      "answer": 3,
+      "explanation": "Replicas spread the read load. Writes still go to the primary.",
+      "tags": [
+        "replication-and-sharding"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "system-design.replication-and-sharding.02",
+      "topic": "Replication and sharding",
+      "difficulty": 1,
+      "prompt": "What is sharding?",
+      "code": null,
+      "options": [
+        "Splitting data across several databases",
+        "Copying all data to every server",
+        "Compressing old rows",
+        "Backing up data every hour"
+      ],
+      "answer": 0,
+      "explanation": "Each shard holds part of the data, so storage and write load are spread out.",
+      "tags": [
+        "replication-and-sharding"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "system-design.replication-and-sharding.03",
+      "topic": "Replication and sharding",
+      "difficulty": 2,
+      "prompt": "What is a typical risk of asynchronous replication?",
+      "code": null,
+      "options": [
+        "Writes become impossible",
+        "Reads from replicas can be stale",
+        "Replicas cannot serve reads",
+        "Every write has to wait for all of the replicas"
+      ],
+      "answer": 1,
+      "explanation": "The primary confirms before replicas catch up. A primary failure can also lose recent writes.",
+      "tags": [
+        "replication-and-sharding"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "system-design.replication-and-sharding.04",
+      "topic": "Replication and sharding",
+      "difficulty": 2,
+      "prompt": "What makes a poor shard key?",
+      "code": null,
+      "options": [
+        "It has many distinct values that are evenly used",
+        "It spreads writes evenly",
+        "Most traffic lands on a few of its values",
+        "It appears in most queries"
+      ],
+      "answer": 2,
+      "explanation": "Uneven values create hot shards, which limit the whole system.",
+      "tags": [
+        "replication-and-sharding"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "system-design.replication-and-sharding.05",
+      "topic": "Replication and sharding",
+      "difficulty": 3,
+      "prompt": "What does consistent hashing achieve when a node is added?",
+      "code": null,
+      "options": [
+        "All keys are rehashed evenly",
+        "Every key moves exactly one node along",
+        "Every node stores all the keys",
+        "Only a small share of the keys move"
+      ],
+      "answer": 3,
+      "explanation": "With plain hash mod N, changing N remaps most keys. On a hash ring only about 1/N of them move.",
+      "tags": [
+        "replication-and-sharding"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "system-design.queues-and-async-work.01",
+      "topic": "Queues and async work",
+      "difficulty": 1,
+      "prompt": "What is a main benefit of a message queue between two services?",
+      "code": null,
+      "options": [
+        "The producer does not have to wait for the consumer",
+        "Messages are always processed instantly",
+        "It removes the need for either service to store its data in a database",
+        "It guarantees that there are no bugs"
+      ],
+      "answer": 0,
+      "explanation": "The queue absorbs bursts and lets each side run, fail and scale separately.",
+      "tags": [
+        "queues-and-async-work"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "system-design.queues-and-async-work.02",
+      "topic": "Queues and async work",
+      "difficulty": 1,
+      "prompt": "Which task best suits a background queue?",
+      "code": null,
+      "options": [
+        "Checking a password at login",
+        "Sending a welcome email after sign-up",
+        "Showing the current page",
+        "Validating a form field"
+      ],
+      "answer": 1,
+      "explanation": "The user does not need to wait for the email, so it can happen after the response.",
+      "tags": [
+        "queues-and-async-work"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "system-design.queues-and-async-work.03",
+      "topic": "Queues and async work",
+      "difficulty": 2,
+      "prompt": "What does at-least-once delivery mean for a consumer?",
+      "code": null,
+      "options": [
+        "It never receives duplicates",
+        "It may never receive a message",
+        "It may receive the same message more than once",
+        "It receives each message only after it sends an acknowledgement"
+      ],
+      "answer": 2,
+      "explanation": "Consumers should be idempotent, so that repeats do no harm.",
+      "tags": [
+        "queues-and-async-work"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "system-design.queues-and-async-work.04",
+      "topic": "Queues and async work",
+      "difficulty": 2,
+      "prompt": "What is a dead-letter queue?",
+      "code": null,
+      "options": [
+        "A queue that has no producers",
+        "A permanent backup of every message sent",
+        "A queue for low-priority work",
+        "A place for messages that repeatedly fail processing"
+      ],
+      "answer": 3,
+      "explanation": "Moving failing messages aside stops them blocking the rest and keeps them for inspection.",
+      "tags": [
+        "queues-and-async-work"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "system-design.queues-and-async-work.05",
+      "topic": "Queues and async work",
+      "difficulty": 3,
+      "prompt": "In Kafka, what is message ordering guaranteed within?",
+      "code": null,
+      "options": [
+        "A single partition",
+        "The whole topic",
+        "The whole cluster",
+        "A consumer group across topics"
+      ],
+      "answer": 0,
+      "explanation": "Messages with the same key go to the same partition by default, which keeps related events in order.",
+      "tags": [
+        "queues-and-async-work"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "system-design.consistency-and-cap.01",
+      "topic": "Consistency and CAP",
+      "difficulty": 1,
+      "prompt": "What does eventual consistency promise?",
+      "code": null,
+      "options": [
+        "Every read sees the latest write",
+        "Replicas converge if writes stop",
+        "Writes never fail",
+        "Replicas never differ"
+      ],
+      "answer": 1,
+      "explanation": "Reads may be stale for a while, in exchange for availability and lower latency.",
+      "tags": [
+        "consistency-and-cap"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "system-design.consistency-and-cap.02",
+      "topic": "Consistency and CAP",
+      "difficulty": 2,
+      "prompt": "In the CAP theorem, what does the P stand for?",
+      "code": null,
+      "options": [
+        "Performance",
+        "Persistence",
+        "Partition tolerance",
+        "Parallelism"
+      ],
+      "answer": 2,
+      "explanation": "A partition is a network failure that stops some nodes from reaching others.",
+      "tags": [
+        "consistency-and-cap"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "system-design.consistency-and-cap.03",
+      "topic": "Consistency and CAP",
+      "difficulty": 2,
+      "prompt": "During a network partition, what does a CP system give up?",
+      "code": null,
+      "options": [
+        "Consistency between the replicas",
+        "Partition tolerance",
+        "Durability of old data",
+        "Availability for some requests"
+      ],
+      "answer": 3,
+      "explanation": "It refuses some requests rather than return data that may be wrong.",
+      "tags": [
+        "consistency-and-cap"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "system-design.consistency-and-cap.04",
+      "topic": "Consistency and CAP",
+      "difficulty": 2,
+      "prompt": "With N replicas, which rule makes read and write quorums overlap?",
+      "code": null,
+      "options": [
+        "R + W > N",
+        "R + W < N",
+        "R = W = 1",
+        "R * W = N"
+      ],
+      "answer": 0,
+      "explanation": "If the two quorums must share a node, a read reaches at least one replica holding the latest acknowledged write.",
+      "tags": [
+        "consistency-and-cap"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "system-design.consistency-and-cap.05",
+      "topic": "Consistency and CAP",
+      "difficulty": 3,
+      "prompt": "What problem do Raft and Paxos solve?",
+      "code": null,
+      "options": [
+        "Compressing the data that nodes send so replication uses less bandwidth",
+        "Getting nodes to agree on a value despite failures",
+        "Encrypting traffic between services",
+        "Balancing HTTP requests"
+      ],
+      "answer": 1,
+      "explanation": "They are consensus algorithms. A majority of nodes must be reachable to make progress.",
+      "tags": [
+        "consistency-and-cap"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "system-design.networking-and-load-balancing.01",
+      "topic": "Networking and load balancing",
+      "difficulty": 1,
+      "prompt": "What does a load balancer do?",
+      "code": null,
+      "options": [
+        "Stores user sessions permanently on disk",
+        "Compiles the application code",
+        "Spreads requests across servers",
+        "Makes each server's CPU faster"
+      ],
+      "answer": 2,
+      "explanation": "It also stops sending traffic to servers that fail health checks.",
+      "tags": [
+        "networking-and-load-balancing"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "system-design.networking-and-load-balancing.02",
+      "topic": "Networking and load balancing",
+      "difficulty": 1,
+      "prompt": "What does a CDN do?",
+      "code": null,
+      "options": [
+        "Runs the main database",
+        "Registers and renews domain names for sites",
+        "Encrypts passwords",
+        "Serves content from locations near the user"
+      ],
+      "answer": 3,
+      "explanation": "Edge servers cache static files, which cuts latency and the load on the origin.",
+      "tags": [
+        "networking-and-load-balancing"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "system-design.networking-and-load-balancing.03",
+      "topic": "Networking and load balancing",
+      "difficulty": 1,
+      "prompt": "What does DNS do?",
+      "code": null,
+      "options": [
+        "Translates domain names into IP addresses",
+        "Encrypts web traffic",
+        "Blocks malicious websites",
+        "Assigns ports to programs"
+      ],
+      "answer": 0,
+      "explanation": "Resolvers cache the answers for the TTL set on each record.",
+      "tags": [
+        "networking-and-load-balancing"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "system-design.networking-and-load-balancing.04",
+      "topic": "Networking and load balancing",
+      "difficulty": 2,
+      "prompt": "Which load-balancing method suits requests that vary widely in length?",
+      "code": null,
+      "options": [
+        "Round robin",
+        "Least connections",
+        "Random choice",
+        "DNS order"
+      ],
+      "answer": 1,
+      "explanation": "It sends new work to the server with the fewest active connections, so long requests do not pile up in one place.",
+      "tags": [
+        "networking-and-load-balancing"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "system-design.networking-and-load-balancing.05",
+      "topic": "Networking and load balancing",
+      "difficulty": 3,
+      "prompt": "What can a layer 7 load balancer do that a layer 4 one cannot?",
+      "code": null,
+      "options": [
+        "Forward TCP connections",
+        "Spread load across servers",
+        "Route by URL path or header",
+        "Check whether a port is open"
+      ],
+      "answer": 2,
+      "explanation": "Layer 7 understands HTTP. Layer 4 sees only addresses, ports and the transport protocol.",
+      "tags": [
+        "networking-and-load-balancing"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "system-design.api-design.01",
+      "topic": "API design",
+      "difficulty": 1,
+      "prompt": "Which HTTP status code means the resource was not found?",
+      "code": null,
+      "options": [
+        "200",
+        "301",
+        "500",
+        "404"
+      ],
+      "answer": 3,
+      "explanation": "4xx codes signal a client-side problem. 5xx codes signal a server-side one.",
+      "tags": [
+        "api-design"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "system-design.api-design.02",
+      "topic": "API design",
+      "difficulty": 2,
+      "prompt": "Which HTTP method is not defined as idempotent?",
+      "code": null,
+      "options": [
+        "POST",
+        "GET",
+        "PUT",
+        "DELETE"
+      ],
+      "answer": 0,
+      "explanation": "Repeating a POST may create a second resource. Repeating the others is meant to have the same effect as one call.",
+      "tags": [
+        "api-design"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "system-design.api-design.03",
+      "topic": "API design",
+      "difficulty": 2,
+      "prompt": "Why send an idempotency key with a payment request?",
+      "code": null,
+      "options": [
+        "So the payment is encrypted",
+        "So a retry does not charge the customer twice",
+        "So the request is faster",
+        "So the customer can change the amount later on"
+      ],
+      "answer": 1,
+      "explanation": "The server remembers the key and returns the first result when the same request is repeated.",
+      "tags": [
+        "api-design"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "system-design.api-design.04",
+      "topic": "API design",
+      "difficulty": 2,
+      "prompt": "Why is cursor pagination often preferred to offset for large, changing lists?",
+      "code": null,
+      "options": [
+        "It lets users jump to any page number",
+        "It works without any index and lets users jump to any page",
+        "It stays fast and does not skip items when rows are added",
+        "It returns the whole list at once"
+      ],
+      "answer": 2,
+      "explanation": "A large offset makes the database walk past all the skipped rows. A cursor continues from the last item seen.",
+      "tags": [
+        "api-design"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "system-design.api-design.05",
+      "topic": "API design",
+      "difficulty": 3,
+      "prompt": "When does WebSocket fit better than plain HTTP requests?",
+      "code": null,
+      "options": [
+        "When serving static images",
+        "When each client makes one request a day",
+        "When every response must be cached by a CDN for a day",
+        "When both sides send frequent real-time messages"
+      ],
+      "answer": 3,
+      "explanation": "WebSocket keeps one two-way connection open, which suits chat, games and live prices.",
+      "tags": [
+        "api-design"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "system-design.reliability.01",
+      "topic": "Reliability",
+      "difficulty": 1,
+      "prompt": "What is a single point of failure?",
+      "code": null,
+      "options": [
+        "A part whose failure stops the whole system",
+        "An error that happens only once",
+        "A server that has only one CPU core available",
+        "A bug found in one test"
+      ],
+      "answer": 0,
+      "explanation": "Redundancy removes it, for example with a standby database or several load balancers.",
+      "tags": [
+        "reliability"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "system-design.reliability.02",
+      "topic": "Reliability",
+      "difficulty": 2,
+      "prompt": "About how much downtime a year does 99.9% availability allow?",
+      "code": null,
+      "options": [
+        "53 minutes",
+        "8.8 hours",
+        "3.7 days",
+        "5 minutes"
+      ],
+      "answer": 1,
+      "explanation": "0.1% of 8,760 hours is about 8.8 hours. 99.99% allows about 53 minutes.",
+      "tags": [
+        "reliability"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "system-design.reliability.03",
+      "topic": "Reliability",
+      "difficulty": 2,
+      "prompt": "What does a circuit breaker do?",
+      "code": null,
+      "options": [
+        "Cuts power to an overheated server",
+        "Encrypts calls between services",
+        "Stops calling a failing service for a while",
+        "Retries failed calls until they finally succeed"
+      ],
+      "answer": 2,
+      "explanation": "Failing fast protects the caller and gives the struggling service time to recover.",
+      "tags": [
+        "reliability"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "system-design.reliability.04",
+      "topic": "Reliability",
+      "difficulty": 2,
+      "prompt": "Why add random jitter to retry delays?",
+      "code": null,
+      "options": [
+        "To make each retry faster",
+        "To hide errors from users",
+        "To keep retries in order",
+        "To stop clients retrying at the same moment"
+      ],
+      "answer": 3,
+      "explanation": "Without jitter, clients that failed together retry together and overload the service again.",
+      "tags": [
+        "reliability"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "system-design.reliability.05",
+      "topic": "Reliability",
+      "difficulty": 3,
+      "prompt": "Two services each have 99% availability and fail independently. If a request needs both, what is its availability?",
+      "code": null,
+      "options": [
+        "About 98%",
+        "About 99%",
+        "About 99.99%",
+        "About 50%"
+      ],
+      "answer": 0,
+      "explanation": "Multiply them: 0.99 x 0.99 is 0.9801. Chained dependencies reduce availability.",
+      "tags": [
+        "reliability"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "system-design.popular-designs.01",
+      "topic": "Popular designs",
+      "difficulty": 2,
+      "prompt": "In a URL shortener, about how many codes do 7 base-62 characters allow?",
+      "code": null,
+      "options": [
+        "62 million",
+        "3.5 trillion",
+        "434",
+        "3.5 billion"
+      ],
+      "answer": 1,
+      "explanation": "62^7 is about 3.52 trillion.",
+      "tags": [
+        "popular-designs"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "system-design.popular-designs.02",
+      "topic": "Popular designs",
+      "difficulty": 2,
+      "prompt": "In a news feed, what is fan-out on write?",
+      "code": null,
+      "options": [
+        "Building the feed from all followed accounts only when a user opens it",
+        "Copying the database to each region",
+        "Adding a new post to each follower's feed when it is published",
+        "Sending every post by email"
+      ],
+      "answer": 2,
+      "explanation": "Reads become cheap, but one post by an account with millions of followers causes millions of writes.",
+      "tags": [
+        "popular-designs"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "system-design.popular-designs.03",
+      "topic": "Popular designs",
+      "difficulty": 2,
+      "prompt": "Which rate-limiting algorithm allows short bursts up to a fixed capacity?",
+      "code": null,
+      "options": [
+        "Round robin",
+        "Two-phase commit",
+        "Leader election",
+        "Token bucket"
+      ],
+      "answer": 3,
+      "explanation": "Tokens refill at a steady rate and each request spends one. Saved tokens allow a burst.",
+      "tags": [
+        "popular-designs"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "system-design.popular-designs.04",
+      "topic": "Popular designs",
+      "difficulty": 2,
+      "prompt": "Where should a photo-sharing app keep the image files themselves?",
+      "code": null,
+      "options": [
+        "In object storage, with metadata in a database",
+        "In a relational table with the user rows",
+        "In the message queue",
+        "In the memory of each web server, copied at startup"
+      ],
+      "answer": 0,
+      "explanation": "Object storage is cheap and scales well, and a CDN can serve the files from it.",
+      "tags": [
+        "popular-designs"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "system-design.popular-designs.05",
+      "topic": "Popular designs",
+      "difficulty": 3,
+      "prompt": "Which structure helps nearby-place searches avoid scanning every location?",
+      "code": null,
+      "options": [
+        "A hash index on each place's full name",
+        "A geohash or quadtree index",
+        "A FIFO queue of places",
+        "A bloom filter of user IDs"
+      ],
+      "answer": 1,
+      "explanation": "Both divide the map into cells, so only the cells around the user need checking.",
+      "tags": [
+        "popular-designs"
+      ],
+      "source": "original"
+    }
+  ]
+}

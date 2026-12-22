@@ -1,0 +1,582 @@
+{
+  "formatVersion": 1,
+  "deckId": "space",
+  "deckVersion": 1,
+  "category": {
+    "id": "space",
+    "name": "Space",
+    "sortOrder": 4
+  },
+  "questions": [
+    {
+      "id": "space.01",
+      "topic": "Space",
+      "difficulty": 1,
+      "prompt": "Which planet is closest to the Sun?",
+      "code": null,
+      "options": [
+        "Mercury",
+        "Venus",
+        "Mars",
+        "Earth"
+      ],
+      "answer": 0,
+      "explanation": "Mercury orbits the Sun in about 88 days.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.02",
+      "topic": "Space",
+      "difficulty": 1,
+      "prompt": "Who was the first person to walk on the Moon?",
+      "code": null,
+      "options": [
+        "Buzz Aldrin",
+        "Neil Armstrong",
+        "Yuri Gagarin",
+        "Michael Collins"
+      ],
+      "answer": 1,
+      "explanation": "Armstrong stepped onto the Moon on 20 July 1969, by US time, during Apollo 11.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.03",
+      "topic": "Space",
+      "difficulty": 1,
+      "prompt": "Which planet is known as the Red Planet?",
+      "code": null,
+      "options": [
+        "Venus",
+        "Mars",
+        "Jupiter",
+        "Mercury"
+      ],
+      "answer": 1,
+      "explanation": "Iron oxide (rust) in its dust gives Mars its red colour.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.04",
+      "topic": "Space",
+      "difficulty": 1,
+      "prompt": "What is at the centre of our Solar System?",
+      "code": null,
+      "options": [
+        "The Sun",
+        "The Earth",
+        "Jupiter",
+        "A black hole"
+      ],
+      "answer": 0,
+      "explanation": "All the planets orbit the Sun, which holds over 99% of the Solar System's mass.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.05",
+      "topic": "Space",
+      "difficulty": 1,
+      "prompt": "How many planets are in the Solar System?",
+      "code": null,
+      "options": [
+        "7",
+        "9",
+        "10",
+        "8"
+      ],
+      "answer": 3,
+      "explanation": "Pluto was reclassified as a dwarf planet in 2006, leaving eight.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.06",
+      "topic": "Space",
+      "difficulty": 1,
+      "prompt": "Which planet is best known for its bright rings?",
+      "code": null,
+      "options": [
+        "Jupiter",
+        "Uranus",
+        "Saturn",
+        "Neptune"
+      ],
+      "answer": 2,
+      "explanation": "All four giant planets have rings, but Saturn's are by far the brightest and largest.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.07",
+      "topic": "Space",
+      "difficulty": 1,
+      "prompt": "Which planet is closest to Earth in size?",
+      "code": null,
+      "options": [
+        "Mars",
+        "Venus",
+        "Mercury",
+        "Neptune"
+      ],
+      "answer": 1,
+      "explanation": "Venus is about 95% of Earth's diameter, which is why it is sometimes called Earth's twin.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.08",
+      "topic": "Space",
+      "difficulty": 1,
+      "prompt": "Who was the first person to travel into space, in 1961?",
+      "code": null,
+      "options": [
+        "Yuri Gagarin",
+        "Neil Armstrong",
+        "John Glenn",
+        "Alan Shepard"
+      ],
+      "answer": 0,
+      "explanation": "Gagarin orbited Earth once in Vostok 1 on 12 April 1961.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.09",
+      "topic": "Space",
+      "difficulty": 1,
+      "prompt": "What is the name of our galaxy?",
+      "code": null,
+      "options": [
+        "Andromeda",
+        "Triangulum",
+        "The Whirlpool",
+        "The Milky Way"
+      ],
+      "answer": 3,
+      "explanation": "The Milky Way is a barred spiral galaxy with hundreds of billions of stars.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.10",
+      "topic": "Space",
+      "difficulty": 1,
+      "prompt": "About how long does Earth take to orbit the Sun?",
+      "code": null,
+      "options": [
+        "24 hours",
+        "30 days",
+        "365 days",
+        "687 days"
+      ],
+      "answer": 2,
+      "explanation": "One orbit takes about 365.25 days, which is why we add a leap day every four years. 687 days is a Martian year.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.11",
+      "topic": "Space",
+      "difficulty": 2,
+      "prompt": "About how long does sunlight take to reach Earth?",
+      "code": null,
+      "options": [
+        "8 seconds",
+        "1 hour",
+        "8 minutes",
+        "1 day"
+      ],
+      "answer": 2,
+      "explanation": "Light covers the roughly 150 million kilometres in about 8 minutes and 20 seconds.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.12",
+      "topic": "Space",
+      "difficulty": 2,
+      "prompt": "Which is the largest planet in the Solar System?",
+      "code": null,
+      "options": [
+        "Saturn",
+        "Neptune",
+        "Uranus",
+        "Jupiter"
+      ],
+      "answer": 3,
+      "explanation": "Jupiter has more than twice the mass of all the other planets combined.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.13",
+      "topic": "Space",
+      "difficulty": 2,
+      "prompt": "Which planet has the hottest surface in the Solar System?",
+      "code": null,
+      "options": [
+        "Mercury",
+        "Mars",
+        "Jupiter",
+        "Venus"
+      ],
+      "answer": 3,
+      "explanation": "Venus's thick carbon dioxide atmosphere traps heat, keeping its surface around 465 °C, hotter than Mercury.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.14",
+      "topic": "Space",
+      "difficulty": 2,
+      "prompt": "Which body was reclassified from planet to dwarf planet in 2006?",
+      "code": null,
+      "options": [
+        "Ceres",
+        "Eris",
+        "Pluto",
+        "Haumea"
+      ],
+      "answer": 2,
+      "explanation": "The International Astronomical Union decided Pluto had not cleared its orbit of other objects.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.15",
+      "topic": "Space",
+      "difficulty": 2,
+      "prompt": "What causes the phases of the Moon?",
+      "code": null,
+      "options": [
+        "Earth's shadow falling on it",
+        "How much of its sunlit half we can see from Earth",
+        "Clouds of dust around it",
+        "Its distance from the Sun changing"
+      ],
+      "answer": 1,
+      "explanation": "The Moon is always half lit by the Sun; as it orbits, we see different amounts of that half. Earth's shadow causes eclipses, not phases.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.16",
+      "topic": "Space",
+      "difficulty": 2,
+      "prompt": "Which planet has a giant storm called the Great Red Spot?",
+      "code": null,
+      "options": [
+        "Jupiter",
+        "Saturn",
+        "Neptune",
+        "Mars"
+      ],
+      "answer": 0,
+      "explanation": "The Great Red Spot is wider than Earth and has been observed for centuries.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.17",
+      "topic": "Space",
+      "difficulty": 2,
+      "prompt": "What does a light-year measure?",
+      "code": null,
+      "options": [
+        "Time",
+        "Brightness",
+        "Speed",
+        "Distance"
+      ],
+      "answer": 3,
+      "explanation": "A light-year is the distance light travels in a year, about 9.46 trillion km.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.18",
+      "topic": "Space",
+      "difficulty": 2,
+      "prompt": "Which space telescope was launched in December 2021?",
+      "code": null,
+      "options": [
+        "The Hubble Space Telescope",
+        "The Spitzer Space Telescope",
+        "The James Webb Space Telescope",
+        "The Kepler Space Telescope"
+      ],
+      "answer": 2,
+      "explanation": "Webb observes mainly in infrared from a point about 1.5 million km from Earth.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.19",
+      "topic": "Space",
+      "difficulty": 2,
+      "prompt": "Which planet spins on its side, with an axial tilt of about 98°?",
+      "code": null,
+      "options": [
+        "Neptune",
+        "Uranus",
+        "Saturn",
+        "Venus"
+      ],
+      "answer": 1,
+      "explanation": "A huge collision long ago may have knocked Uranus onto its side.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.20",
+      "topic": "Space",
+      "difficulty": 2,
+      "prompt": "What was the first artificial satellite, launched in 1957?",
+      "code": null,
+      "options": [
+        "Sputnik 1",
+        "Explorer 1",
+        "Vostok 1",
+        "Telstar 1"
+      ],
+      "answer": 0,
+      "explanation": "The Soviet Union launched Sputnik 1 on 4 October 1957, starting the space race.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.21",
+      "topic": "Space",
+      "difficulty": 3,
+      "prompt": "What is the closest star to the Sun?",
+      "code": null,
+      "options": [
+        "Proxima Centauri",
+        "Sirius",
+        "Betelgeuse",
+        "Polaris"
+      ],
+      "answer": 0,
+      "explanation": "It is about 4.2 light-years away. Sirius is the brightest star in the night sky, but it is further.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.22",
+      "topic": "Space",
+      "difficulty": 3,
+      "prompt": "What is the largest moon in the Solar System?",
+      "code": null,
+      "options": [
+        "Titan",
+        "Callisto",
+        "Ganymede",
+        "Io"
+      ],
+      "answer": 2,
+      "explanation": "Jupiter's moon Ganymede is even larger than the planet Mercury.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.23",
+      "topic": "Space",
+      "difficulty": 3,
+      "prompt": "What is the boundary around a black hole, beyond which nothing can escape, called?",
+      "code": null,
+      "options": [
+        "The photon sphere",
+        "The event horizon",
+        "The singularity",
+        "The accretion disc"
+      ],
+      "answer": 1,
+      "explanation": "Inside the event horizon, the escape speed is greater than the speed of light.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.24",
+      "topic": "Space",
+      "difficulty": 3,
+      "prompt": "Which Apollo mission had to abandon its Moon landing after an oxygen tank exploded?",
+      "code": null,
+      "options": [
+        "Apollo 13",
+        "Apollo 11",
+        "Apollo 12",
+        "Apollo 1"
+      ],
+      "answer": 0,
+      "explanation": "The crew of Apollo 13 used the lunar module as a lifeboat and returned safely in April 1970.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.25",
+      "topic": "Space",
+      "difficulty": 3,
+      "prompt": "Who was the first woman to travel into space, in 1963?",
+      "code": null,
+      "options": [
+        "Sally Ride",
+        "Mae Jemison",
+        "Svetlana Savitskaya",
+        "Valentina Tereshkova"
+      ],
+      "answer": 3,
+      "explanation": "Tereshkova orbited Earth 48 times in Vostok 6.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.26",
+      "topic": "Space",
+      "difficulty": 3,
+      "prompt": "What is the nearest large spiral galaxy to the Milky Way?",
+      "code": null,
+      "options": [
+        "Triangulum",
+        "The Large Magellanic Cloud",
+        "Andromeda",
+        "The Sombrero Galaxy"
+      ],
+      "answer": 2,
+      "explanation": "Andromeda is about 2.5 million light-years away and is expected to merge with the Milky Way in billions of years.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.27",
+      "topic": "Space",
+      "difficulty": 3,
+      "prompt": "What is the name of Saturn's largest moon, which has a thick atmosphere?",
+      "code": null,
+      "options": [
+        "Enceladus",
+        "Titan",
+        "Europa",
+        "Triton"
+      ],
+      "answer": 1,
+      "explanation": "Titan has lakes of liquid methane and ethane on its surface.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.28",
+      "topic": "Space",
+      "difficulty": 3,
+      "prompt": "Who described the laws of planetary motion in the early 1600s?",
+      "code": null,
+      "options": [
+        "Johannes Kepler",
+        "Galileo Galilei",
+        "Nicolaus Copernicus",
+        "Tycho Brahe"
+      ],
+      "answer": 0,
+      "explanation": "Kepler showed that planets move in ellipses, using Tycho Brahe's observations.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.29",
+      "topic": "Space",
+      "difficulty": 3,
+      "prompt": "About how old is the universe?",
+      "code": null,
+      "options": [
+        "4.6 billion years",
+        "100 billion years",
+        "1 billion years",
+        "13.8 billion years"
+      ],
+      "answer": 3,
+      "explanation": "4.6 billion years is the age of the Sun and the Solar System.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "space.30",
+      "topic": "Space",
+      "difficulty": 3,
+      "prompt": "What is the disc of icy bodies just beyond Neptune, home to Pluto, called?",
+      "code": null,
+      "options": [
+        "The asteroid belt",
+        "The Van Allen belts",
+        "The Kuiper Belt",
+        "The Oort Cloud"
+      ],
+      "answer": 2,
+      "explanation": "The Oort Cloud is a far more distant, roughly spherical shell; the asteroid belt lies between Mars and Jupiter.",
+      "tags": [
+        "space"
+      ],
+      "source": "original"
+    }
+  ]
+}

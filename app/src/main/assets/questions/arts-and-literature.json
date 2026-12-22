@@ -1,0 +1,582 @@
+{
+  "formatVersion": 1,
+  "deckId": "arts-and-literature",
+  "deckVersion": 1,
+  "category": {
+    "id": "arts-and-literature",
+    "name": "Arts and literature",
+    "sortOrder": 6
+  },
+  "questions": [
+    {
+      "id": "arts-and-literature.01",
+      "topic": "Arts and literature",
+      "difficulty": 1,
+      "prompt": "Who painted the Mona Lisa?",
+      "code": null,
+      "options": [
+        "Michelangelo",
+        "Vincent van Gogh",
+        "Leonardo da Vinci",
+        "Pablo Picasso"
+      ],
+      "answer": 2,
+      "explanation": "It hangs in the Louvre in Paris.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.02",
+      "topic": "Arts and literature",
+      "difficulty": 1,
+      "prompt": "Who wrote Romeo and Juliet?",
+      "code": null,
+      "options": [
+        "Charles Dickens",
+        "Jane Austen",
+        "Homer",
+        "William Shakespeare"
+      ],
+      "answer": 3,
+      "explanation": "The tragedy dates from the 1590s.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.03",
+      "topic": "Arts and literature",
+      "difficulty": 1,
+      "prompt": "Who wrote the Harry Potter books?",
+      "code": null,
+      "options": [
+        "J. R. R. Tolkien",
+        "Roald Dahl",
+        "C. S. Lewis",
+        "J. K. Rowling"
+      ],
+      "answer": 3,
+      "explanation": "The first book, Harry Potter and the Philosopher's Stone, came out in 1997.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.04",
+      "topic": "Arts and literature",
+      "difficulty": 1,
+      "prompt": "Who painted the ceiling of the Sistine Chapel?",
+      "code": null,
+      "options": [
+        "Raphael",
+        "Leonardo da Vinci",
+        "Michelangelo",
+        "Donatello"
+      ],
+      "answer": 2,
+      "explanation": "Michelangelo painted the ceiling between 1508 and 1512.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.05",
+      "topic": "Arts and literature",
+      "difficulty": 1,
+      "prompt": "How many strings does a standard guitar have?",
+      "code": null,
+      "options": [
+        "4",
+        "6",
+        "5",
+        "12"
+      ],
+      "answer": 1,
+      "explanation": "A standard guitar has six strings; twelve-string guitars double them up.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.06",
+      "topic": "Arts and literature",
+      "difficulty": 1,
+      "prompt": "Who wrote Pride and Prejudice?",
+      "code": null,
+      "options": [
+        "Jane Austen",
+        "Charlotte Brontë",
+        "George Eliot",
+        "Charles Dickens"
+      ],
+      "answer": 0,
+      "explanation": "Pride and Prejudice was published in 1813.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.07",
+      "topic": "Arts and literature",
+      "difficulty": 1,
+      "prompt": "In traditional colour theory, what are the three primary colours of paint?",
+      "code": null,
+      "options": [
+        "Red, green and blue",
+        "Orange, green and purple",
+        "Black, white and grey",
+        "Red, yellow and blue"
+      ],
+      "answer": 3,
+      "explanation": "Red, green and blue are the primary colours of light, not paint.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.08",
+      "topic": "Arts and literature",
+      "difficulty": 1,
+      "prompt": "Who wrote The Lord of the Rings?",
+      "code": null,
+      "options": [
+        "C. S. Lewis",
+        "J. K. Rowling",
+        "J. R. R. Tolkien",
+        "Philip Pullman"
+      ],
+      "answer": 2,
+      "explanation": "Tolkien's trilogy was published in 1954 and 1955.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.09",
+      "topic": "Arts and literature",
+      "difficulty": 1,
+      "prompt": "Which instrument usually has 88 keys?",
+      "code": null,
+      "options": [
+        "The organ",
+        "The piano",
+        "The harp",
+        "The accordion"
+      ],
+      "answer": 1,
+      "explanation": "A standard piano has 52 white keys and 36 black keys.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.10",
+      "topic": "Arts and literature",
+      "difficulty": 1,
+      "prompt": "Who wrote A Christmas Carol?",
+      "code": null,
+      "options": [
+        "Charles Dickens",
+        "Mark Twain",
+        "Oscar Wilde",
+        "Thomas Hardy"
+      ],
+      "answer": 0,
+      "explanation": "Dickens published A Christmas Carol in 1843.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.11",
+      "topic": "Arts and literature",
+      "difficulty": 2,
+      "prompt": "Who wrote the novel Things Fall Apart?",
+      "code": null,
+      "options": [
+        "Chinua Achebe",
+        "Wole Soyinka",
+        "Ngugi wa Thiong'o",
+        "Chimamanda Ngozi Adichie"
+      ],
+      "answer": 0,
+      "explanation": "Published in 1958, it follows Okonkwo, an Igbo leader, as colonial rule arrives.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.12",
+      "topic": "Arts and literature",
+      "difficulty": 2,
+      "prompt": "Which artist painted The Starry Night?",
+      "code": null,
+      "options": [
+        "Claude Monet",
+        "Vincent van Gogh",
+        "Salvador Dali",
+        "Rembrandt"
+      ],
+      "answer": 1,
+      "explanation": "He painted it in 1889 while staying at an asylum in Saint-Remy, France.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.13",
+      "topic": "Arts and literature",
+      "difficulty": 2,
+      "prompt": "Who composed The Four Seasons?",
+      "code": null,
+      "options": [
+        "Johann Sebastian Bach",
+        "Antonio Vivaldi",
+        "Wolfgang Amadeus Mozart",
+        "George Frideric Handel"
+      ],
+      "answer": 1,
+      "explanation": "The Four Seasons is a set of four violin concertos published in 1725.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.14",
+      "topic": "Arts and literature",
+      "difficulty": 2,
+      "prompt": "Who wrote the novel Nineteen Eighty-Four?",
+      "code": null,
+      "options": [
+        "George Orwell",
+        "Aldous Huxley",
+        "Ray Bradbury",
+        "H. G. Wells"
+      ],
+      "answer": 0,
+      "explanation": "Orwell's novel about a totalitarian state was published in 1949.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.15",
+      "topic": "Arts and literature",
+      "difficulty": 2,
+      "prompt": "Which Kenyan author wrote Weep Not, Child?",
+      "code": null,
+      "options": [
+        "Chinua Achebe",
+        "Wole Soyinka",
+        "Meja Mwangi",
+        "Ngũgĩ wa Thiong'o"
+      ],
+      "answer": 3,
+      "explanation": "Published in 1964, it was the first English-language novel by an East African writer.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.16",
+      "topic": "Arts and literature",
+      "difficulty": 2,
+      "prompt": "In which city is the Louvre museum?",
+      "code": null,
+      "options": [
+        "Rome",
+        "Madrid",
+        "Paris",
+        "London"
+      ],
+      "answer": 2,
+      "explanation": "The Louvre, a former royal palace, is the most visited art museum in the world.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.17",
+      "topic": "Arts and literature",
+      "difficulty": 2,
+      "prompt": "Who wrote Don Quixote?",
+      "code": null,
+      "options": [
+        "Lope de Vega",
+        "Miguel de Cervantes",
+        "Gabriel García Márquez",
+        "Dante Alighieri"
+      ],
+      "answer": 1,
+      "explanation": "Don Quixote was published in two parts, in 1605 and 1615.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.18",
+      "topic": "Arts and literature",
+      "difficulty": 2,
+      "prompt": "Which art movement is Salvador Dalí best known for?",
+      "code": null,
+      "options": [
+        "Surrealism",
+        "Cubism",
+        "Impressionism",
+        "Baroque"
+      ],
+      "answer": 0,
+      "explanation": "His painting The Persistence of Memory, with its melting clocks, is one of the best-known surrealist works.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.19",
+      "topic": "Arts and literature",
+      "difficulty": 2,
+      "prompt": "Which ancient Greek poet is credited with The Odyssey?",
+      "code": null,
+      "options": [
+        "Virgil",
+        "Sophocles",
+        "Ovid",
+        "Homer"
+      ],
+      "answer": 3,
+      "explanation": "Homer is also credited with The Iliad. Virgil and Ovid were Roman.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.20",
+      "topic": "Arts and literature",
+      "difficulty": 2,
+      "prompt": "Who painted Guernica?",
+      "code": null,
+      "options": [
+        "Salvador Dalí",
+        "Joan Miró",
+        "Pablo Picasso",
+        "Francisco Goya"
+      ],
+      "answer": 2,
+      "explanation": "Picasso painted Guernica in 1937 after the bombing of the Basque town.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.21",
+      "topic": "Arts and literature",
+      "difficulty": 3,
+      "prompt": "Which composer continued to write music after losing most of his hearing?",
+      "code": null,
+      "options": [
+        "Wolfgang Amadeus Mozart",
+        "Johann Strauss II",
+        "Ludwig van Beethoven",
+        "Frederic Chopin"
+      ],
+      "answer": 2,
+      "explanation": "Beethoven was almost completely deaf when his Ninth Symphony premiered in 1824.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.22",
+      "topic": "Arts and literature",
+      "difficulty": 3,
+      "prompt": "Who was the first African writer to win the Nobel Prize in Literature, in 1986?",
+      "code": null,
+      "options": [
+        "Wole Soyinka",
+        "Chinua Achebe",
+        "Ngũgĩ wa Thiong'o",
+        "Naguib Mahfouz"
+      ],
+      "answer": 0,
+      "explanation": "Soyinka is a Nigerian playwright and poet. Naguib Mahfouz won two years later, in 1988.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.23",
+      "topic": "Arts and literature",
+      "difficulty": 3,
+      "prompt": "Who wrote One Hundred Years of Solitude?",
+      "code": null,
+      "options": [
+        "Jorge Luis Borges",
+        "Pablo Neruda",
+        "Isabel Allende",
+        "Gabriel García Márquez"
+      ],
+      "answer": 3,
+      "explanation": "The Colombian writer's 1967 novel is a landmark of magical realism.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.24",
+      "topic": "Arts and literature",
+      "difficulty": 3,
+      "prompt": "Who composed the opera The Magic Flute?",
+      "code": null,
+      "options": [
+        "Giuseppe Verdi",
+        "Richard Wagner",
+        "Wolfgang Amadeus Mozart",
+        "Giacomo Puccini"
+      ],
+      "answer": 2,
+      "explanation": "The Magic Flute premiered in Vienna in 1791, a few months before Mozart died.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.25",
+      "topic": "Arts and literature",
+      "difficulty": 3,
+      "prompt": "Which Dutch artist painted Girl with a Pearl Earring?",
+      "code": null,
+      "options": [
+        "Rembrandt",
+        "Johannes Vermeer",
+        "Vincent van Gogh",
+        "Frans Hals"
+      ],
+      "answer": 1,
+      "explanation": "Vermeer painted it around 1665; it hangs in the Mauritshuis in The Hague.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.26",
+      "topic": "Arts and literature",
+      "difficulty": 3,
+      "prompt": "In which language did Dante write The Divine Comedy?",
+      "code": null,
+      "options": [
+        "Italian (the Tuscan dialect)",
+        "Latin",
+        "French",
+        "Greek"
+      ],
+      "answer": 0,
+      "explanation": "Writing in the vernacular rather than Latin helped make Tuscan the basis of modern Italian.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.27",
+      "topic": "Arts and literature",
+      "difficulty": 3,
+      "prompt": "Who wrote War and Peace?",
+      "code": null,
+      "options": [
+        "Fyodor Dostoevsky",
+        "Anton Chekhov",
+        "Ivan Turgenev",
+        "Leo Tolstoy"
+      ],
+      "answer": 3,
+      "explanation": "War and Peace, set during Napoleon's invasion of Russia, was published in the 1860s.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.28",
+      "topic": "Arts and literature",
+      "difficulty": 3,
+      "prompt": "Which pop artist is famous for his paintings of Campbell's Soup cans?",
+      "code": null,
+      "options": [
+        "Roy Lichtenstein",
+        "Jackson Pollock",
+        "Andy Warhol",
+        "David Hockney"
+      ],
+      "answer": 2,
+      "explanation": "Warhol's 32 Campbell's Soup Cans was first shown in 1962.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.29",
+      "topic": "Arts and literature",
+      "difficulty": 3,
+      "prompt": "What is the traditional syllable pattern of a haiku's three lines?",
+      "code": null,
+      "options": [
+        "7, 5, 7",
+        "5, 7, 5",
+        "5, 5, 5",
+        "3, 5, 3"
+      ],
+      "answer": 1,
+      "explanation": "The haiku is a Japanese form; Matsuo Bashō is its best-known master.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "arts-and-literature.30",
+      "topic": "Arts and literature",
+      "difficulty": 3,
+      "prompt": "Which Egyptian writer won the Nobel Prize in Literature in 1988?",
+      "code": null,
+      "options": [
+        "Naguib Mahfouz",
+        "Taha Hussein",
+        "Nawal El Saadawi",
+        "Alaa Al Aswany"
+      ],
+      "answer": 0,
+      "explanation": "Mahfouz is best known for The Cairo Trilogy.",
+      "tags": [
+        "arts-and-literature"
+      ],
+      "source": "original"
+    }
+  ]
+}
