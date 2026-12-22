@@ -1,0 +1,71 @@
+{
+  "formatVersion": 1,
+  "decks": [
+    {
+      "id": "africa",
+      "version": 1,
+      "path": "app/src/main/assets/questions/africa.json",
+      "sha256": "91ab10d11529f856491ac2be6fedda7d8caf880d067be329ab2dbfa9ae23d740"
+    },
+    {
+      "id": "arts-and-literature",
+      "version": 1,
+      "path": "app/src/main/assets/questions/arts-and-literature.json",
+      "sha256": "ec4f5a5e2987df5b5c6b4c37dedc255a3b892982e7c94579dea23396e4c1590d"
+    },
+    {
+      "id": "c",
+      "version": 2,
+      "path": "app/src/main/assets/questions/c.json",
+      "sha256": "11354e357ea3a71374bd5d551f2238b090e6c4827478efade05ccdab9dcaa655"
+    },
+    {
+      "id": "dsa",
+      "version": 2,
+      "path": "app/src/main/assets/questions/dsa.json",
+      "sha256": "4492473ed60bf05ee1920b4b5e40f0ce2f3f052f65a8b61b7dc5319e4c372ed1"
+    },
+    {
+      "id": "geography",
+      "version": 1,
+      "path": "app/src/main/assets/questions/geography.json",
+      "sha256": "ed62de2a04e1c299978fd8b8270466af697991c353d86b73a00d5834094009a9"
+    },
+    {
+      "id": "history",
+      "version": 1,
+      "path": "app/src/main/assets/questions/history.json",
+      "sha256": "f5caa52c74adf6308d1cdf5e76b6e2d08ffaf869f3691104365c2148aeb76601"
+    },
+    {
+      "id": "nature-and-human-body",
+      "version": 1,
+      "path": "app/src/main/assets/questions/nature-and-human-body.json",
+      "sha256": "d6345960aaeddd548356588b6282b885a1d4e74b1f336c45cb11d1a5a6ca352a"
+    },
+    {
+      "id": "science",
+      "version": 1,
+      "path": "app/src/main/assets/questions/science.json",
+      "sha256": "e77ab718141a815bdc3929f59ca6509f11e6d149ac4a782db2df17d96923bf44"
+    },
+    {
+      "id": "space",
+      "version": 1,
+      "path": "app/src/main/assets/questions/space.json",
+      "sha256": "a89903c5232ae46af22c9bd5d6890501046e820c7071fe30f47b1607ca19d819"
+    },
+    {
+      "id": "sport",
+      "version": 1,
+      "path": "app/src/main/assets/questions/sport.json",
+      "sha256": "b75b27ca70b8eb2ed4702f9eef08aee90e35d123a340fc57797c5ee606d57616"
+    },
+    {
+      "id": "system-design",
+      "version": 2,
+      "path": "app/src/main/assets/questions/system-design.json",
+      "sha256": "23eca0259c581ea70b8d4cc5fba3c7a1e14386bd879f99f0c52ec86872a10185"
+    }
+  ]
+}

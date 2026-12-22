@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">LockFeed</string>
-    <string name="accessibility_service_label">LockFeed app gate</string>
-    <string name="accessibility_service_description">LockFeed uses this service only to see which app is opened, so it can put a quiz in front of the apps you chose to lock. It cannot read what is on your screen, and nothing leaves your phone.</string>
+    <string name="app_name">QuizGate</string>
+    <string name="accessibility_service_label">QuizGate</string>
+    <string name="accessibility_service_description">Lets QuizGate see which app opens, so it can quiz you before locked apps. It can\'t read your screen.</string>
     <string name="fallback_channel_name">App detection</string>
-    <string name="fallback_notification">LockFeed is watching for locked apps</string>
+    <string name="fallback_notification">QuizGate is watching for locked apps</string>
 </resources>

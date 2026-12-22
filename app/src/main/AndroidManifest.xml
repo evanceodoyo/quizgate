@@ -2,7 +2,9 @@
 <manifest xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:tools="http://schemas.android.com/tools">
 
-    <!-- No INTERNET permission: nothing leaves the phone. -->
+    <!-- Internet is only used to download question decks and check for a new release from the
+         project's GitHub repo. Nothing about the user is sent. -->
+    <uses-permission android:name="android.permission.INTERNET" />
     <uses-permission
         android:name="android.permission.PACKAGE_USAGE_STATS"
         tools:ignore="ProtectedPermissions" />
@@ -27,7 +29,7 @@
     </queries>
 
     <application
-        android:name=".LockFeedApp"
+        android:name=".QuizGateApp"
         android:allowBackup="false"
         android:dataExtractionRules="@xml/data_extraction_rules"
         android:fullBackupContent="false"
@@ -35,7 +37,7 @@
         android:label="@string/app_name"
         android:roundIcon="@mipmap/ic_launcher"
         android:supportsRtl="true"
-        android:theme="@style/Theme.LockFeed"
+        android:theme="@style/Theme.QuizGate"
         tools:targetApi="36">
 
         <activity
@@ -55,7 +57,7 @@
             android:exported="false"
             android:launchMode="singleInstance"
             android:taskAffinity=""
-            android:theme="@style/Theme.LockFeed.Gate" />
+            android:theme="@style/Theme.QuizGate.Gate" />
 
         <service
             android:name=".block.GateAccessibilityService"

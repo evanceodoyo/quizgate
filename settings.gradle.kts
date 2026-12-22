@@ -13,5 +13,5 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "LockFeed"
+rootProject.name = "QuizGate"
 include(":app")
